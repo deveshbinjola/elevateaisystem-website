@@ -346,7 +346,7 @@ html{scroll-behavior:smooth}
 <main id="main-content">
 <!-- HERO -->
 <header class="hero">
-  <div class="hero-badge"><svg width="16" height="16" viewBox="0 0 48 48" fill="none"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg> 637 entries in one run. Zero conflicts.</div>
+  <div class="hero-badge"><svg width="16" height="16" viewBox="0 0 48 48" fill="none"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg> Billing census automation for behavioral health</div>
   <h1 class="hero-you">AI systems that do the work for</h1>
   <p class="hero-tagline"><span class="rotating-text" id="rotatingText">centers</span></p>
   <p class="hero-subhead">Systems that reconcile your numbers, catch what is wrong, and hand it to the person who can fix it. <b style="color:var(--navy);font-weight:700">While it still matters.</b></p>
@@ -357,22 +357,169 @@ html{scroll-behavior:smooth}
   <p style="font-size:.75rem;color:var(--text-muted);margin:1.6rem auto 0;letter-spacing:.02em;opacity:.65;max-width:540px;">First call is free. Nothing to prepare.</p>
 </header>
 
-<!-- TWO DOORS: each audience self-selects before anything else is asked of them -->
+<!-- ONE DOOR: multi-site operators, on Kipu or not -->
 <section class="section doors-band" id="start">
   <div class="section-inner">
-    <div class="doors">
+    <div class="doors single">
       <a href="/behavioral-health" class="door-card reveal">
-        <span class="dc-tag">For operators</span>
-        <h2>You run a multi-site operation.</h2>
-        <p>Centers, clinics, service businesses. The numbers are retyped by hand and checked too late.</p>
+        <span class="dc-tag">For multi-site treatment networks</span>
+        <h2>You run IOP, PHP or outpatient across sites.</h2>
+        <p>On Kipu, Sunwave or paper logs. Someone retypes attendance into the billing census every week, and it gets checked too late.</p>
         <span class="dc-go">See the Ops Engine &rarr;</span>
       </a>
-      <a href="/kipu" class="door-card reveal">
-        <span class="dc-tag">For Kipu operators</span>
-        <h2>You run on Kipu.</h2>
-        <p>Kipu holds the chart. Your biller works from a spreadsheet. Someone carries the week between them by hand.</p>
-        <span class="dc-go">See the check on that week &rarr;</span>
-      </a>
+    </div>
+    <p class="door-aside reveal">Running on Kipu? <a href="/kipu">See how it works from your Kipu exports</a></p>
+  </div>
+</section>
+
+<!-- DASHBOARDS: sample views, invented numbers only -->
+<section class="section" id="dashboards">
+  <div class="section-inner">
+    <p class="section-label reveal">The dashboards</p>
+    <h2 class="section-title reveal">See the whole network before the Monday meeting.</h2>
+    <p class="section-subtitle reveal">Daily census, the executive view, clinical outcomes and each center's own week, built from the attendance your sites already record.</p>
+
+    <div class="dshow reveal" id="dshow">
+      <div class="dshow-tabs" role="tablist" aria-label="Dashboards">
+        <button class="dshow-tab" role="tab" id="dt-0" aria-controls="ds-0" aria-selected="true">Daily census</button>
+        <button class="dshow-tab" role="tab" id="dt-1" aria-controls="ds-1" aria-selected="false" tabindex="-1">Executive</button>
+        <button class="dshow-tab" role="tab" id="dt-2" aria-controls="ds-2" aria-selected="false" tabindex="-1">Clinical outcomes</button>
+        <button class="dshow-tab" role="tab" id="dt-3" aria-controls="ds-3" aria-selected="false" tabindex="-1">Center view</button>
+      </div>
+
+      <!-- 1 · Daily census -->
+      <div class="dslide dash" role="tabpanel" id="ds-0" aria-labelledby="dt-0">
+        <div class="dash-head">
+          <div><p class="dash-title">Daily census · Tuesday</p><p class="dash-sub">Every site, every level of care, before 9am.</p></div>
+          <span class="dash-badge">Sample data</span>
+        </div>
+        <div class="dash-kpis">
+          <div class="dash-kpi"><b>186</b><span>Clients in care today</span></div>
+          <div class="dash-kpi"><b>7</b><span>Admitted today</span></div>
+          <div class="dash-kpi"><b>4</b><span>Discharged today</span></div>
+          <div class="dash-kpi"><b>101%</b><span>Network vs break-even</span></div>
+        </div>
+        <div class="dsg">
+          <div>
+            <h4>Census against break-even, by site</h4>
+            <div class="bar-row"><span class="lab">Fairmont</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="val">112%</span></div>
+            <div class="bar-row"><span class="lab">Northgate</span><span class="bar-track"><span class="bar-fill" style="width:93%"></span></span><span class="val">104%</span></div>
+            <div class="bar-row"><span class="lab">Lakeview</span><span class="bar-track"><span class="bar-fill warn" style="width:87%"></span></span><span class="val">97%</span></div>
+            <div class="bar-row"><span class="lab">Cedar Park</span><span class="bar-track"><span class="bar-fill bad" style="width:79%"></span></span><span class="val">88%</span></div>
+          </div>
+          <div>
+            <h4>By level of care</h4>
+            <div class="bar-row"><span class="lab">PHP</span><span class="bar-track"><span class="bar-fill" style="width:47%"></span></span><span class="val">48</span></div>
+            <div class="bar-row"><span class="lab">IOP</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="val">102</span></div>
+            <div class="bar-row"><span class="lab">OP</span><span class="bar-track"><span class="bar-fill" style="width:35%"></span></span><span class="val">36</span></div>
+          </div>
+        </div>
+        <p class="dash-note"><b>Cedar Park is three clients under break-even today.</b> Everyone sees it the same morning, not at month end.</p>
+      </div>
+
+      <!-- 2 · Executive -->
+      <div class="dslide dash" role="tabpanel" id="ds-1" aria-labelledby="dt-1" hidden>
+        <div class="dash-head">
+          <div><p class="dash-title">Executive summary</p><p class="dash-sub">For ownership. Aggregates only, no patient data.</p></div>
+          <span class="dash-badge">Sample data</span>
+        </div>
+        <div class="dash-kpis">
+          <div class="dash-kpi"><b>96%</b><span>Billed vs attended</span></div>
+          <div class="dash-kpi"><b>6.1%</b><span>Denials, last 30 days</span></div>
+          <div class="dash-kpi"><b>4</b><span>Facilities</span></div>
+          <div class="dash-kpi"><b>&lt;24h</b><span>Data age</span></div>
+        </div>
+        <div class="dsg">
+          <div>
+            <h4>Denials by age</h4>
+            <div class="bar-row"><span class="lab">0 to 30 days</span><span class="bar-track"><span class="bar-fill" style="width:44%"></span></span><span class="val">11</span></div>
+            <div class="bar-row"><span class="lab">31 to 60</span><span class="bar-track"><span class="bar-fill warn" style="width:28%"></span></span><span class="val">7</span></div>
+            <div class="bar-row"><span class="lab">61 to 90</span><span class="bar-track"><span class="bar-fill bad" style="width:16%"></span></span><span class="val">4</span></div>
+          </div>
+          <div>
+            <h4>Network census, with projection</h4>
+            <svg viewBox="0 0 320 84" width="100%" height="84" role="img" aria-label="Sample census trend rising, with a dashed projection to month end">
+              <line x1="0" y1="42" x2="320" y2="42" stroke="rgba(255,255,255,.14)" stroke-width="1" stroke-dasharray="3 4"/>
+              <polyline points="6,58 58,50 110,54 162,38 214,30" fill="none" stroke="#00FF41" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="214,30 266,26 314,22" fill="none" stroke="#00FF41" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round" opacity=".55"/>
+              <circle cx="214" cy="30" r="4" fill="#00FF41"/>
+              <text x="6" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Wk 1</text>
+              <text x="196" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Today</text>
+              <text x="276" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Proj.</text>
+            </svg>
+          </div>
+        </div>
+        <p class="dash-note"><b>Four denials are past 60 days with no rework logged.</b> The oldest are the ones a person looks at first.</p>
+      </div>
+
+      <!-- 3 · Clinical outcomes -->
+      <div class="dslide dash" role="tabpanel" id="ds-2" aria-labelledby="dt-2" hidden>
+        <div class="dash-head">
+          <div><p class="dash-title">Clinical outcomes</p><p class="dash-sub">Scores next to attendance, by program. No names.</p></div>
+          <span class="dash-badge">Sample data</span>
+        </div>
+        <div class="dash-kpis">
+          <div class="dash-kpi"><b>&minus;5.8</b><span>Avg PHQ-9 change</span></div>
+          <div class="dash-kpi"><b>&minus;4.9</b><span>Avg GAD-7 change</span></div>
+          <div class="dash-kpi"><b>68%</b><span>Program completion</span></div>
+          <div class="dash-kpi"><b>87%</b><span>Group attendance</span></div>
+        </div>
+        <div class="dsg">
+          <div>
+            <h4>PHQ-9 at intake and latest</h4>
+            <div class="pair"><span class="lab">PHP</span><span class="tracks"><i class="t was" style="width:78%"></i><i class="t now" style="width:48%"></i></span><span class="val">&minus;7.1</span></div>
+            <div class="pair"><span class="lab">IOP</span><span class="tracks"><i class="t was" style="width:64%"></i><i class="t now" style="width:42%"></i></span><span class="val">&minus;5.4</span></div>
+            <div class="pair"><span class="lab">OP</span><span class="tracks"><i class="t was" style="width:52%"></i><i class="t now" style="width:38%"></i></span><span class="val">&minus;3.6</span></div>
+            <div class="dash-legend"><span><i style="background:rgba(255,255,255,.28)"></i>At intake</span><span><i style="background:var(--green)"></i>Latest</span></div>
+          </div>
+          <div>
+            <h4>Group attendance, by site</h4>
+            <div class="bar-row"><span class="lab">Fairmont</span><span class="bar-track"><span class="bar-fill" style="width:91%"></span></span><span class="val">91%</span></div>
+            <div class="bar-row"><span class="lab">Northgate</span><span class="bar-track"><span class="bar-fill" style="width:89%"></span></span><span class="val">89%</span></div>
+            <div class="bar-row"><span class="lab">Lakeview</span><span class="bar-track"><span class="bar-fill" style="width:86%"></span></span><span class="val">86%</span></div>
+            <div class="bar-row"><span class="lab">Cedar Park</span><span class="bar-track"><span class="bar-fill warn" style="width:79%"></span></span><span class="val">79%</span></div>
+          </div>
+        </div>
+        <p class="dash-note"><b>Measures, not verdicts.</b> Outcome scores sit next to attendance so a clinical director can ask why. They are never used to rank clinicians.</p>
+      </div>
+
+      <!-- 4 · Center view -->
+      <div class="dslide dash" role="tabpanel" id="ds-3" aria-labelledby="dt-3" hidden>
+        <div class="dash-head">
+          <div><p class="dash-title">Lakeview · this week</p><p class="dash-sub">One center's week, read in one look. Client references only.</p></div>
+          <span class="dash-badge">Sample data</span>
+        </div>
+        <div class="dsg">
+          <div style="overflow-x:auto">
+            <table class="dweek">
+              <thead><tr><th scope="col">Client</th><th scope="col">Mon</th><th scope="col">Tue</th><th scope="col">Wed</th><th scope="col">Thu</th><th scope="col">Fri</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">MR-4417</th><td class="wg-full">3.0h</td><td class="wg-under">2.0h</td><td class="wg-under">1.5h</td><td class="wg-under">2.0h</td><td class="wg-full">3.0h</td></tr>
+                <tr><th scope="row">MR-2298</th><td class="wg-full">5.0h</td><td class="wg-full">5.0h</td><td class="wg-loc">LOC</td><td class="wg-under">3.0h</td><td class="wg-full">5.0h</td></tr>
+                <tr><th scope="row">MR-7741</th><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-empty">&mdash;</td><td class="wg-under">2.0h</td><td class="wg-full">3.0h</td></tr>
+                <tr><th scope="row">MR-3871</th><td class="wg-full">3.0h</td><td class="wg-nonote">NO NOTE</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td></tr>
+                <tr><th scope="row">MR-5502</th><td class="wg-dc">DC</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-empty">&mdash;</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h4>This week's list for the director</h4>
+            <ul class="dlist">
+              <li><b>MR-4417</b> · three short IOP days in a row. An engagement conversation, not a billing fix.</li>
+              <li><b>MR-3871</b> · Tuesday attended, no signed note yet.</li>
+              <li><b>MR-2298</b> · stepped down on Wednesday. Check the authorization caught up.</li>
+              <li><b>MR-7741</b> · Wednesday never entered.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="dshow-ctrl">
+        <button class="dshow-btn" type="button" id="dsPrev" aria-label="Previous dashboard">Prev</button>
+        <button class="dshow-btn" type="button" id="dsPause" aria-pressed="false">Pause</button>
+        <button class="dshow-btn" type="button" id="dsNext" aria-label="Next dashboard">Next</button>
+      </div>
+      <p class="dshow-note">Shown with invented numbers. Nothing here is a real client, and no patient data appears anywhere on this site.</p>
     </div>
   </div>
 </section>
@@ -716,6 +863,53 @@ function rotateWord() {
 }
 rotEl.style.transition = 'opacity .3s ease, transform .3s ease';
 setInterval(rotateWord, 2500);
+
+// Dashboard slideshow
+(function () {
+  const root = document.getElementById('dshow');
+  if (!root) return;
+  const tabs = [...root.querySelectorAll('.dshow-tab')];
+  const slides = [...root.querySelectorAll('.dslide')];
+  const pauseBtn = document.getElementById('dsPause');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let i = 0, timer = null, paused = reduce, hover = false;
+
+  function show(n, focusTab) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, k) => { s.hidden = k !== i; });
+    tabs.forEach((t, k) => {
+      t.setAttribute('aria-selected', k === i ? 'true' : 'false');
+      t.tabIndex = k === i ? 0 : -1;
+    });
+    if (focusTab) tabs[i].focus();
+  }
+  function tick() { if (!paused && !hover) show(i + 1); }
+  function start() { clearInterval(timer); timer = setInterval(tick, 7000); }
+  function setPaused(p) {
+    paused = p;
+    pauseBtn.textContent = p ? 'Play' : 'Pause';
+    pauseBtn.setAttribute('aria-pressed', p ? 'true' : 'false');
+  }
+
+  tabs.forEach((t, k) => {
+    t.addEventListener('click', () => { show(k); setPaused(true); });
+    t.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); show(i + 1, true); setPaused(true); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); show(i - 1, true); setPaused(true); }
+    });
+  });
+  document.getElementById('dsPrev').addEventListener('click', () => { show(i - 1); setPaused(true); });
+  document.getElementById('dsNext').addEventListener('click', () => { show(i + 1); setPaused(true); });
+  pauseBtn.addEventListener('click', () => setPaused(!paused));
+  root.addEventListener('mouseenter', () => { hover = true; });
+  root.addEventListener('mouseleave', () => { hover = false; });
+  root.addEventListener('focusin', () => { hover = true; });
+  root.addEventListener('focusout', () => { hover = false; });
+
+  setPaused(paused);
+  show(0);
+  start();
+})();
 
 // Scroll reveal
 const observer = new IntersectionObserver((entries) => {
