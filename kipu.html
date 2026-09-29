@@ -34,7 +34,7 @@
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Does this replace Kipu, Kipu RCM or our billing company?","acceptedAnswer":{"@type":"Answer","text":"No. Keep all three. Between the chart and the file your biller reads, a person still carries the week across by hand. This checks that week before it leaves the building."}},
 {"@type":"Question","name":"We already use Kipu's AI note tools.","acceptedAnswer":{"@type":"Answer","text":"Good. We do not write notes. The notes are the input: the engine checks that what gets billed is supported by what was documented."}},
-{"@type":"Question","name":"Does Kipu need to approve anything?","acceptedAnswer":{"@type":"Answer","text":"Not to start. The audit works from exports your team can already pull. Kipu's API is an option later, if your account has it switched on."}},
+{"@type":"Question","name":"Does Kipu need to approve anything?","acceptedAnswer":{"@type":"Answer","text":"Not to start. The audit works from exports your team can already pull. Kipu's API is switched on per account, and once it is, we read the census directly, read-only. That is how the network on this page runs today."}},
 {"@type":"Question","name":"What about 42 CFR Part 2?","acceptedAnswer":{"@type":"Answer","text":"The tooling runs in your environment on your own files and only counts travel. A BAA is signed first, plus a qualified service organization agreement where Part 2 applies. No patient data goes to an ad platform. Your privacy lead decides what the agreements must cover. This is not legal advice."}}]}
 </script>
 <style>
@@ -124,8 +124,8 @@
       </div>
       <h3>Holds every disagreement for a person</h3>
       <p>Nothing reaches your biller until someone approves it. The engine never bills and never touches a claim.</p>
-      <h3>Moves to the API when you are ready</h3>
-      <p>Where your Kipu account has its API switched on, that can replace the exports. Where it does not, the exports keep working.</p>
+      <h3>Reads Kipu's API directly</h3>
+      <p>No weekly export downloads. At the network below, every center's census now comes straight from Kipu's API, read-only: nothing is ever written back to Kipu. Where an account does not have the API switched on, the exports keep working.</p>
     </div>
   </div>
 </section>
@@ -135,7 +135,7 @@
     <p class="section-label reveal">Already on Kipu</p>
     <h2 class="section-title reveal wide">Built at a five-facility network that runs Kipu.</h2>
     <div class="kstats reveal">
-      <div><b>4</b><span>separate Kipu instances across five facilities, every site with its own spreadsheet habits</span></div>
+      <div><b>4</b><span>separate Kipu instances across five facilities, each now read directly through Kipu's API</span></div>
       <div><b>637</b><span>entries in the first real run, with zero conflicts against the operations lead's own manual work</span></div>
       <div><b>1</b><span>parallel week, signed off by the operations lead with three notes, all in the engine the same day</span></div>
       <div><b>3 of 4</b><span>outpatient sites running now; the fourth moves onto the shared census template first</span></div>
@@ -151,7 +151,7 @@
     <div class="faq reveal">
       <details><summary>Does this replace Kipu, Kipu RCM or our billing company?</summary><p>No. Keep all three. Between the chart and the file your biller reads, a person still carries the week across by hand. This checks that week before it leaves the building.</p></details>
       <details><summary>We already use Kipu's AI note tools.</summary><p>Good. We do not write notes. The notes are the input: the engine checks that what gets billed is supported by what was documented.</p></details>
-      <details><summary>Does Kipu need to approve anything?</summary><p>Not to start. The audit works from exports your team can already pull. Kipu's API is an option later, if your account has it switched on.</p></details>
+      <details><summary>Does Kipu need to approve anything?</summary><p>Not to start. The audit works from exports your team can already pull. Kipu's API is switched on per account, and once it is, we read the census directly, read-only. That is how the network above runs today.</p></details>
       <details><summary>What about 42 CFR Part 2?</summary><p>Substance use records carry a second federal rule on top of HIPAA, and the updated Part 2 rule has been in force since February 2026. The tooling runs in your environment, on your own files, and only counts travel. A BAA is signed first, plus a qualified service organization agreement where Part 2 applies. No patient data goes to an ad platform. Your privacy lead decides what the agreements must cover. This is not legal advice.</p></details>
       <details><summary>What does it cost?</summary><p>The audit is quoted flat before you commit, on the free call. The engine is a flat build, quoted after the audit, and the audit is credited toward it. If the audit finds nothing much, you keep the SOP and buy nothing.</p></details>
     </div>

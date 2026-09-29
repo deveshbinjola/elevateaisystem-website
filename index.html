@@ -506,6 +506,27 @@ html{scroll-behavior:smooth}
       </div>
       <p class="dshow-note">Shown with invented numbers. Nothing here is a real client, and no patient data appears anywhere on this site.</p>
     </div>
+
+    <div class="srcflow reveal">
+      <h3>Where the numbers come from</h3>
+      <p>No one downloads exports every week. At a five-facility network, every center's census now comes straight from Kipu's API. We only read. Nothing is ever written back to your EMR.</p>
+      <div class="srcs" role="img" aria-label="Kipu, connected by API and live; Sunwave and other EMRs through the exports your team already pulls; each site's own spreadsheets and paper logs. All flow into the engine, which produces the billing census, the dashboards and the Monday worklist.">
+        <div class="srcs-col">
+          <div class="src api"><b>Kipu</b><span class="tag live">API · Live</span><small>Census read directly, every center, read-only</small></div>
+          <div class="src"><b>Sunwave and other EMRs</b><span class="tag exp">Exports</span><small>From the reports your team already pulls</small></div>
+          <div class="src"><b>Site logs</b><span class="tag exp">As-is</span><small>Each site's own spreadsheets and paper logs</small></div>
+        </div>
+        <div class="sarrow" aria-hidden="true"></div>
+        <div class="sengine"><b>The engine</b><span>reads · drafts · checks<br>in your environment</span></div>
+        <div class="sarrow" aria-hidden="true"></div>
+        <div class="srcs-col">
+          <div class="sout">Billing census, drafted</div>
+          <div class="sout">The four dashboards</div>
+          <div class="sout">Monday worklist</div>
+        </div>
+      </div>
+      <p class="sfoot">Kipu's API is switched on per account. Where it is not, the same engine works from exports.</p>
+    </div>
   </div>
 </section>
 
@@ -660,7 +681,8 @@ html{scroll-behavior:smooth}
               <h3 class="font-bold text-lg mb-4">Built for</h3>
               <ul class="space-y-3">
                 <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> Treatment centers and clinics, two to twelve locations</li>
-                <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> Multi-site service businesses, reporting assembled by hand</li>
+                <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> IOP, PHP and outpatient, on Kipu, Sunwave or paper logs</li>
+                <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> One operations person holding the census together</li>
                 <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> Owner-led, where one person can decide</li>
               </ul>
             </div>
