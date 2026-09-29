@@ -520,7 +520,19 @@ html{scroll-behavior:smooth}
       <div class="fcard reveal">
         <span class="ftag">Websites</span>
         <h3>Your website is the first call, before anyone calls.</h3>
-        <div class="fproof"><b>0 vs 17</b><span>click-to-call links: a center site we audited, against the largest operator in its market.</span></div>
+        <div class="fvis">
+          <div class="phones" role="img" aria-label="Two phone screens. A center site we audited has no call button and its main button opens a PDF. The largest operator in its market shows a call button at the top, an insurance check, and a tap-to-call bar.">
+            <figure class="mph">
+              <div class="mph-screen"><i style="width:70%"></i><i style="width:92%"></i><i style="width:58%"></i><span class="mph-btn ghost">Our mission (PDF)</span><i style="width:84%"></i><i style="width:66%"></i></div>
+              <figcaption><b>0</b>call links</figcaption>
+            </figure>
+            <figure class="mph good">
+              <div class="mph-screen"><span class="mph-top">Call 24/7</span><i style="width:88%"></i><span class="mph-btn">Check my insurance</span><i style="width:72%"></i><span class="mph-sticky">Tap to call</span></div>
+              <figcaption><b>17</b>call links</figcaption>
+            </figure>
+          </div>
+          <p class="fvis-cap">A center site we audited, against <b>the largest operator in its market</b>.</p>
+        </div>
         <p>Families compare you to the best-known centers in the first ten seconds. We build to the standard those centers already meet, measured page by page.</p>
         <ul>
           <li>A phone number that works on every screen</li>
@@ -534,7 +546,23 @@ html{scroll-behavior:smooth}
       <div class="fcard reveal">
         <span class="ftag">Search and AI answers</span>
         <h3>Your location pages exist. Search can't find them.</h3>
-        <div class="fproof"><b>51</b><span>location pages at one network with no links pointing to them.</span></div>
+        <div class="fvis">
+          <div class="lmap2" role="img" aria-label="A link map. The homepage links to four pages. Fifty-one location pages sit apart with no links pointing to them.">
+            <div class="lhub">
+              <svg viewBox="0 0 100 110" aria-hidden="true">
+                <line class="ln" x1="24" y1="55" x2="84" y2="14"/><line class="ln" x1="24" y1="55" x2="90" y2="41"/><line class="ln" x1="24" y1="55" x2="90" y2="69"/><line class="ln" x1="24" y1="55" x2="84" y2="96"/>
+                <circle cx="24" cy="55" r="19" fill="#0A0F1C"/><text x="24" y="58.5" fill="#fff" text-anchor="middle">Home</text>
+                <circle class="pg" cx="84" cy="14" r="7"/><circle class="pg" cx="90" cy="41" r="7"/><circle class="pg" cx="90" cy="69" r="7"/><circle class="pg" cx="84" cy="96" r="7"/>
+              </svg>
+              <span>linked</span>
+            </div>
+            <div class="lorph">
+              <div class="odots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <span>No links in</span>
+            </div>
+          </div>
+          <p class="fvis-cap"><b>51 location pages</b> at one network, written and published, with no links pointing to them.</p>
+        </div>
         <p>Google and AI assistants now answer "detox near me" before anyone clicks. We fix what hides you, then build the pages families actually search for.</p>
         <ul>
           <li>AI crawlers let back in</li>
@@ -548,7 +576,17 @@ html{scroll-behavior:smooth}
       <div class="fcard reveal">
         <span class="ftag">Ads</span>
         <h3>Your ads buy clicks. We count admissions.</h3>
-        <div class="fproof"><b>3</b><span>costs kept apart: media, fully loaded, and blended across every channel.</span></div>
+        <div class="fvis">
+          <span class="fsample">Sample</span>
+          <div role="img" aria-label="Sample funnel for one paid channel: 92 inquiries, 51 qualified, 34 assessed, 9 admitted, 4,000 dollars per admission fully loaded.">
+            <div class="ffun-row"><span>Inquiries</span><i style="width:100%"></i><b>92</b></div>
+            <div class="ffun-row"><span>Qualified</span><i style="width:55%"></i><b>51</b></div>
+            <div class="ffun-row"><span>Assessed</span><i style="width:37%"></i><b>34</b></div>
+            <div class="ffun-row adm"><span>Admitted</span><i style="width:10%"></i><b>9</b></div>
+            <div class="ffun-cost"><span>Fully loaded, per admission</span><b>$4,000</b></div>
+          </div>
+          <p class="fvis-cap">One paid channel, followed from <b>the first call to the admission</b>. Invented numbers.</p>
+        </div>
         <p>Every inquiry is traced to an admission and to the money collected, inside your own systems. Patient data never goes to an ad platform.</p>
         <ul>
           <li>Cost per admission by channel</li>
@@ -912,6 +950,17 @@ setInterval(rotateWord, 2500);
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let i = 0, timer = null, paused = reduce, hover = false;
 
+  // One 7s timeout per slide, restarted on every change, so the timer bar on
+  // the active tab (CSS, keyed to .is-playing) always matches the real advance.
+  function schedule() {
+    clearTimeout(timer);
+    const playing = !paused && !hover;
+    root.classList.remove('is-playing');
+    if (!playing) return;
+    void root.offsetWidth;            // restart the bar animation
+    root.classList.add('is-playing');
+    timer = setTimeout(() => show(i + 1), 7000);
+  }
   function show(n, focusTab) {
     i = (n + slides.length) % slides.length;
     slides.forEach((s, k) => { s.hidden = k !== i; });
@@ -920,13 +969,13 @@ setInterval(rotateWord, 2500);
       t.tabIndex = k === i ? 0 : -1;
     });
     if (focusTab) tabs[i].focus();
+    schedule();
   }
-  function tick() { if (!paused && !hover) show(i + 1); }
-  function start() { clearInterval(timer); timer = setInterval(tick, 7000); }
   function setPaused(p) {
     paused = p;
     pauseBtn.textContent = p ? 'Play' : 'Pause';
     pauseBtn.setAttribute('aria-pressed', p ? 'true' : 'false');
+    schedule();
   }
 
   tabs.forEach((t, k) => {
@@ -939,14 +988,13 @@ setInterval(rotateWord, 2500);
   document.getElementById('dsPrev').addEventListener('click', () => { show(i - 1); setPaused(true); });
   document.getElementById('dsNext').addEventListener('click', () => { show(i + 1); setPaused(true); });
   pauseBtn.addEventListener('click', () => setPaused(!paused));
-  root.addEventListener('mouseenter', () => { hover = true; });
-  root.addEventListener('mouseleave', () => { hover = false; });
-  root.addEventListener('focusin', () => { hover = true; });
-  root.addEventListener('focusout', () => { hover = false; });
+  root.addEventListener('mouseenter', () => { hover = true; schedule(); });
+  root.addEventListener('mouseleave', () => { hover = false; schedule(); });
+  root.addEventListener('focusin', () => { hover = true; schedule(); });
+  root.addEventListener('focusout', () => { hover = false; schedule(); });
 
   setPaused(paused);
   show(0);
-  start();
 })();
 
 // Scroll reveal

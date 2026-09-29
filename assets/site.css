@@ -466,15 +466,48 @@ td b{color:var(--navy)}
 .fcard{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.6rem 1.6rem 1.4rem;display:flex;flex-direction:column}
 .fcard .ftag{font-size:.62rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--green-dark);margin-bottom:.7rem}
 .fcard h3{font-size:1.18rem;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.25;margin-bottom:1rem}
-.fproof{display:flex;align-items:baseline;gap:.7rem;background:var(--bg-alt);border-radius:10px;padding:.8rem .9rem;margin-bottom:1rem}
-.fproof b{font-size:1.7rem;font-weight:800;color:var(--navy);letter-spacing:-.03em;line-height:1;white-space:nowrap}
-.fproof span{font-size:.76rem;color:var(--text-muted);line-height:1.4}
 .fcard p{font-size:.9rem;color:var(--text-muted);line-height:1.6;margin-bottom:.9rem}
 .fcard ul{list-style:none;padding:0;margin:0 0 1rem}
 .fcard li{font-size:.85rem;color:var(--text);padding:.32rem 0 .32rem 1.1rem;position:relative;line-height:1.45}
 .fcard li::before{content:'';position:absolute;left:0;top:.72rem;width:6px;height:6px;border-radius:50%;background:var(--green-dark)}
 .fcard .fgo{margin-top:auto;font-size:.88rem;font-weight:800;color:var(--green-dark)}
 @media(max-width:900px){.front{grid-template-columns:1fr}}
+/* Each card's proof, drawn. The picture is the number, not decoration. */
+.fvis{background:var(--bg-alt);border-radius:12px;padding:1rem 1rem .75rem;margin-bottom:1rem}
+.fvis-cap{font-size:.74rem;color:var(--text-muted);line-height:1.4;margin-top:.6rem}
+.fvis-cap b{color:var(--navy)}
+/* Two phone screens: the audited site vs the market leader */
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.mph{margin:0;text-align:center}
+.mph-screen{position:relative;height:150px;background:var(--card-bg);border:2px solid var(--navy);border-radius:16px;padding:.9rem .55rem .5rem;display:flex;flex-direction:column;gap:.34rem;overflow:hidden}
+.mph-screen::before{content:'';position:absolute;top:.35rem;left:50%;transform:translateX(-50%);width:26px;height:4px;border-radius:99px;background:var(--border)}
+.mph-screen i{display:block;height:5px;border-radius:99px;background:#E4E1D8}
+.mph-btn{font-size:.56rem;font-weight:800;border-radius:6px;padding:.32rem .3rem;background:var(--navy);color:#fff;letter-spacing:.01em}
+.mph-btn.ghost{background:transparent;color:var(--text-muted);border:1px dashed var(--text-faint)}
+.mph-top{font-size:.54rem;font-weight:800;background:var(--green);color:var(--navy);border-radius:5px;padding:.22rem}
+.mph-sticky{position:absolute;left:.5rem;right:.5rem;bottom:.45rem;font-size:.56rem;font-weight:800;background:var(--green);color:var(--navy);border-radius:7px;padding:.36rem}
+.mph figcaption{font-size:.7rem;color:var(--text-muted);margin-top:.45rem;line-height:1.3}
+.mph figcaption b{display:block;font-size:1.25rem;color:var(--navy);letter-spacing:-.02em}
+.mph.good .mph-screen{border-color:var(--green-dark)}
+/* Link map: pages that link in vs pages nothing links to. The 51 dots are
+   HTML, not SVG, so they stay legible at any card width. */
+.lmap2{display:grid;grid-template-columns:38% 1fr;gap:.8rem;align-items:center}
+.lhub svg{width:100%;height:auto;display:block}
+.lhub .ln{stroke:var(--green-dark);stroke-width:2}
+.lhub .pg{fill:var(--green-dark)}
+.lhub text{font-family:inherit;font-size:11px;font-weight:800}
+.lhub span,.lorph span{display:block;font-size:.66rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--text-faint);margin-top:.35rem;text-align:center}
+.lorph{border-left:1px dashed #CFCBBF;padding-left:.8rem}
+.odots{display:grid;grid-template-columns:repeat(9,1fr);gap:5px}
+.odots i{display:block;aspect-ratio:1;border-radius:50%;background:#C4C0B4}
+/* Mini funnel */
+.ffun-row{display:grid;grid-template-columns:74px 1fr 30px;gap:.5rem;align-items:center;margin-bottom:.38rem;font-size:.72rem;color:var(--text-muted)}
+.ffun-row i{display:block;height:12px;border-radius:4px;background:var(--navy);opacity:.85}
+.ffun-row.adm i{background:var(--green-dark);opacity:1}
+.ffun-row b{color:var(--navy);text-align:right;font-size:.78rem}
+.ffun-cost{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--border);padding-top:.5rem;margin-top:.45rem;font-size:.72rem;color:var(--text-muted)}
+.ffun-cost b{font-size:1.15rem;color:var(--navy);letter-spacing:-.02em}
+.fsample{display:block;text-align:right;font-size:.58rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-faint);margin:-.2rem 0 .35rem}
 
 /* ---------- Dashboard slideshow (homepage) ----------
    Tabs name the dashboards and double as slide controls. Auto-advance is
@@ -484,6 +517,10 @@ td b{color:var(--navy)}
 .dshow-tab{font:inherit;font-size:.8rem;font-weight:700;color:var(--text-muted);background:var(--card-bg);border:1px solid var(--border);border-radius:99px;padding:.55rem 1.05rem;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 .dshow-tab:hover{border-color:var(--navy);color:var(--navy)}
 .dshow-tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:var(--white)}
+/* Autoplay timer: a bar that fills on the active tab while the show plays. */
+.dshow-tab{position:relative;overflow:hidden}
+.dshow.is-playing .dshow-tab[aria-selected="true"]::after{content:'';position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--green);transform-origin:left;animation:dsTimer 7s linear both}
+@keyframes dsTimer{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 /* The homepage styles its own white .dash (the ops-band worklist), so the
    slideshow restates the dark card at higher specificity. */
 .dshow .dslide.dash{background:var(--navy);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius-lg);padding:1.6rem 1.7rem;overflow:visible;box-shadow:0 20px 50px rgba(10,15,28,.14)}
@@ -896,3 +933,11 @@ td b{color:var(--navy)}
 .pm-legend span{display:inline-flex;align-items:center;gap:.5rem}
 .pm-legend .pm-chip{margin-top:0}
 @media(max-width:560px){.pm-row{grid-template-columns:1fr;gap:.6rem}}
+/* Four-step maturity track under each status chip:
+   audit scope (1) -> designed (2) -> in build (3) -> running (4). */
+.pm-pips{display:flex;gap:3px;width:92px;margin-top:.6rem}
+.pm-pips i{flex:1;height:5px;border-radius:99px;background:var(--border)}
+.pm-pips[data-lv="1"] i:nth-child(-n+1),
+.pm-pips[data-lv="2"] i:nth-child(-n+2),
+.pm-pips[data-lv="3"] i:nth-child(-n+3),
+.pm-pips[data-lv="4"] i{background:var(--green-dark)}
