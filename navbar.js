@@ -18,10 +18,10 @@
   const absPrefix = '/'; // Use absolute paths for nav links
 
   // ── Nav links ──
-  // Since 2026-09-28 the site is behavioral-health only, so this injected nav
-  // (still used by the blog archive) matches the static nav on the main pages.
+  // Since 2026-09-28 the site has no coach offer, so the Coach Assistant and
+  // blog links are gone. "Ops Engine" is the behavioral-health page.
   const links = [
-    { href: '/five-leaks',                         label: 'Five leaks' },
+    { href: '/behavioral-health',                  label: 'Ops Engine' },
     { href: '/the-ten-second-run',                 label: 'Case study' },
     { href: '/about',                              label: 'About' }
   ];

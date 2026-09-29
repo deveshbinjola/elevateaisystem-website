@@ -41,9 +41,7 @@ RETIRED=(
   content-os.html
   growth-engine.html
   lead-os.html
-  # 2026-09-28: the site became behavioral-health only. The homepage is the
-  # behavioral-health page; everything for coaches is retired.
-  behavioral-health.html
+  # 2026-09-28: everything for coaches is retired.
   coaches.html
   coach-platform.html
   ai-audit.html

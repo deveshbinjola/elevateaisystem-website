@@ -20,11 +20,10 @@
 # does that, and a redundant rule can loop). Adding rules for internal files
 # once broke /api/* Functions routing (verified 2026-09-02).
 
-# 3. The site became behavioral-health only on 2026-09-28. The homepage IS
-# the behavioral-health page now; the old URL keeps working for outreach.
-/behavioral-health   /                         301
-/ops-audit           /                         301
-/billing-census      /                         301
+# 3. Ops vertical (Aug 2026). /ops-audit was folded into the behavioral-health
+# landing page so the offer and the proof live on one page for outbound.
+/ops-audit           /behavioral-health        301
+/billing-census      /behavioral-health        301
 
 # 4. Everything for coaches retired 2026-09-28. Files stay in git.
 # The Coach Assistant app lives on at app.elevateaisystem.com and is not
