@@ -460,10 +460,6 @@ td b{color:var(--navy)}
 .door-card p{font-size:.95rem;color:var(--text-muted);line-height:1.6;margin-bottom:1rem}
 .dc-go{font-size:.9rem;font-weight:800;color:var(--green-dark)}
 @media(max-width:760px){.doors{grid-template-columns:1fr}}
-/* One audience, one door: centred and wider than a half-column card. */
-.doors.single{grid-template-columns:1fr;max-width:760px;margin:0 auto}
-.door-aside{text-align:center;margin-top:.9rem;font-size:.88rem;color:var(--text-muted)}
-.door-aside a{color:var(--green-dark);font-weight:700}
 
 /* ---------- Dashboard slideshow (homepage) ----------
    Tabs name the dashboards and double as slide controls. Auto-advance is
