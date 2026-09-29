@@ -25,11 +25,48 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/brand.css">
-<link rel="stylesheet" href="/assets/site.css?v=20260902d">
+<link rel="stylesheet" href="/assets/brand.css?v=53f6cc22">
+<link rel="stylesheet" href="/assets/site.css?v=83395525">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article","headline":"The Ten Second Run: replacing a manual billing census at a five-facility behavioral health network","description":"A case study in operations automation for multi-site treatment networks. Client anonymized. No patient data.","author":{"@type":"Person","name":"Sunny Binjola"},"publisher":{"@type":"Organization","name":"Elevate AI Systems"},"mainEntityOfPage":"https://elevateaisystem.com/the-ten-second-run","image":"https://elevateaisystem.com/the-ten-second-run-og.png"}
 </script>
+
+<script>
+  window.tailwind = window.tailwind || {};
+  tailwind.config = {
+    corePlugins: { preflight: false }
+  };
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+
+<style id="cs-superdesign">
+  /* Scoped Superdesign helpers. Does not redefine .nav. */
+  #cs-instrument {
+    --paper: #FAFAF8;
+    --alt-paper: #F2F2EE;
+    --navy: #0A0F1C;
+    --border: #E0E0D8;
+    --forest: #0B6E23;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--paper);
+    color: var(--navy);
+    -webkit-font-smoothing: antialiased;
+  }
+  #cs-instrument .ledger-dots {
+    background-image: radial-gradient(rgba(10, 15, 28, 0.05) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+  #cs-instrument .leak-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 800;
+    font-size: 0.65rem;
+  }
+</style>
 </head>
 <body>
 
@@ -37,180 +74,310 @@
   <div class="nav-in">
     <a href="/behavioral-health" class="nav-logo">
       <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
-      Elevate<i>AI</i>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
     </a>
     <div class="nav-links">
-      <!-- Keep in sync with the link set in navbar.js, which is the source of
-           truth for the rest of the site. These landing pages carry an inline
-           nav because they use site.css rather than navbar.js's injected CSS. -->
-      <a href="/behavioral-health" class="hide-sm">Ops Engine</a>
       <a href="/five-leaks" class="hide-sm">Five leaks</a>
+      <a href="/the-ten-second-run" class="hide-sm is-current">Case study</a>
       <a href="/leak-checklist" class="hide-xs">Checklist</a>
       <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=the-ten-second-run" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
     </div>
   </div>
 </nav>
 
-<main>
 
-<header class="page-hero">
-  <div class="page-hero-in">
-    <p class="section-label">Case study · Behavioral health</p>
-    <h1>The ten second run</h1>
-    <p class="lede">Five facilities. One operations lead. <b>A day and a half of retyping, every week</b>, to turn attendance logs into a billing census. This is what the audit found and what replaced it.</p>
+<main id="cs-instrument" class="ledger-dots">
+
+<header class="max-w-[1100px] mx-auto px-6 pt-20 pb-12">
+  <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F2F2EE] border border-[#E0E0D8] text-[10px] font-extrabold uppercase tracking-widest text-[#0B6E23] mb-6">
+    <iconify-icon icon="lucide:file-text"></iconify-icon>
+    Case study · Behavioral health
   </div>
+  <h1 class="text-5xl md:text-6xl font-extrabold text-[#0A0F1C] tracking-tighter leading-[0.95] max-w-2xl mb-8">
+    The ten second run
+  </h1>
+  <p class="text-xl md:text-2xl text-slate-500 font-medium leading-relaxed max-w-3xl">
+    Five facilities. One operations lead. <span class="text-[#0A0F1C] font-bold underline decoration-[#00F33D] decoration-4 underline-offset-4">A day and a half of retyping, every week</span>, to turn attendance logs into a billing census. This is what the audit found and what replaced it.
+  </p>
 </header>
 
-<div class="statbar">
-  <div class="statbar-in">
-    <div class="stat"><b>5</b><span>Facilities, four outpatient, across two states</span></div>
-    <div class="stat"><b>$500K</b><span>Monthly ad spend feeding admissions</span></div>
-    <div class="stat"><b>1</b><span>Person responsible for the whole census</span></div>
-    <div class="stat"><b>15%</b><span>Denial rate, with no rework visibility</span></div>
-  </div>
-</div>
-
-<section class="section">
-  <div class="section-inner">
-    <p class="section-label reveal">The operation</p>
-    <h2 class="section-title reveal">A network at the size where the spreadsheet breaks.</h2>
-    <div class="prose reveal">
-      <p>Attendance was marked daily at each facility. Money was billed by an outside company working from a census workbook. Between those two systems sat one person, retyping.</p>
-      <p>Once a week he transposed every facility's logs into the census, verified each line against the clinical record, and cleared the billing company's flags from the last cycle. Then seven people met on Monday and Tuesday to hunt discrepancies live, out loud, in a meeting.</p>
-      <p><b>That transposition took over a day, every week.</b> Not because anyone was slow. Because it is hundreds of client-days carried by hand between two systems that do not talk.</p>
+<section class="border-y border-[#E0E0D8] bg-[#F2F2EE] py-10">
+  <div class="max-w-[1100px] mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4">
+    <div class="space-y-1">
+      <span class="block text-3xl font-extrabold text-[#0A0F1C]">5</span>
+      <span class="block text-xs font-bold text-slate-400 uppercase tracking-wider">Facilities, four outpatient, across two states</span>
+    </div>
+    <div class="space-y-1">
+      <span class="block text-3xl font-extrabold text-[#0A0F1C]">$500K</span>
+      <span class="block text-xs font-bold text-slate-400 uppercase tracking-wider">Monthly ad spend feeding admissions</span>
+    </div>
+    <div class="space-y-1">
+      <span class="block text-3xl font-extrabold text-[#0A0F1C]">1</span>
+      <span class="block text-xs font-bold text-slate-400 uppercase tracking-wider">Person responsible for the whole census</span>
+    </div>
+    <div class="space-y-1">
+      <span class="block text-3xl font-extrabold text-[#0A0F1C]">15%</span>
+      <span class="block text-xs font-bold text-slate-400 uppercase tracking-wider">Denial rate, with no rework visibility</span>
     </div>
   </div>
 </section>
 
-<section class="section alt">
-  <div class="section-inner">
-    <p class="section-label reveal">The audit</p>
-    <h2 class="section-title reveal">Five checks, and one thing that was not an error at all.</h2>
-    <p class="section-subtitle reveal">The checks came from sitting with the operations lead and asking what actually goes wrong, then writing one for each answer.</p>
-
-    <div class="findings reveal">
-      <div class="findrow "><span class="fr-n">01</span><b>Unbilled attendance</b><span class="fr-what">Delivered and documented, never entered into the census</span></div>
-      <div class="findrow is-hi"><span class="fr-n">02</span><b>Billing above documentation</b><span class="fr-what">A census line the clinical record cannot support</span></div>
-      <div class="findrow "><span class="fr-n">03</span><b>Threshold days</b><span class="fr-what">IOP under 3 hours, PHP under 5, where the rate collapses</span></div>
-      <div class="findrow "><span class="fr-n">04</span><b>Level-of-care conflicts</b><span class="fr-what">Step-ups and step-downs that may have outrun authorization</span></div>
-      <div class="findrow is-hi"><span class="fr-n">05</span><b>Identity mismatches</b><span class="fr-what">Wrong-client entries, and services on discharged clients</span></div>
-    </div>
-
-    <div class="pull reveal">
-      <h3>The finding that mattered most was a missing column</h3>
-      <p>The facility attendance log carried no medical record number. Only a name. So every week, the link between a delivered service and its billing episode was made from one person's memory.</p>
-      <p>Every identity mismatch traced back to that. Not to carelessness. To a template that never had the field. <b>One added column closed the whole class of error, permanently, at no cost.</b></p>
-      <p>Nobody had seen it because nobody had ever looked at all four facilities in the same file on the same day. That is what an audit is for.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="section-inner">
-    <p class="section-label reveal">The engine</p>
-    <h2 class="section-title reveal">Ten seconds. 943 client-days.</h2>
-    <div class="prose reveal">
-      <p>The system reads a full facility month, 27 day tabs and 943 client-days, drafts the census from the raw attendance logs, and runs all five checks against it. That takes about ten seconds.</p>
-      <p>What it produces is not a verdict. It is a short list of client-days worth a human look before claims get built. In the pilot it also did something I was glad to see: it recognised the week that had not been entered yet as work in progress, rather than flagging it as hundreds of errors. <b>A tool that cries wolf on incomplete data gets switched off in week two.</b></p>
-    </div>
-
-    <div class="dash dash-full reveal" role="img" aria-label="Two bars on the same time scale. Turning one facility month into a checked census took a day and a half by hand. The engine does the same job in ten seconds, which renders as a sliver three pixels wide.">
-      <div class="dash-head">
-        <div><div class="dash-title">The same job, on the same scale</div><div class="dash-sub">One facility month of attendance logs, turned into a census and checked five ways</div></div>
-        <span class="dash-badge">From the pilot</span>
+<section class="max-w-[1100px] mx-auto px-6 py-20">
+  <div class="grid lg:grid-cols-12 gap-12">
+    <div class="lg:col-span-5">
+      <h2 class="text-sm font-extrabold uppercase tracking-widest text-[#0B6E23] mb-4">The operation</h2>
+      <h3 class="text-4xl font-extrabold text-[#0A0F1C] leading-none tracking-tight mb-6">A network at the size where the spreadsheet breaks.</h3>
+      <div class="space-y-6 text-slate-600 leading-relaxed font-medium">
+        <p>Attendance was marked daily at each facility. Money was billed by an outside company working from a census workbook. Between those two systems sat one person, retyping.</p>
+        <p>Once a week he transposed every facility's logs into the census, verified each line against the clinical record, and cleared the billing company's flags from the last cycle. Then seven people met on Monday and Tuesday to hunt discrepancies live, out loud, in a meeting.</p>
+        <p class="text-[#0A0F1C] font-bold">That transposition took over a day, every week. Not because anyone was slow. Because it is hundreds of client-days carried by hand between two systems that do not talk.</p>
       </div>
-      <div class="bar-row wide"><span class="lab">By hand, weekly</span><span class="bar-track"><span class="bar-fill bad" style="width:100%"></span></span><span class="val">1.5 days</span></div>
-      <div class="bar-row wide"><span class="lab">The engine</span><span class="bar-track"><span class="bar-fill sliver" style="width:.4%"></span></span><span class="val">10 sec</span></div>
-      <div class="dash-note">The green bar is drawn to scale. It is three pixels wide. <b>What remains for a person is the review of the short list, and every decision.</b></div>
     </div>
 
-    <div class="case-card reveal">
-      <div class="case-header">
-        <p class="case-label">Anonymized · Behavioral health network</p>
-        <h3>What changed</h3>
+    <div class="lg:col-span-7 bg-white border border-[#E0E0D8] rounded-2xl p-1 overflow-hidden shadow-sm">
+      <div class="bg-[#F2F2EE] border-b border-[#E0E0D8] p-4 flex justify-between items-center">
+        <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">The same job, on the same scale</span>
+        <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-white border border-[#E0E0D8]">Secondary · from the pilot</span>
       </div>
-      <div class="case-body">
-        <div class="case-columns">
-          <div class="case-col before">
-            <h3>Before</h3>
-            <ul>
-              <li>One person retyping the census for over a day, weekly</li>
-              <li>Seven people hunting discrepancies out loud every Monday</li>
-              <li>Errors found after the billing company, or after a denial</li>
-              <li>Under-threshold days quietly paying a fraction of full rate</li>
-              <li>Four more facilities coming, scaling only by hiring</li>
-            </ul>
+      <div class="p-8 space-y-10">
+        <div class="space-y-3">
+          <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-slate-400">
+            <span>By hand, weekly</span>
+            <span class="text-[#0A0F1C]">1.5 days</span>
           </div>
-          <div class="case-col after">
-            <h3>After</h3>
-            <ul>
-              <li>The census drafts itself. The job is review and approve</li>
-              <li>Each director arrives with their list. The meeting is a checklist</li>
-              <li>Caught the same week, while the chart can still be fixed</li>
-              <li>Repeat patterns surface per client, for the site director</li>
-              <li>Every facility, same ten seconds. Headcount flat</li>
-            </ul>
+          <div class="h-4 bg-[#E8E6DE] rounded-sm relative overflow-hidden">
+            <div class="absolute inset-y-0 left-0 bg-[#C1282B] w-full"></div>
+          </div>
+        </div>
+        <div class="space-y-3">
+          <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-slate-400">
+            <span>The engine</span>
+            <span class="text-[#0B6E23]">10 seconds</span>
+          </div>
+          <div class="h-4 bg-[#E8E6DE] rounded-sm relative overflow-hidden">
+            <div class="absolute inset-y-0 left-0 bg-[#0B6E23] w-[1%]"></div>
+          </div>
+        </div>
+        <p class="text-xs text-slate-400 pt-4 border-t border-[#E0E0D8]">The green bar is drawn to scale. It is effectively a sliver. <b class="text-[#0A0F1C]">What remains for a person is the review of the short list, and every decision.</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-[#F2F2EE] border-y border-[#E0E0D8] py-20">
+  <div class="max-w-[1100px] mx-auto px-6">
+    <h2 class="text-sm font-extrabold uppercase tracking-widest text-[#0B6E23] mb-4">The audit</h2>
+    <h3 class="text-4xl font-extrabold text-[#0A0F1C] tracking-tight mb-4">Five checks, and one thing that was not an error at all.</h3>
+    <p class="text-slate-500 font-medium mb-12 max-w-2xl">The checks came from sitting with the operations lead and asking what actually goes wrong, then writing one for each answer.</p>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-16">
+      <div class="p-6 border border-[#E0E0D8] rounded-xl bg-white">
+        <span class="block text-xs font-bold text-[#C1282B] mb-2">01</span>
+        <h4 class="text-sm font-bold leading-tight mb-2">Unbilled attendance</h4>
+        <p class="text-xs text-slate-500">Delivered and documented, never entered into the census</p>
+      </div>
+      <div class="p-6 border border-[#E0E0D8] rounded-xl bg-white ring-2 ring-[#C1282B]/20">
+        <span class="block text-xs font-bold text-[#C1282B] mb-2">02</span>
+        <h4 class="text-sm font-bold leading-tight mb-2">Billing above documentation</h4>
+        <p class="text-xs text-slate-500">A census line the clinical record cannot support</p>
+      </div>
+      <div class="p-6 border border-[#E0E0D8] rounded-xl bg-white">
+        <span class="block text-xs font-bold text-[#C1282B] mb-2">03</span>
+        <h4 class="text-sm font-bold leading-tight mb-2">Threshold days</h4>
+        <p class="text-xs text-slate-500">IOP under 3 hours, PHP under 5, where the rate collapses</p>
+      </div>
+      <div class="p-6 border border-[#E0E0D8] rounded-xl bg-white">
+        <span class="block text-xs font-bold text-[#C1282B] mb-2">04</span>
+        <h4 class="text-sm font-bold leading-tight mb-2">Level-of-care conflicts</h4>
+        <p class="text-xs text-slate-500">Step-ups and step-downs that may have outrun authorization</p>
+      </div>
+      <div class="p-6 border border-[#E0E0D8] rounded-xl bg-white ring-2 ring-[#0B6E23]/30">
+        <span class="block text-xs font-bold text-[#0B6E23] mb-2">05</span>
+        <h4 class="text-sm font-bold leading-tight mb-2">Identity mismatches</h4>
+        <p class="text-xs text-slate-500">Wrong-client entries, and services on discharged clients</p>
+      </div>
+    </div>
+
+    <div class="bg-white border border-[#E0E0D8] rounded-2xl p-8 mb-12">
+      <h3 class="text-2xl font-extrabold text-[#0A0F1C] mb-4">The finding that mattered most was a missing column</h3>
+      <p class="text-slate-600 font-medium leading-relaxed mb-4">The facility attendance log carried no medical record number. Only a name. So every week, the link between a delivered service and its billing episode was made from one person's memory.</p>
+      <p class="text-slate-600 font-medium leading-relaxed mb-4">Every identity mismatch traced back to that. Not to carelessness. To a template that never had the field. <b class="text-[#0A0F1C]">One added column closed the whole class of error, permanently, at no cost.</b></p>
+      <p class="text-slate-600 font-medium leading-relaxed">Nobody had seen it because nobody had ever looked at all four facilities in the same file on the same day. That is what an audit is for.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8 mb-6" role="img" aria-label="Sample before and after attendance logs. Before has no MRN column. After adds MRN.">
+      <div class="space-y-4">
+        <div class="bg-white border border-[#E0E0D8] rounded-xl overflow-hidden shadow-sm">
+          <div class="bg-[#0A0F1C] px-4 py-2 flex justify-between items-center">
+            <span class="text-[10px] font-black text-white uppercase tracking-widest">Before</span>
+            <span class="text-[10px] font-bold text-[#C1282B] uppercase px-1.5 py-0.5 bg-white/10 rounded">Sample data · Missing MRN</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs">
+              <thead>
+                <tr class="border-b border-[#E0E0D8] bg-slate-50">
+                  <th class="p-3 font-bold text-slate-400 uppercase">Date</th>
+                  <th class="p-3 font-bold text-slate-400 uppercase">Name</th>
+                  <th class="p-3 font-bold text-slate-400 uppercase text-center">Hours</th>
+                  <th class="p-3 font-bold text-slate-400 uppercase text-center">LOC</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-[#E0E0D8]">
+                <tr><td class="p-3 font-bold">3/8</td><td class="p-3">J. Hale</td><td class="p-3 text-center">3.0</td><td class="p-3 text-center">IOP</td></tr>
+                <tr><td class="p-3 font-bold">3/8</td><td class="p-3">M. Ortiz</td><td class="p-3 text-center">2.0</td><td class="p-3 text-center">IOP</td></tr>
+                <tr><td class="p-3 font-bold">3/9</td><td class="p-3">J. Hale</td><td class="p-3 text-center">3.0</td><td class="p-3 text-center">IOP</td></tr>
+                <tr><td class="p-3 font-bold">3/10</td><td class="p-3">A. Chen</td><td class="p-3 text-center">5.0</td><td class="p-3 text-center">PHP</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-y-4">
+        <div class="bg-white border border-[#E0E0D8] rounded-xl overflow-hidden shadow-sm ring-4 ring-[#00F33D]/10">
+          <div class="bg-[#0B6E23] px-4 py-2 flex justify-between items-center">
+            <span class="text-[10px] font-black text-white uppercase tracking-widest">After</span>
+            <span class="text-[10px] font-bold text-white uppercase px-1.5 py-0.5 bg-white/10 rounded">Sample data · MRN added</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs">
+              <thead>
+                <tr class="border-b border-[#E0E0D8] bg-slate-50">
+                  <th class="p-3 font-bold text-slate-400 uppercase">Date</th>
+                  <th class="p-3 font-bold text-slate-400 uppercase bg-yellow-50">MRN</th>
+                  <th class="p-3 font-bold text-slate-400 uppercase">Name</th>
+                  <th class="p-3 font-bold text-slate-400 uppercase text-center">Hours</th>
+                  <th class="p-3 font-bold text-slate-400 uppercase text-center">LOC</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-[#E0E0D8]">
+                <tr><td class="p-3 font-bold">3/8</td><td class="p-3 font-black text-[#0B6E23] bg-yellow-50">4417</td><td class="p-3">J. Hale</td><td class="p-3 text-center">3.0</td><td class="p-3 text-center">IOP</td></tr>
+                <tr><td class="p-3 font-bold">3/8</td><td class="p-3 font-black text-[#0B6E23] bg-yellow-50">2298</td><td class="p-3">M. Ortiz</td><td class="p-3 text-center">2.0</td><td class="p-3 text-center">IOP</td></tr>
+                <tr><td class="p-3 font-bold">3/9</td><td class="p-3 font-black text-[#0B6E23] bg-yellow-50">4417</td><td class="p-3">J. Hale</td><td class="p-3 text-center">3.0</td><td class="p-3 text-center">IOP</td></tr>
+                <tr><td class="p-3 font-bold">3/10</td><td class="p-3 font-black text-[#0B6E23] bg-yellow-50">8022</td><td class="p-3">A. Chen</td><td class="p-3 text-center">5.0</td><td class="p-3 text-center">PHP</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </div>
     </div>
+    <p class="text-sm text-slate-500 font-medium"><b class="text-[#0A0F1C]">Missing column.</b> Closed the class of error. Free. Names and MRNs above are sample labels only, not real clients.</p>
   </div>
 </section>
 
-<section class="section dark">
-  <div class="section-inner">
-    <p class="section-label reveal">The line I did not cross</p>
-    <h2 class="section-title reveal">What was left to people.</h2>
-    <p class="philosophy-quote reveal">The system does not bill. It does not approve. It does not decide whether a flag is a real error, because very often it is not. A short session can be legitimate. A clinician can have a reason that exists nowhere in the data.</p>
-    <div class="prose reveal" style="margin-top:2rem">
-      <ul>
-        <li><b>Clinical judgment stays with the directors.</b> A client repeatedly under threshold is an engagement conversation, not a billing correction.</li>
-        <li><b>Billing judgment stays with the operations lead.</b> He remains the final approver of every line. The engine drafts, he decides.</li>
-        <li><b>When in doubt, hold rather than bill.</b> An unbilled documented day can be billed late. A wrongly billed day becomes a clawback.</li>
-      </ul>
-      <p>In a network billing commercial insurance and Medicaid, a system that submits on its own is a liability with a countdown on it. The value was never removing the human. It was giving the human all of it at once, in the same week.</p>
-    </div>
+<section class="max-w-[1100px] mx-auto px-6 py-20">
+  <h2 class="text-sm font-extrabold uppercase tracking-widest text-[#0B6E23] mb-4">The engine</h2>
+  <h3 class="text-4xl font-extrabold text-[#0A0F1C] tracking-tight mb-8">Ten seconds. 943 client-days.</h3>
+  <div class="space-y-6 text-slate-600 font-medium leading-relaxed max-w-3xl mb-12">
+    <p>The system reads a full facility month, 27 day tabs and 943 client-days, drafts the census from the raw attendance logs, and runs all five checks against it. That takes about ten seconds.</p>
+    <p>What it produces is not a verdict. It is a short list of client-days worth a human look before claims get built. In the pilot it also did something I was glad to see: it recognised the week that had not been entered yet as work in progress, rather than flagging it as hundreds of errors. <b class="text-[#0A0F1C]">A tool that cries wolf on incomplete data gets switched off in week two.</b></p>
   </div>
-</section>
 
-<section class="section alt">
-  <div class="section-inner">
-    <p class="section-label reveal">Honest status</p>
-    <h2 class="section-title reveal">Where this stands.</h2>
-    <div class="prose reveal">
-      <p><b>Proven:</b> the engine runs on real client data. The ten seconds, the 943 client-days, the five checks and the root cause are from actual runs, not a projection.</p>
-      <p><b>In progress:</b> the pilot covered one facility and one month. Rollout across all four outpatient sites, the scheduled overnight runs and the leadership dashboard are phased work underway.</p>
-      <p><b>Not claimed:</b> a recovered-dollars figure. Measuring that honestly needs a full billing cycle after go-live with rework tracking in place. When there is a real number it will appear here. Until then the mechanism is on the <a href="/five-leaks">five leaks page</a> with the arithmetic, so you can run it against your own volume instead of trusting mine.</p>
-    </div>
-
-    <div class="door reveal">
-      <div class="door-txt">
-        <h3>Run the same five checks on your own month.</h3>
-        <p>The one page checklist this audit starts from. Every check in order, with space to write what you find. One facility, one completed month. No email, no gate.</p>
+  <div class="bg-white border border-[#E0E0D8] rounded-2xl overflow-hidden mb-12">
+    <div class="bg-[#F2F2EE] border-b border-[#E0E0D8] px-6 py-4 flex justify-between items-center">
+      <div>
+        <p class="text-[10px] font-extrabold uppercase tracking-widest text-slate-400">Anonymized · Behavioral health network</p>
+        <h3 class="text-xl font-extrabold text-[#0A0F1C]">What changed</h3>
       </div>
-      <a href="/leak-checklist" class="hero-cta-secondary">Open the checklist</a>
+    </div>
+    <div class="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#E0E0D8]">
+      <div class="p-8">
+        <h4 class="text-sm font-extrabold uppercase tracking-widest text-[#C1282B] mb-4">Before</h4>
+        <ul class="space-y-3 text-sm text-slate-600 font-medium">
+          <li>One person retyping the census for over a day, weekly</li>
+          <li>Seven people hunting discrepancies out loud every Monday</li>
+          <li>Errors found after the billing company, or after a denial</li>
+          <li>Under-threshold days quietly paying a fraction of full rate</li>
+          <li>Four more facilities coming, scaling only by hiring</li>
+        </ul>
+      </div>
+      <div class="p-8">
+        <h4 class="text-sm font-extrabold uppercase tracking-widest text-[#0B6E23] mb-4">After</h4>
+        <ul class="space-y-3 text-sm text-slate-600 font-medium">
+          <li>The census drafts itself. The job is review and approve</li>
+          <li>Each director arrives with their list. The meeting is a checklist</li>
+          <li>Caught the same week, while the chart can still be fixed</li>
+          <li>Repeat patterns surface per client, for the site director</li>
+          <li>Every facility, same ten seconds. Headcount flat</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="cta-band">
-  <div class="section-inner">
-    <h2 class="section-title">Recognise the shape?</h2>
-    <p class="section-subtitle">Two to twelve locations, one person holding the census together, and a denial rate nobody can fully explain. Start with a free thirty minute call. Nothing to prepare, no data to send.</p>
-    <div class="hero-buttons">
-      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=the-ten-second-run" target="_blank" rel="noopener" class="hero-cta">Book a free call</a>
-      <a href="/behavioral-health#audit" class="hero-cta-secondary">See the whole ladder</a>
+<section class="bg-[#0A0F1C] text-white py-20">
+  <div class="max-w-[1100px] mx-auto px-6">
+    <h2 class="text-sm font-extrabold uppercase tracking-widest text-[#00F33D] mb-4">The line I did not cross</h2>
+    <h3 class="text-4xl font-extrabold tracking-tight mb-6">What was left to people.</h3>
+    <p class="text-slate-300 text-lg font-medium leading-relaxed max-w-3xl mb-10">The system does not bill. It does not approve. It does not decide whether a flag is a real error, because very often it is not. A short session can be legitimate. A clinician can have a reason that exists nowhere in the data.</p>
+    <ul class="space-y-4 text-slate-300 font-medium max-w-3xl mb-8">
+      <li><b class="text-white">Clinical judgment stays with the directors.</b> A client repeatedly under threshold is an engagement conversation, not a billing correction.</li>
+      <li><b class="text-white">Billing judgment stays with the operations lead.</b> He remains the final approver of every line. The engine drafts, he decides.</li>
+      <li><b class="text-white">When in doubt, hold rather than bill.</b> An unbilled documented day can be billed late. A wrongly billed day becomes a clawback.</li>
+    </ul>
+    <p class="text-slate-400 font-medium max-w-3xl">In a network billing commercial insurance and Medicaid, a system that submits on its own is a liability with a countdown on it. The value was never removing the human. It was giving the human all of it at once, in the same week.</p>
+  </div>
+</section>
+
+<section class="max-w-[1100px] mx-auto px-6 py-20">
+  <div class="bg-white border border-[#E0E0D8] rounded-2xl overflow-hidden">
+    <div class="grid md:grid-cols-2">
+      <div class="p-12 border-b md:border-b-0 md:border-r border-[#E0E0D8]">
+        <h2 class="text-sm font-extrabold uppercase tracking-widest text-[#0B6E23] mb-4">Honest status</h2>
+        <h3 class="text-3xl font-extrabold text-[#0A0F1C] tracking-tight mb-6">Where this stands.</h3>
+        <div class="space-y-4 text-slate-500 font-medium">
+          <p><span class="text-[#0A0F1C] font-bold">Proven:</span> the engine runs on real client data. The ten seconds, the 943 client-days, the five checks and the root cause are from actual runs, not a projection.</p>
+          <p><span class="text-[#0A0F1C] font-bold">In progress:</span> the pilot covered one facility and one month. Rollout across all four outpatient sites, the scheduled overnight runs and the leadership dashboard are phased work underway.</p>
+        </div>
+      </div>
+      <div class="p-12 bg-[#FAFAF8]">
+        <h3 class="text-3xl font-extrabold text-[#0A0F1C] tracking-tight mb-6 underline decoration-[#E0E0D8]">Not claimed.</h3>
+        <p class="text-slate-500 font-medium mb-6">
+          A recovered-dollars figure. Measuring that honestly needs a full billing cycle after go-live with rework tracking in place. When there is a real number it will appear here. Until then the mechanism is on the <a href="/five-leaks" class="text-[#0B6E23] font-bold underline decoration-[#D6E8D6] hover:decoration-[#0B6E23] transition-all">five leaks page</a> with the arithmetic, so you can run it against your own volume instead of trusting mine.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-12 flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between bg-[#F2F2EE] border border-[#E0E0D8] p-8 rounded-2xl">
+    <div>
+      <h3 class="text-xl font-extrabold text-[#0A0F1C] mb-1">Run the same five checks on your own month.</h3>
+      <p class="text-sm text-slate-500 font-medium">The one page checklist this audit starts from. Every check in order, with space to write what you find. One facility, one completed month. No email, no gate.</p>
+    </div>
+    <a href="/leak-checklist" class="shrink-0 bg-white border-2 border-[#0A0F1C] text-[#0A0F1C] px-6 py-3 rounded-xl font-bold hover:bg-[#0A0F1C] hover:text-white transition-colors">Open the checklist</a>
+  </div>
+</section>
+
+<section class="max-w-[1100px] mx-auto px-6 pb-32">
+  <div class="bg-[#0A0F1C] rounded-[32px] p-12 text-center relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-64 h-64 bg-[#00F33D]/10 blur-[100px] pointer-events-none"></div>
+    <div class="relative z-10">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-white tracking-tighter leading-none mb-6">
+        Recognise the shape?
+      </h2>
+      <p class="text-slate-400 text-lg md:text-xl font-medium max-w-2xl mx-auto mb-10">
+        Two to twelve locations, one person holding the census together, and a denial rate nobody can fully explain. Start with a free thirty minute call. Nothing to prepare, no data to send.
+      </p>
+      <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+        <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=the-ten-second-run" target="_blank" rel="noopener" class="w-full md:w-auto px-10 py-4 bg-[#00F33D] text-[#0A0F1C] font-black rounded-xl hover:scale-105 transition-all">
+          Book a free call
+        </a>
+        <a href="/five-leaks" class="w-full md:w-auto px-10 py-4 border border-slate-700 text-white font-black rounded-xl hover:bg-white/5 transition-all">
+          The five leaks
+        </a>
+      </div>
     </div>
   </div>
 </section>
 
 </main>
 
+
 <footer class="footer">
   <div class="footer-in">
     <div class="footer-cols">
       <div><h3>Behavioral health</h3><a href="/behavioral-health">Overview</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/leak-checklist">Leak checklist</a></div>
-      <div><h3>Company</h3><a href="/blog">Blog</a><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=the-ten-second-run" target="_blank" rel="noopener">Book a call</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=the-ten-second-run" target="_blank" rel="noopener">Book a call</a></div>
       <div><h3>Contact</h3><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
     </div>
     <div class="footer-bot">
@@ -220,7 +387,7 @@
   </div>
 </footer>
 
-<script src="/assets/reveal.js" defer></script>
+<script src="/assets/reveal.js?v=0a454e04" defer></script>
 <script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
 </body>
 </html>

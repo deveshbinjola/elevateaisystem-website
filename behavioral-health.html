@@ -25,8 +25,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/brand.css">
-<link rel="stylesheet" href="/assets/site.css?v=20260902d">
+<link rel="stylesheet" href="/assets/brand.css?v=53f6cc22">
+<link rel="stylesheet" href="/assets/site.css?v=83395525">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Service","name":"Ops Audit and Billing Engine","serviceType":"Billing census automation and operations audit for multi-site treatment networks","provider":{"@type":"Organization","name":"Elevate AI Systems"},"areaServed":"United States","audience":{"@type":"Audience","audienceType":"Multi-site behavioral health, addiction treatment and outpatient networks with 2 to 12 locations"},"description":"An audit of the weekly billing census against real data, followed by an engine that drafts the census, checks every line against the operator's own rules, and produces an operations worklist plus a leadership dashboard containing no patient data. First call to live in under two months.","offers":{"@type":"Offer","description":"Flat pricing, quoted on the first call once site count and log formats are known. The first call is free."}}
 </script>
@@ -38,6 +38,76 @@
 {"@type":"Question","name":"How long does it take?","acceptedAnswer":{"@type":"Answer","text":"Two to three weeks for the audit, four to six for the build. From the first call to a live system is typically under two months."}},
 {"@type":"Question","name":"What does the system produce?","acceptedAnswer":{"@type":"Answer","text":"Two screens. An operations worklist for the billing lead listing the client-days worth reviewing before claims go out, and a leadership dashboard showing census strength against break-even per facility with a trend and projection. The leadership view contains no patient data."}}]}
 </script>
+<script>
+  window.tailwind = window.tailwind || {};
+  tailwind.config = {
+    corePlugins: { preflight: false }
+  };
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<style id="bh-superdesign-instrument">
+  /* Superdesign Precision Instrument helpers only. Does not touch .nav / .hero. */
+  #bh-instrument {
+    --sd-bg: #FAFAF8;
+    --sd-bg-alt: #F2F2EE;
+    --sd-navy: #0A0F1C;
+    --sd-border: #E0E0D8;
+    --sd-heat-over: #0B6E23;
+    --sd-heat-ok: #2E8C40;
+    --sd-heat-warn: #D4A830;
+    --sd-heat-low: #CC6228;
+    --sd-heat-under: #C1282B;
+    --sd-heat-full-bg: #D6E8D6;
+    --sd-heat-under-bg: #F4E8C4;
+    --sd-heat-empty: #E8E6DE;
+    --sd-heat-loc: #8C40B4;
+    --sd-heat-nonote: #B45028;
+    --sd-heat-dc: #C1282B;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--sd-navy);
+    -webkit-font-smoothing: antialiased;
+  }
+  #bh-instrument .paper-grid {
+    background-image: radial-gradient(rgba(10,15,28,.08) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+  #bh-instrument .leak-chip {
+    width: 72px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.75rem;
+    border-radius: 4px;
+  }
+  #bh-instrument .heat-cell {
+    min-width: 48px;
+    padding: 10px 4px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-align: center;
+    border-radius: 2px;
+  }
+  #bh-instrument .week-cell {
+    min-width: 58px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.8rem;
+    border-radius: 2px;
+  }
+  #bh-instrument .ticket-indicator {
+    width: 4px;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+</style>
 </head>
 <body>
 
@@ -45,12 +115,9 @@
   <div class="nav-in">
     <a href="/behavioral-health" class="nav-logo">
       <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
-      Elevate<i>AI</i>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
     </a>
     <div class="nav-links">
-      <!-- Keep in sync with the link set in navbar.js, which is the source of
-           truth for the rest of the site. These landing pages carry an inline
-           nav because they use site.css rather than navbar.js's injected CSS. -->
       <a href="/five-leaks" class="hide-sm">Five leaks</a>
       <a href="/the-ten-second-run" class="hide-sm">Case study</a>
       <a href="/leak-checklist" class="hide-xs">Checklist</a>
@@ -61,51 +128,114 @@
 
 <main>
 
-<header class="hero">
-  <div class="hero-badge">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
-    IOP and PHP &middot; founder-led &middot; two to twelve sites
+<div id="bh-instrument">
+
+<!-- Hero (Superdesign Precision Instrument) -->
+<header class="paper-grid border-b border-[#E0E0D8] pt-28 pb-20 px-8 bg-[#FAFAF8]">
+  <div class="max-w-[1200px] mx-auto text-center">
+    <div class="inline-flex items-center gap-2.5 bg-[#F2F2EE] text-[#0A0F1C] text-[0.7rem] font-[800] tracking-[0.14em] uppercase px-4 py-2 border border-[#E0E0D8] mb-10">
+      <iconify-icon icon="lucide:activity" class="text-[#0B6E23]"></iconify-icon>
+      IOP and PHP Operations &middot; Founder-Led &middot; Two to Twelve Sites
+    </div>
+    <h1 class="text-[#0A0F1C] font-[800] leading-[1.05] tracking-tight text-[clamp(2.4rem,5.5vw,4rem)] max-w-[20ch] mx-auto mb-6">
+      Your billing company bills whatever you send them.
+    </h1>
+    <p class="text-[1.2rem] font-[500] leading-[1.6] text-[#5A5A6E] max-w-[720px] mx-auto mb-12">
+      At a five-site network, one operations lead spent over a day every week retyping attendance, from Kipu or a paper log, into the billing census their biller works from. Errors surfaced as denials, or as a takeback months later. <b class="text-[#0A0F1C] font-[700] border-b-2 border-[#00F33D]">Nothing here replaces your EHR or your biller.</b>
+    </p>
+    <div class="flex justify-center gap-5 flex-wrap">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health" target="_blank" rel="noopener" class="bg-[#0A0F1C] text-white px-10 py-5 font-[800] text-[1.1rem] uppercase tracking-widest hover:bg-[#1A2035] transition-all">Book a free call</a>
+      <a href="/leak-checklist" class="bg-white text-[#0A0F1C] px-10 py-5 font-[800] text-[1.1rem] uppercase tracking-widest border-2 border-[#0A0F1C] hover:bg-[#F2F2EE] transition-all">Check last month</a>
+    </div>
+    <p class="text-[0.8rem] text-[#6A6A60] mt-10 uppercase tracking-widest font-[600]">
+      BAA signed first &middot; Runs local &middot; A person approves every line
+    </p>
   </div>
-  <h1 class="hero-you" style="font-size:clamp(2.4rem,5.5vw,4.2rem);max-width:17ch;margin-inline:auto">Your billing company bills whatever you send them.</h1>
-  <p class="hero-subhead">At a five-site network, one operations lead spent over a day every week retyping attendance, from Kipu or a paper log, into the billing census their biller works from. Errors surfaced as denials, or as a takeback months later. <b>Nothing here replaces your EHR or your biller.</b></p>
-  <div class="hero-buttons">
-    <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health" target="_blank" rel="noopener" class="hero-cta">Book a free call</a>
-    <a href="/leak-checklist" class="hero-cta-secondary">Check last month yourself</a>
-  </div>
-  <p class="hero-note">BAA before anything touches real data. Runs local. A person approves every line.<br>If you are a hospital system or already live end to end on a modern RCM platform, I will say so on the first call.</p>
 </header>
 
-<div class="statbar on-paper">
-  <div class="statbar-in">
-    <div class="stat"><b>1</b><span>Person holding the census together, by hand</span></div>
-    <div class="stat"><b>1.5 days</b><span>Of retyping, every single week</span></div>
-    <div class="stat"><b>15%</b><span>Denial rate, with no rework visibility</span></div>
-    <div class="stat"><b>$500K</b><span>A month in ads feeding admissions</span></div>
+<!-- Stat bar -->
+<div class="bg-[#FAFAF8] border-b border-[#E0E0D8] py-16 px-8">
+  <div class="max-w-[1200px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+    <div class="border-l-2 border-[#0A0F1C] pl-6">
+      <div class="text-[2.5rem] font-[800] tracking-tighter leading-none mb-2 text-[#0A0F1C]">1</div>
+      <div class="text-[0.75rem] font-[700] text-[#5A5A6E] uppercase tracking-widest leading-relaxed">Person holding the<br>census together by hand</div>
+    </div>
+    <div class="border-l-2 border-[#0A0F1C] pl-6">
+      <div class="text-[2.5rem] font-[800] tracking-tighter leading-none mb-2 text-[#0A0F1C]">1.5 days</div>
+      <div class="text-[0.75rem] font-[700] text-[#5A5A6E] uppercase tracking-widest leading-relaxed">Of retyping<br>every single week</div>
+    </div>
+    <div class="border-l-2 border-[#0A0F1C] pl-6">
+      <div class="text-[2.5rem] font-[800] tracking-tighter leading-none mb-2 text-[#0A0F1C]">15%</div>
+      <div class="text-[0.75rem] font-[700] text-[#5A5A6E] uppercase tracking-widest leading-relaxed">Denial rate with<br>no rework visibility</div>
+    </div>
+    <div class="border-l-2 border-[#0A0F1C] pl-6">
+      <div class="text-[2.5rem] font-[800] tracking-tighter leading-none mb-2 text-[#0A0F1C]">$500K</div>
+      <div class="text-[0.75rem] font-[700] text-[#5A5A6E] uppercase tracking-widest leading-relaxed">A month in ads<br>feeding admissions</div>
+    </div>
   </div>
 </div>
 
+<!-- Five leaks table + warning -->
+<section class="bg-[#F2F2EE] py-24 px-8 border-b border-[#E0E0D8]">
+  <div class="max-w-[1200px] mx-auto">
+    <div class="mb-16">
+      <p class="text-[0.7rem] font-[800] tracking-[0.2em] uppercase text-[#0B6E23] mb-4">Ops Instrument &middot; Diagnosis</p>
+      <h2 class="text-[clamp(2rem,4vw,3.2rem)] font-[800] leading-none tracking-tight text-[#0A0F1C] mb-8">Money leaves a manual census five ways.</h2>
+      <p class="text-[1.15rem] text-[#5A5A6E] max-w-[700px] leading-relaxed">
+        Attendance lives in one system (Kipu, Sunwave, or paper logs). Money lives in another (the billing workbook). A person carries it across by hand every week. Errors are inevitable.
+      </p>
+    </div>
 
-<section class="section alt">
-  <div class="section-inner">
-    <p class="section-label reveal">Why the numbers are wrong</p>
-    <h2 class="section-title reveal">Money leaves a manual census five ways.</h2>
-    <p class="section-subtitle reveal">Not fraud, not carelessness. Attendance lives in one system, Kipu, Sunwave, or a paper log. Money lives in another, the census workbook your billing company reads. A person carries it across by hand every week.</p>
-    <div class="leaks5 reveal">
-      <div class="lk"><span class="lk-cell wg-empty">&mdash;</span><b><i>01</i>Unbilled attendance</b><p>Delivered, documented, never entered. No claim was ever made, so nothing downstream ever asks.</p></div>
-      <div class="lk"><span class="lk-cell wg-nonote">NO NOTE</span><b><i>02</i>Billing above documentation</b><p>A line the chart cannot support. It bills cleanly today and returns later as a clawback.</p></div>
-      <div class="lk"><span class="lk-cell wg-under">2.0h</span><b><i>03</i>Threshold days</b><p>An IOP day under three hours, a PHP day under five. Reimburses at roughly a tenth, cost you full price.</p></div>
-      <div class="lk"><span class="lk-cell wg-loc">LOC</span><b><i>04</i>Level-of-care conflicts</b><p>A step-up recorded in one system, with an authorization that never caught up. Denied ninety days later.</p></div>
-      <div class="lk"><span class="lk-cell wg-dc">DC</span><b><i>05</i>Identity mismatches</b><p>Matched by name instead of record number, or a client discharged last month. Hardest to defend afterward.</p></div>
-      <p class="lk-note">The cell next to each leak is how it looks on the boards below.</p>
-      <div class="lk-callout">
-        <b class="h">And why you cannot see it</b>
-        <p>You find out at denial time, ninety days late, from someone else's report. Or worse: a payer audit finds it 12 to 24 months later, and the recoupment letter asks for money you already spent. <b>Same week is a correction. Ninety days is a write-off. Two years is a takeback.</b></p>
+    <div class="bg-white border border-[#E0E0D8] overflow-x-auto">
+      <table class="w-full">
+        <tbody class="divide-y divide-[#E0E0D8]">
+          <tr>
+            <td class="py-8 px-8 w-[120px]"><div class="leak-chip bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
+            <td class="py-8 px-8 w-[300px]"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 01</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">Unbilled attendance</b></td>
+            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">Delivered, documented, never entered. No claim was ever made, so nothing downstream ever asks.</td>
+          </tr>
+          <tr>
+            <td class="py-8 px-8"><div class="leak-chip bg-[#B45028] text-white">NO NOTE</div></td>
+            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 02</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">Billing above documentation</b></td>
+            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">A line the chart cannot support. It bills cleanly today and returns later as a clawback.</td>
+          </tr>
+          <tr>
+            <td class="py-8 px-8"><div class="leak-chip bg-[#F4E8C4] text-[#B45028]">2.0h</div></td>
+            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 03</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">Threshold days</b></td>
+            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">An IOP day under three hours, a PHP day under five. Reimburses at a tenth, costs you full price.</td>
+          </tr>
+          <tr>
+            <td class="py-8 px-8"><div class="leak-chip bg-[#8C40B4] text-white">LOC</div></td>
+            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 04</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">LOC Conflicts</b></td>
+            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">A step-up recorded in one system, with an authorization that never caught up. Denied ninety days later.</td>
+          </tr>
+          <tr>
+            <td class="py-8 px-8"><div class="leak-chip bg-[#C1282B] text-white">DC</div></td>
+            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 05</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">Identity mismatches</b></td>
+            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">Matched by name instead of record number, or a client discharged last month. Hardest to defend.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="mt-12 bg-[#0A0F1C] text-white p-10">
+      <div class="flex items-start gap-8 flex-wrap">
+        <div class="bg-[#C1282B] text-white px-3 py-1 font-[800] text-[0.7rem] tracking-widest uppercase shrink-0">Audit Warning</div>
+        <div class="flex-1 min-w-[240px]">
+          <h3 class="text-[1.4rem] font-[800] mb-4">The visibility gap costs more than the billing error.</h3>
+          <p class="text-[#C8C8D4] leading-relaxed text-[1.05rem]">
+            You find out at denial time, ninety days late, from someone else's report. Same week is a correction. Ninety days is a write-off. Two years is a takeback.
+          </p>
+          <a href="/five-leaks" class="inline-block mt-6 text-[#00F33D] font-[800] uppercase tracking-widest text-[0.9rem] hover:underline">Check your leaks this week &rarr;</a>
+        </div>
       </div>
     </div>
-    <p class="section-subtitle reveal" style="margin-top:1.6rem"><a href="/five-leaks"><b>Each leak, and how to check yours this week →</b></a></p>
   </div>
 </section>
 
+</div><!-- /bh-instrument pause for live proof section -->
+
+<!-- KEEP live: case study / honesty -->
 <section class="section">
   <div class="section-inner">
     <p class="section-label reveal">The proof</p>
@@ -144,80 +274,59 @@
   </div>
 </section>
 
+<!-- Owner SaaS dashes: Executive summary + Patterns only -->
 <section class="section">
   <div class="section-inner">
-    <p class="section-label reveal">What you end up with</p>
-    <h2 class="section-title reveal wide">The patterns nobody can see one week at a time.</h2>
-    <p class="section-subtitle reveal">If your billing person leaves. A step-up the authorization never followed. One site running under break-even while the ads stay hot. Two screens catch them: one for the person fixing it, one for the person funding it.</p>
+    <p class="section-label reveal">What ownership sees</p>
+    <h2 class="section-title reveal wide">Two screens an owner can read on a phone.</h2>
+    <p class="section-subtitle reveal">Aggregate only. No patient names. Census vs break-even, the site going quiet, and the pattern that only shows up across a month.</p>
     <p class="section-subtitle reveal" style="font-size:.85rem;color:var(--text-faint)">Shown with invented numbers. Nothing below is a real client, and no patient data appears anywhere on this site.</p>
 
-    <div class="board">
-      <div class="board-head">
-        <div><p class="board-title">Two boards. One week. No essay.</p><p class="board-sub">What you see on Monday, before claims go out.</p></div>
-        <span class="board-badge">Sample data</span>
-      </div>
-      <div class="board-split">
+    <div class="dash reveal" style="max-width:560px;margin:2.5rem auto 0">
+      <div class="dash-head">
         <div>
-          <p class="board-col-label"><b>Owner</b> &middot; census vs break-even</p>
-          <p class="heat-weekhint">Week 1 to this week, left to right</p>
-          <table class="heat">
-            <caption class="board-sub" style="text-align:left;margin-bottom:.5rem">Census against break-even, by site and week</caption>
-            <thead><tr><th></th><th scope="col">Week 1</th><th scope="col">Week 2</th><th scope="col">Week 3</th><th scope="col">This week</th></tr></thead>
-            <tbody>
-          <tr><th scope="row" aria-label="Site A">A</th><td class="h-over">108</td><td class="h-over">111</td><td class="h-over">114</td><td class="h-over">112</td></tr>
-          <tr><th scope="row" aria-label="Site B">B</th><td class="h-ok">101</td><td class="h-over">106</td><td class="h-ok">103</td><td class="h-ok">104</td></tr>
-          <tr><th scope="row" aria-label="Site C">C</th><td class="h-warn">99</td><td class="h-warn">96</td><td class="h-warn">98</td><td class="h-warn">97</td></tr>
-          <tr><th scope="row" aria-label="Site D">D</th><td class="h-low">94</td><td class="h-low">91</td><td class="h-under">89</td><td class="h-under">88</td></tr>
-            </tbody>
-          </table>
-          <p class="board-cap"><b>Site D has been under for four straight weeks.</b> Ads are still running. This is the owner screen. No names. Travels to a phone.</p>
+          <p class="dash-title">Executive summary</p>
+          <p class="dash-sub">For ownership. No patient data, ever.</p>
         </div>
-        <div>
-          <p class="board-col-label"><b>Ops</b> &middot; flags before claims go out</p>
-          <ul class="tickets">
-            <li class="ticket t-dc"><span class="chip hold">HOLD</span><div><p class="t">Service after discharge</p><p class="m">MR-5502 &middot; Site D &middot; clawback risk</p></div></li>
-            <li class="ticket t-note"><span class="chip hold-note">HOLD</span><div><p class="t">Billed, no signed note</p><p class="m">MR-3871 &middot; Site B &middot; IOP 3h on the census</p></div></li>
-            <li class="ticket t-thresh"><span class="chip amt">~$360</span><div><p class="t">Under threshold, third time</p><p class="m">MR-4417 &middot; Site C &middot; 2.0h</p></div></li>
-            <li class="ticket t-loc"><span class="chip reauth">RE-AUTH</span><div><p class="t">Stepped to PHP, auth is IOP</p><p class="m">MR-2298 &middot; Site A</p></div></li>
-            <li class="ticket t-add"><span class="chip add">ADD</span><div><p class="t">Attended, never entered</p><p class="m">MR-6130 &middot; Site B &middot; full rate</p></div></li>
-          </ul>
-        </div>
+        <span class="dash-badge">Sample data</span>
       </div>
-      <div class="board-foot">
-        <div class="bf-stats"><span>18 flags</span><span>943 client-days</span><span>9 seconds</span><span>a person still approves every line</span></div>
-        <p class="bf-sub"><b>Heat tells you where to look. The list tells you what to do.</b> Neither is a verdict.</p>
+      <div class="dash-kpis">
+        <div class="dash-kpi"><b>4</b><span>Facilities</span></div>
+        <div class="dash-kpi"><b>100%</b><span>Census vs break-even</span></div>
+        <div class="dash-kpi"><b>&lt;24h</b><span>Data age</span></div>
       </div>
+      <p class="dash-sub" style="margin-bottom:.9rem">Census strength against break-even, month to date</p>
+      <div class="bar-row"><span class="lab">Fairmont</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="val">112%</span></div>
+      <div class="bar-row"><span class="lab">Northgate</span><span class="bar-track"><span class="bar-fill" style="width:93%"></span></span><span class="val">104%</span></div>
+      <div class="bar-row"><span class="lab">Lakeview</span><span class="bar-track"><span class="bar-fill warn" style="width:87%"></span></span><span class="val">97%</span></div>
+      <div class="bar-row"><span class="lab">Cedar Park</span><span class="bar-track"><span class="bar-fill bad" style="width:79%"></span></span><span class="val">88%</span></div>
+
+      <p class="dash-sub" style="margin:1.3rem 0 .4rem">Network census trend, with projection to month end</p>
+      <svg viewBox="0 0 320 84" width="100%" height="84" role="img" aria-label="Sample census trend with a dashed projection to month end">
+        <line x1="0" y1="42" x2="320" y2="42" stroke="rgba(255,255,255,.14)" stroke-width="1" stroke-dasharray="3 4"/>
+        <polyline points="6,58 58,50 110,54 162,38 214,30" fill="none" stroke="#00FF41" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <polyline points="214,30 266,26 314,22" fill="none" stroke="#00FF41" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round" opacity=".55"/>
+        <circle cx="214" cy="30" r="4" fill="#00FF41"/>
+        <text x="6" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Wk 1</text>
+        <text x="196" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Today</text>
+        <text x="276" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Proj.</text>
+      </svg>
+      <p class="dash-note"><b>Cedar Park has run under break-even for three straight weeks.</b> At this trend it closes the month nine percent short. All aggregate, so it travels to a phone without a single patient name.</p>
     </div>
 
-    <div class="board">
-      <div class="board-head">
-        <div><p class="board-title">This week&rsquo;s attendance</p><p class="board-sub">Each cell is a client-day. Full IOP is 3 hours, full PHP is 5. Empty is unbilled. You read the week in one look.</p></div>
-        <span class="board-badge">Sample &middot; client references only</span>
+    <div class="dash dash-full reveal">
+      <div class="dash-head">
+        <div>
+          <p class="dash-title">Patterns you cannot see one week at a time</p>
+          <p class="dash-sub">Repeat under-threshold attendance this month, by client reference</p>
+        </div>
+        <span class="dash-badge">Sample data</span>
       </div>
-      <div class="weekwrap">
-        <table class="weekgrid">
-          <thead><tr><th></th><th scope="col">Mon 8</th><th scope="col">Tue 9</th><th scope="col">Wed 10</th><th scope="col">Thu 11</th><th scope="col">Fri 12</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">MR-4417 <small>&middot; Site C · IOP</small></th><td class="wg-full">3.0h</td><td class="wg-under">2.0h</td><td class="wg-under">1.5h</td><td class="wg-under">2.0h</td><td class="wg-full">3.0h</td></tr>
-          <tr><th scope="row">MR-2298 <small>&middot; Site A · PHP</small></th><td class="wg-full">5.5h</td><td class="wg-full">5.0h</td><td class="wg-loc">LOC</td><td class="wg-under">3.0h</td><td class="wg-full">5.0h</td></tr>
-          <tr><th scope="row">MR-7741 <small>&middot; Site B · IOP</small></th><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-empty">&mdash;</td><td class="wg-under">2.0h</td><td class="wg-full">3.0h</td></tr>
-          <tr><th scope="row">MR-5093 <small>&middot; Site B · IOP</small></th><td class="wg-full">3.5h</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td></tr>
-          <tr><th scope="row">MR-5502 <small>&middot; Site D · IOP</small></th><td class="wg-dc">DC</td><td class="wg-dc">DC</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-empty">&mdash;</td></tr>
-          <tr><th scope="row">MR-3871 <small>&middot; Site B · IOP</small></th><td class="wg-full">3.0h</td><td class="wg-nonote">NO NOTE</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td></tr>
-          <tr><th scope="row">MR-6130 <small>&middot; Site B · IOP</small></th><td class="wg-empty">&mdash;</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-empty">&mdash;</td><td class="wg-full">3.0h</td></tr>
-          <tr><th scope="row">MR-8022 <small>&middot; Site A · IOP</small></th><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="heat-legend">
-        <span><i style="background:var(--heat-full-bg)"></i>Full day</span>
-        <span><i style="background:var(--heat-under-bg)"></i>Under 3h / 5h</span>
-        <span><i style="background:var(--heat-empty)"></i>Never entered</span>
-        <span><i style="background:var(--heat-dc)"></i>After discharge</span>
-        <span><i style="background:var(--heat-loc)"></i>LOC vs auth</span>
-        <span><i style="background:var(--heat-nonote)"></i>No signed note</span>
-      </div>
-      <p class="board-cap">Every colour has a number or a code in it. Colour without a number is decoration.</p>
+      <div class="bar-row"><span class="lab">MR-4417</span><span class="bar-track"><span class="bar-fill bad" style="width:100%"></span></span><span class="val">6 days</span></div>
+      <div class="bar-row"><span class="lab">MR-2298</span><span class="bar-track"><span class="bar-fill warn" style="width:67%"></span></span><span class="val">4 days</span></div>
+      <div class="bar-row"><span class="lab">MR-7741</span><span class="bar-track"><span class="bar-fill warn" style="width:50%"></span></span><span class="val">3 days</span></div>
+      <div class="bar-row"><span class="lab">MR-5093</span><span class="bar-track"><span class="bar-fill" style="width:33%"></span></span><span class="val">2 days</span></div>
+      <p class="dash-note">Any single short day looks like nothing. <b>Six from one client in four weeks is not a billing problem, it is an engagement conversation</b> for the site director. Nobody catches that reading one week at a time, which is exactly why nobody was catching it.</p>
     </div>
 
     <div class="fitline reveal">
@@ -227,6 +336,126 @@
   </div>
 </section>
 
+<!-- Week attendance audit kept from Superdesign (ops week grid) -->
+<div id="bh-instrument-boards">
+<style>
+  #bh-instrument-boards {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #0A0F1C;
+    -webkit-font-smoothing: antialiased;
+  }
+  #bh-instrument-boards .week-cell {
+    min-width: 58px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.8rem;
+    border-radius: 2px;
+  }
+</style>
+
+<section class="py-24 px-8 bg-[#FAFAF8]">
+  <div class="max-w-[1200px] mx-auto">
+    <div class="bg-white border border-[#E0E0D8] p-6 sm:p-10">
+      <div class="flex justify-between items-baseline mb-8 flex-wrap gap-3">
+         <h3 class="text-[1.2rem] font-[800] uppercase tracking-tight text-[#0A0F1C]">Current Week Attendance Audit</h3>
+         <span class="text-[0.7rem] text-[#6A6A60] font-[700] uppercase">Sample &middot; client references only</span>
+      </div>
+      <p class="text-[0.9rem] text-[#5A5A6E] mb-6 font-[500]">Each cell is a client-day. Full IOP is 3 hours, full PHP is 5. Empty is unbilled. You read the week in one look.</p>
+
+      <div class="overflow-x-auto">
+        <table class="w-full border-separate border-spacing-[4px]">
+          <thead>
+            <tr class="text-[0.65rem] font-[800] text-[#6A6A60] uppercase tracking-widest text-center">
+              <th class="text-left w-[220px]">Client Ref</th><th>Mon 8</th><th>Tue 9</th><th>Wed 10</th><th>Thu 11</th><th>Fri 12</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-4417 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site c / iop</span></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">2.0h</div></td>
+              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">1.5h</div></td>
+              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">2.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-2298 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site a / php</span></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">5.5h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">5.0h</div></td>
+              <td><div class="week-cell bg-[#8C40B4] text-white">LOC</div></td>
+              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">5.0h</div></td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-7741 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site b / iop</span></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
+              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">2.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-5093 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site b / iop</span></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.5h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-5502 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site d / iop</span></td>
+              <td><div class="week-cell bg-[#C1282B] text-white">DC</div></td>
+              <td><div class="week-cell bg-[#C1282B] text-white">DC</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-3871 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site b / iop</span></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#B45028] text-white">NO NOTE</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-6130 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site b / iop</span></td>
+              <td><div class="week-cell bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-8022 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site a / iop</span></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="mt-10 flex flex-wrap gap-x-8 gap-y-4 text-[0.65rem] font-[800] text-[#5A5A6E] uppercase tracking-widest border-t border-[#E0E0D8] pt-6">
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#D6E8D6] rounded-sm"></span>Full Day</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#F4E8C4] rounded-sm"></span>Under 3h / 5h</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#E8E6DE] rounded-sm"></span>Never Entered</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#C1282B] rounded-sm"></span>After Discharge</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#8C40B4] rounded-sm"></span>LOC vs Auth</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#B45028] rounded-sm"></span>No Signed Note</div>
+      </div>
+      <p class="mt-6 text-[0.85rem] font-[600] text-[#5A5A6E]">Every colour has a number or a code in it. Colour without a number is decoration.</p>
+    </div>
+  </div>
+</section>
+</div><!-- /bh-instrument-boards -->
+
+<!-- KEEP live: trust / honesty -->
 <section class="section dark">
   <div class="section-inner">
     <p class="section-label reveal">The part that matters</p>
@@ -241,6 +470,7 @@
   </div>
 </section>
 
+<!-- KEEP live: how it works -->
 <section class="section" id="how">
   <div class="section-inner">
     <p class="section-label reveal">How it works</p>
@@ -287,36 +517,23 @@
   </div>
 </section>
 
+<!-- KEEP live: estimator door -->
 <section class="section" id="estimate">
   <div class="section-inner">
     <p class="section-label reveal">The arithmetic</p>
     <h2 class="section-title reveal">Run it on your own numbers.</h2>
-    <p class="section-subtitle reveal">I will not tell you what you are losing. Put your figures in. It computes in your browser and is sent nowhere.</p>
-    <div class="calc reveal">
-      <h3>Leak estimator</h3>
-      <p>Monthly figures. Rough is fine, this is about order of magnitude.</p>
-      <div class="calc-fields">
-        <div class="calc-f"><label for="cd">Billable client-days per month, all facilities</label><input id="cd" type="number" value="900" min="0"></div>
-        <div class="calc-f"><label for="rate">Average reimbursement per full day ($)</label><input id="rate" type="number" value="400" min="0"></div>
-        <div class="calc-f"><label for="thr">Days under the LOC threshold (%)</label><input id="thr" type="number" value="4" min="0" max="100" step="0.5"></div>
-        <div class="calc-f"><label for="unb">Attended days never billed (%)</label><input id="unb" type="number" value="1" min="0" max="100" step="0.5"></div>
-        <div class="calc-f"><label for="den">Denial rate (%)</label><input id="den" type="number" value="15" min="0" max="100" step="0.5"></div>
-        <div class="calc-f"><label for="norw">Denials never reworked (%)</label><input id="norw" type="number" value="30" min="0" max="100" step="1"></div>
+    <p class="section-subtitle reveal">I will not tell you what you are losing. The estimator lives on the five leaks page. It computes in the browser and is sent nowhere. The $391,176 figure there is an example on sample inputs, not a finding.</p>
+    <div class="door reveal">
+      <div class="door-txt">
+        <h3>One estimator. On Five leaks.</h3>
+        <p>Put your figures in there. Nothing is stored or sent.</p>
       </div>
-      <div class="calc-out">
-        <div class="calc-row"><span>Threshold days, lost to the rate collapse</span><b id="o1">$12,960</b></div>
-        <div class="calc-bar" id="o1-bar" aria-hidden="true"><i></i></div>
-        <div class="calc-row"><span>Delivered but never billed</span><b id="o2">$3,600</b></div>
-        <div class="calc-bar" id="o2-bar" aria-hidden="true"><i></i></div>
-        <div class="calc-row"><span>Denials never reworked</span><b id="o3">$16,038</b></div>
-        <div class="calc-bar" id="o3-bar" aria-hidden="true"><i></i></div>
-        <div class="calc-row total"><span>Estimated annual exposure</span><b id="o4">$391,176</b></div>
-      </div>
-      <p class="calc-note"><b>Before you quote that number.</b> This is arithmetic on figures you typed, not a finding about your business. It leaves out clawback exposure entirely, because that follows audit risk rather than volume. Treat it as a reason to look, not a result.</p>
+      <a href="/five-leaks#estimate" class="hero-cta-secondary">Open the estimator</a>
     </div>
   </div>
 </section>
 
+<!-- KEEP live: FAQ -->
 <section class="section alt">
   <div class="section-inner">
     <p class="section-label reveal">Questions</p>
@@ -335,6 +552,7 @@
   </div>
 </section>
 
+<!-- KEEP live: who -->
 <section class="section">
   <div class="section-inner">
     <figure class="who reveal">
@@ -344,12 +562,15 @@
   </div>
 </section>
 
-<section class="cta-band">
-  <div class="section-inner">
-    <h2 class="section-title">Bring one completed month.</h2>
-    <p class="section-subtitle">Thirty minutes, free. Walk me through how a session becomes a paid claim at one facility, and I will tell you where I would look first. If you are not a fit, I will say so on that call. And if the audit finds nothing much, you keep the SOP and we build nothing.</p>
-    <div class="hero-buttons">
-      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health" target="_blank" rel="noopener" class="hero-cta">Book a free call</a>
+<!-- Closing CTA (Superdesign look) -->
+<section class="bg-[#0A0F1C] py-28 px-8 text-center text-white relative overflow-hidden" style="font-family:'Plus Jakarta Sans',sans-serif">
+  <div class="max-w-[800px] mx-auto relative z-10">
+    <h2 class="text-[clamp(2rem,4vw,3.5rem)] font-[800] leading-tight tracking-tight mb-8">Bring one completed month.</h2>
+    <p class="text-[1.2rem] text-[#C8C8D4] mb-12 leading-relaxed">
+      Thirty minutes, free. Walk me through how a session becomes a paid claim at one facility, and I will tell you where I would look first. If you are not a fit, I will say so on that call. And if the audit finds nothing much, you keep the SOP and we build nothing.
+    </p>
+    <div class="flex justify-center">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health" target="_blank" rel="noopener" class="bg-[#00F33D] text-[#0A0F1C] px-12 py-5 font-[800] text-[1.1rem] uppercase tracking-widest hover:bg-white transition-all">Book a free call &rarr;</a>
     </div>
   </div>
 </section>
@@ -369,9 +590,7 @@
     </div>
   </div>
 </footer>
-
-<script src="/assets/estimator.js" defer></script>
-<script src="/assets/reveal.js" defer></script>
+<script src="/assets/reveal.js?v=0a454e04" defer></script>
 <script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
 </body>
 </html>

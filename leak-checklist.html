@@ -20,8 +20,74 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/brand.css">
-<link rel="stylesheet" href="/assets/site.css?v=20260902d">
+<link rel="stylesheet" href="/assets/brand.css?v=53f6cc22">
+<link rel="stylesheet" href="/assets/site.css?v=83395525">
+
+<script>
+  window.tailwind = window.tailwind || {};
+  tailwind.config = {
+    corePlugins: { preflight: false }
+  };
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+
+<style id="ck-superdesign">
+  /* Scoped Superdesign checklist helpers. Does not redefine shared .nav globally. */
+  #ck-instrument {
+    --paper: #FAFAF8;
+    --navy: #0A0F1C;
+    --border: #E0E0D8;
+    --forest: #0B6E23;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--paper);
+    color: var(--navy);
+    -webkit-font-smoothing: antialiased;
+  }
+  #ck-instrument .ledger-pattern {
+    background-image: radial-gradient(rgba(10,15,28,.055) 1px, transparent 1.4px);
+    background-size: 26px 26px;
+  }
+  #ck-instrument .leak-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 72px;
+    height: 38px;
+    padding: 0 12px;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 0.75rem;
+    letter-spacing: 0.02em;
+    flex-shrink: 0;
+  }
+  #ck-instrument .write-line {
+    display: inline-block;
+    min-width: 100px;
+    border-bottom: 2px solid var(--navy);
+    margin: 0 0.5rem;
+  }
+  @media print {
+    .no-print, nav.nav, footer.footer {
+      display: none !important;
+    }
+    body {
+      background: white !important;
+      padding: 0 !important;
+    }
+    #ck-instrument .sheet {
+      max-width: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      border: none !important;
+      box-shadow: none !important;
+      border-radius: 0 !important;
+    }
+    #ck-instrument .write-line {
+      border-bottom: 1px solid var(--navy) !important;
+    }
+  }
+</style>
 </head>
 <body>
 
@@ -29,104 +95,225 @@
   <div class="nav-in">
     <a href="/behavioral-health" class="nav-logo">
       <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
-      Elevate<i>AI</i>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
     </a>
     <div class="nav-links">
-      <!-- Keep in sync with the link set in navbar.js, which is the source of
-           truth for the rest of the site. These landing pages carry an inline
-           nav because they use site.css rather than navbar.js's injected CSS. -->
-      <a href="/behavioral-health" class="hide-sm">Ops Engine</a>
       <a href="/five-leaks" class="hide-sm">Five leaks</a>
-      <a href="/the-ten-second-run" class="hide-xs">Case study</a>
+      <a href="/the-ten-second-run" class="hide-sm">Case study</a>
+      <a href="/leak-checklist" class="hide-xs is-current">Checklist</a>
       <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=leak-checklist" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
     </div>
   </div>
 </nav>
 
-<main class="sheet">
 
-  <header class="sheet-head">
-    <p class="section-label">Elevate AI Systems · One page checklist</p>
-    <h1>The billing census leak checklist</h1>
-    <p class="lede">Take <b>one facility</b> and <b>one completed month</b>. Work down this list. You will learn more about your operation in a day than in a quarter of dashboards.</p>
-    <button type="button" class="hero-cta-secondary no-print" onclick="window.print()">Print this page</button>
-  </header>
+<main id="ck-instrument" class="flex-1 py-12 px-6">
+  <div class="sheet max-w-[820px] mx-auto bg-white border border-[#E0E0D8] shadow-sm rounded-xl overflow-hidden p-10 sm:p-16 relative ledger-pattern">
 
-  <section class="sheet-block">
-    <h2>Before you start</h2>
-    <ul class="checkitems">
-      <li><span class="box"></span><div><b>Pick a completed month.</b> Not the current one. Incomplete weeks look like hundreds of errors and they are not.</div></li>
-      <li><span class="box"></span><div><b>Pull three things:</b> the facility attendance logs, the billing census for the same period, and access to the clinical record.</div></li>
-      <li><span class="box"></span><div><b>Write down your thresholds</b> before you look at anything. IOP and PHP minimum hours, and what your intake day policy actually is.</div></li>
-    </ul>
-  </section>
+    <div class="flex items-center justify-between mb-8 no-print border-b border-[#E0E0D8] pb-6">
+      <div class="flex items-center gap-3 text-[#0B6E23] font-bold text-sm">
+        <iconify-icon icon="lucide:printer" class="text-lg"></iconify-icon>
+        <span>Print this. Write on it. Bring it to the call.</span>
+      </div>
+      <button type="button" onclick="window.print()" class="text-xs font-extrabold text-[#0A0F1C] border-2 border-[#0A0F1C] px-4 py-2 rounded uppercase tracking-wider hover:bg-[#0A0F1C] hover:text-white transition-all">
+        Print this page
+      </button>
+    </div>
 
-  <section class="sheet-block">
-    <h2>Check 1 · Unbilled attendance</h2>
-    <p class="q">Was work delivered that nobody ever billed?</p>
-    <ul class="checkitems">
-      <li><span class="box"></span><div>Count attendance marks in the facility logs for the month.</div></li>
-      <li><span class="box"></span><div>Count billed service entries in the census for the same period.</div></li>
-      <li><span class="box"></span><div>Reconcile the two totals. <b>Write the gap here: ______</b></div></li>
-    </ul>
-    <p class="note">There is no denial and no report for a claim you never submitted. This one is invisible unless you go looking.</p>
-  </section>
+    <header class="mb-12">
+      <span class="text-[0.65rem] font-extrabold uppercase tracking-[0.2em] text-[#0B6E23] mb-4 block">Elevate AI Systems · One page checklist</span>
+      <h1 class="text-4xl md:text-5xl font-extrabold tracking-tighter text-[#0A0F1C] leading-none mb-6">
+        The billing census<br>leak checklist
+      </h1>
+      <p class="text-lg text-slate-500 leading-relaxed max-w-[55ch]">
+        Take <strong class="text-[#0A0F1C]">one facility</strong> and <strong class="text-[#0A0F1C]">one completed month</strong>. Work down this list. You will learn more about your operation in a day than in a quarter of dashboards.
+      </p>
+    </header>
 
-  <section class="sheet-block">
-    <h2>Check 2 · Billing above documentation</h2>
-    <p class="q">Is anything billed that the chart cannot support?</p>
-    <ul class="checkitems">
-      <li><span class="box"></span><div>Pull twenty billed lines at random from the month.</div></li>
-      <li><span class="box"></span><div>Trace each one to a signed note. <b>Count that resist: ______</b></div></li>
-      <li><span class="box"></span><div>If more than one or two resist, treat it as a process gap between census and chart, not a documentation problem.</div></li>
-    </ul>
-    <p class="note">The rule that prevents it: when in doubt, hold the entry rather than bill it. An unbilled documented day can be billed late. A wrongly billed day becomes a clawback.</p>
-  </section>
+    <div class="mb-16 border-l-4 border-[#0B6E23] bg-[#FAFAF8] p-8 rounded-r-lg">
+      <h2 class="text-xl font-extrabold text-[#0A0F1C] mb-6 flex items-center gap-2">
+        <iconify-icon icon="lucide:clipboard-check" class="text-[#0B6E23]"></iconify-icon>
+        Before you start
+      </h2>
+      <div class="space-y-6">
+        <div class="flex gap-4">
+          <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1.5"></div>
+          <div class="leading-relaxed">
+            <strong class="text-[#0A0F1C]">Pick a completed month.</strong> Not the current one. Incomplete weeks look like hundreds of errors and they are not.
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1.5"></div>
+          <div class="leading-relaxed">
+            <strong class="text-[#0A0F1C]">Pull three things:</strong> the facility attendance logs, the billing census for the same period, and access to the clinical record.
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1.5"></div>
+          <div class="leading-relaxed">
+            <strong class="text-[#0A0F1C]">Write down your thresholds</strong> before you look at anything.<br>
+            <div class="mt-3 flex flex-wrap gap-4 text-sm">
+              <span>IOP min hours: <span class="write-line">&nbsp;</span></span>
+              <span>PHP min hours: <span class="write-line">&nbsp;</span></span>
+              <span>Intake day policy: <span class="write-line" style="min-width:10rem">&nbsp;</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
-  <section class="sheet-block">
-    <h2>Check 3 · Threshold days</h2>
-    <p class="q">Which days fell under the level-of-care line?</p>
-    <ul class="checkitems">
-      <li><span class="box"></span><div>Sort the month's census by hours. Read the bottom of the list.</div></li>
-      <li><span class="box"></span><div>Flag every IOP day under 3 hours and every PHP day under 5. <b>Count: ______</b></div></li>
-      <li><span class="box"></span><div>Now read the names, not the numbers. Note any client appearing more than twice.</div></li>
-    </ul>
-    <p class="note">Repeat short days are not a billing problem. That is an engagement conversation for the site director, and it is worth more than the claim.</p>
-  </section>
+    <div class="space-y-16">
 
-  <section class="sheet-block">
-    <h2>Check 4 · Level-of-care conflicts</h2>
-    <p class="q">Did any care level change outrun its authorization?</p>
-    <ul class="checkitems">
-      <li><span class="box"></span><div>List every client whose level of care changed during the month.</div></li>
-      <li><span class="box"></span><div>For each, confirm the effective date matches in the facility log, the census, and the clinical record.</div></li>
-      <li><span class="box"></span><div>Confirm an authorization covers the new level from that date. <b>Count that do not: ______</b></div></li>
-    </ul>
-    <p class="note">This is the check that most often finds real money on the first pass.</p>
-  </section>
+      <section>
+        <div class="flex items-start gap-5 mb-4">
+          <div class="leak-chip bg-[#E8E6DE] text-[#0A0F1C]/50" title="Never entered">&mdash;</div>
+          <div>
+            <h2 class="text-xl font-extrabold text-[#0A0F1C] mb-1">Check 1 · Unbilled attendance</h2>
+            <p class="text-[#0B6E23] font-bold text-sm uppercase tracking-wide">Was work delivered that nobody ever billed?</p>
+          </div>
+        </div>
+        <div class="pl-[92px] space-y-4">
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>Count attendance marks in the facility logs for the month.</div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>Count billed service entries in the census for the same period.</div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>Reconcile the two totals. <b>Write the gap here:</b> <span class="write-line">&nbsp;</span></div>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">There is no denial and no report for a claim you never submitted. This one is invisible unless you go looking.</p>
+        </div>
+      </section>
 
-  <section class="sheet-block">
-    <h2>Check 5 · Identity mismatches</h2>
-    <p class="q">Thirty seconds, and the highest return item on this page.</p>
-    <ul class="checkitems">
-      <li><span class="box"></span><div>Open your facility attendance log template.</div></li>
-      <li><span class="box"></span><div><b>Look for a medical record number column.</b> Is there one? &nbsp; Yes ☐ &nbsp; No ☐</div></li>
-      <li><span class="box"></span><div>Check whether any service posted for a client discharged in a prior month.</div></li>
-    </ul>
-    <p class="note">If there is no MR number column, your team links services to billing episodes from memory every week. Adding that one column closes the entire class of error, permanently, for free.</p>
-  </section>
+      <section>
+        <div class="flex items-start gap-5 mb-4">
+          <div class="leak-chip bg-[#B45028] text-white">NO NOTE</div>
+          <div>
+            <h2 class="text-xl font-extrabold text-[#0A0F1C] mb-1">Check 2 · Billing above documentation</h2>
+            <p class="text-[#0B6E23] font-bold text-sm uppercase tracking-wide">Is anything billed that the chart cannot support?</p>
+          </div>
+        </div>
+        <div class="pl-[92px] space-y-4">
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>Pull twenty billed lines at random from the month.</div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>Trace each one to a signed note. <b>Count that resist:</b> <span class="write-line">&nbsp;</span></div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>If more than one or two resist, treat it as a process gap between census and chart, not a documentation problem.</div>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">The rule that prevents it: when in doubt, hold the entry rather than bill it. An unbilled documented day can be billed late. A wrongly billed day becomes a clawback.</p>
+        </div>
+      </section>
 
-  <section class="sheet-block sheet-end">
-    <h2>When you are done</h2>
-    <p>You can run every check above by hand. What nobody can do by hand is run them across every facility, every week, before the billing company opens the sheet. That is the only version that lands inside the correction window, while documentation can still be corrected.</p>
-    <p class="sig">Sunny Binjola · Elevate AI Systems · <a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a><br>
-    <span class="no-print">Full detail at <a href="/five-leaks">elevateaisystem.com/five-leaks</a> · The audit at <a href="/behavioral-health#audit">elevateaisystem.com/behavioral-health</a></span></p>
-  </section>
+      <section>
+        <div class="flex items-start gap-5 mb-4">
+          <div class="leak-chip bg-[#F4E8C4] text-[#B45028]">2.0h</div>
+          <div>
+            <h2 class="text-xl font-extrabold text-[#0A0F1C] mb-1">Check 3 · Threshold days</h2>
+            <p class="text-[#0B6E23] font-bold text-sm uppercase tracking-wide">Which days fell under the level-of-care line?</p>
+          </div>
+        </div>
+        <div class="pl-[92px] space-y-4">
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>Sort the month's census by hours. Read the bottom of the list.</div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>Flag every IOP day under 3 hours and every PHP day under 5. <b>Count:</b> <span class="write-line">&nbsp;</span></div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>Now read the names, not the numbers. Note any client appearing more than twice. <span class="write-line" style="min-width:12rem">&nbsp;</span></div>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">Repeat short days are not a billing problem. That is an engagement conversation for the site director, and it is worth more than the claim.</p>
+        </div>
+      </section>
 
+      <section>
+        <div class="flex items-start gap-5 mb-4">
+          <div class="leak-chip bg-[#8C40B4] text-white">LOC</div>
+          <div>
+            <h2 class="text-xl font-extrabold text-[#0A0F1C] mb-1">Check 4 · Level-of-care conflicts</h2>
+            <p class="text-[#0B6E23] font-bold text-sm uppercase tracking-wide">Did any care level change outrun its authorization?</p>
+          </div>
+        </div>
+        <div class="pl-[92px] space-y-4">
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>List every client whose level of care changed during the month.</div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>For each, confirm the effective date matches in the facility log, the census, and the clinical record.</div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>Confirm an authorization covers the new level from that date. <b>Count that do not:</b> <span class="write-line">&nbsp;</span></div>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">This is the check that most often finds real money on the first pass.</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="flex items-start gap-5 mb-4">
+          <div class="leak-chip bg-[#C1282B] text-white">DC</div>
+          <div>
+            <h2 class="text-xl font-extrabold text-[#0A0F1C] mb-1">Check 5 · Identity mismatches</h2>
+            <p class="text-[#0B6E23] font-bold text-sm uppercase tracking-wide">Thirty seconds, and the highest return item on this page.</p>
+          </div>
+        </div>
+        <div class="pl-[92px] space-y-4">
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>Open your facility attendance log template.</div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>
+              <b>Look for a medical record number column.</b> Is there one?
+              <div class="flex gap-8 py-3">
+                <div class="flex items-center gap-2"><div class="w-4 h-4 rounded-full border-2 border-[#0A0F1C]"></div><span class="text-sm font-bold">Yes</span></div>
+                <div class="flex items-center gap-2"><div class="w-4 h-4 rounded-full border-2 border-[#0A0F1C]"></div><span class="text-sm font-bold">No</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
+            <div>Check whether any service posted for a client discharged in a prior month.</div>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">If there is no MR number column, your team links services to billing episodes from memory every week. Adding that one column closes the entire class of error, permanently, for free.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="mt-16 pt-10 border-t border-[#E0E0D8]">
+      <h2 class="text-xl font-extrabold text-[#0A0F1C] mb-4">When you are done</h2>
+      <p class="text-slate-600 leading-relaxed font-medium mb-6">You can run every check above by hand. What nobody can do by hand is run them across every facility, every week, before the billing company opens the sheet. That is the only version that lands inside the correction window, while documentation can still be corrected.</p>
+      <p class="text-sm text-slate-500">Sunny Binjola · Elevate AI Systems · <a href="mailto:sunny.binjola@gmail.com" class="text-[#0B6E23] font-bold">sunny.binjola@gmail.com</a><br>
+      <span class="no-print">Full detail at <a href="/five-leaks" class="text-[#0B6E23] font-bold">elevateaisystem.com/five-leaks</a> · The audit at <a href="/behavioral-health#audit" class="text-[#0B6E23] font-bold">elevateaisystem.com/behavioral-health</a></span></p>
+    </section>
+
+  </div>
 </main>
+
 
 <footer class="footer no-print">
   <div class="footer-in">
+    <div class="footer-cols">
+      <div><h3>Behavioral health</h3><a href="/behavioral-health">Overview</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/leak-checklist">Leak checklist</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=leak-checklist" target="_blank" rel="noopener">Book a call</a></div>
+      <div><h3>Contact</h3><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+    </div>
     <div class="footer-bot">
       <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
       <span>No patient data on this site.</span>

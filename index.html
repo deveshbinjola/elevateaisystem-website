@@ -477,6 +477,163 @@ html{scroll-behavior:smooth}
 /* Keep the original 900px text measure now the hero box is full-bleed. */
 .hero .hero-you,.hero .hero-tagline{max-width:900px;margin-left:auto;margin-right:auto}
 </style>
+
+<script>
+  tailwind.config = { corePlugins: { preflight: false } };
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<style>
+
+/* ===== Superdesign below-fold visual upgrade (scoped; do not override hero/doors) ===== */
+/* Tokens come from brand.css — do not redeclare :root here. */
+/* --- BELOW FOLD UPGRADES --- */
+    .section-label {
+      font-size: .75rem;
+      text-transform: uppercase;
+      letter-spacing: .2em;
+      font-weight: 700;
+      color: var(--green-dark);
+      margin-bottom: 1rem;
+      display: block;
+    }
+    .section-title {
+      font-size: clamp(2.5rem, 4.5vw, 3.8rem);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1.05;
+      color: var(--navy);
+    }
+    .ob-stats div {
+      display: flex;
+      flex-direction: column;
+      border-left: 2px solid var(--green);
+      padding-left: 1.5rem;
+    }
+    .ob-stats b {
+      font-size: 2.5rem;
+      font-weight: 800;
+      line-height: 1;
+    }
+    .ob-stats span {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 0.5rem;
+      max-width: 200px;
+    }
+    .dash {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+    }
+    .drow {
+      padding: 1.2rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.2s;
+    }
+    .drow:hover { background: var(--bg-alt); }
+    .drow.sev-hi { border-left: 4px solid #DC2626; }
+    .drow.sev-md { border-left: 4px solid #F59E0B; }
+    .drow:not([class*='sev-']) { border-left: 4px solid #10B981; }
+    .amt { font-family: inherit; text-align: right; }
+    .amt b { font-weight: 800; font-size: 1.25rem; letter-spacing: -0.02em; }
+    .amt small { display: block; font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; }
+
+    .pillar-card {
+      padding: 2.5rem;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px;
+      transition: all 0.3s;
+    }
+    .pillar-card:hover {
+      border-color: var(--green);
+      background: rgba(255,255,255,0.05);
+    }
+
+    .case-card-upgraded {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .case-card-upgraded:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 30px 60px -15px rgba(0,0,0,0.1);
+    }
+    .case-header-upgraded {
+      background: var(--navy);
+      padding: 2.5rem;
+      color: white;
+    }
+    .case-body-upgraded {
+      padding: 2.5rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .case-col h4 {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 700;
+      margin-bottom: 1.25rem;
+      color: var(--navy);
+    }
+    .case-list li {
+      position: relative;
+      padding-left: 1.5rem;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+      line-height: 1.5;
+    }
+    .case-list li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0.6rem;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+    }
+    .list-before li::before { background: #DC2626; }
+    .list-after li::before { background: var(--green); }
+
+    .founder-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4/5;
+      background: var(--bg-alt);
+      border-radius: 20px;
+      overflow: hidden;
+    }
+    .founder-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(100%) contrast(1.1);
+      transition: filter 0.5s ease;
+    }
+    .founder-frame:hover img {
+      filter: grayscale(0%);
+    }
+  
+/* Below-fold section spacing helpers when Tailwind not enough */
+#ops .section-title, #friction .section-title, #cases .section-title, #founder .section-title { max-width: none; }
+#final-cta a { text-decoration: none; }
+.founder-frame img { width: 100%; height: 100%; object-fit: cover; }
+
+</style>
+
 </head>
 <body>
 <script src="navbar.js?v=20260902" defer></script>
@@ -488,7 +645,7 @@ html{scroll-behavior:smooth}
   <div class="hero-badge"><svg width="16" height="16" viewBox="0 0 48 48" fill="none"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg> 637 entries in one run. Zero conflicts.</div>
   <h1 class="hero-you">AI systems that do the work for</h1>
   <p class="hero-tagline"><span class="rotating-text" id="rotatingText">centers</span></p>
-  <p class="hero-subhead">Not a chat box. Systems that reconcile your numbers, catch what is wrong, and hand it to the person who can fix it. <b style="color:var(--navy);font-weight:700">While it still matters.</b></p>
+  <p class="hero-subhead">Systems that reconcile your numbers, catch what is wrong, and hand it to the person who can fix it. <b style="color:var(--navy);font-weight:700">While it still matters.</b></p>
   <!-- Two-CTA hero. Primary path → Coach Assistant marketing page (the
        product). Secondary → Resonance Diagnostic quiz (still alive for
        tire-kickers, still feeds Supabase). Bullets stripped, they were
@@ -510,298 +667,356 @@ html{scroll-behavior:smooth}
         <p>Centers, clinics, service businesses. The numbers are retyped by hand and checked too late.</p>
         <span class="dc-go">See the Ops Engine &rarr;</span>
       </a>
-      <a href="/coach-platform" class="door-card reveal">
+      <a href="/coaches" class="door-card reveal">
         <span class="dc-tag">For coaches</span>
         <h2>You coach.</h2>
         <p>Your next clients are already in your DMs. You need replies, content and follow-up that sound like you.</p>
-        <span class="dc-go">See the Coach Assistant &rarr;</span>
+        <span class="dc-go">See how we help coaches &rarr;</span>
       </a>
     </div>
   </div>
 </section>
 
-<!-- ======================================================================
-     OPS ENGINE BAND — the highest-value work, placed first on purpose.
-     Scoped styles (.ob-*) so nothing collides with this page's own CSS.
-     Every number here is verified. Do not add an ROI figure.
-     ====================================================================== -->
-
-<section class="section opsband" id="ops">
-  <div class="section-inner">
-    <div class="section-label reveal">Where the money actually leaks</div>
-    <h2 class="section-title reveal">Someone in your business is<br>retyping numbers by hand.</h2>
-    <p class="ob-lede reveal">You get paid on those numbers being right. Nobody checks until a denial or a short payment shows up ninety days later, when it is too late to fix. <b>That is not a people problem. It is a missing system.</b></p>
-
-    <div class="ob-stats reveal">
-      <div><b>637</b><span>Entries composed in one run, zero conflicts with the hand-typed version</span></div>
-      <div><b>1 day+</b><span>Of skilled staff time a week, going to retyping</span></div>
-      <div><b>&lt;2 mo</b><span>From the first call to a live system</span></div>
-    </div>
-
-    <div class="ob-flow reveal" role="img" aria-label="How the system works: your existing records go in, the engine drafts and checks the numbers, a short list of what needs a look comes out, and a person makes every decision.">
-      <div class="ob-f"><small>In</small><b>Your existing records</b><span>Logs, sheets, exports. Nothing changes upstream.</span></div>
-      <div class="ob-arrow" aria-hidden="true">&rarr;</div>
-      <div class="ob-f"><small>Engine</small><b>Drafts and checks</b><span>The retyping and the cross-checking, done in seconds.</span></div>
-      <div class="ob-arrow" aria-hidden="true">&rarr;</div>
-      <div class="ob-f"><small>Out</small><b>A short list</b><span>Only what deserves a human look, while it can still be fixed.</span></div>
-      <div class="ob-arrow" aria-hidden="true">&rarr;</div>
-      <div class="ob-f human"><small>Always a person</small><b>You approve</b><span>Nothing is sent, billed, or changed without a decision.</span></div>
-    </div>
-
-    <div class="ob-split">
-      <div class="ob-story reveal">
-        <p>At a five-facility treatment network, one person rebuilt the billing census by hand every single week. Over a day of work, hundreds of entries, carried between two systems from memory.</p>
-        <p><b>That job now drafts itself.</b> The system flags what is wrong before claims go out, surfaces the clients quietly costing money, and puts the whole operation on one screen for the owner. Nothing is billed without a human approving it.</p>
-        <a href="/behavioral-health" class="ob-cta">See exactly how it works</a>
-      </div>
-      <div class="reveal">
-        <div class="dash" role="img" aria-label="A sample of the weekly worklist the engine produces: three flagged items with severity and dollar amounts, and a note that the census was drafted in ten seconds.">
-          <div class="dash-head">
-            <div><div class="dash-title">Monday worklist</div><div class="dash-sub">What the engine flagged this week</div></div>
-            <span class="dash-badge">Sample data</span>
-          </div>
-          <div class="dash-rows">
-            <div class="drow sev-hi"><div><div class="t">3 days under the IOP threshold</div><div class="m">Same client, twice in two weeks</div></div><div class="amt">$1,140<small>at risk</small></div></div>
-            <div class="drow sev-md"><div><div class="t">Step-up without authorization</div><div class="m">Level changed Tuesday, auth still at old level</div></div><div class="amt">$3,800<small>at risk</small></div></div>
-            <div class="drow"><div><div class="t">2 attended days never entered</div><div class="m">In the logs, missing from the census</div></div><div class="amt">$760<small>recoverable</small></div></div>
-          </div>
-          <div class="dash-note">Census drafted in <b>10 seconds</b>. Three items for a human. <b>Nothing moves without approval.</b></div>
-        </div>
-        <div class="ob-who ob-who-after-dash">
-          <h3>Built for</h3>
-          <ul>
-            <li>Treatment centers and clinics, two to twelve locations</li>
-            <li>Multi-site service businesses, reporting assembled by hand</li>
-            <li>Owner-led, where one person can decide</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- THE FRICTION -->
-<section class="section friction" id="friction">
-  <div class="section-inner">
-    <div class="section-label reveal">The real problem</div>
-    <h2 class="section-title reveal">The business runs on people<br>remembering things.</h2>
-    <p class="friction-intro reveal">Not on a system. On one person's memory, a spreadsheet nobody else understands, and a follow-up that happens when someone gets to it. It works until it quietly doesn't, and you find out from a denial, a missed call, or a month that came in light.</p>
-    <div class="friction-grid">
-      <div class="friction-card reveal" style="transition-delay:.1s">
-        <div class="card-num">Problem 01</div>
-        <h3>The numbers are carried by hand</h3>
-        <p>Work happens in one system and money is calculated in another. Someone moves the data across every week from memory. Nothing forces the two sides to agree, so they quietly stop agreeing.</p>
-        <div class="carry" aria-hidden="true">
-          <span class="carry-box">Where the work happens</span>
-          <span class="carry-arrow">&rarr;</span>
-          <span class="carry-box mem">One person&rsquo;s memory</span>
-          <span class="carry-arrow">&rarr;</span>
-          <span class="carry-box">Where the money is counted</span>
-        </div>
-      </div>
-      <div class="friction-card reveal" style="transition-delay:.2s">
-        <div class="card-num">Problem 02</div>
-        <h3>Mistakes surface after they cost you</h3>
-        <p>You find out at denial time, or when a lead you never called back signs with someone else. By then the window to fix it has closed and the only question left is how much you write off.</p>
-      </div>
-      <div class="friction-card reveal" style="transition-delay:.3s">
-        <div class="card-num">Problem 03</div>
-        <h3>It all lives in one person's head</h3>
-        <p>If they take three weeks off, revenue stalls. Growth means hiring another set of hands, which just adds a second memory to trust. Without a system, capacity is capped by headcount.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PHILOSOPHY -->
-<section class="section philosophy" id="philosophy">
-  <div class="section-inner">
-    <div class="section-label reveal">The rule</div>
-    <h2 class="section-title reveal">It drafts. You decide.</h2>
-    <div class="phil-split">
-      <div>
-        <p class="philosophy-quote reveal">AI cannot replace intuition, judgment, or care. It drafts, checks and flags. A person decides. Every flag is a candidate for review, not a verdict.</p>
-        <p class="philosophy-body reveal">Nothing we build bills a claim, sends a message, or closes a loop on its own. It does the retyping and the arithmetic, the parts that were never judgment calls, and hands the rest to the person who should be making the call. That is the whole design. It is why the first run was allowed to touch a real census.</p>
-      </div>
-      <div class="pillars">
-      <div class="pillar reveal" style="transition-delay:.1s">
-        <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></div>
-        <h3>Never bills alone</h3>
-      </div>
-      <div class="pillar reveal" style="transition-delay:.2s">
-        <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-        <h3>Never sends alone</h3>
-      </div>
-      <div class="pillar reveal" style="transition-delay:.3s">
-        <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
-        <h3>Flags, not verdicts</h3>
-      </div>
-      <div class="pillar reveal" style="transition-delay:.4s">
-        <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div>
-        <h3>A person signs everything</h3>
-      </div>
-    </div>
-    </div>
-  </div>
-</section>
-
-<!-- CASE STUDIES -->
-<section class="section cases" id="cases">
-  <div class="section-inner">
-    <div class="section-label reveal">The proof</div>
-    <h2 class="section-title reveal">Three builds. Three numbers.</h2>
-    <div class="case-grid">
-
-      <div class="case-card reveal" style="transition-delay:.1s">
-        <div class="case-header">
-          <div class="case-label">Case Study 01 · Behavioral health network <span class="case-flag">Featured build</span></div>
-          <h3>A Hand-Typed Census &rarr; Ten Seconds and a Dashboard</h3>
-          <div class="case-stat"><b>10 sec</b><span>was a day and a half, weekly</span></div>
-        </div>
-        <div class="case-body">
-          <div class="case-columns">
-            <div class="case-col before">
-              <h3>Before</h3>
-              <ul>
-                <li>One person retyping the billing census, over a day, weekly</li>
-                <li>Errors surfaced at denial, 30 to 90 days late</li>
-                <li>Five facilities, no single view of the numbers</li>
-              </ul>
+<!-- ===== SUPERDESIGN BELOW-FOLD VISUAL UPGRADE (merged) ===== -->
+<!-- UPGRADED: OPS BAND -->
+    <section class="py-32 px-12 border-t border-[var(--border)]" id="ops">
+      <div class="max-w-[1100px] mx-auto">
+        <div class="grid lg:grid-cols-12 gap-16 items-start">
+          <div class="lg:col-span-7">
+            <span class="section-label">Where the money actually leaks</span>
+            <h2 class="section-title mb-8">Someone in your business is retyping numbers by hand.</h2>
+            <p class="text-xl text-[var(--text-muted)] italic leading-relaxed mb-12">
+              You get paid on those numbers being right. Nobody checks until a denial or a short payment shows up ninety days later, when it is too late to fix. <b>That is not a people problem. It is a missing system.</b>
+            </p>
+            <div class="ob-stats grid grid-cols-3 gap-8">
+              <div><b>637</b><span>Entries composed in one run, zero conflicts</span></div>
+              <div><b>1 day+</b><span>Of skilled staff time a week, going to retyping</span></div>
+              <div><b>&lt;2 mo</b><span>From the first call to a live system</span></div>
             </div>
-            <div class="case-col after">
-              <h3>After</h3>
-              <ul>
-                <li>The census drafts itself in ten seconds, checked five ways</li>
-                <li>Exceptions flagged the same week, while they can be fixed</li>
-                <li>An owner dashboard on one screen, no patient data</li>
+            <a href="/behavioral-health" class="inline-flex items-center gap-2 mt-10 font-bold text-[var(--navy)] border-b-2 border-[var(--green)] pb-1">See exactly how it works <iconify-icon icon="lucide:arrow-right"></iconify-icon></a>
+          </div>
+          
+          <div class="lg:col-span-5 space-y-8 sticky top-12">
+            <div class="dash">
+              <div class="p-6 bg-[var(--bg-alt)] border-bottom border-[var(--border)] flex justify-between items-center">
+                <div>
+                  <h4 class="font-bold text-sm uppercase tracking-wider">Monday worklist</h4>
+                  <p class="text-xs text-[var(--text-muted)]">What the engine flagged this week</p>
+                </div>
+                <span class="px-2 py-1 bg-white border border-[var(--border)] text-[0.65rem] font-bold uppercase rounded">Sample Data</span>
+              </div>
+              <div class="dash-rows">
+                <div class="drow sev-hi">
+                  <div>
+                    <div class="font-bold text-sm">3 days under the IOP threshold</div>
+                    <div class="text-xs text-[var(--text-muted)]">Same client, twice in two weeks</div>
+                  </div>
+                  <div class="amt"><b>$1,140</b><small>at risk</small></div>
+                </div>
+                <div class="drow sev-md">
+                  <div>
+                    <div class="font-bold text-sm">Step-up without authorization</div>
+                    <div class="text-xs text-[var(--text-muted)]">Level changed Tuesday, auth still old</div>
+                  </div>
+                  <div class="amt"><b>$3,800</b><small>at risk</small></div>
+                </div>
+                <div class="drow">
+                  <div>
+                    <div class="font-bold text-sm">2 attended days never entered</div>
+                    <div class="text-xs text-[var(--text-muted)]">In logs, missing from census</div>
+                  </div>
+                  <div class="amt"><b>$760</b><small>recoverable</small></div>
+                </div>
+              </div>
+              <div class="p-6 bg-white italic text-xs text-[var(--text-muted)]">
+                Census drafted in <b>10 seconds</b>. Three items for a human. <b>Nothing moves without approval.</b>
+              </div>
+            </div>
+
+            <div class="bg-[var(--bg-alt)] p-8 rounded-xl border border-[var(--border)]">
+              <h3 class="font-bold text-lg mb-4">Built for</h3>
+              <ul class="space-y-3">
+                <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> Treatment centers and clinics, two to twelve locations</li>
+                <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> Multi-site service businesses, reporting assembled by hand</li>
+                <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> Owner-led, where one person can decide</li>
               </ul>
             </div>
           </div>
-          <p class="case-context">Five facilities, 943 client-days a month. <a href="/the-ten-second-run">Read the full case study &rarr;</a></p>
         </div>
       </div>
+    </section>
 
-      <div class="case-card reveal" style="transition-delay:.2s">
-        <div class="case-header">
-          <div class="case-label">Case Study 02 · Service business</div>
-          <h3>Missed Calls &rarr; 24/7 AI Receptionist</h3>
-          <div class="case-stat"><b>24/7</b><span>every call answered and logged</span></div>
+    <!-- UPGRADED: FRICTION -->
+    <section class="py-32 px-12 bg-[var(--bg-alt)] relative" id="friction">
+      <div class="max-w-[1100px] mx-auto">
+        <span class="section-label">The real problem</span>
+        <h2 class="section-title mb-6">The business runs on people remembering things.</h2>
+        <p class="text-xl text-[var(--text-muted)] max-w-2xl mb-20 leading-relaxed font-medium">
+          It runs on one person's memory, a spreadsheet nobody else understands, and a follow-up that happens when someone gets to it. It works until it quietly doesn't.
+        </p>
+        
+        <div class="grid lg:grid-cols-3 gap-8">
+          <div class="bg-white p-12 rounded-[24px] border border-[var(--border)] relative group shadow-sm hover:shadow-xl transition-all duration-500">
+             <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 01</span>
+             <h3 class="text-xl font-bold mb-4">The numbers are carried by hand</h3>
+             <p class="text-[var(--text-muted)] text-sm leading-relaxed mb-8">Work happens in one system and money is calculated in another. Someone moves the data across every week from memory. Nothing forces the two sides to agree.</p>
+             <div class="flex flex-col gap-2">
+               <div class="text-[10px] uppercase font-bold text-slate-400">Movement</div>
+               <div class="flex items-center gap-2">
+                 <div class="h-6 w-1/3 bg-[var(--bg-alt)] rounded flex items-center justify-center text-[8px] font-bold">Work</div>
+                 <iconify-icon icon="lucide:arrow-right" class="text-slate-300"></iconify-icon>
+                 <div class="h-6 w-1/3 bg-[var(--green)]/20 rounded flex items-center justify-center text-[8px] font-bold">Memory</div>
+                 <iconify-icon icon="lucide:arrow-right" class="text-slate-300"></iconify-icon>
+                 <div class="h-6 w-1/3 bg-[var(--bg-alt)] rounded flex items-center justify-center text-[8px] font-bold">Money</div>
+               </div>
+             </div>
+          </div>
+          
+          <div class="bg-white p-12 rounded-[24px] border border-[var(--border)] shadow-sm hover:shadow-xl transition-all duration-500">
+             <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 02</span>
+             <h3 class="text-xl font-bold mb-4">Mistakes surface after they cost you</h3>
+             <p class="text-[var(--text-muted)] text-sm leading-relaxed">You find out at denial time, or when a lead you never called back signs with someone else. By then the window to fix it has closed and the only question left is how much you write off.</p>
+          </div>
+
+          <div class="bg-white p-12 rounded-[24px] border border-[var(--border)] shadow-sm hover:shadow-xl transition-all duration-500">
+             <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 03</span>
+             <h3 class="text-xl font-bold mb-4">It all lives in one person's head</h3>
+             <p class="text-[var(--text-muted)] text-sm leading-relaxed">If they take three weeks off, revenue stalls. Growth means hiring another set of hands, which just adds a second memory to trust. Without a system, capacity is capped by headcount.</p>
+          </div>
         </div>
-        <div class="case-body">
-          <div class="case-columns">
-            <div class="case-col before">
-              <h3>Before</h3>
-              <ul>
-                <li>After-hours calls hit voicemail and went cold</li>
-                <li>Staff buried in phone tag</li>
-                <li>No record of who called or why</li>
-              </ul>
+      </div>
+    </section>
+
+    <!-- UPGRADED: PHILOSOPHY -->
+    <section class="py-36 px-12 bg-[var(--navy)] text-white relative overflow-hidden" id="philosophy">
+      <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-[var(--green)]/5 blur-[120px] rounded-full pointer-events-none"></div>
+      <div class="max-w-[1100px] mx-auto">
+        <div class="grid lg:grid-cols-2 gap-20 items-center">
+          <div>
+            <span class="text-[var(--green)] text-[0.75rem] font-bold uppercase tracking-[0.2em] mb-4 block">The Rule</span>
+            <h2 class="text-6xl font-extrabold mb-10 tracking-tight">It drafts. You decide.</h2>
+            <div class="pl-10 border-l-[6px] border-[var(--green)]">
+              <p class="text-2xl font-medium leading-relaxed opacity-90">
+                AI cannot replace intuition, judgment, or care. It drafts, checks and flags. A person decides. Every flag is a candidate for review, not a verdict.
+              </p>
             </div>
-            <div class="case-col after">
-              <h3>After</h3>
-              <ul>
-                <li>Every call answered, qualified, and booked</li>
-                <li>Filtered by fit before a human steps in</li>
-                <li>Every call logged and routed</li>
-              </ul>
+            <p class="mt-8 text-white/50 leading-relaxed">
+              Nothing we build bills a claim, sends a message, or closes a loop on its own. It does the retyping and the arithmetic, the parts that were never judgment calls, and hands the rest to the person who should be making the call.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="pillar-card">
+              <iconify-icon icon="lucide:shield-check" class="text-3xl text-[var(--green)] mb-4"></iconify-icon>
+              <h3 class="font-bold">Never bills alone</h3>
+            </div>
+            <div class="pillar-card">
+              <iconify-icon icon="lucide:users" class="text-3xl text-[var(--green)] mb-4"></iconify-icon>
+              <h3 class="font-bold">Never sends alone</h3>
+            </div>
+            <div class="pillar-card">
+              <iconify-icon icon="lucide:alert-circle" class="text-3xl text-[var(--green)] mb-4"></iconify-icon>
+              <h3 class="font-bold">Flags, not verdicts</h3>
+            </div>
+            <div class="pillar-card">
+              <iconify-icon icon="lucide:signature" class="text-3xl text-[var(--green)] mb-4"></iconify-icon>
+              <h3 class="font-bold">A person signs everything</h3>
             </div>
           </div>
-          <p class="case-context">A receptionist that never sleeps, so no lead dies in voicemail.</p>
         </div>
       </div>
+    </section>
 
-      <div class="case-card reveal" style="transition-delay:.3s">
-        <div class="case-header">
-          <div class="case-label">Case Study 03 · Men&rsquo;s work coach</div>
-          <h3>Referrals Only &rarr; A Working Lead System</h3>
-          <div class="case-stat"><b>60 days</b><span>zero to a live pipeline</span></div>
+    <!-- UPGRADED: CASE STUDIES -->
+    <section class="py-32 px-12 bg-[var(--bg-alt)] border-y border-[var(--border)]" id="cases">
+      <div class="max-w-[1100px] mx-auto">
+        <div class="flex justify-between items-end mb-16">
+          <div>
+            <span class="section-label">The proof</span>
+            <h2 class="section-title">Three builds. Three numbers.</h2>
+          </div>
         </div>
-        <div class="case-body">
-          <div class="case-columns">
-            <div class="case-col before">
-              <h3>Before</h3>
-              <ul>
-                <li>No lead capture, referrals only</li>
-                <li>No follow-up system</li>
-                <li>Inconsistent revenue</li>
-              </ul>
+        
+        <div class="grid lg:grid-cols-3 gap-8">
+          <!-- Case 1 -->
+          <div class="case-card-upgraded shadow-sm">
+            <div class="case-header-upgraded">
+              <div class="text-[0.6rem] font-bold text-[var(--green)] uppercase tracking-widest mb-2">Case Study 01 · Featured</div>
+              <h3 class="text-lg font-bold leading-tight mb-6">A Hand-Typed Census → Ten Seconds and a Dashboard</h3>
+              <div class="flex items-end gap-2">
+                <span class="text-3xl font-black text-[var(--green)]">10s</span>
+                <span class="text-[0.7rem] uppercase font-bold text-white/50 mb-1">Run time</span>
+              </div>
             </div>
-            <div class="case-col after">
-              <h3>After</h3>
-              <ul>
-                <li>A quiz that captures the lead and remembers what they said</li>
-                <li>Follow-up that never forgets a conversation</li>
-                <li>A predictable pipeline, live in 60 days</li>
-              </ul>
+            <div class="case-body-upgraded">
+              <div class="space-y-8 mb-8">
+                <div class="case-col">
+                  <h4>Before</h4>
+                  <ul class="case-list list-before">
+                    <li>One person retyping the billing census, over a day, weekly</li>
+                    <li>Errors surfaced at denial, 30 to 90 days late</li>
+                  </ul>
+                </div>
+                <div class="case-col">
+                  <h4>After</h4>
+                  <ul class="case-list list-after">
+                    <li>The census drafts itself in ten seconds, checked five ways</li>
+                    <li>Exceptions flagged the same week</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="mt-auto pt-6 border-t border-[var(--border)]">
+                <a href="/the-ten-second-run" id="case-link-1" class="text-xs font-bold text-[var(--navy)] flex items-center gap-2 group">Read the full case study <iconify-icon icon="lucide:arrow-right" class="group-hover:translate-x-1 transition-transform"></iconify-icon></a>
+              </div>
             </div>
           </div>
-          <p class="case-context">Zero digital infrastructure to a functioning lead system in 60 days.</p>
+
+          <!-- Case 2 -->
+          <div class="case-card-upgraded shadow-sm">
+            <div class="case-header-upgraded">
+              <div class="text-[0.6rem] font-bold text-white/50 uppercase tracking-widest mb-2">Case Study 02 · Service</div>
+              <h3 class="text-lg font-bold leading-tight mb-6">Missed Calls → 24/7 AI Receptionist</h3>
+              <div class="flex items-end gap-2">
+                <span class="text-3xl font-black text-[var(--green)]">24/7</span>
+                <span class="text-[0.7rem] uppercase font-bold text-white/50 mb-1">Availability</span>
+              </div>
+            </div>
+            <div class="case-body-upgraded">
+              <div class="space-y-8 mb-8">
+                <div class="case-col">
+                  <h4>Before</h4>
+                  <ul class="case-list list-before">
+                    <li>After-hours calls hit voicemail and went cold</li>
+                    <li>Staff buried in phone tag</li>
+                  </ul>
+                </div>
+                <div class="case-col">
+                  <h4>After</h4>
+                  <ul class="case-list list-after">
+                    <li>Every call answered, qualified, and booked</li>
+                    <li>Every call logged and routed</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="mt-auto pt-6 border-t border-[var(--border)]">
+                <p class="text-[10px] italic text-slate-400">A receptionist that never sleeps, so no lead dies in voicemail.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Case 3 -->
+          <div class="case-card-upgraded shadow-sm">
+            <div class="case-header-upgraded">
+              <div class="text-[0.6rem] font-bold text-white/50 uppercase tracking-widest mb-2">Case Study 03 · Coach</div>
+              <h3 class="text-lg font-bold leading-tight mb-6">Referrals Only → A Working Lead System</h3>
+              <div class="flex items-end gap-2">
+                <span class="text-3xl font-black text-[var(--green)]">60d</span>
+                <span class="text-[0.7rem] uppercase font-bold text-white/50 mb-1">To launch</span>
+              </div>
+            </div>
+            <div class="case-body-upgraded">
+              <div class="space-y-8 mb-8">
+                <div class="case-col">
+                  <h4>Before</h4>
+                  <ul class="case-list list-before">
+                    <li>No lead capture, referrals only</li>
+                    <li>Inconsistent revenue streams</li>
+                  </ul>
+                </div>
+                <div class="case-col">
+                  <h4>After</h4>
+                  <ul class="case-list list-after">
+                    <li>Quiz captures lead and context</li>
+                    <li>Follow-up that never forgets</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="mt-auto pt-6 border-t border-[var(--border)]">
+                <p class="text-[10px] italic text-slate-400">Zero digital infrastructure to a functioning lead system in 60 days.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-20 flex justify-center">
+          <figure class="max-w-2xl text-center">
+            <blockquote class="text-xl font-medium text-[var(--navy)] leading-relaxed italic">
+              "Sunny and Elevate AI have been a huge help in my life, and I don't know if I could have done so many things without them."
+            </blockquote>
+            <figcaption class="mt-6 flex items-center justify-center gap-4">
+              <div class="w-10 h-10 rounded-full bg-[var(--navy)] text-white flex items-center justify-center font-bold text-xs">MR</div>
+              <div class="text-left">
+                <div class="text-sm font-bold">Matthew Rose</div>
+                <div class="text-xs text-[var(--text-muted)]">Men's Embodiment Coach</div>
+              </div>
+            </figcaption>
+          </figure>
         </div>
       </div>
+    </section>
 
-    </div>
-
-    <figure class="quote-strip reveal">
-      <blockquote>Sunny and Elevate AI have been a huge help in my life, and I don&rsquo;t know if I could have done so many things without them.</blockquote>
-      <figcaption><span class="qs-avatar">MR</span><span><b>Matthew Rose</b>Men&rsquo;s Embodiment Coach</span></figcaption>
-    </figure>
-  </div>
-</section>
-
-<!-- COACHING LAYER -->
-
-
-<!-- FOUNDER -->
-<section class="section founder" id="founder">
-  <div class="section-inner">
-    <div class="section-label reveal">Who builds this</div>
-    <h2 class="section-title reveal">A decade of engineering, pointed at the leak.</h2>
-    <div class="founder-grid">
-      <div class="founder-photo reveal-left">
-        <div class="founder-photo-frame">
-          <img src="sunny.jpg" alt="Sunny Binjola, Founder of ElevateAI Systems" fetchpriority="high">
+    <!-- UPGRADED: FOUNDER -->
+    <section class="py-32 px-12 border-t border-[var(--border)]" id="founder">
+      <div class="max-w-[1100px] mx-auto">
+        <div class="grid lg:grid-cols-12 gap-16 items-center">
+          <div class="lg:col-span-5">
+            <div class="founder-frame shadow-2xl">
+              <img src="sunny.jpg" alt="Sunny Binjola, Founder of ElevateAI Systems">
+            </div>
+          </div>
+          <div class="lg:col-span-7">
+            <span class="section-label">Who builds this</span>
+            <h2 class="text-4xl font-extrabold mb-6">A decade of engineering, pointed at the leak.</h2>
+            <div class="space-y-6 text-lg text-[var(--text-muted)] leading-relaxed">
+              <p>
+                I spent a decade as a software engineer before I started ElevateAI. What I kept seeing was the same thing in every business I walked into: people doing real, valuable work, sitting on problems that software solved years ago, with no idea which part of it applied to them.
+              </p>
+              <p>
+                So I build the systems underneath. The ones that catch what is falling through, make the numbers true before they cost you, and let the work you are actually good at reach more people. I build the specific piece that moves your revenue, not AI for its own sake.
+              </p>
+            </div>
+            
+            <div class="flex flex-wrap gap-4 mt-8">
+              <span class="px-4 py-2 bg-[var(--bg-alt)] border border-[var(--border)] rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-2">
+                <iconify-icon icon="lucide:arrow-right" class="text-[var(--green-dark)]"></iconify-icon> Systems Thinker
+              </span>
+              <span class="px-4 py-2 bg-[var(--bg-alt)] border border-[var(--border)] rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-2">
+                <iconify-icon icon="lucide:arrow-right" class="text-[var(--green-dark)]"></iconify-icon> AI Strategist
+              </span>
+              <span class="px-4 py-2 bg-[var(--bg-alt)] border border-[var(--border)] rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-2">
+                <iconify-icon icon="lucide:arrow-right" class="text-[var(--green-dark)]"></iconify-icon> Human-First Approach
+              </span>
+            </div>
+            
+            <a href="/about" id="founder-more" class="mt-10 inline-flex items-center gap-2 text-[var(--navy)] font-bold border-b-2 border-[var(--green)] pb-1 hover:border-[var(--navy)] transition-colors">
+              Read the full story <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+            </a>
+          </div>
         </div>
-        <div class="founder-accent"></div>
       </div>
-      <div class="founder-content reveal-right">
-        <h3>Sunny Binjola</h3>
-        <div class="founder-role">Founder, ElevateAI Systems</div>
-        <p class="founder-story">I spent a decade as a software engineer before I started ElevateAI. What I kept seeing was the same thing in every business I walked into: people doing real, valuable work, sitting on problems that software solved years ago, with no idea which part of it applied to them. Money leaking in places nobody was looking. Revenue capped by how many hours one person had.</p>
-        <p class="founder-story">So I build the systems underneath. The ones that catch what is falling through, make the numbers true before they cost you, and let the work you are actually good at reach more people. Not AI for its own sake. The specific, unglamorous piece that moves your revenue.</p>
-        <div class="founder-values">
-          <span class="founder-value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Systems Thinker</span>
-          <span class="founder-value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> AI Strategist</span>
-          <span class="founder-value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Human-First Approach</span>
-        </div>
-        <a href="/about" class="founder-link">Read the full story <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </section>
+
+    <!-- UPGRADED: FINAL CTA -->
+    <section class="py-24 px-8 bg-[var(--navy)] text-white text-center relative overflow-hidden" id="final-cta">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_100%,rgba(0,255,65,0.1),transparent_60%)] pointer-events-none"></div>
+      <div class="relative max-w-2xl mx-auto">
+        <span class="text-[var(--green)] text-[0.7rem] font-bold uppercase tracking-[0.25em] mb-6 block">Ready?</span>
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-8">
+          Find out what the by-hand version <span class="text-[var(--green)]">is costing you.</span>
+        </h2>
+        <p class="text-white/60 text-lg mb-10 leading-relaxed">
+          A free thirty minute call. Walk me through how the work becomes money and I will tell you where I would look first. Nothing to prepare.
+        </p>
+        <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=home" target="_blank" rel="noopener" id="cta-footer-call" class="inline-flex items-center gap-3 bg-[var(--green)] text-[var(--navy)] px-10 py-5 rounded-xl font-bold text-lg hover:scale-[1.02] transition-transform">
+          Book a Free Call
+          <iconify-icon icon="lucide:calendar" class="text-xl"></iconify-icon>
+        </a>
+        <p class="mt-8 text-white/40 text-sm">
+          Coach or creator? <button type="button" onclick="qzOpen()" id="cta-score-marketing" class="text-[var(--green)] font-bold underline underline-offset-4 bg-transparent border-0 p-0 cursor-pointer font-inherit text-inherit">Score your marketing in 3 minutes instead</button>
+        </p>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- FINAL CTA -->
-<section class="section" id="final-cta" style="background:var(--navy);color:var(--white);text-align:center;padding:5rem 2rem;position:relative;overflow:hidden">
-  <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 100%,rgba(0,255,65,.1) 0%,transparent 60%);pointer-events:none"></div>
-  <div style="position:relative;max-width:720px;margin:0 auto">
-    <div style="font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--green);font-weight:800;margin-bottom:16px">Ready?</div>
-    <h2 style="font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0 0 14px;color:var(--white)">
-      Find out what the by-hand version <span style="color:var(--green)">is costing you.</span>
-    </h2>
-    <p style="font-size:1rem;color:rgba(255,255,255,.75);max-width:520px;margin:0 auto 30px;line-height:1.55">
-      A free thirty minute call. Walk me through how the work becomes money and I will tell you where I would look first. Nothing to prepare.
-    </p>
-    <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=home" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;background:var(--green);color:var(--navy);padding:18px 36px;border-radius:10px;font-size:1.05rem;font-weight:800;transition:all .3s;letter-spacing:-.01em">
-      Book a Free Call
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-    </a>
-    <p style="font-size:.85rem;color:rgba(255,255,255,.6);margin:18px 0 0;letter-spacing:.02em">Coach or creator? <button type="button" onclick="qzOpen()" style="background:none;border:none;padding:0;color:var(--green);font-family:inherit;font-size:.85rem;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:3px">Score your marketing in 3 minutes instead</button></p>
-  </div>
-</section>
-
-<!-- Internal Links Section for SEO - elevateaisystem.com -->
-
-<!-- COMPACT SITE LINKS (SEO internal links) -->
-
+    
 <!-- FOOTER -->
 <footer style="background:#FFFFFF;border-top:1px solid #E0E0D8;padding:.9rem 3rem .7rem;margin-top:0;" role="contentinfo">
   <div style="display:flex;justify-content:space-between;align-items:flex-start;max-width:1100px;margin:0 auto .5rem;gap:.6rem;flex-wrap:wrap;">
