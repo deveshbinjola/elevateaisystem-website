@@ -17,22 +17,13 @@
   const ctaHref = 'https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=nav-' + pageSlug;
   const absPrefix = '/'; // Use absolute paths for nav links
 
-  // ── Nav links (simplified 2026-09-02) ──
-  // Previously this switched between a coach nav and an ops nav based on the
-  // path. That existed only because the ops links were vertical-specific
-  // ("Behavioral Health", "The Five Leaks") and looked wrong to a coach.
-  // With Brand OS and Build Your Brand removed and the ops page labelled
-  // "Ops Engine", both audiences want the same two products, so the branching
-  // is gone. One nav, everywhere. Do not reintroduce audience switching
-  // without a reason that survives being said out loud.
-  //
-  // "Ops Engine" is deliberately broader than the /behavioral-health URL it
-  // points at, so it still fits when a second vertical lands.
+  // ── Nav links ──
+  // Since 2026-09-28 the site is behavioral-health only, so this injected nav
+  // (still used by the blog archive) matches the static nav on the main pages.
   const links = [
-    { href: '/behavioral-health',                  label: 'Ops Engine' },
-    { href: '/coach-platform',                     label: 'Coach Assistant' },
-    { href: '/about',                              label: 'About' },
-    { href: '/blog',                               label: 'Blog' }
+    { href: '/five-leaks',                         label: 'Five leaks' },
+    { href: '/the-ten-second-run',                 label: 'Case study' },
+    { href: '/about',                              label: 'About' }
   ];
   const linkHTML = links.map(function (l) {
     return '<a href="' + l.href + '">' + l.label + '</a>';

@@ -41,6 +41,51 @@ RETIRED=(
   content-os.html
   growth-engine.html
   lead-os.html
+  # 2026-09-28: the site became behavioral-health only. The homepage is the
+  # behavioral-health page; everything for coaches is retired.
+  behavioral-health.html
+  coaches.html
+  coach-platform.html
+  ai-audit.html
+  ai-strategy-hour.html
+  apply.html
+  faq.html
+  services.html
+  pricing.html
+  links.html
+  studio.html
+  soma.html
+  the-signal.html
+  the-3-2-1.html
+  3-2-1-beehiiv-template.html
+  3-2-1-issue-001.html
+  3-2-1-newsletter-framework.html
+  3-2-1-setup-guide.html
+  brand-os-agent.html
+  brand-os-quiz.html
+  brand-os-workbook.html
+  brand-os-workbook-read.html
+  build.html
+  cohort-application.html
+  coach-launchpad.html
+  elevateai-site-map.html
+  elevateai-vs-coachvox.html
+  elevateai-vs-diy.html
+  elevateai-vs-hubspot.html
+  find-your-voice.html
+  funnel-quiz.html
+  lead-clarity-score.html
+  lead-magnet-diagnostic.html
+  lead-magnet-playbook.html
+  quiz.html
+  resonance-map.html
+  resonance-society.html
+  score-audit.html
+  scorecard.html
+  seo-audit-landing-page.html
+  seo-offer.html
+  seo-weekly-digest-2026-04-27.html
+  your-map.html
 )
 
 EXCLUDES=(
@@ -54,8 +99,10 @@ EXCLUDES=(
   --exclude='deliverables/'
   # 30 coach-niche landing pages retired 2026-09-02: they marketed Lead OS /
   # Content OS / Growth Engine, all retired products. _redirects sends
-  # /niches/* to /coach-platform; files stay in git.
+  # /niches/* to the homepage; files stay in git.
   --exclude='niches/'
+  # Coach comparison, sales and signup fragments, retired 2026-09-28.
+  --exclude='vs/' --exclude='sales/' --exclude='components/'
 )
 for f in "${RETIRED[@]}"; do EXCLUDES+=( --exclude="/$f" ); done
 

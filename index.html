@@ -3,1442 +3,629 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Systems for Centers, Clinics, Businesses &amp; Coaches | ElevateAI</title>
-<meta name="description" content="AI systems that do the work, not the talking. Ops Engine for multi-site treatment centers, clinics and service businesses, plus the Coach Assistant for coaches and creators. A person approves every action.">
+<title>Billing Census Automation for Behavioral Health | Elevate AI Systems</title>
+<meta name="description" content="Your billing company bills whatever you send them. The Ops Engine drafts the billing census from attendance in Kipu, Sunwave or paper logs, runs five checks, and holds the ugly lines for a person. For IOP and PHP networks, two to twelve sites. BAA first, runs local, never auto-bills.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Sunny Binjola">
-<meta name="keywords" content="AI operations systems, billing census automation, revenue leak detection, multi-site treatment centers, AI systems for clinics, AI assistant for coaches, operations dashboards, denial management">
+<meta name="keywords" content="billing census automation, behavioral health billing errors, IOP PHP threshold billing, treatment network operations, claim denial prevention, census reconciliation, multi-site treatment billing">
 <link rel="canonical" href="https://elevateaisystem.com/">
-<link rel="alternate" hreflang="en" href="https://elevateaisystem.com/">
-<link rel="alternate" hreflang="x-default" href="https://elevateaisystem.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="AI systems that do the work, not the talking">
-<meta property="og:description" content="AI systems that do the work, not the talking. Ops Engine for multi-site treatment centers, clinics and service businesses, plus the Coach Assistant for coaches and creators. A person approves every action.">
+<meta property="og:title" content="Billing Census Automation for Behavioral Health | Elevate AI Systems">
+<meta property="og:description" content="Your billing company bills whatever you send them. The engine makes sure what you send is right. IOP and PHP networks, two to twelve sites. BAA first, runs local, never auto-bills.">
 <meta property="og:url" content="https://elevateaisystem.com/">
-<meta property="og:site_name" content="ElevateAI Systems">
-<meta property="og:image" content="https://elevateaisystem.com/og-image.png">
+<meta property="og:site_name" content="Elevate AI Systems">
+<meta property="og:image" content="https://elevateaisystem.com/behavioral-health-og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AI systems that do the work, not the talking">
-<meta name="twitter:description" content="AI systems that do the work, not the talking. Ops Engine for multi-site treatment centers, clinics and service businesses, plus the Coach Assistant for coaches and creators. A person approves every action.">
-<meta name="twitter:image" content="https://elevateaisystem.com/og-image.png">
+<meta name="twitter:title" content="Billing Census Automation for Behavioral Health">
+<meta name="twitter:description" content="Your billing company bills whatever you send them. The engine makes sure what you send is right.">
+<meta name="twitter:image" content="https://elevateaisystem.com/behavioral-health-og.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="dns-prefetch" href="https://fonts.googleapis.com">
-<link rel="dns-prefetch" href="https://fonts.gstatic.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link rel="dns-prefetch" href="https://fonts.googleapis.com">
-<link rel="dns-prefetch" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript></noscript>
-<!-- WebSite Schema, enables Google sitelinks searchbox -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "ElevateAI Systems",
-  "url": "https://elevateaisystem.com",
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": {
-      "@type": "EntryPoint",
-      "urlTemplate": "https://elevateaisystem.com/?s={search_term_string}"
-    },
-    "query-input": "required name=search_term_string"
-  }
-}
-</script>
-<!-- Organization Schema -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "ElevateAI Systems",
-  "alternateName": "ElevateAI Systems",
-  "url": "https://elevateaisystem.com",
-  "logo": "https://elevateaisystem.com/logo.svg",
-  "founder": {
-    "@type": "Person",
-    "name": "Sunny Binjola",
-    "jobTitle": "Founder & AI Marketing Strategist",
-    "url": "https://www.sunnybinjola.com",
-    "sameAs": [
-      "https://www.linkedin.com/in/sunnybinjola",
-      "https://www.instagram.com/sunnybinjola"
-    ]
-  },
-  "description": "AI-powered marketing systems for coaches, consultants, creators, and service businesses. We optimize for all 4 search channels: SEO, AEO, GEO, and LLMO.",
-  "areaServed": "Worldwide",
-  "knowsAbout": [
-    "SEO", "AEO", "GEO", "LLMO",
-    "Search Engine Optimization",
-    "Answer Engine Optimization",
-    "Generative Engine Optimization",
-    "Large Language Model Optimization",
-    "AI Marketing Systems",
-    "Lead Generation for Coaches"
-  ],
-  "sameAs": [
-    "https://www.instagram.com/elevateaisystem",
-    "https://www.linkedin.com/company/elevateaisystem"
-  ],
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "contactType": "sales",
-    "url": "https://cal.com/sunny-binjola/quick-seo-chat",
-    "availableLanguage": "English"
-  }
-}
-</script>
-<!-- Person Schema -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Sunny Binjola",
-  "jobTitle": "Founder & AI Marketing Strategist",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "ElevateAI Systems",
-    "url": "https://elevateaisystem.com"
-  },
-  "url": "https://www.sunnybinjola.com",
-  "knowsAbout": [
-    "AI Marketing", "SEO", "AEO", "GEO", "LLMO",
-    "Marketing Automation", "Lead Generation",
-    "Content Strategy", "Search Visibility"
-  ],
-  "sameAs": [
-    "https://www.linkedin.com/in/sunnybinjola",
-    "https://www.instagram.com/sunnybinjola"
-  ]
-}
-</script>
-<!-- Service Schema -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "serviceType": "AI Marketing System",
-  "provider": {
-    "@type": "Organization",
-    "name": "ElevateAI Systems",
-    "url": "https://elevateaisystem.com"
-  },
-  "areaServed": "Worldwide",
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "AI Marketing Services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Free Search Visibility Audit",
-          "description": "Comprehensive 4-pillar audit covering SEO, AEO, GEO, and LLMO with AI citation testing and competitor analysis"
-        },
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "AI Strategy Hour",
-          "description": "1-on-1 AI strategy session for your business"
-        },
-        "price": "375",
-        "priceCurrency": "USD"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Ops Engine",
-          "description": "Operations and billing systems for multi-site treatment centers, clinics and service businesses. An audit of the real data, then an engine that drafts the numbers, flags exceptions before they cost money, and produces an operations worklist plus a leadership dashboard with no patient data. First call to live in under two months. Pricing is flat and quoted on the first call.",
-          "url": "https://elevateaisystem.com/behavioral-health"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Coach Assistant",
-          "description": "AI assistant for coaches and creators. Captures leads, replies in the coach's own voice, ships content, and runs client sessions. A person approves every action.",
-          "url": "https://app.elevateaisystem.com"
-        }
-      }
-    ]
-  }
-}
-</script>
-<!-- FAQ Schema -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is the Ops Engine?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The Ops Engine replaces manual back-office work at multi-site treatment centers, clinics and service businesses. It drafts the numbers from your source records instead of a person retyping them, checks every line against your own rules, and produces two screens: an operations worklist for the person fixing things, and a leadership dashboard with no patient data. A human approves every line before anything is billed. First call to live is typically under two months."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the Coach Assistant?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The Coach Assistant is an AI assistant for coaches and creators at app.elevateaisystem.com. It captures leads, drafts replies in the coach's own voice, ships content and helps run client sessions. Like everything else here, it drafts and a person approves."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does it cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pricing is flat and quoted on the first call, once the number of locations and the shape of the data are known. The first call is free and there is nothing to prepare for it."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is ElevateAI Systems?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ElevateAI Systems builds AI-powered marketing systems for coaches, consultants, creators, and service businesses. We help you get found across Google, AI Overviews, ChatGPT, Perplexity, and Claude using our 4-pillar framework: SEO, AEO, GEO, and LLMO."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is a Search Visibility Audit?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A Search Visibility Audit uses The ELEVATE Method to analyze how your website performs across all 4 search channels: traditional Google search (SEO), AI Overviews and Featured Snippets (AEO), Google's generative summaries (GEO), and AI chatbot citations from ChatGPT, Perplexity, and Claude (LLMO). The audit includes visibility scores, competitor comparison, AI citation testing, and a prioritized action plan. It is completely free and delivered within 48 hours."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is LLMO (Large Language Model Optimization)?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "LLMO is the practice of optimizing your online presence so that AI chatbots like ChatGPT, Perplexity, Claude, and Gemini cite, recommend, or reference your business when users ask relevant questions. It involves LLM seeding strategies, Reddit and forum presence, directory listings, and getting mentioned on authority sites that AI models preferentially cite. As more people use AI to find services, LLMO is rapidly becoming as important as traditional SEO."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does an SEO audit cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Our Search Visibility Audit is completely free. It covers all 4 pillars (SEO, AEO, GEO, LLMO) and is delivered within 48 hours. If you want us to implement the fixes, we offer an Essential Fix at $497, a Complete Search Visibility Overhaul at $1,497, or Ongoing Search Growth at $97/month."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is The ELEVATE Method?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The ELEVATE Method is ElevateAI Systems's proprietary 4-pillar search visibility framework: SEO (Google rankings), AEO (AI Overviews and Featured Snippets), GEO (Google generative search citations), and LLMO (ChatGPT, Perplexity, Claude recommendations). Most businesses only optimize for SEO. The ELEVATE Method ensures you're visible across every modern search surface, not just Google."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the Coach Launchpad?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The Coach Launchpad is a 12-week AI-powered coaching business program. Everything new coaches need to get their first clients: coaching website, offer, email list, AI content system, and Command Center. Built with AI tools like Claude Code, Google Gemini, Apollo, Canva, and more. 10 ninety-minute video calls included."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is AEO (Answer Engine Optimization)?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "AEO stands for Answer Engine Optimization. It's the practice of optimizing content to appear in Google's Featured Snippets, AI Overviews, and People Also Ask boxes. AEO requires direct-answer content formatting, FAQ schema markup, question-based headings, and authoritative concise responses. It's Pillar 2 of The ELEVATE Method."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is GEO (Generative Engine Optimization)?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "GEO stands for Generative Engine Optimization. It's the practice of optimizing your website and content to be cited by Google's AI-generated summaries and AI Overviews. GEO requires entity clarity, structured data, strong E-E-A-T signals (Experience, Expertise, Authoritativeness, Trustworthiness), original data, and clear topical authority. It's Pillar 3 of The ELEVATE Method."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do I need to be tech-savvy to use ElevateAI Systems's services?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. ElevateAI Systems builds everything for you. You don't need to know how to code, use AI tools, or understand marketing technology. We handle the entire setup and provide simple training for day-to-day use. Our clients are coaches and consultants, not developers."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How is ElevateAI Systems different from a marketing agency?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Traditional marketing agencies do the work for you temporarily and require ongoing monthly fees. ElevateAI Systems builds AI systems that work for you 24/7. You own the systems, they're yours forever. We also optimize across all 4 search pillars (SEO, AEO, GEO, LLMO), not just Google rankings like most agencies."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What types of coaches does ElevateAI Systems work with?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ElevateAI Systems works with life coaches, business coaches, executive coaches, health coaches, fitness coaches, relationship coaches, career coaches, mindset coaches, financial coaches, and any other coaching or consulting niche. The ideal client is a coach or consultant doing $10,000+ per month who wants to automate and scale their marketing."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What AI tools and platforms do you use?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ElevateAI Systems uses a curated stack of AI tools tailored to each client's needs. This typically includes AI writing and content tools, CRM automation, email sequence platforms, social scheduling systems, and custom AI agents built on platforms like Paperclip. We select the best tools for your specific situation, not a one-size-fits-all tech stack."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can AI-generated content rank on Google?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Google's stance is that AI content is acceptable as long as it's helpful, original, and high-quality, it's about the quality of the content, not how it was created. ElevateAI Systems produces AI-assisted content trained on your actual voice, edited, personalized, and optimized to meet Google's quality standards, including E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness)."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is an AI Strategy Hour?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The AI Strategy Hour is a $375 one-on-one consulting session with Sunny Binjola. You bring your specific marketing challenge and we map out the exact AI system to solve it. Includes a custom action plan, tool recommendations, and 7 days of follow-up support. Perfect for coaches who want expert guidance before committing to a full system build."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I get started with ElevateAI Systems?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The best first step is to book a free Search Visibility Audit at elevateaisystem.com/seo-audit-landing-page. We'll analyze your current visibility across all 4 pillars and show you exactly where you stand and what to prioritize. Alternatively, book a Discovery Call at cal.com/sunny-binjola/discovery-call to talk through your situation directly with Sunny."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What results have ElevateAI Systems clients achieved?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Typical results include a 3-5x increase in monthly content output within 30 days, a 40-70% reduction in time spent on marketing, a 2-4x increase in qualified leads within 60-90 days, and measurable visibility across all 4 search pillars within 90 days."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is The Signal Newsletter?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The Signal is ElevateAI Systems's weekly newsletter. Each issue delivers 3 AI marketing strategies, 2 tool recommendations, and 1 action step you can implement immediately. It covers the latest in AI marketing, SEO updates, LLMO strategies, and coaching business growth tips. Subscribe at elevateaisystem.com/the-signal."
-      }
-    }
-  ]
-}
-</script>
-<script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
-<!-- Shared design tokens. This page's :root block used to live below and
-     declared --green-dark:#00CC34, which measures 2.07:1 on white and failed
-     every one of its 38 uses as text or icon colour. brand.css is now the
-     single source for all of it. -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/brand.css">
-<link rel="stylesheet" href="/assets/site.css?v=20260902d">
-<link rel="stylesheet" href="/assets/quiz.css?v=20260902d">
-<style>
-/* =====================================================================
-   Homepage-scale overrides ONLY. Everything else comes from site.css
-   (shared components) and quiz.css (the diagnostic modal). The rules here
-   are the places where the homepage deliberately runs larger or lays out
-   differently than the interior pages. Before adding to this block, ask
-   whether the rule belongs in site.css instead.
-   ===================================================================== */
-html{scroll-behavior:smooth}
-/* ANIMATIONS */
-
-/* site.css caps interior-page titles at 20ch and gives case cards a top
-   margin; the homepage predates both and its layout owns that spacing. */
-.section-title{max-width:none}
-.case-card{margin-top:0}
-
-/* HERO */
-.hero{padding:10rem 2rem 6rem;text-align:center;position:relative;overflow:hidden}
-/* Full-bleed so site.css's ledger-paper background reaches the viewport
-   edges; the old 900px cap moves onto the children. */
-.hero>*{max-width:900px;margin-left:auto;margin-right:auto}
-.hero::before{content:'';position:absolute;top:80px;left:50%;transform:translateX(-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(0,255,65,.11) 0%,transparent 70%);border-radius:50%;pointer-events:none;z-index:-1}
-.hero-badge{display:inline-flex;align-items:center;gap:.4rem;background:var(--bg-alt);color:var(--text);font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:.55rem 1.4rem;border-radius:50px;margin-bottom:2rem;border:1px solid var(--border);animation:fadeIn .8s ease .2s both}
-.hero-badge svg{width:16px;height:16px;color:var(--green-dark)}
-.hero .hero-kicker{font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin-bottom:1.5rem;animation:fadeUp .8s ease .3s both;opacity:.75}
-.hero .hero-kicker .accent{color:var(--green-dark)}
-.hero p{font-size:1.25rem;color:var(--text-muted);max-width:650px;margin:0 auto 2.5rem;line-height:1.7;font-style:italic;font-weight:400;animation:fadeUp .8s ease .5s both}
-.hero .hero-you{font-size:clamp(3.2rem,7.5vw,6.5rem);font-weight:800;line-height:1.05;letter-spacing:-.04em;color:var(--navy);margin:0 0 .1rem;font-style:normal;max-width:none;animation:fadeUp .8s ease .4s both}
-.hero .hero-tagline{font-size:clamp(3.8rem,9.5vw,8.2rem);font-weight:800;line-height:1.02;letter-spacing:-.045em;color:var(--navy);margin:0 0 2.5rem;font-style:normal;max-width:none;animation:fadeUp .8s ease .5s both}
-.hero-tagline .rotating-text{display:inline-block;position:relative;color:var(--navy);background:var(--green);padding:.06em .22em}
-.hero .hero-subhead{font-size:clamp(1.05rem,1.9vw,1.35rem);font-weight:500;line-height:1.5;color:var(--text-muted);max-width:600px;margin:2rem auto 2.5rem;letter-spacing:-.01em;animation:fadeUp .8s ease .6s both}
-.hero-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;animation:fadeUp .8s ease .7s both}
-.hero-cta{display:inline-flex;align-items:center;gap:.5rem;background:var(--navy);color:var(--white);padding:1rem 2.2rem;border-radius:10px;font-size:1rem;font-weight:700;transition:all .3s;border:none;cursor:pointer}
-.hero-cta svg{width:18px;height:18px}
-.hero-cta-secondary{display:inline-flex;align-items:center;gap:.5rem;background:transparent;color:var(--navy);padding:1rem 2.2rem;border-radius:10px;font-size:1rem;font-weight:600;transition:all .3s;border:2px solid var(--border);cursor:pointer}
-/* SECTIONS */
-.section{padding:6rem 2rem}
-.section-title{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em;color:var(--navy);margin-bottom:1rem}
-/* FRICTION SECTION */
-.friction{background:var(--bg-alt);position:relative;overflow:hidden}
-.friction::after{content:'';position:absolute;top:-100px;right:-100px;width:400px;height:400px;background:radial-gradient(circle,rgba(0,255,65,.04),transparent 70%);border-radius:50%;pointer-events:none}
-.friction-intro{font-size:1.1rem;color:var(--text);max-width:680px;margin-top:1rem;line-height:1.7}
-.friction-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.06);border-color:transparent}
-.friction-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#DC2626,#F59E0B);opacity:0;transition:opacity .3s}
-.friction-card .card-num{font-size:.7rem;font-weight:700;letter-spacing:.1em;color:var(--text-muted);text-transform:uppercase;margin-bottom:1rem;opacity:.5}
-.friction-card h3{font-size:1.15rem;font-weight:700;color:var(--navy);margin-bottom:.6rem}
-.friction-card p{font-size:.95rem;color:var(--text-muted);line-height:1.65}
-/* PHILOSOPHY */
-.philosophy{background:var(--navy);color:var(--white);position:relative;overflow:hidden}
-.philosophy::before{content:'';position:absolute;top:-200px;right:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(0,255,65,.06),transparent);border-radius:50%;pointer-events:none}
-.philosophy .section-label{color:var(--green)}
-.philosophy .section-title{color:var(--white)}
-.philosophy-quote{font-size:1.3rem;font-weight:500;line-height:1.7;color:rgba(255,255,255,.85);max-width:700px;margin-top:2rem;position:relative;padding-left:1.5rem;border-left:3px solid var(--green)}
-.philosophy-body{font-size:1rem;color:rgba(255,255,255,.55);max-width:700px;margin-top:1.5rem;line-height:1.75}
-.phil-split{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;margin-top:1rem}
-@media(max-width:900px){.phil-split{grid-template-columns:1fr;gap:1.5rem}}
-.pillars{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:0}
-.pillar{text-align:center;padding:1.5rem 1rem;border-radius:var(--radius);border:1px solid rgba(255,255,255,.08);transition:all .3s}
-.pillar:hover{border-color:rgba(0,255,65,.2);background:rgba(0,255,65,.04)}
-.pillar-icon svg{width:20px;height:20px;color:var(--green)}
-.pillar h4,.pillar h3{font-size:.9rem;font-weight:700;color:var(--white)}
-/* Problem 01's mini diagram: two systems joined by a person's memory. */
-.carry{display:flex;align-items:stretch;gap:.4rem;margin-top:1.1rem;flex-wrap:wrap}
-.carry-box{flex:1 1 0;min-width:0;font-size:.68rem;font-weight:700;color:var(--text-muted);background:var(--bg-alt);border:1px solid var(--border);border-radius:8px;padding:.5rem .55rem;text-align:center;line-height:1.35;display:flex;align-items:center;justify-content:center}
-.carry-box.mem{background:rgba(184,134,11,.08);border-color:rgba(184,134,11,.4);border-style:dashed;color:var(--warn)}
-.carry-arrow{align-self:center;color:var(--text-faint);font-size:.8rem;font-weight:800}
-
-/* CASE STUDIES */
-.cases{background:var(--bg-alt)}
-.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
-@media(max-width:960px){.case-grid{grid-template-columns:1fr;max-width:560px;margin-left:auto;margin-right:auto}}
-.case-card{background:var(--card-bg);border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--border);transition:all .4s;display:flex;flex-direction:column}
-.case-card .case-body{display:flex;flex-direction:column;flex:1}
-/* All three navy headers share one height, so the green stats sit on one
-   line across the row. Subgrid where supported; the flex layout above is
-   the graceful fallback. */
-@supports(grid-template-rows:subgrid){
-  .case-grid{grid-template-rows:auto 1fr}
-  .case-card{display:grid;grid-template-rows:subgrid;grid-row:span 2}
-  .case-header{display:flex;flex-direction:column;justify-content:flex-start}
-  .case-stat{margin-top:auto;padding-top:.8rem}
-}
-.case-card .case-context{margin-top:auto;padding-top:1.2rem}
-.case-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.06)}
-.case-header{background:var(--navy);color:var(--white);padding:1.5rem 2rem}
-.case-label{font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin-bottom:.4rem}
-.case-header h3{font-size:1.15rem;font-weight:700}
-.case-columns{display:grid;grid-template-columns:1fr;gap:1.3rem}
-.case-col h4,.case-col h3{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.8rem}
-.case-col ul{list-style:none;display:flex;flex-direction:column;gap:.5rem}
-.case-col li{font-size:.85rem;color:var(--text-muted);display:flex;align-items:flex-start;gap:.5rem}
-.case-col li::before{content:'';width:5px;height:5px;border-radius:50%;flex-shrink:0;margin-top:7px}
-.case-col.before li::before{background:#DC2626}
-.case-col.after li::before{background:var(--green-dark)}
-.case-context{margin-top:1.2rem;padding-top:1.2rem;border-top:1px solid var(--border);font-size:.85rem;color:var(--text-muted);font-style:italic}
-.newsletter-content .section-label{color:var(--green)}
-.newsletter-content .section-title{color:var(--white)}
-/* RESPONSIVE */
-@media(max-width:1024px){
-  .services-grid{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:768px){
-.hero{padding:8rem 1.25rem 4rem}
-.hero h1{font-size:.8rem}
-.hero .hero-you{font-size:clamp(2.6rem,9vw,3.8rem)}
-.hero .hero-tagline{font-size:clamp(3.2rem,13vw,4.8rem)}
-.hero-buttons{flex-direction:column;align-items:center}
-.section{padding:4rem 1.25rem}
-.friction-grid{grid-template-columns:1fr}
-.pillars{grid-template-columns:repeat(2,1fr)}
-.case-grid{grid-template-columns:1fr}
-.case-columns{grid-template-columns:1fr}
-}
-@media(max-width:380px){
-.hero{padding:7rem 1rem 3rem}
-.section{padding:3rem 1rem}
-}
-/* Full-screen on mobile */
-  @media (max-width: 640px){
-    .qz-modal { padding: 0; }
-    .qz-dialog { max-height: 100dvh; height: 100dvh; border-radius: 0; }
-  }
-/* Keep the original 900px text measure now the hero box is full-bleed. */
-.hero .hero-you,.hero .hero-tagline{max-width:900px;margin-left:auto;margin-right:auto}
-</style>
-
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Elevate AI Systems","url":"https://elevateaisystem.com/","email":"sunny.binjola@gmail.com","founder":{"@type":"Person","name":"Sunny Binjola"},"description":"Billing census automation and operations audits for multi-site behavioral health and addiction treatment networks."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Service","name":"Ops Audit and Billing Engine","serviceType":"Billing census automation and operations audit for multi-site treatment networks","provider":{"@type":"Organization","name":"Elevate AI Systems"},"areaServed":"United States","audience":{"@type":"Audience","audienceType":"Multi-site behavioral health, addiction treatment and outpatient networks with 2 to 12 locations"},"description":"An audit of the weekly billing census against real data, followed by an engine that drafts the census, checks every line against the operator's own rules, and produces an operations worklist plus a leadership dashboard containing no patient data. First call to live in under two months.","offers":{"@type":"Offer","description":"Flat pricing, quoted on the first call once site count and log formats are known. The first call is free."}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Does patient data leave our environment?","acceptedAnswer":{"@type":"Answer","text":"No. The tooling runs locally in your environment. Only aggregate counts and patterns travel, with no names, no medical record numbers and no dates of service. A BAA is signed before anything begins."}},
+{"@type":"Question","name":"What about 42 CFR Part 2?","acceptedAnswer":{"@type":"Answer","text":"Substance use records carry a second federal rule on top of HIPAA, and the updated Part 2 rule has been in force since February 2026. The tooling runs in your environment on your own files and only counts travel. A BAA is signed first, plus a qualified service organization agreement where Part 2 applies. No patient data goes to an ad platform. Your privacy lead decides what the agreements must cover. This is not legal advice."}},
+{"@type":"Question","name":"Does the system bill claims automatically?","acceptedAnswer":{"@type":"Answer","text":"No, deliberately. It drafts the census and flags exceptions. A person reviews and approves every line before anything reaches your billing company."}},
+{"@type":"Question","name":"How do we know it works?","acceptedAnswer":{"@type":"Answer","text":"A parallel run. Your person does one normal week by hand, the system does the same week, and the two are compared line by line. You see every agreement and every difference before relying on it."}},
+{"@type":"Question","name":"How long does it take?","acceptedAnswer":{"@type":"Answer","text":"Two to three weeks for the audit, four to six for the build. From the first call to a live system is typically under two months."}},
+{"@type":"Question","name":"What does the system produce?","acceptedAnswer":{"@type":"Answer","text":"Two screens. An operations worklist for the billing lead listing the client-days worth reviewing before claims go out, and a leadership dashboard showing census strength against break-even per facility with a trend and projection. The leadership view contains no patient data."}}]}
+</script>
 <script>
-  tailwind.config = { corePlugins: { preflight: false } };
+  window.tailwind = window.tailwind || {};
+  tailwind.config = {
+    corePlugins: { preflight: false }
+  };
 </script>
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
-<style>
-
-/* ===== Superdesign below-fold visual upgrade (scoped; do not override hero/doors) ===== */
-/* Tokens come from brand.css — do not redeclare :root here. */
-/* --- BELOW FOLD UPGRADES --- */
-    .section-label {
-      font-size: .75rem;
-      text-transform: uppercase;
-      letter-spacing: .2em;
-      font-weight: 700;
-      color: var(--green-dark);
-      margin-bottom: 1rem;
-      display: block;
-    }
-    .section-title {
-      font-size: clamp(2.5rem, 4.5vw, 3.8rem);
-      font-weight: 800;
-      letter-spacing: -0.04em;
-      line-height: 1.05;
-      color: var(--navy);
-    }
-    .ob-stats div {
-      display: flex;
-      flex-direction: column;
-      border-left: 2px solid var(--green);
-      padding-left: 1.5rem;
-    }
-    .ob-stats b {
-      font-size: 2.5rem;
-      font-weight: 800;
-      line-height: 1;
-    }
-    .ob-stats span {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-top: 0.5rem;
-      max-width: 200px;
-    }
-    .dash {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.03);
-    }
-    .drow {
-      padding: 1.2rem 1.5rem;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      transition: background 0.2s;
-    }
-    .drow:hover { background: var(--bg-alt); }
-    .drow.sev-hi { border-left: 4px solid #DC2626; }
-    .drow.sev-md { border-left: 4px solid #F59E0B; }
-    .drow:not([class*='sev-']) { border-left: 4px solid #10B981; }
-    .amt { font-family: inherit; text-align: right; }
-    .amt b { font-weight: 800; font-size: 1.25rem; letter-spacing: -0.02em; }
-    .amt small { display: block; font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; }
-
-    .pillar-card {
-      padding: 2.5rem;
-      background: rgba(255,255,255,0.03);
-      border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 12px;
-      transition: all 0.3s;
-    }
-    .pillar-card:hover {
-      border-color: var(--green);
-      background: rgba(255,255,255,0.05);
-    }
-
-    .case-card-upgraded {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-    .case-card-upgraded:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 30px 60px -15px rgba(0,0,0,0.1);
-    }
-    .case-header-upgraded {
-      background: var(--navy);
-      padding: 2.5rem;
-      color: white;
-    }
-    .case-body-upgraded {
-      padding: 2.5rem;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-    }
-    .case-col h4 {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      font-weight: 700;
-      margin-bottom: 1.25rem;
-      color: var(--navy);
-    }
-    .case-list li {
-      position: relative;
-      padding-left: 1.5rem;
-      font-size: 0.95rem;
-      color: var(--text-muted);
-      margin-bottom: 0.75rem;
-      line-height: 1.5;
-    }
-    .case-list li::before {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: 0.6rem;
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-    }
-    .list-before li::before { background: #DC2626; }
-    .list-after li::before { background: var(--green); }
-
-    .founder-frame {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 4/5;
-      background: var(--bg-alt);
-      border-radius: 20px;
-      overflow: hidden;
-    }
-    .founder-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      filter: grayscale(100%) contrast(1.1);
-      transition: filter 0.5s ease;
-    }
-    .founder-frame:hover img {
-      filter: grayscale(0%);
-    }
-  
-/* Below-fold section spacing helpers when Tailwind not enough */
-#ops .section-title, #friction .section-title, #cases .section-title, #founder .section-title { max-width: none; }
-#final-cta a { text-decoration: none; }
-.founder-frame img { width: 100%; height: 100%; object-fit: cover; }
-
+<style id="bh-superdesign-instrument">
+  /* Superdesign Precision Instrument helpers only. Does not touch .nav / .hero. */
+  #bh-instrument {
+    --sd-bg: #FAFAF8;
+    --sd-bg-alt: #F2F2EE;
+    --sd-navy: #0A0F1C;
+    --sd-border: #E0E0D8;
+    --sd-heat-over: #0B6E23;
+    --sd-heat-ok: #2E8C40;
+    --sd-heat-warn: #D4A830;
+    --sd-heat-low: #CC6228;
+    --sd-heat-under: #C1282B;
+    --sd-heat-full-bg: #D6E8D6;
+    --sd-heat-under-bg: #F4E8C4;
+    --sd-heat-empty: #E8E6DE;
+    --sd-heat-loc: #8C40B4;
+    --sd-heat-nonote: #B45028;
+    --sd-heat-dc: #C1282B;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--sd-navy);
+    -webkit-font-smoothing: antialiased;
+  }
+  #bh-instrument .paper-grid {
+    background-image: radial-gradient(rgba(10,15,28,.08) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+  #bh-instrument .leak-chip {
+    width: 72px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.75rem;
+    border-radius: 4px;
+  }
+  #bh-instrument .heat-cell {
+    min-width: 48px;
+    padding: 10px 4px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-align: center;
+    border-radius: 2px;
+  }
+  #bh-instrument .week-cell {
+    min-width: 58px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.8rem;
+    border-radius: 2px;
+  }
+  #bh-instrument .ticket-indicator {
+    width: 4px;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
 </style>
-
 </head>
 <body>
-<script src="navbar.js?v=20260902" defer></script>
 
-
-<main id="main-content">
-<!-- HERO -->
-<header class="hero">
-  <div class="hero-badge"><svg width="16" height="16" viewBox="0 0 48 48" fill="none"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg> 637 entries in one run. Zero conflicts.</div>
-  <h1 class="hero-you">AI systems that do the work for</h1>
-  <p class="hero-tagline"><span class="rotating-text" id="rotatingText">centers</span></p>
-  <p class="hero-subhead">Systems that reconcile your numbers, catch what is wrong, and hand it to the person who can fix it. <b style="color:var(--navy);font-weight:700">While it still matters.</b></p>
-  <!-- Two-CTA hero. Primary path → Coach Assistant marketing page (the
-       product). Secondary → Resonance Diagnostic quiz (still alive for
-       tire-kickers, still feeds Supabase). Bullets stripped, they were
-       quiz-specific and don't apply to the product page. -->
-  <div class="hero-buttons">
-    <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=home" target="_blank" rel="noopener" class="hero-cta" style="background:var(--green);color:var(--navy);font-weight:800">Book a Free Call <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-    <a href="/behavioral-health" class="hero-cta-secondary">See a real build</a>
+<nav class="nav">
+  <div class="nav-in">
+    <a href="/" class="nav-logo">
+      <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="/five-leaks" class="hide-sm">Five leaks</a>
+      <a href="/the-ten-second-run" class="hide-sm">Case study</a>
+      <a href="/leak-checklist" class="hide-sm">Checklist</a>
+      <a href="/about" class="hide-sm">About</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+    </div>
   </div>
-  <p style="font-size:.75rem;color:var(--text-muted);margin:1.6rem auto 0;letter-spacing:.02em;opacity:.65;max-width:540px;">First call is free. Nothing to prepare.</p>
+</nav>
+
+<main>
+
+<div id="bh-instrument">
+
+<!-- Hero (Superdesign Precision Instrument) -->
+<header class="paper-grid border-b border-[#E0E0D8] pt-28 pb-20 px-8 bg-[#FAFAF8]">
+  <div class="max-w-[1200px] mx-auto text-center">
+    <div class="inline-flex items-center gap-2.5 bg-[#F2F2EE] text-[#0A0F1C] text-[0.7rem] font-[800] tracking-[0.14em] uppercase px-4 py-2 border border-[#E0E0D8] mb-10">
+      <iconify-icon icon="lucide:activity" class="text-[#0B6E23]"></iconify-icon>
+      IOP and PHP Operations &middot; Founder-Led &middot; Two to Twelve Sites
+    </div>
+    <h1 class="text-[#0A0F1C] font-[800] leading-[1.05] tracking-tight text-[clamp(2.4rem,5.5vw,4rem)] max-w-[20ch] mx-auto mb-6">
+      Your billing company bills whatever you send them.
+    </h1>
+    <p class="text-[1.2rem] font-[500] leading-[1.6] text-[#5A5A6E] max-w-[720px] mx-auto mb-12">
+      At a five-site network, one operations lead spent over a day every week retyping attendance, from Kipu or a paper log, into the billing census their biller works from. Errors surfaced as denials, or as a takeback months later. <b class="text-[#0A0F1C] font-[700] border-b-2 border-[#00F33D]">Nothing here replaces your EHR or your biller.</b>
+    </p>
+    <div class="flex justify-center gap-5 flex-wrap">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health" target="_blank" rel="noopener" class="bg-[#0A0F1C] text-white px-10 py-5 font-[800] text-[1.1rem] uppercase tracking-widest hover:bg-[#1A2035] transition-all">Book a free call</a>
+      <a href="/leak-checklist" class="bg-white text-[#0A0F1C] px-10 py-5 font-[800] text-[1.1rem] uppercase tracking-widest border-2 border-[#0A0F1C] hover:bg-[#F2F2EE] transition-all">Check last month</a>
+    </div>
+    <p class="text-[0.8rem] text-[#6A6A60] mt-10 uppercase tracking-widest font-[600]">
+      BAA signed first &middot; Runs local &middot; A person approves every line
+    </p>
+  </div>
 </header>
 
-<!-- TWO DOORS: each audience self-selects before anything else is asked of them -->
-<section class="section doors-band" id="start">
-  <div class="section-inner">
-    <div class="doors">
-      <a href="/behavioral-health" class="door-card reveal">
-        <span class="dc-tag">For operators</span>
-        <h2>You run a multi-site operation.</h2>
-        <p>Centers, clinics, service businesses. The numbers are retyped by hand and checked too late.</p>
-        <span class="dc-go">See the Ops Engine &rarr;</span>
-      </a>
-      <a href="/coaches" class="door-card reveal">
-        <span class="dc-tag">For coaches</span>
-        <h2>You coach.</h2>
-        <p>Your next clients are already in your DMs. You need replies, content and follow-up that sound like you.</p>
-        <span class="dc-go">See how we help coaches &rarr;</span>
-      </a>
+<!-- Stat bar -->
+<div class="bg-[#FAFAF8] border-b border-[#E0E0D8] py-16 px-8">
+  <div class="max-w-[1200px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+    <div class="border-l-2 border-[#0A0F1C] pl-6">
+      <div class="text-[2.5rem] font-[800] tracking-tighter leading-none mb-2 text-[#0A0F1C]">1</div>
+      <div class="text-[0.75rem] font-[700] text-[#5A5A6E] uppercase tracking-widest leading-relaxed">Person holding the<br>census together by hand</div>
+    </div>
+    <div class="border-l-2 border-[#0A0F1C] pl-6">
+      <div class="text-[2.5rem] font-[800] tracking-tighter leading-none mb-2 text-[#0A0F1C]">1.5 days</div>
+      <div class="text-[0.75rem] font-[700] text-[#5A5A6E] uppercase tracking-widest leading-relaxed">Of retyping<br>every single week</div>
+    </div>
+    <div class="border-l-2 border-[#0A0F1C] pl-6">
+      <div class="text-[2.5rem] font-[800] tracking-tighter leading-none mb-2 text-[#0A0F1C]">15%</div>
+      <div class="text-[0.75rem] font-[700] text-[#5A5A6E] uppercase tracking-widest leading-relaxed">Denial rate with<br>no rework visibility</div>
+    </div>
+    <div class="border-l-2 border-[#0A0F1C] pl-6">
+      <div class="text-[2.5rem] font-[800] tracking-tighter leading-none mb-2 text-[#0A0F1C]">6 figures</div>
+      <div class="text-[0.75rem] font-[700] text-[#5A5A6E] uppercase tracking-widest leading-relaxed">A month in ads<br>feeding admissions</div>
+    </div>
+  </div>
+</div>
+
+<!-- Five leaks table + warning -->
+<section class="bg-[#F2F2EE] py-24 px-8 border-b border-[#E0E0D8]">
+  <div class="max-w-[1200px] mx-auto">
+    <div class="mb-16">
+      <p class="text-[0.7rem] font-[800] tracking-[0.2em] uppercase text-[#0B6E23] mb-4">Ops Instrument &middot; Diagnosis</p>
+      <h2 class="text-[clamp(2rem,4vw,3.2rem)] font-[800] leading-none tracking-tight text-[#0A0F1C] mb-8">Money leaves a manual census five ways.</h2>
+      <p class="text-[1.15rem] text-[#5A5A6E] max-w-[700px] leading-relaxed">
+        Attendance lives in one system (Kipu, Sunwave, or paper logs). Money lives in another (the billing workbook). A person carries it across by hand every week. Errors are inevitable.
+      </p>
+    </div>
+
+    <div class="bg-white border border-[#E0E0D8] overflow-x-auto">
+      <table class="w-full">
+        <tbody class="divide-y divide-[#E0E0D8]">
+          <tr>
+            <td class="py-8 px-8 w-[120px]"><div class="leak-chip bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
+            <td class="py-8 px-8 w-[300px]"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 01</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">Unbilled attendance</b></td>
+            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">Delivered, documented, never entered. No claim was ever made, so nothing downstream ever asks.</td>
+          </tr>
+          <tr>
+            <td class="py-8 px-8"><div class="leak-chip bg-[#B45028] text-white">NO NOTE</div></td>
+            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 02</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">Billing above documentation</b></td>
+            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">A line the chart cannot support. It bills cleanly today and returns later as a clawback.</td>
+          </tr>
+          <tr>
+            <td class="py-8 px-8"><div class="leak-chip bg-[#F4E8C4] text-[#B45028]">2.0h</div></td>
+            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 03</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">Threshold days</b></td>
+            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">An IOP day under three hours, a PHP day under five. Reimburses at a tenth, costs you full price.</td>
+          </tr>
+          <tr>
+            <td class="py-8 px-8"><div class="leak-chip bg-[#8C40B4] text-white">LOC</div></td>
+            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 04</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">LOC Conflicts</b></td>
+            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">A step-up recorded in one system, with an authorization that never caught up. Denied ninety days later.</td>
+          </tr>
+          <tr>
+            <td class="py-8 px-8"><div class="leak-chip bg-[#C1282B] text-white">DC</div></td>
+            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 05</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">Identity mismatches</b></td>
+            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">Matched by name instead of record number, or a client discharged last month. Hardest to defend.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="mt-12 bg-[#0A0F1C] text-white p-10">
+      <div class="flex items-start gap-8 flex-wrap">
+        <div class="bg-[#C1282B] text-white px-3 py-1 font-[800] text-[0.7rem] tracking-widest uppercase shrink-0">Audit Warning</div>
+        <div class="flex-1 min-w-[240px]">
+          <h3 class="text-[1.4rem] font-[800] mb-4">The visibility gap costs more than the billing error.</h3>
+          <p class="text-[#C8C8D4] leading-relaxed text-[1.05rem]">
+            You find out at denial time, ninety days late, from someone else's report. Same week is a correction. Ninety days is a write-off. Two years is a takeback.
+          </p>
+          <a href="/five-leaks" class="inline-block mt-6 text-[#00F33D] font-[800] uppercase tracking-widest text-[0.9rem] hover:underline">Check your leaks this week &rarr;</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ===== SUPERDESIGN BELOW-FOLD VISUAL UPGRADE (merged) ===== -->
-<!-- UPGRADED: OPS BAND -->
-    <section class="py-32 px-12 border-t border-[var(--border)]" id="ops">
-      <div class="max-w-[1100px] mx-auto">
-        <div class="grid lg:grid-cols-12 gap-16 items-start">
-          <div class="lg:col-span-7">
-            <span class="section-label">Where the money actually leaks</span>
-            <h2 class="section-title mb-8">Someone in your business is retyping numbers by hand.</h2>
-            <p class="text-xl text-[var(--text-muted)] italic leading-relaxed mb-12">
-              You get paid on those numbers being right. Nobody checks until a denial or a short payment shows up ninety days later, when it is too late to fix. <b>That is not a people problem. It is a missing system.</b>
-            </p>
-            <div class="ob-stats grid grid-cols-3 gap-8">
-              <div><b>637</b><span>Entries composed in one run, zero conflicts</span></div>
-              <div><b>1 day+</b><span>Of skilled staff time a week, going to retyping</span></div>
-              <div><b>&lt;2 mo</b><span>From the first call to a live system</span></div>
-            </div>
-            <a href="/behavioral-health" class="inline-flex items-center gap-2 mt-10 font-bold text-[var(--navy)] border-b-2 border-[var(--green)] pb-1">See exactly how it works <iconify-icon icon="lucide:arrow-right"></iconify-icon></a>
-          </div>
-          
-          <div class="lg:col-span-5 space-y-8 sticky top-12">
-            <div class="dash">
-              <div class="p-6 bg-[var(--bg-alt)] border-bottom border-[var(--border)] flex justify-between items-center">
-                <div>
-                  <h4 class="font-bold text-sm uppercase tracking-wider">Monday worklist</h4>
-                  <p class="text-xs text-[var(--text-muted)]">What the engine flagged this week</p>
-                </div>
-                <span class="px-2 py-1 bg-white border border-[var(--border)] text-[0.65rem] font-bold uppercase rounded">Sample Data</span>
-              </div>
-              <div class="dash-rows">
-                <div class="drow sev-hi">
-                  <div>
-                    <div class="font-bold text-sm">3 days under the IOP threshold</div>
-                    <div class="text-xs text-[var(--text-muted)]">Same client, twice in two weeks</div>
-                  </div>
-                  <div class="amt"><b>$1,140</b><small>at risk</small></div>
-                </div>
-                <div class="drow sev-md">
-                  <div>
-                    <div class="font-bold text-sm">Step-up without authorization</div>
-                    <div class="text-xs text-[var(--text-muted)]">Level changed Tuesday, auth still old</div>
-                  </div>
-                  <div class="amt"><b>$3,800</b><small>at risk</small></div>
-                </div>
-                <div class="drow">
-                  <div>
-                    <div class="font-bold text-sm">2 attended days never entered</div>
-                    <div class="text-xs text-[var(--text-muted)]">In logs, missing from census</div>
-                  </div>
-                  <div class="amt"><b>$760</b><small>recoverable</small></div>
-                </div>
-              </div>
-              <div class="p-6 bg-white italic text-xs text-[var(--text-muted)]">
-                Census drafted in <b>10 seconds</b>. Three items for a human. <b>Nothing moves without approval.</b>
-              </div>
-            </div>
+</div><!-- /bh-instrument pause for live proof section -->
 
-            <div class="bg-[var(--bg-alt)] p-8 rounded-xl border border-[var(--border)]">
-              <h3 class="font-bold text-lg mb-4">Built for</h3>
-              <ul class="space-y-3">
-                <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> Treatment centers and clinics, two to twelve locations</li>
-                <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> Multi-site service businesses, reporting assembled by hand</li>
-                <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> Owner-led, where one person can decide</li>
-              </ul>
-            </div>
+<!-- KEEP live: case study / honesty -->
+<section class="section">
+  <div class="section-inner">
+    <p class="section-label reveal">The proof</p>
+    <h2 class="section-title reveal wide">Over a day of retyping became a review pass.</h2>
+    <p class="section-subtitle reveal">Five facilities, four outpatient. One operations lead. Six figures a month in ad spend feeding admissions.</p>
+    <div class="case-card reveal">
+      <div class="case-header">
+        <p class="case-label">Anonymized · Behavioral health network</p>
+        <h3>What changed</h3>
+      </div>
+      <div class="case-body">
+        <div class="case-columns">
+          <div class="case-col before">
+            <h3>Before</h3>
+            <ul>
+              <li>One person retyping the census for over a day, every week</li>
+              <li>Seven people hunting discrepancies out loud every Monday</li>
+              <li>Errors found after the billing company, or after a denial</li>
+              <li>Four more facilities coming, scaling only by hiring</li>
+            </ul>
+          </div>
+          <div class="case-col after">
+            <h3>After</h3>
+            <ul>
+              <li>The census fills itself. The ops lead validates instead of typing</li>
+              <li>Each director arrives with their list. The meeting is a checklist</li>
+              <li>Caught the same week, while the chart can still be corrected</li>
+              <li>Every facility, same engine, same ten seconds. Headcount flat</li>
+            </ul>
           </div>
         </div>
       </div>
-    </section>
-
-    <!-- UPGRADED: FRICTION -->
-    <section class="py-32 px-12 bg-[var(--bg-alt)] relative" id="friction">
-      <div class="max-w-[1100px] mx-auto">
-        <span class="section-label">The real problem</span>
-        <h2 class="section-title mb-6">The business runs on people remembering things.</h2>
-        <p class="text-xl text-[var(--text-muted)] max-w-2xl mb-20 leading-relaxed font-medium">
-          It runs on one person's memory, a spreadsheet nobody else understands, and a follow-up that happens when someone gets to it. It works until it quietly doesn't.
-        </p>
-        
-        <div class="grid lg:grid-cols-3 gap-8">
-          <div class="bg-white p-12 rounded-[24px] border border-[var(--border)] relative group shadow-sm hover:shadow-xl transition-all duration-500">
-             <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 01</span>
-             <h3 class="text-xl font-bold mb-4">The numbers are carried by hand</h3>
-             <p class="text-[var(--text-muted)] text-sm leading-relaxed mb-8">Work happens in one system and money is calculated in another. Someone moves the data across every week from memory. Nothing forces the two sides to agree.</p>
-             <div class="flex flex-col gap-2">
-               <div class="text-[10px] uppercase font-bold text-slate-400">Movement</div>
-               <div class="flex items-center gap-2">
-                 <div class="h-6 w-1/3 bg-[var(--bg-alt)] rounded flex items-center justify-center text-[8px] font-bold">Work</div>
-                 <iconify-icon icon="lucide:arrow-right" class="text-slate-300"></iconify-icon>
-                 <div class="h-6 w-1/3 bg-[var(--green)]/20 rounded flex items-center justify-center text-[8px] font-bold">Memory</div>
-                 <iconify-icon icon="lucide:arrow-right" class="text-slate-300"></iconify-icon>
-                 <div class="h-6 w-1/3 bg-[var(--bg-alt)] rounded flex items-center justify-center text-[8px] font-bold">Money</div>
-               </div>
-             </div>
-          </div>
-          
-          <div class="bg-white p-12 rounded-[24px] border border-[var(--border)] shadow-sm hover:shadow-xl transition-all duration-500">
-             <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 02</span>
-             <h3 class="text-xl font-bold mb-4">Mistakes surface after they cost you</h3>
-             <p class="text-[var(--text-muted)] text-sm leading-relaxed">You find out at denial time, or when a lead you never called back signs with someone else. By then the window to fix it has closed and the only question left is how much you write off.</p>
-          </div>
-
-          <div class="bg-white p-12 rounded-[24px] border border-[var(--border)] shadow-sm hover:shadow-xl transition-all duration-500">
-             <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 03</span>
-             <h3 class="text-xl font-bold mb-4">It all lives in one person's head</h3>
-             <p class="text-[var(--text-muted)] text-sm leading-relaxed">If they take three weeks off, revenue stalls. Growth means hiring another set of hands, which just adds a second memory to trust. Without a system, capacity is capped by headcount.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- UPGRADED: PHILOSOPHY -->
-    <section class="py-36 px-12 bg-[var(--navy)] text-white relative overflow-hidden" id="philosophy">
-      <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-[var(--green)]/5 blur-[120px] rounded-full pointer-events-none"></div>
-      <div class="max-w-[1100px] mx-auto">
-        <div class="grid lg:grid-cols-2 gap-20 items-center">
-          <div>
-            <span class="text-[var(--green)] text-[0.75rem] font-bold uppercase tracking-[0.2em] mb-4 block">The Rule</span>
-            <h2 class="text-6xl font-extrabold mb-10 tracking-tight">It drafts. You decide.</h2>
-            <div class="pl-10 border-l-[6px] border-[var(--green)]">
-              <p class="text-2xl font-medium leading-relaxed opacity-90">
-                AI cannot replace intuition, judgment, or care. It drafts, checks and flags. A person decides. Every flag is a candidate for review, not a verdict.
-              </p>
-            </div>
-            <p class="mt-8 text-white/50 leading-relaxed">
-              Nothing we build bills a claim, sends a message, or closes a loop on its own. It does the retyping and the arithmetic, the parts that were never judgment calls, and hands the rest to the person who should be making the call.
-            </p>
-          </div>
-          <div class="grid grid-cols-2 gap-4">
-            <div class="pillar-card">
-              <iconify-icon icon="lucide:shield-check" class="text-3xl text-[var(--green)] mb-4"></iconify-icon>
-              <h3 class="font-bold">Never bills alone</h3>
-            </div>
-            <div class="pillar-card">
-              <iconify-icon icon="lucide:users" class="text-3xl text-[var(--green)] mb-4"></iconify-icon>
-              <h3 class="font-bold">Never sends alone</h3>
-            </div>
-            <div class="pillar-card">
-              <iconify-icon icon="lucide:alert-circle" class="text-3xl text-[var(--green)] mb-4"></iconify-icon>
-              <h3 class="font-bold">Flags, not verdicts</h3>
-            </div>
-            <div class="pillar-card">
-              <iconify-icon icon="lucide:signature" class="text-3xl text-[var(--green)] mb-4"></iconify-icon>
-              <h3 class="font-bold">A person signs everything</h3>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- UPGRADED: CASE STUDIES -->
-    <section class="py-32 px-12 bg-[var(--bg-alt)] border-y border-[var(--border)]" id="cases">
-      <div class="max-w-[1100px] mx-auto">
-        <div class="flex justify-between items-end mb-16">
-          <div>
-            <span class="section-label">The proof</span>
-            <h2 class="section-title">Three builds. Three numbers.</h2>
-          </div>
-        </div>
-        
-        <div class="grid lg:grid-cols-3 gap-8">
-          <!-- Case 1 -->
-          <div class="case-card-upgraded shadow-sm">
-            <div class="case-header-upgraded">
-              <div class="text-[0.6rem] font-bold text-[var(--green)] uppercase tracking-widest mb-2">Case Study 01 · Featured</div>
-              <h3 class="text-lg font-bold leading-tight mb-6">A Hand-Typed Census → Ten Seconds and a Dashboard</h3>
-              <div class="flex items-end gap-2">
-                <span class="text-3xl font-black text-[var(--green)]">10s</span>
-                <span class="text-[0.7rem] uppercase font-bold text-white/50 mb-1">Run time</span>
-              </div>
-            </div>
-            <div class="case-body-upgraded">
-              <div class="space-y-8 mb-8">
-                <div class="case-col">
-                  <h4>Before</h4>
-                  <ul class="case-list list-before">
-                    <li>One person retyping the billing census, over a day, weekly</li>
-                    <li>Errors surfaced at denial, 30 to 90 days late</li>
-                  </ul>
-                </div>
-                <div class="case-col">
-                  <h4>After</h4>
-                  <ul class="case-list list-after">
-                    <li>The census drafts itself in ten seconds, checked five ways</li>
-                    <li>Exceptions flagged the same week</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="mt-auto pt-6 border-t border-[var(--border)]">
-                <a href="/the-ten-second-run" id="case-link-1" class="text-xs font-bold text-[var(--navy)] flex items-center gap-2 group">Read the full case study <iconify-icon icon="lucide:arrow-right" class="group-hover:translate-x-1 transition-transform"></iconify-icon></a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Case 2 -->
-          <div class="case-card-upgraded shadow-sm">
-            <div class="case-header-upgraded">
-              <div class="text-[0.6rem] font-bold text-white/50 uppercase tracking-widest mb-2">Case Study 02 · Service</div>
-              <h3 class="text-lg font-bold leading-tight mb-6">Missed Calls → 24/7 AI Receptionist</h3>
-              <div class="flex items-end gap-2">
-                <span class="text-3xl font-black text-[var(--green)]">24/7</span>
-                <span class="text-[0.7rem] uppercase font-bold text-white/50 mb-1">Availability</span>
-              </div>
-            </div>
-            <div class="case-body-upgraded">
-              <div class="space-y-8 mb-8">
-                <div class="case-col">
-                  <h4>Before</h4>
-                  <ul class="case-list list-before">
-                    <li>After-hours calls hit voicemail and went cold</li>
-                    <li>Staff buried in phone tag</li>
-                  </ul>
-                </div>
-                <div class="case-col">
-                  <h4>After</h4>
-                  <ul class="case-list list-after">
-                    <li>Every call answered, qualified, and booked</li>
-                    <li>Every call logged and routed</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="mt-auto pt-6 border-t border-[var(--border)]">
-                <p class="text-[10px] italic text-slate-400">A receptionist that never sleeps, so no lead dies in voicemail.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Case 3 -->
-          <div class="case-card-upgraded shadow-sm">
-            <div class="case-header-upgraded">
-              <div class="text-[0.6rem] font-bold text-white/50 uppercase tracking-widest mb-2">Case Study 03 · Coach</div>
-              <h3 class="text-lg font-bold leading-tight mb-6">Referrals Only → A Working Lead System</h3>
-              <div class="flex items-end gap-2">
-                <span class="text-3xl font-black text-[var(--green)]">60d</span>
-                <span class="text-[0.7rem] uppercase font-bold text-white/50 mb-1">To launch</span>
-              </div>
-            </div>
-            <div class="case-body-upgraded">
-              <div class="space-y-8 mb-8">
-                <div class="case-col">
-                  <h4>Before</h4>
-                  <ul class="case-list list-before">
-                    <li>No lead capture, referrals only</li>
-                    <li>Inconsistent revenue streams</li>
-                  </ul>
-                </div>
-                <div class="case-col">
-                  <h4>After</h4>
-                  <ul class="case-list list-after">
-                    <li>Quiz captures lead and context</li>
-                    <li>Follow-up that never forgets</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="mt-auto pt-6 border-t border-[var(--border)]">
-                <p class="text-[10px] italic text-slate-400">Zero digital infrastructure to a functioning lead system in 60 days.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="mt-20 flex justify-center">
-          <figure class="max-w-2xl text-center">
-            <blockquote class="text-xl font-medium text-[var(--navy)] leading-relaxed italic">
-              "Sunny and Elevate AI have been a huge help in my life, and I don't know if I could have done so many things without them."
-            </blockquote>
-            <figcaption class="mt-6 flex items-center justify-center gap-4">
-              <div class="w-10 h-10 rounded-full bg-[var(--navy)] text-white flex items-center justify-center font-bold text-xs">MR</div>
-              <div class="text-left">
-                <div class="text-sm font-bold">Matthew Rose</div>
-                <div class="text-xs text-[var(--text-muted)]">Men's Embodiment Coach</div>
-              </div>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- UPGRADED: FOUNDER -->
-    <section class="py-32 px-12 border-t border-[var(--border)]" id="founder">
-      <div class="max-w-[1100px] mx-auto">
-        <div class="grid lg:grid-cols-12 gap-16 items-center">
-          <div class="lg:col-span-5">
-            <div class="founder-frame shadow-2xl">
-              <img src="sunny.jpg" alt="Sunny Binjola, Founder of ElevateAI Systems">
-            </div>
-          </div>
-          <div class="lg:col-span-7">
-            <span class="section-label">Who builds this</span>
-            <h2 class="text-4xl font-extrabold mb-6">A decade of engineering, pointed at the leak.</h2>
-            <div class="space-y-6 text-lg text-[var(--text-muted)] leading-relaxed">
-              <p>
-                I spent a decade as a software engineer before I started ElevateAI. What I kept seeing was the same thing in every business I walked into: people doing real, valuable work, sitting on problems that software solved years ago, with no idea which part of it applied to them.
-              </p>
-              <p>
-                So I build the systems underneath. The ones that catch what is falling through, make the numbers true before they cost you, and let the work you are actually good at reach more people. I build the specific piece that moves your revenue, not AI for its own sake.
-              </p>
-            </div>
-            
-            <div class="flex flex-wrap gap-4 mt-8">
-              <span class="px-4 py-2 bg-[var(--bg-alt)] border border-[var(--border)] rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-2">
-                <iconify-icon icon="lucide:arrow-right" class="text-[var(--green-dark)]"></iconify-icon> Systems Thinker
-              </span>
-              <span class="px-4 py-2 bg-[var(--bg-alt)] border border-[var(--border)] rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-2">
-                <iconify-icon icon="lucide:arrow-right" class="text-[var(--green-dark)]"></iconify-icon> AI Strategist
-              </span>
-              <span class="px-4 py-2 bg-[var(--bg-alt)] border border-[var(--border)] rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-2">
-                <iconify-icon icon="lucide:arrow-right" class="text-[var(--green-dark)]"></iconify-icon> Human-First Approach
-              </span>
-            </div>
-            
-            <a href="/about" id="founder-more" class="mt-10 inline-flex items-center gap-2 text-[var(--navy)] font-bold border-b-2 border-[var(--green)] pb-1 hover:border-[var(--navy)] transition-colors">
-              Read the full story <iconify-icon icon="lucide:arrow-right"></iconify-icon>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- UPGRADED: FINAL CTA -->
-    <section class="py-24 px-8 bg-[var(--navy)] text-white text-center relative overflow-hidden" id="final-cta">
-      <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_100%,rgba(0,255,65,0.1),transparent_60%)] pointer-events-none"></div>
-      <div class="relative max-w-2xl mx-auto">
-        <span class="text-[var(--green)] text-[0.7rem] font-bold uppercase tracking-[0.25em] mb-6 block">Ready?</span>
-        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-8">
-          Find out what the by-hand version <span class="text-[var(--green)]">is costing you.</span>
-        </h2>
-        <p class="text-white/60 text-lg mb-10 leading-relaxed">
-          A free thirty minute call. Walk me through how the work becomes money and I will tell you where I would look first. Nothing to prepare.
-        </p>
-        <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=home" target="_blank" rel="noopener" id="cta-footer-call" class="inline-flex items-center gap-3 bg-[var(--green)] text-[var(--navy)] px-10 py-5 rounded-xl font-bold text-lg hover:scale-[1.02] transition-transform">
-          Book a Free Call
-          <iconify-icon icon="lucide:calendar" class="text-xl"></iconify-icon>
-        </a>
-        <p class="mt-8 text-white/40 text-sm">
-          Coach or creator? <button type="button" onclick="qzOpen()" id="cta-score-marketing" class="text-[var(--green)] font-bold underline underline-offset-4 bg-transparent border-0 p-0 cursor-pointer font-inherit text-inherit">Score your marketing in 3 minutes instead</button>
-        </p>
-      </div>
-    </section>
-
-    
-<!-- FOOTER -->
-<footer style="background:#FFFFFF;border-top:1px solid #E0E0D8;padding:.9rem 3rem .7rem;margin-top:0;" role="contentinfo">
-  <div style="display:flex;justify-content:space-between;align-items:flex-start;max-width:1100px;margin:0 auto .5rem;gap:.6rem;flex-wrap:wrap;">
-
-    <!-- Ops Engine -->
-    <div class="site-footer-links" style="text-align:left;">
-      <p class="site-footer-heading">Ops Engine</p>
-      <p><a href="/behavioral-health" class="is-featured">Overview</a></p>
-      <p><a href="/the-ten-second-run">The case study</a></p>
-      <p><a href="/five-leaks">The Five Leaks</a></p>
-      <p><a href="/leak-checklist">Leak checklist</a></p>
     </div>
+    <p class="section-subtitle reveal" style="margin-top:1.6rem">Where it stands: the engine runs on three of the four outpatient sites, on real client data. The fourth is moving onto the shared census template first. I do not claim a recovered-dollars number until a full billing cycle proves one.</p>
+    <p class="section-subtitle reveal" style="margin-top:.6rem"><a href="/the-ten-second-run"><b>The full case study, including what I will not claim →</b></a></p>
+  </div>
+</section>
 
-    <!-- Coach Assistant -->
-    <div class="site-footer-links" style="text-align:left;">
-      <p class="site-footer-heading">Coach Assistant</p>
-      <p><a href="/coach-platform" class="is-featured">Overview</a></p>
-      <p><a href="https://app.elevateaisystem.com">Open the app</a></p>
-      <p><a href="/ai-audit">AI Systems Audit</a></p>
-      <p><a href="/ai-strategy-hour">AI Strategy Hour</a></p>
+<!-- Problem map: the rest of the work, each with its real status -->
+<section class="section alt" id="map">
+  <div class="section-inner">
+    <p class="section-label reveal">Where the work goes next</p>
+    <h2 class="section-title reveal wide">Census to cash is the first problem, not the only one.</h2>
+    <p class="section-subtitle reveal">What the network above needed after the census, and what multi-site operators are dealing with in 2026. Each one is labelled with how far it actually is.</p>
+    <div class="pm-legend reveal">
+      <span><b class="pm-chip pm-run">Running</b> built, used on real data</span>
+      <span><b class="pm-chip pm-build">In build</b> contracted, underway</span>
+      <span><b class="pm-chip pm-design">Designed</b> agreed, not built yet</span>
+      <span><b class="pm-chip pm-audit">Audit scope</b> we look for it, nothing built</span>
     </div>
-
-    <!-- Company -->
-    <div class="site-footer-links" style="text-align:right;">
-      <p class="site-footer-heading">Company</p>
-      <p><a href="/about">About Sunny</a></p>
-      <p><a href="/blog">Blog · The Signal</a></p>
-      <p><a href="/faq">FAQ</a></p>
-      <p><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=home" target="_blank" rel="noopener">Book a call</a></p>
+    <div class="pmap reveal">
+      <div class="pm-row"><div><b class="pm-chip pm-run">Running</b></div><div><h3>Census to cash</h3><p>Attendance drafted into the billing census in your biller's format, checked five ways, with every disagreement held for a person. <i>At the network above: three of four outpatient sites, every week.</i></p></div></div>
+      <div class="pm-row"><div><b class="pm-chip pm-run">Running</b></div><div><h3>The one person who knows the billing</h3><p>The rules move out of one head and into config, with a billing SOP written alongside the operations lead and a log of every correction. <i>At the network above: SOP in draft, corrections log live.</i></p></div></div>
+      <div class="pm-row"><div><b class="pm-chip pm-build">In build</b></div><div><h3>Opening a new center</h3><p>The website, search and AI-answer visibility, and paid ads for a facility before it opens, with LegitScript certification in place before any paid search runs. <i>At the network above: the next center, underway now.</i></p></div></div>
+      <div class="pm-row"><div><b class="pm-chip pm-design">Designed</b></div><div><h3>The owner's screen</h3><p>Census against break-even per site and denials at 30, 60 and 90 days, on one screen, with data under a day old. <i>Designed with the network's leadership. The operations worklist under it runs today.</i></p></div></div>
+      <div class="pm-row"><div><b class="pm-chip pm-audit">Audit scope</b></div><div><h3>What an admission really costs</h3><p>From first inquiry to collected revenue, measured inside your own systems, by site and by source. Patient data never goes back to an ad platform.</p></div></div>
+      <div class="pm-row"><div><b class="pm-chip pm-audit">Audit scope</b></div><div><h3>Approved days</h3><p>Authorizations about to expire and payer reviews coming up, by site and level of care, seen before they cost treatment days.</p></div></div>
+      <div class="pm-row"><div><b class="pm-chip pm-audit">Audit scope</b></div><div><h3>Billing compliance, early</h3><p>Lines billed above what the notes support, unusual service counts, and gaps in record-number sequences. Alongside your counsel, never instead of them. <i>The first of these already runs inside the census checks.</i></p></div></div>
     </div>
   </div>
+</section>
 
-  <!-- Bottom: copyright + email + company links -->
-  <div style="border-top:1px solid #E0E0D8;padding-top:.45rem;text-align:center;max-width:1100px;margin:0 auto;">
-    <p class="site-footer-legal">&copy; 2026 Elevate<span class="accent">AI</span> Systems &middot; You do the work. The system handles the rest.</p>
-    <p class="site-footer-meta"><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></p>
-    <p class="site-footer-meta"><a href="/about">About</a> &middot; <a href="/blog">Blog</a> &middot; <a href="/the-signal">The Signal</a> &middot; <a href="/faq">FAQ</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a></p>
+<!-- Owner SaaS dashes: Executive summary + Patterns only -->
+<section class="section">
+  <div class="section-inner">
+    <p class="section-label reveal">What ownership sees</p>
+    <h2 class="section-title reveal wide">Two screens an owner can read on a phone.</h2>
+    <p class="section-subtitle reveal">Aggregate only. No patient names. Census vs break-even, the site going quiet, and the pattern that only shows up across a month.</p>
+    <p class="section-subtitle reveal" style="font-size:.85rem;color:var(--text-faint)">Shown with invented numbers. Nothing below is a real client, and no patient data appears anywhere on this site.</p>
+
+    <div class="dash reveal" style="max-width:560px;margin:2.5rem auto 0">
+      <div class="dash-head">
+        <div>
+          <p class="dash-title">Executive summary</p>
+          <p class="dash-sub">For ownership. No patient data, ever.</p>
+        </div>
+        <span class="dash-badge">Sample data</span>
+      </div>
+      <div class="dash-kpis">
+        <div class="dash-kpi"><b>4</b><span>Facilities</span></div>
+        <div class="dash-kpi"><b>100%</b><span>Census vs break-even</span></div>
+        <div class="dash-kpi"><b>&lt;24h</b><span>Data age</span></div>
+      </div>
+      <p class="dash-sub" style="margin-bottom:.9rem">Census strength against break-even, month to date</p>
+      <div class="bar-row"><span class="lab">Fairmont</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="val">112%</span></div>
+      <div class="bar-row"><span class="lab">Northgate</span><span class="bar-track"><span class="bar-fill" style="width:93%"></span></span><span class="val">104%</span></div>
+      <div class="bar-row"><span class="lab">Lakeview</span><span class="bar-track"><span class="bar-fill warn" style="width:87%"></span></span><span class="val">97%</span></div>
+      <div class="bar-row"><span class="lab">Cedar Park</span><span class="bar-track"><span class="bar-fill bad" style="width:79%"></span></span><span class="val">88%</span></div>
+
+      <p class="dash-sub" style="margin:1.3rem 0 .4rem">Network census trend, with projection to month end</p>
+      <svg viewBox="0 0 320 84" width="100%" height="84" role="img" aria-label="Sample census trend with a dashed projection to month end">
+        <line x1="0" y1="42" x2="320" y2="42" stroke="rgba(255,255,255,.14)" stroke-width="1" stroke-dasharray="3 4"/>
+        <polyline points="6,58 58,50 110,54 162,38 214,30" fill="none" stroke="#00FF41" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <polyline points="214,30 266,26 314,22" fill="none" stroke="#00FF41" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round" opacity=".55"/>
+        <circle cx="214" cy="30" r="4" fill="#00FF41"/>
+        <text x="6" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Wk 1</text>
+        <text x="196" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Today</text>
+        <text x="276" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Proj.</text>
+      </svg>
+      <p class="dash-note"><b>Cedar Park has run under break-even for three straight weeks.</b> At this trend it closes the month nine percent short. All aggregate, so it travels to a phone without a single patient name.</p>
+    </div>
+
+    <div class="dash dash-full reveal">
+      <div class="dash-head">
+        <div>
+          <p class="dash-title">Patterns you cannot see one week at a time</p>
+          <p class="dash-sub">Repeat under-threshold attendance this month, by client reference</p>
+        </div>
+        <span class="dash-badge">Sample data</span>
+      </div>
+      <div class="bar-row"><span class="lab">MR-4417</span><span class="bar-track"><span class="bar-fill bad" style="width:100%"></span></span><span class="val">6 days</span></div>
+      <div class="bar-row"><span class="lab">MR-2298</span><span class="bar-track"><span class="bar-fill warn" style="width:67%"></span></span><span class="val">4 days</span></div>
+      <div class="bar-row"><span class="lab">MR-7741</span><span class="bar-track"><span class="bar-fill warn" style="width:50%"></span></span><span class="val">3 days</span></div>
+      <div class="bar-row"><span class="lab">MR-5093</span><span class="bar-track"><span class="bar-fill" style="width:33%"></span></span><span class="val">2 days</span></div>
+      <p class="dash-note">Any single short day looks like nothing. <b>Six from one client in four weeks is not a billing problem, it is an engagement conversation</b> for the site director. Nobody catches that reading one week at a time, which is exactly why nobody was catching it.</p>
+    </div>
+
+    <div class="fitline reveal">
+      <b>Built for</b> two to twelve locations, founder-led, with one operations person and a spreadsheet sitting between the work and the money.
+      <br><span class="no">Not for</span> fifty-site roll-ups, hospital systems, or anyone already live end to end on a modern RCM platform. If that is you, I will say so on the first call.
+    </div>
+  </div>
+</section>
+
+<!-- Week attendance audit kept from Superdesign (ops week grid) -->
+<div id="bh-instrument-boards">
+<style>
+  #bh-instrument-boards {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #0A0F1C;
+    -webkit-font-smoothing: antialiased;
+  }
+  #bh-instrument-boards .week-cell {
+    min-width: 58px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.8rem;
+    border-radius: 2px;
+  }
+</style>
+
+<section class="py-24 px-8 bg-[#FAFAF8]">
+  <div class="max-w-[1200px] mx-auto">
+    <div class="bg-white border border-[#E0E0D8] p-6 sm:p-10">
+      <div class="flex justify-between items-baseline mb-8 flex-wrap gap-3">
+         <h3 class="text-[1.2rem] font-[800] uppercase tracking-tight text-[#0A0F1C]">Current Week Attendance Audit</h3>
+         <span class="text-[0.7rem] text-[#6A6A60] font-[700] uppercase">Sample &middot; client references only</span>
+      </div>
+      <p class="text-[0.9rem] text-[#5A5A6E] mb-6 font-[500]">Each cell is a client-day. Full IOP is 3 hours, full PHP is 5. Empty is unbilled. You read the week in one look.</p>
+
+      <div class="overflow-x-auto">
+        <table class="w-full border-separate border-spacing-[4px]">
+          <thead>
+            <tr class="text-[0.65rem] font-[800] text-[#6A6A60] uppercase tracking-widest text-center">
+              <th class="text-left w-[220px]">Client Ref</th><th>Mon 8</th><th>Tue 9</th><th>Wed 10</th><th>Thu 11</th><th>Fri 12</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-4417 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site c / iop</span></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">2.0h</div></td>
+              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">1.5h</div></td>
+              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">2.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-2298 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site a / php</span></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">5.5h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">5.0h</div></td>
+              <td><div class="week-cell bg-[#8C40B4] text-white">LOC</div></td>
+              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">5.0h</div></td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-7741 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site b / iop</span></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
+              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">2.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-5093 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site b / iop</span></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.5h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-5502 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site d / iop</span></td>
+              <td><div class="week-cell bg-[#C1282B] text-white">DC</div></td>
+              <td><div class="week-cell bg-[#C1282B] text-white">DC</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-3871 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site b / iop</span></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#B45028] text-white">NO NOTE</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-6130 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site b / iop</span></td>
+              <td><div class="week-cell bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-8022 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site a / iop</span></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="mt-10 flex flex-wrap gap-x-8 gap-y-4 text-[0.65rem] font-[800] text-[#5A5A6E] uppercase tracking-widest border-t border-[#E0E0D8] pt-6">
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#D6E8D6] rounded-sm"></span>Full Day</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#F4E8C4] rounded-sm"></span>Under 3h / 5h</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#E8E6DE] rounded-sm"></span>Never Entered</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#C1282B] rounded-sm"></span>After Discharge</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#8C40B4] rounded-sm"></span>LOC vs Auth</div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#B45028] rounded-sm"></span>No Signed Note</div>
+      </div>
+      <p class="mt-6 text-[0.85rem] font-[600] text-[#5A5A6E]">Every colour has a number or a code in it. Colour without a number is decoration.</p>
+    </div>
+  </div>
+</section>
+</div><!-- /bh-instrument-boards -->
+
+<!-- KEEP live: trust / honesty -->
+<section class="section dark">
+  <div class="section-inner">
+    <p class="section-label reveal">The part that matters</p>
+    <h2 class="section-title reveal">You do not have to trust it.</h2>
+    <p class="philosophy-quote reveal">Operators should not hand revenue to automation on faith, and I would not ask you to. The system proves itself against your own work before you rely on it.</p>
+    <div class="prose reveal" style="margin-top:2rem">
+      <h3>It grades itself first</h3>
+      <p>Everywhere your person already filled a cell, the engine composes its own answer and compares. That agreement rate is the trust number, and you see it before anything goes live. <b>First real run at the network above: 637 entries, zero conflicts.</b></p>
+      <h3>Then you run them side by side</h3>
+      <p>Your person does one normal week by hand. The system does the same week. You read every agreement and every difference. <b>The diff decides, not me.</b> At that network, the client proposed the parallel run themselves. The operations lead ran it and signed off with three notes, and all three were in the engine the same day.</p>
+      <h3>The disagreements are findings</h3>
+      <p>At another site in the same network, 430 entries matched the operations lead's own work. Most of the ones that did not were real: services documented and never billed, and days billed at a higher tier than the attendance log supports. A disagreement goes on a list for a person, never straight into the census.</p>
+      <h3>Every correction becomes a rule</h3>
+      <p>When a person changes something the engine produced, the change is logged with the rule it became and a check that the rule is still in the code. Sixteen corrections so far, reviewed every week, so a fix made once is checked on every run after it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- KEEP live: how it works -->
+<section class="section" id="how">
+  <div class="section-inner">
+    <p class="section-label reveal">How it works</p>
+    <h2 class="section-title reveal wide">From first call to live in under two months.</h2>
+    <p class="section-subtitle reveal">The audit reads your actual data and tells you where the money goes. The build turns those findings into the engine and the two dashboards. Nothing is guessed, because the audit is what scopes the build.</p>
+
+    <div class="phase-grid">
+      <div class="phase-card reveal">
+        <span class="phase-connector"></span>
+                <h3>The Ops Audit</h3>
+        <p class="price">Two to three weeks</p>
+        <p>Your real census, not a demo. Ends with the leaks quantified and a billing SOP your team can run without the person who normally does it.</p>
+      </div>
+      <div class="phase-card reveal">
+        <span class="phase-connector"></span>
+                <h3>The Engine</h3>
+        <p class="price">Four to six weeks</p>
+        <p>Your rules go into config: rates, tiers, thresholds, and each site's spreadsheet dialect. It fills the census in your exact format and builds both dashboards.</p>
+      </div>
+      <div class="phase-card reveal">
+                <h3>Live</h3>
+        <p class="price">Then it just runs</p>
+        <p>Scheduled overnight, your list waiting Monday morning. Rules recalibrated as payers move, new facilities onto the same engine.</p>
+      </div>
+    </div>
+
+    <div class="pull reveal">
+      <h3>Why it goes this fast</h3>
+      <p>Nothing gets replaced. No new platform, no migration. It reads the spreadsheets and logs you already keep, in the formats your sites already use, and writes into the census your billing company already reads.</p>
+      <p><b>The slow part of most software projects is change management, and there is almost none here.</b> The people doing the work keep doing it in the same place. What changes is that they review instead of retype.</p>
+    </div>
+
+    <div class="trustline reveal">
+      <span><b>BAA</b> signed first</span>
+      <span><b>Runs local</b>, on your files</span>
+      <span><b>No PHI travels</b>, counts only</span>
+      <span><b>HIPAA and Part 2</b>, records stay put</span>
+      <span><b>Never auto-bills</b>, you approve</span>
+    </div>
+
+    <div class="hero-buttons reveal" style="justify-content:flex-start;margin-top:2rem">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health" target="_blank" rel="noopener" class="hero-cta">Book a free call</a>
+    </div>
+    <p class="section-subtitle reveal" style="margin-top:1.1rem">Pricing is flat and quoted on that call. If the audit finds nothing much, I tell you that, you keep the SOP, and we build nothing. That is a good outcome.</p>
+  </div>
+</section>
+
+<!-- KEEP live: estimator door -->
+<section class="section" id="estimate">
+  <div class="section-inner">
+    <p class="section-label reveal">The arithmetic</p>
+    <h2 class="section-title reveal">Run it on your own numbers.</h2>
+    <p class="section-subtitle reveal">I will not tell you what you are losing. The estimator lives on the five leaks page. It computes in the browser and is sent nowhere. The $391,176 figure there is an example on sample inputs, not a finding.</p>
+    <div class="door reveal">
+      <div class="door-txt">
+        <h3>One estimator. On Five leaks.</h3>
+        <p>Put your figures in there. Nothing is stored or sent.</p>
+      </div>
+      <a href="/five-leaks#estimate" class="hero-cta-secondary">Open the estimator</a>
+    </div>
+  </div>
+</section>
+
+<!-- KEEP live: FAQ -->
+<section class="section alt">
+  <div class="section-inner">
+    <p class="section-label reveal">Questions</p>
+    <h2 class="section-title reveal">What operators ask first.</h2>
+    <div class="faq reveal">
+      <details><summary>We already have a billing company.</summary><p>Keep them. They bill what you send. This makes sure what you send is right, and at the network above, the billing company liked it, because their input got cleaner.</p></details>
+      <details><summary>We already run Kipu, or Kipu RCM, or CMD.</summary><p>Good. Keep those too. Between attendance in your EMR and the file your biller reads, a person still carries the week across by hand. This checks that week before it leaves the building. Nothing gets replaced.</p></details>
+      <details><summary>Are you another AI note vendor?</summary><p>No. We do not write clinical notes and we do not touch claims. The engine drafts the census from attendance you already recorded, runs five checks, and holds the ugly lines for a person to decide.</p></details>
+      <details><summary>Our data is too sensitive for AI.</summary><p>Agreed, which is why patient data never leaves your infrastructure. Local scripts, BAA signed, aggregates only. Ask any vendor where the data physically goes. My answer is nowhere.</p></details>
+      <details><summary>What about 42 CFR Part 2?</summary><p>Substance use records carry a second federal rule on top of HIPAA, and the updated Part 2 rule has been in force since February 2026. That is why the records stay where they already live: the tooling runs in your environment, on your own files, and only counts travel. A BAA is signed first, plus a qualified service organization agreement where Part 2 applies. No patient data goes to an ad platform either, including to measure ads. Your privacy lead decides what the agreements must cover. This is not legal advice.</p></details>
+      <details><summary>We are too messy, and every site does it differently.</summary><p>Messy is the qualification, not the disqualification. If your spreadsheets were clean you would not need me. Each site has its own dialect of colours, time slots and naming, and the parser learns all of them before anyone talks about standardising.</p></details>
+      <details><summary>How do we know it works?</summary><p>Parallel run. Your person does one normal week by hand, the system does the same week, and we compare line by line before you rely on it.</p></details>
+      <details><summary>What if our billing person leaves?</summary><p>That is the real risk today, and a reason to start rather than wait. The rules come out of their head into config, plus an SOP we write together. The system runs the rules and a human confirms the edge cases.</p></details>
+      <details><summary>What does it cost?</summary><p>The audit is quoted flat before you commit, on the free call. The engine is a flat build, quoted after the audit, and the audit is credited toward it. If the audit finds nothing much, you keep the SOP and buy nothing.</p></details>
+      <details><summary>Who does the work?</summary><p>I do. Sunny Binjola. The person writing the code is the person on your calls.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- KEEP live: who -->
+<section class="section">
+  <div class="section-inner">
+    <figure class="who reveal">
+      <img src="/sunny-560.jpg" alt="Sunny Binjola" width="120" height="120" loading="lazy">
+      <p><b>Sunny Binjola.</b> I sat with the operations lead, asked what actually goes wrong every week, and wrote the five checks from the answers. A decade as a software engineer before this. The person writing the code is the person on your calls, and the person reading your first month. <a href="/about"><b>More about me.</b></a></p>
+    </figure>
+  </div>
+</section>
+
+<!-- Closing CTA (Superdesign look) -->
+<section class="bg-[#0A0F1C] py-28 px-8 text-center text-white relative overflow-hidden" style="font-family:'Plus Jakarta Sans',sans-serif">
+  <div class="max-w-[800px] mx-auto relative z-10">
+    <h2 class="text-[clamp(2rem,4vw,3.5rem)] font-[800] leading-tight tracking-tight mb-8">Bring one completed month.</h2>
+    <p class="text-[1.2rem] text-[#C8C8D4] mb-12 leading-relaxed">
+      Thirty minutes, free. Walk me through how a session becomes a paid claim at one facility, and I will tell you where I would look first. If you are not a fit, I will say so on that call. And if the audit finds nothing much, you keep the SOP and we build nothing.
+    </p>
+    <div class="flex justify-center">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health" target="_blank" rel="noopener" class="bg-[#00F33D] text-[#0A0F1C] px-12 py-5 font-[800] text-[1.1rem] uppercase tracking-widest hover:bg-white transition-all">Book a free call &rarr;</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-cols">
+      <div><h3>Behavioral health</h3><a href="/">Overview</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/leak-checklist">Leak checklist</a><a href="/kipu">For Kipu operators</a></div>
+      <div><h3>Company</h3><a href="/about">About</a><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health" target="_blank" rel="noopener">Book a call</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+      <div><h3>Contact</h3><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
+      <span>Client identity anonymized. No patient data on this site.</span>
+    </div>
   </div>
 </footer>
-
-<script>
-// Rotating audience
-const words = ['centers', 'clinics', 'businesses', 'coaches'];
-let wordIndex = 0;
-const rotEl = document.getElementById('rotatingText');
-function rotateWord() {
-  rotEl.style.opacity = '0';
-  rotEl.style.transform = 'translateY(10px)';
-  setTimeout(() => {
-    wordIndex = (wordIndex + 1) % words.length;
-    rotEl.textContent = words[wordIndex];
-    rotEl.style.opacity = '1';
-    rotEl.style.transform = 'translateY(0)';
-  }, 300);
-}
-rotEl.style.transition = 'opacity .3s ease, transform .3s ease';
-setInterval(rotateWord, 2500);
-
-// Scroll reveal
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-    }
-  });
-}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => observer.observe(el));
-
-// ── SUPABASE CONFIG (Newsletter) ──
-const SUPABASE_URL = 'https://modepuhwinzdngirlnkz.supabase.co';
-const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1vZGVwdWh3aW56ZG5naXJsbmt6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI1MDYxNTEsImV4cCI6MjA4ODA4MjE1MX0.1S2wC8CxE8_MCTmsGwoiOoqNYw_lXIM7_CT_-AG6DAI';
-
-// Newsletter signup
-async function handleNewsletterSignup(e) {
-  e.preventDefault();
-  const form = document.getElementById('newsletterForm');
-  const btn = form.querySelector('button');
-  const email = form.querySelector('input[type="email"]').value;
-
-  btn.disabled = true;
-  btn.textContent = 'Subscribing...';
-
-  try {
-    // 1. Save to Supabase (source of truth)
-    const response = await fetch(SUPABASE_URL + '/rest/v1/newsletter_subscribers', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'apikey': SUPABASE_ANON_KEY,
-        'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-        'Prefer': 'return=minimal'
-      },
-      body: JSON.stringify({
-        email: email,
-        source: 'homepage',
-        subscribed_at: new Date().toISOString()
-      })
-    });
-
-    if (!response.ok && response.status !== 409) {
-      throw new Error('Signup failed');
-    }
-
-    // 2. Sync to Beehiiv (for email delivery)
-    fetch('https://api.beehiiv.com/v2/publications/f390a157-1409-46d7-8d9e-1eff7e3a4d64/subscriptions', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email: email, reactivate_existing: true, send_welcome_email: true }),
-      mode: 'no-cors'
-    }).catch(() => {}); // Silent, Supabase is source of truth
-
-    // Show success
-    form.style.display = 'none';
-    const note = form.nextElementSibling;
-    if (note) note.style.display = 'none';
-    document.getElementById('newsletterSuccess').style.display = 'block';
-
-  } catch (err) {
-    console.error('Newsletter signup error:', err);
-    btn.disabled = false;
-    btn.textContent = 'Subscribe to The Signal';
-    alert('Something went wrong, please try again.');
-  }
-}
-</script>
-
-<!-- ============ 🟢 BRAND OS QUIZ MODAL ============ -->
-<div class="qz-modal" id="qzModal" role="dialog" aria-modal="true" aria-labelledby="qz-label">
-  <div class="qz-backdrop" onclick="qzClose()"></div>
-
-  <div class="qz-dialog">
-
-    <!-- Header -->
-    <div class="qz-header">
-      <div class="qz-header-brand">
-        <span class="dot"></span>
-        The Resonance Diagnostic
-      </div>
-      <div style="display: flex; align-items: center; gap: 16px;">
-        <div class="qz-progress-text" id="qzProgressText">Ready</div>
-        <button class="qz-close" onclick="qzClose()" aria-label="Close">×</button>
-      </div>
-    </div>
-
-    <!-- Progress bar -->
-    <div class="qz-progress-bar">
-      <div class="qz-progress-fill" id="qzProgressFill"></div>
-    </div>
-
-    <!-- Body -->
-    <div class="qz-body">
-
-      <!-- INTRO -->
-      <div class="qz-slide qz-active" data-slide="intro">
-        <div class="qz-intro">
-          <div class="qz-label">The Resonance Diagnostic</div>
-          <h2>What's your <span class="accent">Resonance</span> Score?</h2>
-          <p class="sub">10 questions. ~3 minutes. Your score, top gaps, and a personalized action plan, instantly.</p>
-
-          <div class="qz-stats">
-            <div class="qz-stat"><div class="n">10</div><div class="l">Questions</div></div>
-            <div class="qz-stat"><div class="n">3</div><div class="l">Minutes</div></div>
-            <div class="qz-stat"><div class="n">Free</div><div class="l">Forever</div></div>
-          </div>
-
-          <button class="qz-btn-primary" onclick="qzStart()">
-            Start the Quiz
-            <span>→</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Q1 ARCHETYPE -->
-      <div class="qz-slide" data-slide="q1">
-        <div class="qz-label">Question 01 / 10 · Archetype</div>
-        <h2 class="qz-prompt">What kind of coach or creator are you?</h2>
-        <p class="qz-hint">Pick the primary role, you can be more than one, but one leads.</p>
-        <div class="qz-options" id="qz-q1-options">
-          <button class="qz-option" data-value="mens-embodiment"><span class="qz-bullet"></span>Men's embodiment coach</button>
-          <button class="qz-option" data-value="womens-embodiment"><span class="qz-bullet"></span>Women's embodiment coach</button>
-          <button class="qz-option" data-value="mindset"><span class="qz-bullet"></span>Mindset coach</button>
-          <button class="qz-option" data-value="business"><span class="qz-bullet"></span>Business coach</button>
-          <button class="qz-option" data-value="fitness"><span class="qz-bullet"></span>Fitness / health coach</button>
-          <button class="qz-option" data-value="spiritual"><span class="qz-bullet"></span>Spiritual / embodiment coach</button>
-          <button class="qz-option" data-value="creator"><span class="qz-bullet"></span>Creator / content operator</button>
-          <button class="qz-option" data-value="other"><span class="qz-bullet"></span>Other</button>
-        </div>
-        <div class="qz-controls">
-          <button class="qz-btn-secondary" onclick="qzBack()">← Back</button>
-          <button class="qz-btn-primary" id="qz-q1-next" onclick="qzNext()" disabled>Next →</button>
-        </div>
-      </div>
-
-      <!-- Q2 REVENUE -->
-      <div class="qz-slide" data-slide="q2">
-        <div class="qz-label">Question 02 / 10 · Stage</div>
-        <h2 class="qz-prompt">What's your monthly revenue right now?</h2>
-        <p class="qz-hint">No judgment, this just calibrates your results.</p>
-        <div class="qz-options" id="qz-q2-options">
-          <button class="qz-option" data-value="under-5k" data-tier="0"><span class="qz-bullet"></span>Less than $5K/month</button>
-          <button class="qz-option" data-value="5k-10k" data-tier="1"><span class="qz-bullet"></span>$5K, $10K/month</button>
-          <button class="qz-option" data-value="10k-25k" data-tier="2"><span class="qz-bullet"></span>$10K, $25K/month</button>
-          <button class="qz-option" data-value="25k-50k" data-tier="3"><span class="qz-bullet"></span>$25K, $50K/month</button>
-          <button class="qz-option" data-value="50k-plus" data-tier="4"><span class="qz-bullet"></span>$50K+/month</button>
-        </div>
-        <div class="qz-controls">
-          <button class="qz-btn-secondary" onclick="qzBack()">← Back</button>
-          <button class="qz-btn-primary" id="qz-q2-next" onclick="qzNext()" disabled>Next →</button>
-        </div>
-      </div>
-
-      <!-- Q3 BRAND OS MESSAGE -->
-      <div class="qz-slide" data-slide="q3">
-        <div class="qz-label">Question 03 / 10 · Foundation</div>
-        <h2 class="qz-prompt">Can you say what you do in one sentence?</h2>
-        <p class="qz-hint">Your message clarity. Test: if a stranger asked, would they get it?</p>
-        <div class="qz-scale" id="qz-q3-scale">
-          <button class="qz-scale-option" data-score="0"><div class="qz-num">0</div><div class="qz-l">Not at all</div></button>
-          <button class="qz-scale-option" data-score="25"><div class="qz-num">25</div><div class="qz-l">Barely</div></button>
-          <button class="qz-scale-option" data-score="50"><div class="qz-num">50</div><div class="qz-l">Somewhat</div></button>
-          <button class="qz-scale-option" data-score="75"><div class="qz-num">75</div><div class="qz-l">Mostly</div></button>
-          <button class="qz-scale-option" data-score="100"><div class="qz-num">100</div><div class="qz-l">Crystal</div></button>
-        </div>
-        <div class="qz-controls">
-          <button class="qz-btn-secondary" onclick="qzBack()">← Back</button>
-          <button class="qz-btn-primary" id="qz-q3-next" onclick="qzNext()" disabled>Next →</button>
-        </div>
-      </div>
-
-      <!-- Q4 BRAND OS AUDIENCE -->
-      <div class="qz-slide" data-slide="q4">
-        <div class="qz-label">Question 04 / 10 · Foundation</div>
-        <h2 class="qz-prompt">How well do you know your ideal client?</h2>
-        <p class="qz-hint">One specific man with pain, words, life details, or "entrepreneurs who want more"?</p>
-        <div class="qz-scale" id="qz-q4-scale">
-          <button class="qz-scale-option" data-score="0"><div class="qz-num">0</div><div class="qz-l">Fuzzy</div></button>
-          <button class="qz-scale-option" data-score="25"><div class="qz-num">25</div><div class="qz-l">Demographic</div></button>
-          <button class="qz-scale-option" data-score="50"><div class="qz-num">50</div><div class="qz-l">Pain points</div></button>
-          <button class="qz-scale-option" data-score="75"><div class="qz-num">75</div><div class="qz-l">His words</div></button>
-          <button class="qz-scale-option" data-score="100"><div class="qz-num">100</div><div class="qz-l">I AM him</div></button>
-        </div>
-        <div class="qz-controls">
-          <button class="qz-btn-secondary" onclick="qzBack()">← Back</button>
-          <button class="qz-btn-primary" id="qz-q4-next" onclick="qzNext()" disabled>Next →</button>
-        </div>
-      </div>
-
-      <!-- Q5 CONTENT OS -->
-      <div class="qz-slide" data-slide="q5">
-        <div class="qz-label">Question 05 / 10 · Content OS</div>
-        <h2 class="qz-prompt">How's your content engine running?</h2>
-        <p class="qz-hint">Consistent posting with a system, or stressed every time you open the app?</p>
-        <div class="qz-scale" id="qz-q5-scale">
-          <button class="qz-scale-option" data-score="0"><div class="qz-num">0</div><div class="qz-l">Dead</div></button>
-          <button class="qz-scale-option" data-score="25"><div class="qz-num">25</div><div class="qz-l">Sporadic</div></button>
-          <button class="qz-scale-option" data-score="50"><div class="qz-num">50</div><div class="qz-l">Consistent-ish</div></button>
-          <button class="qz-scale-option" data-score="75"><div class="qz-num">75</div><div class="qz-l">Systemized</div></button>
-          <button class="qz-scale-option" data-score="100"><div class="qz-num">100</div><div class="qz-l">Running solo</div></button>
-        </div>
-        <div class="qz-controls">
-          <button class="qz-btn-secondary" onclick="qzBack()">← Back</button>
-          <button class="qz-btn-primary" id="qz-q5-next" onclick="qzNext()" disabled>Next →</button>
-        </div>
-      </div>
-
-      <!-- Q6 LEAD OS -->
-      <div class="qz-slide" data-slide="q6">
-        <div class="qz-label">Question 06 / 10 · Lead OS</div>
-        <h2 class="qz-prompt">How's your lead generation?</h2>
-        <p class="qz-hint">Systems capturing leads daily, or chasing every client like it's the first?</p>
-        <div class="qz-scale" id="qz-q6-scale">
-          <button class="qz-scale-option" data-score="0"><div class="qz-num">0</div><div class="qz-l">No system</div></button>
-          <button class="qz-scale-option" data-score="25"><div class="qz-num">25</div><div class="qz-l">Chasing</div></button>
-          <button class="qz-scale-option" data-score="50"><div class="qz-num">50</div><div class="qz-l">Occasional</div></button>
-          <button class="qz-scale-option" data-score="75"><div class="qz-num">75</div><div class="qz-l">Reliable</div></button>
-          <button class="qz-scale-option" data-score="100"><div class="qz-num">100</div><div class="qz-l">Automated</div></button>
-        </div>
-        <div class="qz-controls">
-          <button class="qz-btn-secondary" onclick="qzBack()">← Back</button>
-          <button class="qz-btn-primary" id="qz-q6-next" onclick="qzNext()" disabled>Next →</button>
-        </div>
-      </div>
-
-      <!-- Q7 SALES OS -->
-      <div class="qz-slide" data-slide="q7">
-        <div class="qz-label">Question 07 / 10 · Sales OS</div>
-        <h2 class="qz-prompt">How fast do you follow up with warm leads?</h2>
-        <p class="qz-hint">Response time, follow-up cadence, proposals, a machine or a mess?</p>
-        <div class="qz-scale" id="qz-q7-scale">
-          <button class="qz-scale-option" data-score="0"><div class="qz-num">0</div><div class="qz-l">Days late</div></button>
-          <button class="qz-scale-option" data-score="25"><div class="qz-num">25</div><div class="qz-l">When I remember</div></button>
-          <button class="qz-scale-option" data-score="50"><div class="qz-num">50</div><div class="qz-l">Within a day</div></button>
-          <button class="qz-scale-option" data-score="75"><div class="qz-num">75</div><div class="qz-l">Within hours</div></button>
-          <button class="qz-scale-option" data-score="100"><div class="qz-num">100</div><div class="qz-l">Under 60 sec</div></button>
-        </div>
-        <div class="qz-controls">
-          <button class="qz-btn-secondary" onclick="qzBack()">← Back</button>
-          <button class="qz-btn-primary" id="qz-q7-next" onclick="qzNext()" disabled>Next →</button>
-        </div>
-      </div>
-
-      <!-- Q8 OPS OS -->
-      <div class="qz-slide" data-slide="q8">
-        <div class="qz-label">Question 08 / 10 · Ops OS</div>
-        <h2 class="qz-prompt">How much is AI actually running in your business?</h2>
-        <p class="qz-hint">Agents + workflows running, or ChatGPT when you remember it exists?</p>
-        <div class="qz-scale" id="qz-q8-scale">
-          <button class="qz-scale-option" data-score="0"><div class="qz-num">0</div><div class="qz-l">Nothing</div></button>
-          <button class="qz-scale-option" data-score="25"><div class="qz-num">25</div><div class="qz-l">ChatGPT sometimes</div></button>
-          <button class="qz-scale-option" data-score="50"><div class="qz-num">50</div><div class="qz-l">A few tools</div></button>
-          <button class="qz-scale-option" data-score="75"><div class="qz-num">75</div><div class="qz-l">Real workflows</div></button>
-          <button class="qz-scale-option" data-score="100"><div class="qz-num">100</div><div class="qz-l">Agents running</div></button>
-        </div>
-        <div class="qz-controls">
-          <button class="qz-btn-secondary" onclick="qzBack()">← Back</button>
-          <button class="qz-btn-primary" id="qz-q8-next" onclick="qzNext()" disabled>Next →</button>
-        </div>
-      </div>
-
-      <!-- Q9 BOTTLENECK -->
-      <div class="qz-slide" data-slide="q9">
-        <div class="qz-label">Question 09 / 10 · Bottleneck</div>
-        <h2 class="qz-prompt">What's your biggest bottleneck right now?</h2>
-        <p class="qz-hint">The thing that, if fixed, would free up everything else.</p>
-        <div class="qz-options" id="qz-q9-options">
-          <button class="qz-option" data-value="leads"><span class="qz-bullet"></span>Not enough leads</button>
-          <button class="qz-option" data-value="conversion"><span class="qz-bullet"></span>Converting leads into clients</button>
-          <button class="qz-option" data-value="ops"><span class="qz-bullet"></span>Operations &amp; delivery chaos</button>
-          <button class="qz-option" data-value="burnout"><span class="qz-bullet"></span>Burnout, doing too much myself</button>
-          <button class="qz-option" data-value="content-direction"><span class="qz-bullet"></span>Content direction, not sure what to post</button>
-          <button class="qz-option" data-value="direction"><span class="qz-bullet"></span>Direction, not sure what to build next</button>
-        </div>
-        <div class="qz-controls">
-          <button class="qz-btn-secondary" onclick="qzBack()">← Back</button>
-          <button class="qz-btn-primary" id="qz-q9-next" onclick="qzNext()" disabled>Next →</button>
-        </div>
-      </div>
-
-      <!-- Q10 READINESS -->
-      <div class="qz-slide" data-slide="q10">
-        <div class="qz-label">Question 10 / 10 · Readiness</div>
-        <h2 class="qz-prompt">How ready are you to invest this quarter?</h2>
-        <p class="qz-hint">No obligation, just calibrates what we recommend.</p>
-        <div class="qz-options" id="qz-q10-options">
-          <button class="qz-option" data-value="ready" data-tier="3"><span class="qz-bullet"></span>Ready, I want to move now</button>
-          <button class="qz-option" data-value="open" data-tier="2"><span class="qz-bullet"></span>Open, if the right thing shows up</button>
-          <button class="qz-option" data-value="exploring" data-tier="1"><span class="qz-bullet"></span>Exploring, still figuring it out</button>
-          <button class="qz-option" data-value="curious" data-tier="0"><span class="qz-bullet"></span>Just curious, taking in inputs</button>
-        </div>
-        <div class="qz-controls">
-          <button class="qz-btn-secondary" onclick="qzBack()">← Back</button>
-          <button class="qz-btn-primary" id="qz-q10-next" onclick="qzNext()" disabled>Next →</button>
-        </div>
-      </div>
-
-      <!-- EMAIL CAPTURE -->
-      <div class="qz-slide" data-slide="email">
-        <div class="qz-label">One last thing · Where to send your score</div>
-        <h2 class="qz-prompt">Your name &amp; email.</h2>
-        <p class="qz-hint">Your Resonance Score + full breakdown, delivered in seconds.</p>
-        <input type="text" id="qz-name" class="qz-input" placeholder="Your first name" autocomplete="given-name" required>
-        <input type="email" id="qz-email" class="qz-input" placeholder="Your best email" autocomplete="email" required>
-        <div class="qz-controls">
-          <button class="qz-btn-secondary" onclick="qzBack()">← Back</button>
-          <button class="qz-btn-primary" onclick="qzSubmit()">Get My Score →</button>
-        </div>
-      </div>
-
-      <!-- LOADING -->
-      <div class="qz-loading" id="qzLoading">
-        <div class="qz-spinner"></div>
-        <div class="qz-loading-t">Calculating your score</div>
-        <div class="qz-loading-s">Scoring your answers across six areas</div>
-      </div>
-
-      <!-- RESULTS -->
-      <div class="qz-results" id="qzResults">
-
-        <!-- SCORE HERO -->
-        <div class="qz-score-hero">
-          <div class="qz-score-label">Your Resonance Score</div>
-          <div class="qz-score-value"><span id="qzScoreNum">0</span><span class="qz-denom">/ 100</span></div>
-          <div class="qz-score-verdict" id="qzScoreVerdict">Calculating…</div>
-          <div class="qz-score-tier" id="qzScoreTier">-</div>
-        </div>
-
-        <!-- PILLARS -->
-        <div class="qz-pillars">
-          <h3>The six areas</h3>
-          <div id="qzPillarList"></div>
-        </div>
-
-        <!-- GAPS -->
-        <div class="qz-gaps">
-          <h3>Your Top 3 Gaps</h3>
-          <div id="qzGapsList"></div>
-        </div>
-
-        <!-- DIAGNOSIS -->
-        <div class="qz-diagnosis">
-          <div class="qz-diagnosis-label">The Diagnosis</div>
-          <h3 id="qzDiagnosisHeadline">-</h3>
-          <div id="qzDiagnosisBody"></div>
-        </div>
-
-        <!-- SINGLE CTA -->
-        <div class="qz-cta-block">
-          <h3>Apply for your <span class="accent">free call</span>.</h3>
-          <p>Three short questions before we book. I read every application personally and only take two new calls a week, so the call goes to people who are actually a fit.</p>
-          <a href="/apply" class="qz-cta-button">
-            Continue to application
-            <span>→</span>
-          </a>
-        </div>
-
-      </div>
-
-    </div>
-  </div>
-</div>
-<!-- ============ 🟢 END BRAND OS QUIZ MODAL ============ -->
-<script src="/assets/quiz.js" defer></script>
+<script src="/assets/reveal.js" defer></script>
+<script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
 </body>
 </html>
