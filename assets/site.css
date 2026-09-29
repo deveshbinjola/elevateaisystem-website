@@ -461,6 +461,21 @@ td b{color:var(--navy)}
 .dc-go{font-size:.9rem;font-weight:800;color:var(--green-dark)}
 @media(max-width:760px){.doors{grid-template-columns:1fr}}
 
+/* ---------- Getting found (homepage): problem cards with one proof number ---------- */
+.front{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.2rem}
+.fcard{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.6rem 1.6rem 1.4rem;display:flex;flex-direction:column}
+.fcard .ftag{font-size:.62rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--green-dark);margin-bottom:.7rem}
+.fcard h3{font-size:1.18rem;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.25;margin-bottom:1rem}
+.fproof{display:flex;align-items:baseline;gap:.7rem;background:var(--bg-alt);border-radius:10px;padding:.8rem .9rem;margin-bottom:1rem}
+.fproof b{font-size:1.7rem;font-weight:800;color:var(--navy);letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.fproof span{font-size:.76rem;color:var(--text-muted);line-height:1.4}
+.fcard p{font-size:.9rem;color:var(--text-muted);line-height:1.6;margin-bottom:.9rem}
+.fcard ul{list-style:none;padding:0;margin:0 0 1rem}
+.fcard li{font-size:.85rem;color:var(--text);padding:.32rem 0 .32rem 1.1rem;position:relative;line-height:1.45}
+.fcard li::before{content:'';position:absolute;left:0;top:.72rem;width:6px;height:6px;border-radius:50%;background:var(--green-dark)}
+.fcard .fgo{margin-top:auto;font-size:.88rem;font-weight:800;color:var(--green-dark)}
+@media(max-width:900px){.front{grid-template-columns:1fr}}
+
 /* ---------- Dashboard slideshow (homepage) ----------
    Tabs name the dashboards and double as slide controls. Auto-advance is
    off under prefers-reduced-motion and always has a visible pause. */
