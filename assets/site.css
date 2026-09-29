@@ -826,3 +826,21 @@ td b{color:var(--navy)}
   .sheet-block{page-break-inside:avoid;margin-bottom:1.1rem;padding-bottom:1rem}
   .page-hero::before,.hero::before{display:none!important}
 }
+
+/* Problem map: each problem carries how far along it really is.
+   Status is the point of the component, so the chip leads the row. */
+.pmap{margin-top:2.2rem;border:1px solid var(--border);background:var(--card-bg);border-radius:var(--radius)}
+.pm-row{display:grid;grid-template-columns:128px 1fr;gap:1.4rem;padding:1.25rem 1.4rem;border-bottom:1px solid var(--border);align-items:start}
+.pm-row:last-child{border-bottom:none}
+.pm-row h3{font-size:1rem;font-weight:800;color:var(--navy);letter-spacing:-.01em;margin-bottom:.3rem}
+.pm-row p{font-size:.88rem;color:var(--text-muted);line-height:1.55}
+.pm-row p i{font-style:normal;color:var(--text-faint);font-weight:700}
+.pm-chip{display:inline-block;font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:.34rem .6rem;border:1.5px solid transparent;white-space:nowrap;margin-top:.1rem}
+.pm-run{background:var(--green-dark);color:#fff}
+.pm-build{background:var(--navy);color:#fff}
+.pm-design{background:var(--card-bg);color:var(--navy);border-color:var(--navy)}
+.pm-audit{background:var(--heat-empty);color:var(--text-faint)}
+.pm-legend{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin-top:1.1rem;font-size:.8rem;color:var(--text-muted)}
+.pm-legend span{display:inline-flex;align-items:center;gap:.5rem}
+.pm-legend .pm-chip{margin-top:0}
+@media(max-width:560px){.pm-row{grid-template-columns:1fr;gap:.6rem}}

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Billing Census Checks for Kipu Operators | ElevateAI</title>
+<meta name="description" content="Kipu holds the chart. Your biller works from a spreadsheet. Someone carries the week between them by hand. We check that week against the chart before it leaves the building. For IOP and PHP networks on Kipu. BAA first, runs local, never auto-bills.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Sunny Binjola">
+<meta name="keywords" content="Kipu billing census, Kipu IOP PHP billing, Kipu billing errors, behavioral health billing census automation, Kipu chart summary reconciliation, treatment center billing checks">
+<link rel="canonical" href="https://elevateaisystem.com/kipu">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kipu holds the chart. Your biller works from a spreadsheet.">
+<meta property="og:description" content="Someone carries the week between them by hand. We check that week against the chart before it leaves the building. For IOP and PHP networks on Kipu.">
+<meta property="og:url" content="https://elevateaisystem.com/kipu">
+<meta property="og:site_name" content="Elevate AI Systems">
+<meta property="og:image" content="https://elevateaisystem.com/behavioral-health-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kipu holds the chart. Your biller works from a spreadsheet.">
+<meta name="twitter:description" content="We check the hand-carried week against the chart before it leaves the building.">
+<meta name="twitter:image" content="https://elevateaisystem.com/behavioral-health-og.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Service","name":"Billing census checks for Kipu operators","serviceType":"Billing census automation and operations audit for multi-site treatment networks using Kipu","provider":{"@type":"Organization","name":"Elevate AI Systems"},"areaServed":"United States","audience":{"@type":"Audience","audienceType":"Multi-site IOP and PHP treatment networks using the Kipu EMR"},"description":"Drafts the weekly billing census from Kipu exports and site attendance logs, checks every line five ways against the chart, and holds every disagreement for a person before anything reaches the billing company.","offers":{"@type":"Offer","description":"Flat pricing, quoted on the first call once site count and log formats are known. The first call is free."}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Does this replace Kipu, Kipu RCM or our billing company?","acceptedAnswer":{"@type":"Answer","text":"No. Keep all three. Between the chart and the file your biller reads, a person still carries the week across by hand. This checks that week before it leaves the building."}},
+{"@type":"Question","name":"We already use Kipu's AI note tools.","acceptedAnswer":{"@type":"Answer","text":"Good. We do not write notes. The notes are the input: the engine checks that what gets billed is supported by what was documented."}},
+{"@type":"Question","name":"Does Kipu need to approve anything?","acceptedAnswer":{"@type":"Answer","text":"Not to start. The audit works from exports your team can already pull. Kipu's API is an option later, if your account has it switched on."}},
+{"@type":"Question","name":"What about 42 CFR Part 2?","acceptedAnswer":{"@type":"Answer","text":"The tooling runs in your environment on your own files and only counts travel. A BAA is signed first, plus a qualified service organization agreement where Part 2 applies. No patient data goes to an ad platform. Your privacy lead decides what the agreements must cover. This is not legal advice."}}]}
+</script>
+<style>
+/* Kipu landing only. Components come from site.css. */
+.kipu-flow{margin:2.2rem 0 0}
+.kipu-list{margin-top:2rem;max-width:760px}
+.kipu-list h3{font-size:1.05rem;font-weight:800;color:var(--navy);margin:1.6rem 0 .35rem;letter-spacing:-.01em}
+.kipu-list h3:first-child{margin-top:0}
+.kipu-list p{color:var(--text-muted);line-height:1.6}
+.proof-list{margin-top:1.8rem;max-width:760px;list-style:none;padding:0}
+.proof-list li{padding:.95rem 0;border-bottom:1px solid var(--border);color:var(--text-muted);line-height:1.55}
+.proof-list li:last-child{border-bottom:none}
+.proof-list b{color:var(--navy)}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="/behavioral-health" class="nav-logo">
+      <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="/five-leaks" class="hide-sm">Five leaks</a>
+      <a href="/the-ten-second-run" class="hide-sm">Case study</a>
+      <a href="/leak-checklist" class="hide-xs">Checklist</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=kipu" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<header class="hero">
+  <div class="hero-badge">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>
+    For IOP and PHP networks on Kipu
+  </div>
+  <h1 class="hero-you" style="font-size:clamp(2.4rem,5.2vw,4.1rem);max-width:18ch;margin-inline:auto;margin-bottom:1.4rem">Kipu holds the chart. Your biller works from a spreadsheet.</h1>
+  <p class="hero-subhead">Between the two, someone carries the week across by hand. That is where the money leaks: attendance never entered, days billed above the note, a level-of-care change the authorization never caught up with. <b>We check that week against the chart before it leaves the building.</b></p>
+  <div class="hero-buttons">
+    <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=kipu" target="_blank" rel="noopener" class="hero-cta">Book a free call</a>
+    <a href="/five-leaks" class="hero-cta-secondary">See the five leaks</a>
+  </div>
+  <p class="hero-note">Nothing replaces Kipu or your billing company. BAA signed first. A person approves every line.</p>
+</header>
+
+<section class="section dark">
+  <div class="section-inner">
+    <p class="section-label reveal">The gap</p>
+    <h2 class="section-title reveal wide">Three places the week lives, and a person in the middle.</h2>
+    <div class="ob-flow kipu-flow reveal" role="img" aria-label="Kipu holds the chart and attendance. A person retypes the week into the billing census. The billing company builds claims from the census.">
+      <div class="ob-f"><small>01 · Kipu</small><b>The chart</b><span>Attendance, documentation, level of care.</span></div>
+      <div class="ob-arrow" aria-hidden="true">&rarr;</div>
+      <div class="ob-f human"><small>02 · By hand</small><b>The billing census</b><span>Retyped every week from Kipu and each site's own log.</span></div>
+      <div class="ob-arrow" aria-hidden="true">&rarr;</div>
+      <div class="ob-f"><small>03 · Your biller</small><b>The claims</b><span>Built from whatever the census says.</span></div>
+    </div>
+    <p class="section-subtitle reveal">Nothing checks that census against the chart before claims go out, except the person who typed it. When it is wrong, you hear about it at denial time, or as a takeback later.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <p class="section-label reveal">What it does</p>
+    <h2 class="section-title reveal wide">It reads what Kipu already holds and checks the week.</h2>
+    <div class="kipu-list reveal">
+      <h3>Drafts the census in your biller's format</h3>
+      <p>From the Kipu exports your team already pulls, such as chart summaries and attendance, plus each site's own log, in each site's own spreadsheet habits.</p>
+      <h3>Checks every line five ways</h3>
+      <p>Unbilled attendance, billing above documentation, threshold days, level-of-care conflicts and identity mismatches. Record numbers do the matching, never names. <a href="/five-leaks"><b>The five leaks, in detail.</b></a></p>
+      <h3>Holds every disagreement for a person</h3>
+      <p>Nothing reaches your biller until someone approves it. The engine never bills and never touches a claim.</p>
+      <h3>Moves to the API when you are ready</h3>
+      <p>Where your Kipu account has its API switched on, that can replace the exports. Where it does not, the exports keep working.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="section-inner">
+    <p class="section-label reveal">Already on Kipu</p>
+    <h2 class="section-title reveal wide">Built at a five-facility network that runs Kipu.</h2>
+    <ul class="proof-list reveal">
+      <li><b>Four separate Kipu instances</b> across five facilities, and every site with its own spreadsheet habits. The engine learned each one before anyone talked about standardising.</li>
+      <li><b>637 entries in the first real run, zero conflicts</b> against the operations lead's own manual work.</li>
+      <li><b>A parallel week</b>, run by the operations lead against the manual census, signed off with three notes. All three were in the engine the same day.</li>
+      <li><b>Running now on three of the four outpatient sites.</b> The fourth is moving onto the shared census template first.</li>
+    </ul>
+    <p class="section-subtitle reveal" style="margin-top:1.4rem"><a href="/the-ten-second-run"><b>The full case study, including what I will not claim</b></a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <p class="section-label reveal">Kipu questions</p>
+    <h2 class="section-title reveal">What Kipu operators ask first.</h2>
+    <div class="faq reveal">
+      <details><summary>Does this replace Kipu, Kipu RCM or our billing company?</summary><p>No. Keep all three. Between the chart and the file your biller reads, a person still carries the week across by hand. This checks that week before it leaves the building.</p></details>
+      <details><summary>We already use Kipu's AI note tools.</summary><p>Good. We do not write notes. The notes are the input: the engine checks that what gets billed is supported by what was documented.</p></details>
+      <details><summary>Does Kipu need to approve anything?</summary><p>Not to start. The audit works from exports your team can already pull. Kipu's API is an option later, if your account has it switched on.</p></details>
+      <details><summary>What about 42 CFR Part 2?</summary><p>Substance use records carry a second federal rule on top of HIPAA, and the updated Part 2 rule has been in force since February 2026. The tooling runs in your environment, on your own files, and only counts travel. A BAA is signed first, plus a qualified service organization agreement where Part 2 applies. No patient data goes to an ad platform. Your privacy lead decides what the agreements must cover. This is not legal advice.</p></details>
+      <details><summary>What does it cost?</summary><p>The audit is quoted flat before you commit, on the free call. The engine is a flat build, quoted after the audit, and the audit is credited toward it. If the audit finds nothing much, you keep the SOP and buy nothing.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="section-inner">
+    <h2 class="section-title">Bring one completed month.</h2>
+    <p class="section-subtitle">A free call. Walk me through how a session in Kipu becomes a paid claim at one facility, and I will tell you where I would look first. If you are not a fit, I will say so on that call.</p>
+    <div class="hero-buttons">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=kipu" target="_blank" rel="noopener" class="hero-cta">Book a free call</a>
+      <a href="/leak-checklist" class="hero-cta-secondary">Check last month first</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-cols">
+      <div><h3>Behavioral health</h3><a href="/behavioral-health">Overview</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/leak-checklist">Leak checklist</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=kipu" target="_blank" rel="noopener">Book a call</a></div>
+      <div><h3>Contact</h3><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
+      <span>Client identity anonymized. No patient data on this site. Kipu is a trademark of its owner; Elevate AI Systems is not affiliated with or endorsed by Kipu.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/reveal.js" defer></script>
+<script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
+</body>
+</html>

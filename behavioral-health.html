@@ -33,6 +33,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Does patient data leave our environment?","acceptedAnswer":{"@type":"Answer","text":"No. The tooling runs locally in your environment. Only aggregate counts and patterns travel, with no names, no medical record numbers and no dates of service. A BAA is signed before anything begins."}},
+{"@type":"Question","name":"What about 42 CFR Part 2?","acceptedAnswer":{"@type":"Answer","text":"Substance use records carry a second federal rule on top of HIPAA, and the updated Part 2 rule has been in force since February 2026. The tooling runs in your environment on your own files and only counts travel. A BAA is signed first, plus a qualified service organization agreement where Part 2 applies. No patient data goes to an ad platform. Your privacy lead decides what the agreements must cover. This is not legal advice."}},
 {"@type":"Question","name":"Does the system bill claims automatically?","acceptedAnswer":{"@type":"Answer","text":"No, deliberately. It drafts the census and flags exceptions. A person reviews and approves every line before anything reaches your billing company."}},
 {"@type":"Question","name":"How do we know it works?","acceptedAnswer":{"@type":"Answer","text":"A parallel run. Your person does one normal week by hand, the system does the same week, and the two are compared line by line. You see every agreement and every difference before relying on it."}},
 {"@type":"Question","name":"How long does it take?","acceptedAnswer":{"@type":"Answer","text":"Two to three weeks for the audit, four to six for the build. From the first call to a live system is typically under two months."}},
@@ -169,7 +170,7 @@
       <div class="text-[0.75rem] font-[700] text-[#5A5A6E] uppercase tracking-widest leading-relaxed">Denial rate with<br>no rework visibility</div>
     </div>
     <div class="border-l-2 border-[#0A0F1C] pl-6">
-      <div class="text-[2.5rem] font-[800] tracking-tighter leading-none mb-2 text-[#0A0F1C]">$500K</div>
+      <div class="text-[2.5rem] font-[800] tracking-tighter leading-none mb-2 text-[#0A0F1C]">6 figures</div>
       <div class="text-[0.75rem] font-[700] text-[#5A5A6E] uppercase tracking-widest leading-relaxed">A month in ads<br>feeding admissions</div>
     </div>
   </div>
@@ -240,7 +241,7 @@
   <div class="section-inner">
     <p class="section-label reveal">The proof</p>
     <h2 class="section-title reveal wide">Over a day of retyping became a review pass.</h2>
-    <p class="section-subtitle reveal">Five facilities, four outpatient. One operations lead. Roughly $500K a month in ad spend feeding admissions.</p>
+    <p class="section-subtitle reveal">Five facilities, four outpatient. One operations lead. Six figures a month in ad spend feeding admissions.</p>
     <div class="case-card reveal">
       <div class="case-header">
         <p class="case-label">Anonymized · Behavioral health network</p>
@@ -269,8 +270,32 @@
         </div>
       </div>
     </div>
-    <p class="section-subtitle reveal" style="margin-top:1.6rem">Pilot so far: one facility, one month, on real client data. Rollout across the other sites is underway. I do not claim a recovered-dollars number until a full billing cycle proves one.</p>
+    <p class="section-subtitle reveal" style="margin-top:1.6rem">Where it stands: the engine runs on three of the four outpatient sites, on real client data. The fourth is moving onto the shared census template first. I do not claim a recovered-dollars number until a full billing cycle proves one.</p>
     <p class="section-subtitle reveal" style="margin-top:.6rem"><a href="/the-ten-second-run"><b>The full case study, including what I will not claim →</b></a></p>
+  </div>
+</section>
+
+<!-- Problem map: the rest of the work, each with its real status -->
+<section class="section alt" id="map">
+  <div class="section-inner">
+    <p class="section-label reveal">Where the work goes next</p>
+    <h2 class="section-title reveal wide">Census to cash is the first problem, not the only one.</h2>
+    <p class="section-subtitle reveal">What the network above needed after the census, and what multi-site operators are dealing with in 2026. Each one is labelled with how far it actually is.</p>
+    <div class="pm-legend reveal">
+      <span><b class="pm-chip pm-run">Running</b> built, used on real data</span>
+      <span><b class="pm-chip pm-build">In build</b> contracted, underway</span>
+      <span><b class="pm-chip pm-design">Designed</b> agreed, not built yet</span>
+      <span><b class="pm-chip pm-audit">Audit scope</b> we look for it, nothing built</span>
+    </div>
+    <div class="pmap reveal">
+      <div class="pm-row"><div><b class="pm-chip pm-run">Running</b></div><div><h3>Census to cash</h3><p>Attendance drafted into the billing census in your biller's format, checked five ways, with every disagreement held for a person. <i>At the network above: three of four outpatient sites, every week.</i></p></div></div>
+      <div class="pm-row"><div><b class="pm-chip pm-run">Running</b></div><div><h3>The one person who knows the billing</h3><p>The rules move out of one head and into config, with a billing SOP written alongside the operations lead and a log of every correction. <i>At the network above: SOP in draft, corrections log live.</i></p></div></div>
+      <div class="pm-row"><div><b class="pm-chip pm-build">In build</b></div><div><h3>Opening a new center</h3><p>The website, search and AI-answer visibility, and paid ads for a facility before it opens, with LegitScript certification in place before any paid search runs. <i>At the network above: the next center, underway now.</i></p></div></div>
+      <div class="pm-row"><div><b class="pm-chip pm-design">Designed</b></div><div><h3>The owner's screen</h3><p>Census against break-even per site and denials at 30, 60 and 90 days, on one screen, with data under a day old. <i>Designed with the network's leadership. The operations worklist under it runs today.</i></p></div></div>
+      <div class="pm-row"><div><b class="pm-chip pm-audit">Audit scope</b></div><div><h3>What an admission really costs</h3><p>From first inquiry to collected revenue, measured inside your own systems, by site and by source. Patient data never goes back to an ad platform.</p></div></div>
+      <div class="pm-row"><div><b class="pm-chip pm-audit">Audit scope</b></div><div><h3>Approved days</h3><p>Authorizations about to expire and payer reviews coming up, by site and level of care, seen before they cost treatment days.</p></div></div>
+      <div class="pm-row"><div><b class="pm-chip pm-audit">Audit scope</b></div><div><h3>Billing compliance, early</h3><p>Lines billed above what the notes support, unusual service counts, and gaps in record-number sequences. Alongside your counsel, never instead of them. <i>The first of these already runs inside the census checks.</i></p></div></div>
+    </div>
   </div>
 </section>
 
@@ -465,7 +490,11 @@
       <h3>It grades itself first</h3>
       <p>Everywhere your person already filled a cell, the engine composes its own answer and compares. That agreement rate is the trust number, and you see it before anything goes live. <b>First real run at the network above: 637 entries, zero conflicts.</b></p>
       <h3>Then you run them side by side</h3>
-      <p>Your person does one normal week by hand. The system does the same week. You read every agreement and every difference. <b>The diff decides, not me.</b> At that network, the client proposed the parallel run themselves.</p>
+      <p>Your person does one normal week by hand. The system does the same week. You read every agreement and every difference. <b>The diff decides, not me.</b> At that network, the client proposed the parallel run themselves. The operations lead ran it and signed off with three notes, and all three were in the engine the same day.</p>
+      <h3>The disagreements are findings</h3>
+      <p>At another site in the same network, 430 entries matched the operations lead's own work. Most of the ones that did not were real: services documented and never billed, and days billed at a higher tier than the attendance log supports. A disagreement goes on a list for a person, never straight into the census.</p>
+      <h3>Every correction becomes a rule</h3>
+      <p>When a person changes something the engine produced, the change is logged with the rule it became and a check that the rule is still in the code. Sixteen corrections so far, reviewed every week, so a fix made once is checked on every run after it.</p>
     </div>
   </div>
 </section>
@@ -507,6 +536,7 @@
       <span><b>BAA</b> signed first</span>
       <span><b>Runs local</b>, on your files</span>
       <span><b>No PHI travels</b>, counts only</span>
+      <span><b>HIPAA and Part 2</b>, records stay put</span>
       <span><b>Never auto-bills</b>, you approve</span>
     </div>
 
@@ -543,6 +573,7 @@
       <details><summary>We already run Kipu, or Kipu RCM, or CMD.</summary><p>Good. Keep those too. Between attendance in your EMR and the file your biller reads, a person still carries the week across by hand. This checks that week before it leaves the building. Nothing gets replaced.</p></details>
       <details><summary>Are you another AI note vendor?</summary><p>No. We do not write clinical notes and we do not touch claims. The engine drafts the census from attendance you already recorded, runs five checks, and holds the ugly lines for a person to decide.</p></details>
       <details><summary>Our data is too sensitive for AI.</summary><p>Agreed, which is why patient data never leaves your infrastructure. Local scripts, BAA signed, aggregates only. Ask any vendor where the data physically goes. My answer is nowhere.</p></details>
+      <details><summary>What about 42 CFR Part 2?</summary><p>Substance use records carry a second federal rule on top of HIPAA, and the updated Part 2 rule has been in force since February 2026. That is why the records stay where they already live: the tooling runs in your environment, on your own files, and only counts travel. A BAA is signed first, plus a qualified service organization agreement where Part 2 applies. No patient data goes to an ad platform either, including to measure ads. Your privacy lead decides what the agreements must cover. This is not legal advice.</p></details>
       <details><summary>We are too messy, and every site does it differently.</summary><p>Messy is the qualification, not the disqualification. If your spreadsheets were clean you would not need me. Each site has its own dialect of colours, time slots and naming, and the parser learns all of them before anyone talks about standardising.</p></details>
       <details><summary>How do we know it works?</summary><p>Parallel run. Your person does one normal week by hand, the system does the same week, and we compare line by line before you rely on it.</p></details>
       <details><summary>What if our billing person leaves?</summary><p>That is the real risk today, and a reason to start rather than wait. The rules come out of their head into config, plus an SOP we write together. The system runs the rules and a human confirms the edge cases.</p></details>
