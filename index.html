@@ -682,16 +682,11 @@ html{scroll-behavior:smooth}
           <div class="bg-white p-12 rounded-[24px] border border-[var(--border)] relative group shadow-sm hover:shadow-xl transition-all duration-500">
              <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 01</span>
              <h3 class="text-xl font-bold mb-4">The numbers are carried by hand</h3>
-             <p class="text-[var(--text-muted)] text-sm leading-relaxed mb-8">Work happens in one system and money is calculated in another. Someone moves the data across every week from memory. Nothing forces the two sides to agree.</p>
-             <div class="flex flex-col gap-2">
-               <div class="text-[10px] uppercase font-bold text-slate-400">Movement</div>
-               <div class="flex items-center gap-2">
-                 <div class="h-6 w-1/3 bg-[var(--bg-alt)] rounded flex items-center justify-center text-[8px] font-bold">Work</div>
-                 <iconify-icon icon="lucide:arrow-right" class="text-slate-300"></iconify-icon>
-                 <div class="h-6 w-1/3 bg-[var(--green)]/20 rounded flex items-center justify-center text-[8px] font-bold">Memory</div>
-                 <iconify-icon icon="lucide:arrow-right" class="text-slate-300"></iconify-icon>
-                 <div class="h-6 w-1/3 bg-[var(--bg-alt)] rounded flex items-center justify-center text-[8px] font-bold">Money</div>
-               </div>
+             <p class="text-[var(--text-muted)] text-sm leading-relaxed">Work happens in one system and money is calculated in another. Someone moves the data across every week from memory. Nothing forces the two sides to agree.</p>
+             <div class="pvis" role="img" aria-label="Chart and attendance, then one person by hand, then the billing census. Nothing checks the middle step.">
+               <div class="pvis-lab">Where the week goes</div>
+               <div class="pflow"><span>Chart and attendance</span><i></i><span class="hand">One person, by hand</span><i></i><span>Billing census</span></div>
+               <p class="pnote">Nothing checks the middle step.</p>
              </div>
           </div>
           
@@ -699,12 +694,22 @@ html{scroll-behavior:smooth}
              <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 02</span>
              <h3 class="text-xl font-bold mb-4">Mistakes surface after they cost you</h3>
              <p class="text-[var(--text-muted)] text-sm leading-relaxed">You find out at denial time, or when a lead you never called back signs with someone else. By then the window to fix it has closed and the only question left is how much you write off.</p>
+             <div class="pvis" role="img" aria-label="When a billing mistake is found: the same week it is a correction, at ninety days a write-off, at two years a takeback.">
+               <div class="pvis-lab">When a mistake is found</div>
+               <div class="ptime"><span class="t1">Same week: a correction</span><span class="t2">90 days: a write-off</span><span class="t3">2 years: a takeback</span></div>
+               <div class="ptime-ax"><span>Week 1</span><span>Month 3</span><span>Year 2</span></div>
+             </div>
           </div>
 
           <div class="bg-white p-12 rounded-[24px] border border-[var(--border)] shadow-sm hover:shadow-xl transition-all duration-500">
              <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 03</span>
              <h3 class="text-xl font-bold mb-4">It all lives in one person's head</h3>
              <p class="text-[var(--text-muted)] text-sm leading-relaxed">If they take three weeks off, revenue stalls. Growth means hiring another set of hands, which just adds a second memory to trust. Without a system, capacity is capped by headcount.</p>
+             <div class="pvis" role="img" aria-label="Every site's attendance passes through one person before it reaches the biller.">
+               <div class="pvis-lab">How the census moves</div>
+               <div class="phub"><div class="sites"><i></i><i></i><i></i><i></i></div><b></b><div class="one">1</div><b></b><div class="bill">Biller</div></div>
+               <div class="phub-cap"><span>Every site</span><span>One person</span><span>The claims</span></div>
+             </div>
           </div>
         </div>
       </div>
@@ -716,7 +721,7 @@ html{scroll-behavior:smooth}
       <div class="max-w-[1100px] mx-auto">
         <div class="grid lg:grid-cols-2 gap-20 items-center">
           <div>
-            <span class="text-[var(--green)] text-[0.75rem] font-bold uppercase tracking-[0.2em] mb-4 block">The Rule</span>
+            <span class="text-[var(--green)] text-[0.75rem] font-bold uppercase tracking-[0.2em] mb-4 block">Who decides</span>
             <h2 class="text-6xl font-extrabold mb-10 tracking-tight">It drafts. You decide.</h2>
             <div class="pl-10 border-l-[6px] border-[var(--green)]">
               <p class="text-2xl font-medium leading-relaxed opacity-90">
@@ -727,22 +732,27 @@ html{scroll-behavior:smooth}
               Nothing we build bills a claim, sends a message, or closes a loop on its own. It does the retyping and the arithmetic, the parts that were never judgment calls, and hands the rest to the person who should be making the call.
             </p>
           </div>
-          <div class="grid grid-cols-2 gap-4">
-            <div class="pillar-card">
-              <iconify-icon icon="lucide:shield-check" class="text-3xl text-[var(--green)] mb-4"></iconify-icon>
-              <h3 class="font-bold">Never bills alone</h3>
+          <div class="rdemo">
+            <div class="rdemo-head"><span>Monday review, one line</span><span class="dash-badge">Sample</span></div>
+            <div class="rstep">
+              <span class="rwho eng">Engine</span>
+              <p><b>MR-4417 · Tuesday · IOP 1.5h.</b> Under the 3-hour line. Drafted into the census and held. Not billed.</p>
             </div>
-            <div class="pillar-card">
-              <iconify-icon icon="lucide:users" class="text-3xl text-[var(--green)] mb-4"></iconify-icon>
-              <h3 class="font-bold">Never sends alone</h3>
+            <div class="rstep">
+              <span class="rwho per">Ops lead</span>
+              <div>
+                <div class="rbtns"><span>Approve</span><span>Edit</span><span class="on">Hold</span></div>
+                <p style="margin-top:.55rem">Held for the site director. A short day can be clinical, and only a person knows that.</p>
+              </div>
             </div>
-            <div class="pillar-card">
-              <iconify-icon icon="lucide:alert-circle" class="text-3xl text-[var(--green)] mb-4"></iconify-icon>
-              <h3 class="font-bold">Flags, not verdicts</h3>
+            <div class="rstep">
+              <span class="rwho eng">Engine</span>
+              <p>Logs the decision and the reason, and checks it again next week.</p>
             </div>
-            <div class="pillar-card">
-              <iconify-icon icon="lucide:signature" class="text-3xl text-[var(--green)] mb-4"></iconify-icon>
-              <h3 class="font-bold">A person signs everything</h3>
+            <div class="rtally">
+              <div><b>212</b><span>lines drafted</span></div>
+              <div><b>3</b><span>held for a person</span></div>
+              <div><b>0</b><span>billed by the engine</span></div>
             </div>
           </div>
         </div>

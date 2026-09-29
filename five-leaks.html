@@ -214,7 +214,7 @@
     <div class="space-y-4">
       <div class="bg-white border border-[#E0E0D8] p-8 rounded-2xl grid md:grid-cols-[250px_1fr_300px] gap-8 items-center border-l-4 border-l-[#0B6E23]">
         <div>
-          <div class="text-xs font-extrabold text-[#0B6E23] mb-1">LEAK 05</div>
+          <div class="flex items-center gap-2 mb-2"><span class="fl-chip dc">DC</span><span class="text-xs font-extrabold text-[#0B6E23]">LEAK 05</span></div>
           <h3 class="text-xl font-extrabold">Identity mismatches</h3>
         </div>
         <p class="text-slate-600 text-sm leading-relaxed">The log has a name but no record number, so the service is matched to the wrong episode, or to a client discharged last month. Wrong client. The hardest one to defend.</p>
@@ -226,7 +226,7 @@
 
       <div class="bg-white border border-[#E0E0D8] p-8 rounded-2xl grid md:grid-cols-[250px_1fr_300px] gap-8 items-center">
         <div>
-          <div class="text-xs font-extrabold text-[#B45028] mb-1">LEAK 01</div>
+          <div class="flex items-center gap-2 mb-2"><span class="fl-chip empty">&mdash;</span><span class="text-xs font-extrabold text-[#B45028]">LEAK 01</span></div>
           <h3 class="text-xl font-extrabold">Unbilled attendance</h3>
         </div>
         <p class="text-slate-600 text-sm leading-relaxed">Delivered and documented, but it never gets entered into the census workbook. No claim is ever made, so nothing downstream triggers a warning. Full rate, gone.</p>
@@ -238,7 +238,7 @@
 
       <div class="bg-white border border-[#E0E0D8] p-8 rounded-2xl grid md:grid-cols-[250px_1fr_300px] gap-8 items-center border-l-4 border-l-[#C1282B]">
         <div>
-          <div class="text-xs font-extrabold text-[#C1282B] mb-1">LEAK 02</div>
+          <div class="flex items-center gap-2 mb-2"><span class="fl-chip nonote">NO NOTE</span><span class="text-xs font-extrabold text-[#C1282B]">LEAK 02</span></div>
           <h3 class="text-xl font-extrabold">Billing above documentation</h3>
         </div>
         <p class="text-slate-600 text-sm leading-relaxed">A line the chart cannot support. It bills cleanly and no denial ever fires. Returns later as a clawback rather than a denial.</p>
@@ -250,7 +250,7 @@
 
       <div class="bg-white border border-[#E0E0D8] p-8 rounded-2xl grid md:grid-cols-[250px_1fr_300px] gap-8 items-center">
         <div>
-          <div class="text-xs font-extrabold text-[#D4A830] mb-1">LEAK 03</div>
+          <div class="flex items-center gap-2 mb-2"><span class="fl-chip under">2.0h</span><span class="text-xs font-extrabold text-[#A07C12]">LEAK 03</span></div>
           <h3 class="text-xl font-extrabold">Threshold days</h3>
         </div>
         <p class="text-slate-600 text-sm leading-relaxed">An IOP day under 3 hours, a PHP day under 5. In the census sheet it looks identical to a full day. Reimbursement collapses to roughly a tenth, while the day cost the same to deliver.</p>
@@ -262,7 +262,7 @@
 
       <div class="bg-white border border-[#E0E0D8] p-8 rounded-2xl grid md:grid-cols-[250px_1fr_300px] gap-8 items-center">
         <div>
-          <div class="text-xs font-extrabold text-[#8C40B4] mb-1">LEAK 04</div>
+          <div class="flex items-center gap-2 mb-2"><span class="fl-chip loc">LOC</span><span class="text-xs font-extrabold text-[#8C40B4]">LEAK 04</span></div>
           <h3 class="text-xl font-extrabold">Level-of-care conflicts</h3>
         </div>
         <p class="text-slate-600 text-sm leading-relaxed">A step-up recorded in the clinical record, with an authorization that never caught up. Denied at ninety days, window shut.</p>
@@ -407,6 +407,12 @@
     <span class="text-[10px] uppercase tracking-[0.2em] font-bold text-[#0B6E23] mb-2 block">The honest boundary</span>
     <h2 class="text-3xl font-extrabold tracking-tight mb-6">A person can find these. A person cannot find all of them, every week, forever.</h2>
     <p class="text-slate-600 font-medium leading-relaxed">Give someone this page, one facility and one completed month, and they will learn more in a day than in a quarter of dashboards. What nobody can do by hand is run it across every facility, every week, before the billing company opens the sheet. That is the only version that lands inside the correction window, and it is the only reason the engine exists.</p>
+    <div class="cov2" role="img" aria-label="Illustration over twelve weeks: by hand, a partial check at each month end; the engine, every week in full.">
+      <div class="cov2-row"><em>By hand<small>when there is time</small></em><div class="cov2-wk"><i></i><i></i><i></i><i class="part"></i><i></i><i></i><i></i><i class="part"></i><i></i><i></i><i></i><i class="part"></i></div></div>
+      <div class="cov2-row"><em>The engine<small>every site, every week</small></em><div class="cov2-wk"><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i></div></div>
+      <div class="cov2-ax"><span></span><span><em style="font-style:normal">Week 1</em><em style="font-style:normal">Week 12</em></span></div>
+      <p class="cov2-note">An illustration of coverage, not client data. Dashed = a partial check at month end.</p>
+    </div>
   </div>
 </section>
 

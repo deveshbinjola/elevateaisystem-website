@@ -273,6 +273,13 @@
     <p>What it produces is not a verdict. It is a short list of client-days worth a human look before claims get built. In the pilot it also did something I was glad to see: it recognised the week that had not been entered yet as work in progress, rather than flagging it as hundreds of errors. <b class="text-[#0A0F1C]">A tool that cries wolf on incomplete data gets switched off in week two.</b></p>
   </div>
 
+  <div class="tpipe" role="img" aria-label="One facility month: reads 27 day tabs, drafts 943 client-days, runs 5 checks, and hands a short list to a person in about ten seconds.">
+    <div><small>Reads</small><b>27</b><span>day tabs of attendance, one facility month</span></div>
+    <div><small>Drafts</small><b>943</b><span>client-days, in the biller's own format</span></div>
+    <div><small>Checks</small><b>5</b><span>checks on every line, matched by record number</span></div>
+    <div><small>Hands over</small><b>~10 sec</b><span>a short list for a person, before claims are built</span></div>
+  </div>
+
   <div class="bg-white border border-[#E0E0D8] rounded-2xl overflow-hidden mb-12">
     <div class="bg-[#F2F2EE] border-b border-[#E0E0D8] px-6 py-4 flex justify-between items-center">
       <div>
@@ -310,11 +317,25 @@
     <h2 class="text-sm font-extrabold uppercase tracking-widest text-[#00F33D] mb-4">The line I did not cross</h2>
     <h3 class="text-4xl font-extrabold tracking-tight mb-6">What was left to people.</h3>
     <p class="text-slate-300 text-lg font-medium leading-relaxed max-w-3xl mb-10">The system does not bill. It does not approve. It does not decide whether a flag is a real error, because very often it is not. A short session can be legitimate. A clinician can have a reason that exists nowhere in the data.</p>
-    <ul class="space-y-4 text-slate-300 font-medium max-w-3xl mb-8">
-      <li><b class="text-white">Clinical judgment stays with the directors.</b> A client repeatedly under threshold is an engagement conversation, not a billing correction.</li>
-      <li><b class="text-white">Billing judgment stays with the operations lead.</b> He remains the final approver of every line. The engine drafts, he decides.</li>
-      <li><b class="text-white">When in doubt, hold rather than bill.</b> An unbilled documented day can be billed late. A wrongly billed day becomes a clawback.</li>
-    </ul>
+    <div class="rsplit" style="max-width:860px;margin-bottom:2rem">
+      <div class="e">
+        <h4>The engine</h4>
+        <ul>
+          <li>Reads every log, every day tab</li>
+          <li>Drafts the census in the biller's format</li>
+          <li>Runs five checks on every line</li>
+          <li>Holds anything it cannot confirm</li>
+        </ul>
+      </div>
+      <div class="p">
+        <h4>People</h4>
+        <ul>
+          <li><b>Clinical judgment stays with the directors.</b> A client repeatedly under threshold is an engagement conversation, not a billing correction.</li>
+          <li><b>Billing judgment stays with the operations lead,</b> the final approver of every line.</li>
+          <li><b>When in doubt, hold rather than bill.</b> A documented day can be billed late. A wrongly billed day becomes a clawback.</li>
+        </ul>
+      </div>
+    </div>
     <p class="text-slate-400 font-medium max-w-3xl">In a network billing commercial insurance, a system that submits on its own is a liability with a countdown on it. The value was never removing the human. It was giving the human all of it at once, in the same week.</p>
   </div>
 </section>
@@ -326,9 +347,9 @@
         <h2 class="text-sm font-extrabold uppercase tracking-widest text-[#0B6E23] mb-4">Honest status</h2>
         <h3 class="text-3xl font-extrabold text-[#0A0F1C] tracking-tight mb-6">Where this stands.</h3>
         <div class="space-y-4 text-slate-500 font-medium">
-          <p><span class="text-[#0A0F1C] font-bold">Proven:</span> the engine runs on real client data. The ten seconds, the 943 client-days, the five checks and the root cause are from actual runs, not a projection.</p>
-          <p><span class="text-[#0A0F1C] font-bold">Running:</span> the census fill on three of the four outpatient sites. The operations lead ran a parallel week against the manual census and signed off with three notes, all shipped the same day. Every correction since is logged as a rule the engine checks.</p>
-          <p><span class="text-[#0A0F1C] font-bold">In progress:</span> the fourth site, which is moving onto the shared census template first, the scheduled overnight runs, and the leadership dashboard, which is designed and not yet built.</p>
+          <p><span class="pm-chip pm-run" style="margin-right:.45rem">Proven</span> The engine runs on real client data. The ten seconds, the 943 client-days, the five checks and the root cause are from actual runs, not a projection.</p>
+          <p><span class="pm-chip pm-run" style="margin-right:.45rem">Running</span> The census fill on three of the four outpatient sites. The operations lead ran a parallel week against the manual census and signed off with three notes, all shipped the same day. Every correction since is logged as a rule the engine checks.</p>
+          <p><span class="pm-chip pm-build" style="margin-right:.45rem">In progress</span> The fourth site, which is moving onto the shared census template first, the scheduled overnight runs, and the leadership dashboard, which is designed and not yet built.</p>
         </div>
       </div>
       <div class="p-12 bg-[#FAFAF8]">
