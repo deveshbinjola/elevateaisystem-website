@@ -471,6 +471,8 @@ td b{color:var(--navy)}
 .fcard li{font-size:.85rem;color:var(--text);padding:.32rem 0 .32rem 1.1rem;position:relative;line-height:1.45}
 .fcard li::before{content:'';position:absolute;left:0;top:.72rem;width:6px;height:6px;border-radius:50%;background:var(--green-dark)}
 .fcard .fgo{margin-top:auto;font-size:.88rem;font-weight:800;color:var(--green-dark)}
+.fcard .fmore{margin-top:auto;margin-bottom:.5rem;font-size:.85rem;font-weight:700;color:var(--navy);text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:2px;text-underline-offset:3px;align-self:flex-start}
+.fcard .fmore+.fgo{margin-top:0}
 @media(max-width:900px){.front{grid-template-columns:1fr}}
 /* Each card's proof, drawn. The picture is the number, not decoration. */
 .fvis{background:var(--bg-alt);border-radius:12px;padding:1rem 1rem .75rem;margin-bottom:1rem}
