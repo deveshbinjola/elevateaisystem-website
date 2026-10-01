@@ -1066,3 +1066,35 @@ td b{color:var(--navy)}
 /* Delivery status, kept separate from "sample data" */
 .dshow-status{display:flex;align-items:center;justify-content:center;gap:.6rem;flex-wrap:wrap;font-size:.86rem;color:var(--text-muted);margin:-.2rem 0 1rem;text-align:center}
 .dshow-status .pm-chip{margin:0}
+
+/* ---------- Homepage restructure (2026-10-01) ---------- */
+/* Built for: one quiet row under the problem cards */
+.builtfor{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .6rem;margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid var(--border)}
+.builtfor b{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--green-dark);margin-right:.4rem}
+.builtfor span{font-size:.86rem;color:var(--navy);background:var(--card-bg);border:1px solid var(--border);border-radius:99px;padding:.4rem .85rem}
+/* Case study: where it stands */
+.case-status{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.6rem 1.6rem 1.3rem}
+.case-status h3{font-size:1.1rem;font-weight:800;color:var(--navy);margin-bottom:1rem;letter-spacing:-.01em}
+.case-status ul{list-style:none;padding:0;margin:0 0 1.2rem}
+.case-status li{display:grid;grid-template-columns:96px 1fr;gap:.7rem;align-items:start;padding:.55rem 0;border-top:1px solid var(--border);font-size:.88rem;color:var(--text);line-height:1.45}
+.case-status li:first-child{border-top:0}
+.case-status li .pm-chip{justify-self:start}
+.case-nums{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-bottom:1rem}
+.case-nums div{background:var(--bg-alt);border-radius:12px;padding:.85rem .9rem}
+.case-nums b{display:block;font-size:1.7rem;font-weight:800;color:var(--navy);letter-spacing:-.03em;line-height:1}
+.case-nums span{display:block;font-size:.76rem;color:var(--text-muted);margin-top:.35rem;line-height:1.4}
+.case-note{font-size:.82rem;color:var(--text-muted);line-height:1.5}
+.case-note b{color:var(--navy)}
+/* Founder: facts instead of self-descriptions */
+.founder-facts{list-style:none;padding:0;margin:1.4rem 0 0;display:flex;flex-direction:column;gap:.5rem}
+.founder-facts li{font-size:.95rem;color:var(--navy);font-weight:600;padding-left:1.2rem;position:relative}
+.founder-facts li::before{content:'';position:absolute;left:0;top:.55rem;width:7px;height:7px;border-radius:50%;background:var(--green-dark)}
+/* How it works */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.steps div{background:var(--card-bg);border:1px solid var(--border);border-top:3px solid var(--green-dark);border-radius:var(--radius);padding:1.1rem 1.1rem 1.2rem}
+.steps small{display:block;font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--green-dark);margin-bottom:.45rem}
+.steps b{display:block;font-size:1.05rem;font-weight:800;color:var(--navy);margin-bottom:.4rem}
+.steps span{font-size:.86rem;color:var(--text-muted);line-height:1.5}
+.faq-h{font-size:1.2rem;font-weight:800;color:var(--navy);margin:3rem 0 0;letter-spacing:-.01em}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps,.case-nums{grid-template-columns:1fr}.case-status li{grid-template-columns:1fr;gap:.35rem}}

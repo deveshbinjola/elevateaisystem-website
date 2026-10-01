@@ -43,6 +43,9 @@
   "url": "https://elevateaisystem.com"
 }
 </script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the census check actually check?", "acceptedAnswer": {"@type": "Answer", "text": "Five things, on every line: attendance that was never entered, billing above what the notes support, IOP days under three hours and PHP days under five, level-of-care changes the authorization never caught up with, and identity mismatches. Services are matched by record number, not name. Every disagreement is held for a person."}}, {"@type": "Question", "name": "Does this replace our EHR or billing company?", "acceptedAnswer": {"@type": "Answer", "text": "No. Keep Kipu, Sunwave or whatever you run, and keep your billing company. This checks the week a person currently carries between them, before it leaves the building."}}, {"@type": "Question", "name": "Do you need API access?", "acceptedAnswer": {"@type": "Answer", "text": "Not to start. Where your Kipu account has its API switched on, we read the census directly and read-only. Where it does not, the engine works from the exports your team already pulls, and from each site's own logs as they are."}}, {"@type": "Question", "name": "Which decisions stay with our staff?", "acceptedAnswer": {"@type": "Answer", "text": "All of them. A person approves every billing line, clinical judgment stays with your directors, and the engine never bills or touches a claim."}}, {"@type": "Question", "name": "What is in the Ops Audit, and what is in the build?", "acceptedAnswer": {"@type": "Answer", "text": "The Ops Audit takes two to three weeks on your real census: the leaks found, and a billing SOP your team can run. It is quoted flat and credited toward the build. The Ops Engine takes four to six weeks: your rules into config, the census drafted in your format and checked five ways, and the dashboards."}}, {"@type": "Question", "name": "What is running today?", "acceptedAnswer": {"@type": "Answer", "text": "At a five-center network: the census fill on three of the four outpatient sites, every center's census pulled from Kipu each morning, and the daily census, executive and clinical outcomes boards for leadership. No recovered-dollars figure is claimed yet."}}, {"@type": "Question", "name": "How are missing data and disagreements handled?", "acceptedAnswer": {"@type": "Answer", "text": "A disagreement goes on a list for a person, never straight into the census. A week that has not been entered yet is treated as work in progress, not as hundreds of errors. Gaps, like a log with no record number, are shown rather than guessed."}}, {"@type": "Question", "name": "Where does patient data go?", "acceptedAnswer": {"@type": "Answer", "text": "Nowhere. The tooling runs in your environment and only counts travel. A BAA is signed first, plus a qualified service organization agreement where 42 CFR Part 2 applies. No patient data goes to an ad platform."}}]}
+</script>
 <!-- Organization + Service Schema -->
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -482,6 +485,70 @@ html{scroll-behavior:smooth}
   </script>
 </section>
 
+    <!-- UPGRADED: CASE STUDIES -->
+    <section class="py-32 px-12 bg-[var(--bg-alt)] border-y border-[var(--border)]" id="cases">
+      <div class="max-w-[1100px] mx-auto">
+        <div class="flex justify-between items-end mb-12">
+          <div>
+            <span class="section-label">The proof</span>
+            <h2 class="section-title">One build, measured.</h2>
+          </div>
+        </div>
+        
+        <div class="grid lg:grid-cols-2 gap-8 max-w-[1000px] mx-auto items-start">
+          <!-- Case 1 -->
+          <div class="case-card-upgraded shadow-sm">
+            <div class="case-header-upgraded">
+              <div class="text-[0.6rem] font-bold text-[var(--green)] uppercase tracking-widest mb-2">Case study · Behavioral health network</div>
+              <h3 class="text-lg font-bold leading-tight mb-6">A Hand-Typed Census → A Census That Drafts Itself</h3>
+              <div class="flex items-end gap-2">
+                <span class="text-3xl font-black text-[var(--green)]">10s</span>
+                <span class="text-[0.7rem] uppercase font-bold text-white/50 mb-1">per facility-month</span>
+              </div>
+            </div>
+            <div class="case-body-upgraded">
+              <div class="space-y-8 mb-8">
+                <div class="case-col">
+                  <h4>Before</h4>
+                  <ul class="case-list list-before">
+                    <li>One person retyping the billing census, over a day, weekly</li>
+                    <li>Errors surfaced at denial, 30 to 90 days late</li>
+                  </ul>
+                </div>
+                <div class="case-col">
+                  <h4>After</h4>
+                  <ul class="case-list list-after">
+                    <li>One facility-month drafted in about ten seconds, checked five ways</li>
+                    <li>Exceptions flagged the same week</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="mt-auto pt-6 border-t border-[var(--border)]">
+                <a href="/the-ten-second-run" id="case-link-1" class="text-xs font-bold text-[var(--navy)] flex items-center gap-2 group">Read the full case study <iconify-icon icon="lucide:arrow-right" class="group-hover:translate-x-1 transition-transform"></iconify-icon></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-status">
+            <h3>Where it stands</h3>
+            <ul>
+              <li><b class="pm-chip pm-run">Running</b><span>Census fill on three of the four outpatient sites</span></li>
+              <li><b class="pm-chip pm-run">Running</b><span>Every center's census pulled from Kipu each morning, read-only</span></li>
+              <li><b class="pm-chip pm-run">Running</b><span>Daily census, executive and clinical outcomes boards for leadership</span></li>
+              <li><b class="pm-chip pm-build">In progress</b><span>The fourth outpatient site, moving onto the shared census template</span></li>
+            </ul>
+            <div class="case-nums">
+              <div><b>637</b><span>entries in the first real run, zero conflicts with the manual census</span></div>
+              <div><b>1</b><span>parallel week, run and signed off by the operations lead</span></div>
+            </div>
+            <p class="case-note"><b>Not claimed:</b> a recovered-dollars figure. Measuring that honestly needs a full billing cycle after go-live.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
 <!-- DASHBOARDS: sample views, invented numbers only -->
 <section class="section" id="dashboards" style="padding-top:2.5rem">
   <div class="section-inner">
@@ -658,6 +725,99 @@ html{scroll-behavior:smooth}
   </div>
 </section>
 
+    <!-- UPGRADED: FRICTION -->
+    <section class="py-32 px-12 bg-[var(--bg-alt)] relative" id="friction">
+      <div class="max-w-[1100px] mx-auto">
+        <span class="section-label">Why it keeps happening</span>
+        <h2 class="section-title mb-6">Someone in your business is retyping numbers by hand.</h2>
+        <p class="text-xl text-[var(--text-muted)] max-w-2xl mb-16 leading-relaxed font-medium">
+          You get paid on those numbers being right, and nobody checks them until a denial or a short payment shows up months later. That is not a people problem. It is a missing system.
+        </p>
+        
+        <div class="grid lg:grid-cols-3 gap-8">
+          <div class="bg-white p-12 rounded-[24px] border border-[var(--border)] relative group shadow-sm hover:shadow-xl transition-all duration-500">
+             <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 01</span>
+             <h3 class="text-xl font-bold mb-4">The numbers are carried by hand</h3>
+             <p class="text-[var(--text-muted)] text-sm leading-relaxed">Work happens in one system and money is calculated in another. Someone moves the data across every week from memory. Nothing forces the two sides to agree.</p>
+             <div class="pvis" role="img" aria-label="Chart and attendance, then one person by hand, then the billing census. Nothing checks the middle step.">
+               <div class="pvis-lab">Where the week goes</div>
+               <div class="pflow"><span>Chart and attendance</span><i></i><span class="hand">One person, by hand</span><i></i><span>Billing census</span></div>
+               <p class="pnote">Nothing checks the middle step.</p>
+             </div>
+          </div>
+          
+          <div class="bg-white p-12 rounded-[24px] border border-[var(--border)] shadow-sm hover:shadow-xl transition-all duration-500">
+             <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 02</span>
+             <h3 class="text-xl font-bold mb-4">Mistakes surface after they cost you</h3>
+             <p class="text-[var(--text-muted)] text-sm leading-relaxed">You find out at denial time, or when a lead you never called back signs with someone else. By then it is harder to fix, and some of it may not be recoverable.</p>
+             <div class="pvis" role="img" aria-label="When a billing mistake is found: the same week it is easy to correct, at ninety days it is often denied and hard to recover, years later it can be taken back.">
+               <div class="pvis-lab">When a mistake is found</div>
+               <div class="ptime"><span class="t1">Same week: easy to correct</span><span class="t2">90 days: often denied, hard to recover</span><span class="t3">Years later: can be taken back</span></div>
+               <div class="ptime-ax"><span>Week 1</span><span>Month 3</span><span>Later</span></div>
+             </div>
+          </div>
+
+          <div class="bg-white p-12 rounded-[24px] border border-[var(--border)] shadow-sm hover:shadow-xl transition-all duration-500">
+             <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 03</span>
+             <h3 class="text-xl font-bold mb-4">It all lives in one person's head</h3>
+             <p class="text-[var(--text-muted)] text-sm leading-relaxed">If they take three weeks off, revenue stalls. Growth means hiring another set of hands, which just adds a second memory to trust. Without a system, capacity is capped by headcount.</p>
+             <div class="pvis" role="img" aria-label="Every site's attendance passes through one person before it reaches the biller.">
+               <div class="pvis-lab">How the census moves</div>
+               <div class="phub"><div class="sites"><i></i><i></i><i></i><i></i></div><b></b><div class="one">1</div><b></b><div class="bill">Biller</div></div>
+               <div class="phub-cap"><span>Every site</span><span>One person</span><span>The claims</span></div>
+             </div>
+          </div>
+        </div>
+        <div class="builtfor">
+          <b>Built for</b>
+          <span>Treatment centers and clinics, two to twelve locations</span>
+          <span>IOP, PHP and outpatient, on Kipu, Sunwave or paper logs</span>
+          <span>One operations person holding the census together</span>
+          <span>Owner-led, where one person can decide</span>
+        </div>
+        <a href="/behavioral-health" class="inline-flex items-center gap-2 mt-8 font-bold text-[var(--navy)] border-b-2 border-[var(--green)] pb-1">See exactly how it works <iconify-icon icon="lucide:arrow-right"></iconify-icon></a>
+      </div>
+    </section>
+
+    <!-- UPGRADED: PHILOSOPHY -->
+    <section class="py-24 px-12 bg-[var(--navy)] text-white relative overflow-hidden" id="philosophy">
+      <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-[var(--green)]/5 blur-[120px] rounded-full pointer-events-none"></div>
+      <div class="max-w-[1100px] mx-auto">
+        <div class="grid lg:grid-cols-2 gap-20 items-center">
+          <div>
+            <span class="text-[var(--green)] text-[0.75rem] font-bold uppercase tracking-[0.2em] mb-4 block">Who decides</span>
+            <h2 class="text-6xl font-extrabold mb-8 tracking-tight">It drafts. You decide.</h2>
+            <p class="text-xl font-medium leading-relaxed opacity-90">
+              The engine does the retyping and the arithmetic. A person approves every line, and a flag is a question, not a verdict. Nothing we build bills a claim on its own.
+            </p>
+          </div>
+          <div class="rdemo">
+            <div class="rdemo-head"><span>Monday review, one line</span><span class="dash-badge">Sample</span></div>
+            <div class="rstep">
+              <span class="rwho eng">Engine</span>
+              <p><b>MR-4417 · Tuesday · IOP 1.5h.</b> Under the 3-hour line. Drafted into the census and held. Not billed.</p>
+            </div>
+            <div class="rstep">
+              <span class="rwho per">Ops lead</span>
+              <div>
+                <div class="rbtns"><span>Approve</span><span>Edit</span><span class="on">Hold</span></div>
+                <p style="margin-top:.55rem">Held for the site director. A short day can be clinical, and only a person knows that.</p>
+              </div>
+            </div>
+            <div class="rstep">
+              <span class="rwho eng">Engine</span>
+              <p>Logs the decision and the reason, and checks it again next week.</p>
+            </div>
+            <div class="rtally">
+              <div><b>212</b><span>lines drafted</span></div>
+              <div><b>3</b><span>held for a person</span></div>
+              <div><b>0</b><span>billed by the engine</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
 <!-- GETTING FOUND: websites, search and AI answers, ads measured in admissions -->
 <section class="section alt" id="found">
   <div class="section-inner">
@@ -749,217 +909,6 @@ html{scroll-behavior:smooth}
   </div>
 </section>
 
-<!-- ===== SUPERDESIGN BELOW-FOLD VISUAL UPGRADE (merged) ===== -->
-<!-- UPGRADED: OPS BAND -->
-    <section class="py-32 px-12 border-t border-[var(--border)]" id="ops">
-      <div class="max-w-[1100px] mx-auto">
-        <div class="grid lg:grid-cols-12 gap-16 items-start">
-          <div class="lg:col-span-7">
-            <span class="section-label">Where the money actually leaks</span>
-            <h2 class="section-title mb-8">Someone in your business is retyping numbers by hand.</h2>
-            <p class="text-xl text-[var(--text-muted)] italic leading-relaxed mb-12">
-              You get paid on those numbers being right. Nobody checks until a denial or a short payment shows up ninety days later, when it is too late to fix. <b>That is not a people problem. It is a missing system.</b>
-            </p>
-            <div class="ob-stats grid grid-cols-3 gap-8">
-              <div><b>637</b><span>Entries composed in one run, zero conflicts</span></div>
-              <div><b>1 day+</b><span>Of skilled staff time a week, going to retyping</span></div>
-              <div><b>&lt;2 mo</b><span>From the first call to a live system</span></div>
-            </div>
-            <a href="/behavioral-health" class="inline-flex items-center gap-2 mt-10 font-bold text-[var(--navy)] border-b-2 border-[var(--green)] pb-1">See exactly how it works <iconify-icon icon="lucide:arrow-right"></iconify-icon></a>
-          </div>
-          
-          <div class="lg:col-span-5 space-y-8 sticky top-12">
-            <div class="dash">
-              <div class="p-6 bg-[var(--bg-alt)] border-bottom border-[var(--border)] flex justify-between items-center">
-                <div>
-                  <h4 class="font-bold text-sm uppercase tracking-wider">Monday worklist</h4>
-                  <p class="text-xs text-[var(--text-muted)]">What the engine flagged this week</p>
-                </div>
-                <span class="px-2 py-1 bg-white border border-[var(--border)] text-[0.65rem] font-bold uppercase rounded">Sample Data</span>
-              </div>
-              <div class="dash-rows">
-                <div class="drow sev-hi">
-                  <div>
-                    <div class="font-bold text-sm">3 days under the IOP threshold</div>
-                    <div class="text-xs text-[var(--text-muted)]">Same client, twice in two weeks</div>
-                  </div>
-                  <div class="amt"><b>$1,140</b><small>at risk</small></div>
-                </div>
-                <div class="drow sev-md">
-                  <div>
-                    <div class="font-bold text-sm">Step-up without authorization</div>
-                    <div class="text-xs text-[var(--text-muted)]">Level changed Tuesday, auth still old</div>
-                  </div>
-                  <div class="amt"><b>$3,800</b><small>at risk</small></div>
-                </div>
-                <div class="drow">
-                  <div>
-                    <div class="font-bold text-sm">2 attended days never entered</div>
-                    <div class="text-xs text-[var(--text-muted)]">In logs, missing from census</div>
-                  </div>
-                  <div class="amt"><b>$760</b><small>recoverable</small></div>
-                </div>
-              </div>
-              <div class="p-6 bg-white italic text-xs text-[var(--text-muted)]">
-                One facility-month drafted in <b>about ten seconds</b>. Three items for a human. <b>Nothing moves without approval.</b>
-              </div>
-            </div>
-
-            <div class="bg-[var(--bg-alt)] p-8 rounded-xl border border-[var(--border)]">
-              <h3 class="font-bold text-lg mb-4">Built for</h3>
-              <ul class="space-y-3">
-                <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> Treatment centers and clinics, two to twelve locations</li>
-                <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> IOP, PHP and outpatient, on Kipu, Sunwave or paper logs</li>
-                <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> One operations person holding the census together</li>
-                <li class="flex items-center gap-3 text-sm font-medium"><iconify-icon icon="lucide:check-circle" class="text-[var(--green-dark)]"></iconify-icon> Owner-led, where one person can decide</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- UPGRADED: FRICTION -->
-    <section class="py-32 px-12 bg-[var(--bg-alt)] relative" id="friction">
-      <div class="max-w-[1100px] mx-auto">
-        <span class="section-label">The real problem</span>
-        <h2 class="section-title mb-6">The business runs on people remembering things.</h2>
-        <p class="text-xl text-[var(--text-muted)] max-w-2xl mb-20 leading-relaxed font-medium">
-          It runs on one person's memory, a spreadsheet nobody else understands, and a follow-up that happens when someone gets to it. It works until it quietly doesn't.
-        </p>
-        
-        <div class="grid lg:grid-cols-3 gap-8">
-          <div class="bg-white p-12 rounded-[24px] border border-[var(--border)] relative group shadow-sm hover:shadow-xl transition-all duration-500">
-             <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 01</span>
-             <h3 class="text-xl font-bold mb-4">The numbers are carried by hand</h3>
-             <p class="text-[var(--text-muted)] text-sm leading-relaxed">Work happens in one system and money is calculated in another. Someone moves the data across every week from memory. Nothing forces the two sides to agree.</p>
-             <div class="pvis" role="img" aria-label="Chart and attendance, then one person by hand, then the billing census. Nothing checks the middle step.">
-               <div class="pvis-lab">Where the week goes</div>
-               <div class="pflow"><span>Chart and attendance</span><i></i><span class="hand">One person, by hand</span><i></i><span>Billing census</span></div>
-               <p class="pnote">Nothing checks the middle step.</p>
-             </div>
-          </div>
-          
-          <div class="bg-white p-12 rounded-[24px] border border-[var(--border)] shadow-sm hover:shadow-xl transition-all duration-500">
-             <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 02</span>
-             <h3 class="text-xl font-bold mb-4">Mistakes surface after they cost you</h3>
-             <p class="text-[var(--text-muted)] text-sm leading-relaxed">You find out at denial time, or when a lead you never called back signs with someone else. By then the window to fix it has closed and the only question left is how much you write off.</p>
-             <div class="pvis" role="img" aria-label="When a billing mistake is found: the same week it is easy to correct, at ninety days it is often denied and hard to recover, years later it can be taken back.">
-               <div class="pvis-lab">When a mistake is found</div>
-               <div class="ptime"><span class="t1">Same week: easy to correct</span><span class="t2">90 days: often denied, hard to recover</span><span class="t3">Years later: can be taken back</span></div>
-               <div class="ptime-ax"><span>Week 1</span><span>Month 3</span><span>Later</span></div>
-             </div>
-          </div>
-
-          <div class="bg-white p-12 rounded-[24px] border border-[var(--border)] shadow-sm hover:shadow-xl transition-all duration-500">
-             <span class="text-[0.65rem] font-bold text-slate-300 uppercase mb-4 block">Problem 03</span>
-             <h3 class="text-xl font-bold mb-4">It all lives in one person's head</h3>
-             <p class="text-[var(--text-muted)] text-sm leading-relaxed">If they take three weeks off, revenue stalls. Growth means hiring another set of hands, which just adds a second memory to trust. Without a system, capacity is capped by headcount.</p>
-             <div class="pvis" role="img" aria-label="Every site's attendance passes through one person before it reaches the biller.">
-               <div class="pvis-lab">How the census moves</div>
-               <div class="phub"><div class="sites"><i></i><i></i><i></i><i></i></div><b></b><div class="one">1</div><b></b><div class="bill">Biller</div></div>
-               <div class="phub-cap"><span>Every site</span><span>One person</span><span>The claims</span></div>
-             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- UPGRADED: PHILOSOPHY -->
-    <section class="py-36 px-12 bg-[var(--navy)] text-white relative overflow-hidden" id="philosophy">
-      <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-[var(--green)]/5 blur-[120px] rounded-full pointer-events-none"></div>
-      <div class="max-w-[1100px] mx-auto">
-        <div class="grid lg:grid-cols-2 gap-20 items-center">
-          <div>
-            <span class="text-[var(--green)] text-[0.75rem] font-bold uppercase tracking-[0.2em] mb-4 block">Who decides</span>
-            <h2 class="text-6xl font-extrabold mb-10 tracking-tight">It drafts. You decide.</h2>
-            <div class="pl-10 border-l-[6px] border-[var(--green)]">
-              <p class="text-2xl font-medium leading-relaxed opacity-90">
-                AI cannot replace intuition, judgment, or care. It drafts, checks and flags. A person decides. Every flag is a candidate for review, not a verdict.
-              </p>
-            </div>
-            <p class="mt-8 text-white/50 leading-relaxed">
-              Nothing we build bills a claim, sends a message, or closes a loop on its own. It does the retyping and the arithmetic, the parts that were never judgment calls, and hands the rest to the person who should be making the call.
-            </p>
-          </div>
-          <div class="rdemo">
-            <div class="rdemo-head"><span>Monday review, one line</span><span class="dash-badge">Sample</span></div>
-            <div class="rstep">
-              <span class="rwho eng">Engine</span>
-              <p><b>MR-4417 · Tuesday · IOP 1.5h.</b> Under the 3-hour line. Drafted into the census and held. Not billed.</p>
-            </div>
-            <div class="rstep">
-              <span class="rwho per">Ops lead</span>
-              <div>
-                <div class="rbtns"><span>Approve</span><span>Edit</span><span class="on">Hold</span></div>
-                <p style="margin-top:.55rem">Held for the site director. A short day can be clinical, and only a person knows that.</p>
-              </div>
-            </div>
-            <div class="rstep">
-              <span class="rwho eng">Engine</span>
-              <p>Logs the decision and the reason, and checks it again next week.</p>
-            </div>
-            <div class="rtally">
-              <div><b>212</b><span>lines drafted</span></div>
-              <div><b>3</b><span>held for a person</span></div>
-              <div><b>0</b><span>billed by the engine</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- UPGRADED: CASE STUDIES -->
-    <section class="py-32 px-12 bg-[var(--bg-alt)] border-y border-[var(--border)]" id="cases">
-      <div class="max-w-[1100px] mx-auto">
-        <div class="flex justify-between items-end mb-16">
-          <div>
-            <span class="section-label">The proof</span>
-            <h2 class="section-title">One build, measured.</h2>
-          </div>
-        </div>
-        
-        <div class="grid gap-8 max-w-[760px] mx-auto">
-          <!-- Case 1 -->
-          <div class="case-card-upgraded shadow-sm">
-            <div class="case-header-upgraded">
-              <div class="text-[0.6rem] font-bold text-[var(--green)] uppercase tracking-widest mb-2">Case study · Behavioral health network</div>
-              <h3 class="text-lg font-bold leading-tight mb-6">A Hand-Typed Census → A Census That Drafts Itself</h3>
-              <div class="flex items-end gap-2">
-                <span class="text-3xl font-black text-[var(--green)]">10s</span>
-                <span class="text-[0.7rem] uppercase font-bold text-white/50 mb-1">per facility-month</span>
-              </div>
-            </div>
-            <div class="case-body-upgraded">
-              <div class="space-y-8 mb-8">
-                <div class="case-col">
-                  <h4>Before</h4>
-                  <ul class="case-list list-before">
-                    <li>One person retyping the billing census, over a day, weekly</li>
-                    <li>Errors surfaced at denial, 30 to 90 days late</li>
-                  </ul>
-                </div>
-                <div class="case-col">
-                  <h4>After</h4>
-                  <ul class="case-list list-after">
-                    <li>One facility-month drafted in about ten seconds, checked five ways</li>
-                    <li>Exceptions flagged the same week</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="mt-auto pt-6 border-t border-[var(--border)]">
-                <a href="/the-ten-second-run" id="case-link-1" class="text-xs font-bold text-[var(--navy)] flex items-center gap-2 group">Read the full case study <iconify-icon icon="lucide:arrow-right" class="group-hover:translate-x-1 transition-transform"></iconify-icon></a>
-              </div>
-            </div>
-          </div>
-
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
     <!-- UPGRADED: FOUNDER -->
     <section class="py-32 px-12 border-t border-[var(--border)]" id="founder">
       <div class="max-w-[1100px] mx-auto">
@@ -972,31 +921,44 @@ html{scroll-behavior:smooth}
           <div class="lg:col-span-7">
             <span class="section-label">Who builds this</span>
             <h2 class="text-4xl font-extrabold mb-6">A decade of engineering, pointed at the leak.</h2>
-            <div class="space-y-6 text-lg text-[var(--text-muted)] leading-relaxed">
-              <p>
-                I spent a decade as a software engineer before I started ElevateAI. What I kept seeing was the same thing in every business I walked into: people doing real, valuable work, sitting on problems that software solved years ago, with no idea which part of it applied to them.
-              </p>
-              <p>
-                So I build the systems underneath. The ones that catch what is falling through, make the numbers true before they cost you, and let the work you are actually good at reach more people. I build the specific piece that moves your revenue, not AI for its own sake.
-              </p>
-            </div>
-            
-            <div class="flex flex-wrap gap-4 mt-8">
-              <span class="px-4 py-2 bg-[var(--bg-alt)] border border-[var(--border)] rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-2">
-                <iconify-icon icon="lucide:arrow-right" class="text-[var(--green-dark)]"></iconify-icon> Systems Thinker
-              </span>
-              <span class="px-4 py-2 bg-[var(--bg-alt)] border border-[var(--border)] rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-2">
-                <iconify-icon icon="lucide:arrow-right" class="text-[var(--green-dark)]"></iconify-icon> AI Strategist
-              </span>
-              <span class="px-4 py-2 bg-[var(--bg-alt)] border border-[var(--border)] rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-2">
-                <iconify-icon icon="lucide:arrow-right" class="text-[var(--green-dark)]"></iconify-icon> Human-First Approach
-              </span>
-            </div>
-            
+            <p class="text-lg text-[var(--text-muted)] leading-relaxed">
+              I spent a decade as a software engineer before I started ElevateAI. I build the systems underneath an operation, the ones that catch what is falling through and make the numbers true before they cost you.
+            </p>
+            <ul class="founder-facts">
+              <li>Ten years shipping production software</li>
+              <li>I write and run every system myself</li>
+              <li>I am on every client call, from the audit to launch</li>
+            </ul>
+
             <a href="/about" id="founder-more" class="mt-10 inline-flex items-center gap-2 text-[var(--navy)] font-bold border-b-2 border-[var(--green)] pb-1 hover:border-[var(--navy)] transition-colors">
               Read the full story <iconify-icon icon="lucide:arrow-right"></iconify-icon>
             </a>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS + FAQ -->
+    <section class="section" id="how-faq">
+      <div class="section-inner">
+        <p class="section-label reveal">How it works</p>
+        <h2 class="section-title reveal">From a 20-minute call to a census that drafts itself.</h2>
+        <div class="steps reveal">
+          <div><small>1 · Free</small><b>20-minute call</b><span>Walk me through how a session becomes a paid claim. Nothing to prepare.</span></div>
+          <div><small>2 · Two to three weeks</small><b>Ops Audit</b><span>Your real census, not a demo. The leaks found and a billing SOP your team can run.</span></div>
+          <div><small>3 · Four to six weeks</small><b>Ops Engine</b><span>Your rules in config, the census drafted in your format, checked five ways, with the dashboards.</span></div>
+          <div><small>4 · After launch</small><b>Ongoing support</b><span>Arranged at handoff: rules recalibrated as payers change, new facilities onto the same engine.</span></div>
+        </div>
+        <h3 class="faq-h reveal">Questions operators ask first</h3>
+        <div class="faq reveal">
+      <details><summary>What does the census check actually check?</summary><p>Five things, on every line: attendance that was never entered, billing above what the notes support, IOP days under three hours and PHP days under five, level-of-care changes the authorization never caught up with, and identity mismatches. Services are matched by record number, not name. Every disagreement is held for a person.</p></details>
+      <details><summary>Does this replace our EHR or billing company?</summary><p>No. Keep Kipu, Sunwave or whatever you run, and keep your billing company. This checks the week a person currently carries between them, before it leaves the building.</p></details>
+      <details><summary>Do you need API access?</summary><p>Not to start. Where your Kipu account has its API switched on, we read the census directly and read-only. Where it does not, the engine works from the exports your team already pulls, and from each site&#x27;s own logs as they are.</p></details>
+      <details><summary>Which decisions stay with our staff?</summary><p>All of them. A person approves every billing line, clinical judgment stays with your directors, and the engine never bills or touches a claim.</p></details>
+      <details><summary>What is in the Ops Audit, and what is in the build?</summary><p>The Ops Audit takes two to three weeks on your real census: the leaks found, and a billing SOP your team can run. It is quoted flat and credited toward the build. The Ops Engine takes four to six weeks: your rules into config, the census drafted in your format and checked five ways, and the dashboards.</p></details>
+      <details><summary>What is running today?</summary><p>At a five-center network: the census fill on three of the four outpatient sites, every center&#x27;s census pulled from Kipu each morning, and the daily census, executive and clinical outcomes boards for leadership. No recovered-dollars figure is claimed yet.</p></details>
+      <details><summary>How are missing data and disagreements handled?</summary><p>A disagreement goes on a list for a person, never straight into the census. A week that has not been entered yet is treated as work in progress, not as hundreds of errors. Gaps, like a log with no record number, are shown rather than guessed.</p></details>
+      <details><summary>Where does patient data go?</summary><p>Nowhere. The tooling runs in your environment and only counts travel. A BAA is signed first, plus a qualified service organization agreement where 42 CFR Part 2 applies. No patient data goes to an ad platform.</p></details>
         </div>
       </div>
     </section>
