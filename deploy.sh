@@ -101,6 +101,9 @@ EXCLUDES=(
   --exclude='niches/'
   # Coach comparison, sales and signup fragments, retired 2026-09-28.
   --exclude='vs/' --exclude='sales/' --exclude='components/'
+  # Hidden working drafts (e.g. .bh-*.html snapshots) are never public.
+  # Top-level only, so /.well-known/ still ships.
+  --exclude='/.*.html'
 )
 for f in "${RETIRED[@]}"; do EXCLUDES+=( --exclude="/$f" ); done
 

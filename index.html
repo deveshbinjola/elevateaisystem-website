@@ -352,10 +352,138 @@ html{scroll-behavior:smooth}
   <p class="hero-subhead">Systems that reconcile your numbers, catch what is wrong, and hand it to the person who can fix it. <b style="color:var(--navy);font-weight:700">While it still matters.</b></p>
   <div class="hero-buttons">
     <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=home" target="_blank" rel="noopener" class="hero-cta" style="background:var(--green);color:var(--navy);font-weight:800">Book a Free Call <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-    <a href="/behavioral-health" class="hero-cta-secondary">See a real build</a>
+    <a href="#census-check" class="hero-cta-secondary">See a real build</a>
   </div>
   <p style="font-size:.75rem;color:var(--text-muted);margin:1.6rem auto 0;letter-spacing:.02em;opacity:.65;max-width:540px;">First call is free. Nothing to prepare.</p>
 </header>
+
+<!-- CENSUS CHECK: compact interactive example, synthetic data only. Full version: /weekly-census-check-demo -->
+<section class="section" id="census-check" style="padding-top:2.5rem;scroll-margin-top:80px">
+  <style>
+  .cc{--cc-amber:#8A5300;--cc-amberbg:#FFF5E2;--cc-amberb:#F0D7A6;--cc-blue:#24508F;--cc-bluebg:#EEF3FB;--cc-blueb:#C9D8EE;--cc-gr:#0B6E23;--cc-grbg:#EEF6F0;--cc-grb:#CFE6D4;
+    margin-top:1.6rem;background:var(--white);border:1px solid var(--border);border-radius:18px;box-shadow:0 14px 40px rgba(10,15,28,.07);overflow:hidden;text-align:left}
+  .cc *{box-sizing:border-box}
+  .cc-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid var(--border);background:var(--bg-alt)}
+  .cc-bar b{font-size:.85rem;color:var(--navy)}
+  .cc-tag{font-size:.7rem;font-weight:700;color:var(--text-muted);border:1px solid var(--border);border-radius:999px;padding:3px 10px;background:var(--white)}
+  .cc-body{display:grid;grid-template-columns:1.15fr 1fr;gap:0}
+  .cc-col{padding:18px}
+  .cc-col+.cc-col{border-left:1px solid var(--border)}
+  .cc-h{font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin:0 0 10px}
+  .cc table{border-collapse:collapse;width:100%;font-size:.8rem}
+  .cc th,.cc td{padding:7px 8px;border-bottom:1px solid var(--border);text-align:left;white-space:nowrap}
+  .cc th{font-size:.7rem;color:var(--text-muted);font-weight:700}
+  .cc td.src{color:var(--text-muted);font-weight:600}
+  .cc td.hl{background:var(--cc-amberbg);box-shadow:inset 0 0 0 2px var(--cc-amberb);font-weight:800;color:var(--navy)}
+  .cc td.chg{background:var(--cc-grbg);box-shadow:inset 0 0 0 2px var(--cc-grb);font-weight:800;color:var(--cc-gr)}
+  .cc-flag{border:1px solid var(--border);border-radius:12px;padding:12px;margin-bottom:10px}
+  .cc-flag.resolved{background:var(--cc-grbg);border-color:var(--cc-grb)}
+  .cc-flag.held{background:var(--cc-bluebg);border-color:var(--cc-blueb)}
+  .cc-pill{display:inline-block;font-size:.65rem;font-weight:800;padding:2px 8px;border-radius:999px;border:1px solid;margin-bottom:6px}
+  .cc-p-open{background:var(--cc-amberbg);color:var(--cc-amber);border-color:var(--cc-amberb)}
+  .cc-p-held{background:var(--cc-bluebg);color:var(--cc-blue);border-color:var(--cc-blueb)}
+  .cc-p-res{background:var(--cc-grbg);color:var(--cc-gr);border-color:var(--cc-grb)}
+  .cc-flag p{margin:0 0 8px;font-size:.82rem;color:var(--navy);line-height:1.45}
+  .cc-flag p span{color:var(--text-muted)}
+  .cc-opts{display:flex;gap:6px;flex-wrap:wrap}
+  .cc-btn{all:unset;cursor:pointer;font-size:.75rem;font-weight:700;border:1px solid var(--border);border-radius:8px;padding:6px 10px;background:var(--white);color:var(--navy)}
+  .cc-btn:hover{border-color:var(--navy)}
+  .cc-btn:focus-visible{outline:2px solid var(--cc-gr);outline-offset:2px}
+  .cc-btn.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .cc-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 18px;border-top:1px solid var(--border)}
+  .cc-status{font-size:.85rem;font-weight:800;padding:6px 12px;border-radius:10px}
+  .cc-s-review{background:var(--cc-amberbg);color:var(--cc-amber)}
+  .cc-s-ready{background:var(--cc-grbg);color:var(--cc-gr)}
+  .cc-links{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .cc-links a{font-size:.85rem;font-weight:700;color:var(--navy);text-decoration:none;border-bottom:2px solid var(--green)}
+  .cc-reset{all:unset;cursor:pointer;font-size:.8rem;color:var(--text-muted);text-decoration:underline}
+  @media (max-width:820px){.cc-body{grid-template-columns:1fr}.cc-col+.cc-col{border-left:0;border-top:1px solid var(--border)}}
+  </style>
+  <div class="section-inner">
+    <p class="section-label reveal">A real build, shown on made-up data</p>
+    <h2 class="section-title reveal">When attendance and the billing census disagree.</h2>
+    <p class="section-subtitle reveal">This is the weekly check we built for a behavioral health group, shown here on synthetic records. Mismatches are flagged, a person decides, and the report updates. Try it.</p>
+
+    <div class="cc reveal" id="cc">
+      <div class="cc-bar"><b>Weekly census check · Demo Center A</b><span class="cc-tag">Synthetic data</span></div>
+      <div class="cc-body">
+        <div class="cc-col">
+          <p class="cc-h">1 · Two records, same week (minutes)</p>
+          <div style="overflow-x:auto"><table>
+            <thead><tr><th>Record</th><th>Source</th><th>Tue</th><th>Wed</th><th>Thu</th></tr></thead>
+            <tbody id="ccGrid"></tbody>
+          </table></div>
+        </div>
+        <div class="cc-col">
+          <p class="cc-h">2 · Flagged · 3 · A person decides</p>
+          <div id="ccFlags"></div>
+        </div>
+      </div>
+      <div class="cc-foot">
+        <span class="cc-status" id="ccStatus" role="status" aria-live="polite"></span>
+        <span class="cc-links"><button class="cc-reset" type="button" id="ccReset">Reset</button><a href="/weekly-census-check-demo">Open the full walkthrough</a></span>
+      </div>
+    </div>
+  </div>
+  <script>
+  (function(){
+    var DAYS=['Tue','Wed','Thu'];
+    function fresh(){return [
+      {id:'DEMO-1042',att:{Tue:180,Wed:180,Thu:180},cen:{Tue:null,Wed:180,Thu:180}},
+      {id:'DEMO-1078',att:{Tue:180,Wed:60,Thu:180},cen:{Tue:180,Wed:180,Thu:180}}
+    ]}
+    var FLAGS=[
+      {k:'a',id:'DEMO-1042',d:'Tue',text:'Attended 180 min. No census entry.',opts:[
+        {v:'add',label:'Documented: add',state:'resolved',apply:function(R){R[0].cen.Tue=180}},
+        {v:'hold',label:'Hold',state:'held'}]},
+      {k:'b',id:'DEMO-1078',d:'Wed',text:'Attended 60 min. Census says 180.',opts:[
+        {v:'fix',label:'Correct census',state:'resolved',apply:function(R){R[1].cen.Wed=60}},
+        {v:'hold',label:'Hold',state:'held'}]}
+    ];
+    var R=fresh(), dec={};
+    var BASE=JSON.stringify(fresh());
+    function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+    function rebuild(){R=fresh();FLAGS.forEach(function(f){var d=dec[f.k];if(!d)return;var o=f.opts.filter(function(x){return x.v===d})[0];if(o.apply)o.apply(R)})}
+    function render(){
+      rebuild();
+      var base=JSON.parse(BASE), g=document.getElementById('ccGrid'), rows=[];
+      R.forEach(function(r,i){
+        ['att','cen'].forEach(function(src){
+          var tr=el('tr');
+          tr.append(el('td',src==='att'?'':'',src==='att'?r.id:''), el('td','src',src==='att'?'Attendance':'Census'));
+          DAYS.forEach(function(d){
+            var v=r[src][d], cls='';
+            if(src==='cen'){
+              if(v!==base[i].cen[d]) cls='chg';
+              else if(r.att[d]!==v) cls='hl';
+            }
+            tr.append(el('td',cls,v==null?'none':String(v)));
+          });
+          rows.push(tr);
+        });
+      });
+      g.replaceChildren.apply(g,rows);
+      var box=document.getElementById('ccFlags'), items=[], open=0, held=0;
+      FLAGS.forEach(function(f){
+        var d=dec[f.k], o=d?f.opts.filter(function(x){return x.v===d})[0]:null, st=o?o.state:'open';
+        if(st==='open')open++; if(st==='held')held++;
+        var card=el('div','cc-flag'+(st==='resolved'?' resolved':st==='held'?' held':''));
+        card.append(el('span','cc-pill '+({open:'cc-p-open',held:'cc-p-held',resolved:'cc-p-res'}[st]),{open:'Awaiting review',held:'Held pending evidence',resolved:'Resolved'}[st]));
+        var p=el('p'); p.append(document.createTextNode(f.id+' · '+f.d+' '), el('span',null,f.text)); card.append(p);
+        var opts=el('div','cc-opts');
+        f.opts.forEach(function(x){var b=el('button','cc-btn'+(d===x.v?' on':''),x.label);b.type='button';b.addEventListener('click',function(){dec[f.k]=x.v;render()});opts.append(b)});
+        card.append(opts); items.push(card);
+      });
+      box.replaceChildren.apply(box,items);
+      var s=document.getElementById('ccStatus');
+      if(!open&&!held){s.className='cc-status cc-s-ready';s.textContent='Report regenerated · Ready';}
+      else{s.className='cc-status cc-s-review';s.textContent='Report regenerated · Needs review: '+open+' awaiting, '+held+' held';}
+    }
+    document.getElementById('ccReset').addEventListener('click',function(){dec={};render()});
+    render();
+  })();
+  </script>
+</section>
 
 <!-- DASHBOARDS: sample views, invented numbers only -->
 <section class="section" id="dashboards" style="padding-top:2.5rem">

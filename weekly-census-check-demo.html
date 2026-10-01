@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Census Check Example | Behavioral Health Billing Reconciliation</title>
+<meta name="description" content="A synthetic walkthrough of a weekly census check: attendance and the billing census are compared, discrepancies are flagged, a person decides, and the report is regenerated.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Sunny Binjola">
+<link rel="canonical" href="https://elevateaisystem.com/weekly-census-check-demo">
+<meta property="og:type" content="website">
+<meta property="og:title" content="See an example of a weekly census check | Elevate AI Systems">
+<meta property="og:description" content="A synthetic walkthrough of a workflow we assess and implement around your existing systems. A person approves every change.">
+<meta property="og:url" content="https://elevateaisystem.com/weekly-census-check-demo">
+<meta property="og:site_name" content="Elevate AI Systems">
+<meta property="og:image" content="https://elevateaisystem.com/behavioral-health-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="See an example of a weekly census check | Elevate AI Systems">
+<meta name="twitter:description" content="A synthetic walkthrough of a weekly attendance-to-billing-census check. A person approves every change.">
+<meta name="twitter:image" content="https://elevateaisystem.com/behavioral-health-og.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/brand.css?v=53f6cc22">
+<link rel="stylesheet" href="/assets/site.css?v=83395525">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"See an example of a weekly census check","description":"A synthetic walkthrough of a weekly attendance-to-billing-census check for multi-site behavioral health groups.","url":"https://elevateaisystem.com/weekly-census-check-demo","publisher":{"@type":"Organization","name":"Elevate AI Systems"},"isPartOf":{"@type":"WebSite","name":"Elevate AI Systems","url":"https://elevateaisystem.com"}}
+</script>
+<style>
+.dm{--ink:#0A0F1C;--muted:#5A6172;--line:#E0E0D8;--paper:#FFFFFF;--soft:#F2F2EE;--green:#0B6E23;--greenbg:#EEF6F0;--greenb:#CFE6D4;--amber:#8A5300;--amberbg:#FFF5E2;--amberb:#F0D7A6;--blue:#24508F;--bluebg:#EEF3FB;--blueb:#C9D8EE;
+  max-width:1000px;margin:0 auto;padding:56px 16px 72px;color:var(--ink);font-family:'Plus Jakarta Sans',Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.dm *{box-sizing:border-box}
+.dm .eyebrow{display:inline-block;padding:4px 12px;border-radius:999px;background:var(--soft);border:1px solid var(--line);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+.dm h1{font-size:42px;line-height:1.02;font-weight:800;letter-spacing:-.03em;margin:16px 0 14px}
+.dm .lede{font-size:18px;color:var(--muted);max-width:740px;margin:0 0 14px;line-height:1.55}
+.dm .label{display:inline-block;font-size:13px;color:var(--amber);background:var(--amberbg);border:1px solid var(--amberb);border-radius:8px;padding:6px 10px;margin-bottom:24px}
+.dm .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.dm .step{all:unset;cursor:pointer;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:10px 12px;font-size:13px;font-weight:700;color:var(--muted)}
+.dm .step small{display:block;font-weight:500;font-size:12px;margin-top:2px}
+.dm .step.on{border-color:var(--green);color:var(--green);background:var(--greenbg)}
+.dm .step:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.dm .panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px}
+.dm .panel h2{font-size:22px;font-weight:800;letter-spacing:-.02em;margin:0 0 6px}
+.dm .panel .sub{color:var(--muted);margin:0 0 18px;line-height:1.55}
+.dm .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.dm .card{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.dm .card h3{margin:0;padding:10px 12px;font-size:13px;font-weight:800;border-bottom:1px solid var(--line);background:var(--soft)}
+.dm .card h3 span{font-weight:500;color:var(--muted)}
+.dm .tbl{overflow-x:auto}
+.dm table{border-collapse:collapse;width:100%;font-size:13px}
+.dm th,.dm td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.dm th{font-size:12px;color:var(--muted);font-weight:700}
+.dm tr:last-child td{border-bottom:0}
+.dm td.hl{background:var(--amberbg);outline:2px solid var(--amberb);outline-offset:-2px;font-weight:700}
+.dm td.chg{background:var(--greenbg);font-weight:700}
+.dm td.chg::after{content:" · changed";font-weight:500;color:var(--green);font-size:11px}
+.dm .try{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px;padding:12px 14px;border:1px dashed var(--line);border-radius:10px}
+.dm .try p{margin:0;flex:1;min-width:220px}
+.dm .flag{border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+.dm .flag.resolved{background:var(--greenbg);border-color:var(--greenb)}
+.dm .flag.held{background:var(--bluebg);border-color:var(--blueb)}
+.dm .tag{display:inline-block;font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;margin-right:8px;border:1px solid}
+.dm .t-open{background:var(--amberbg);color:var(--amber);border-color:var(--amberb)}
+.dm .t-held{background:var(--bluebg);color:var(--blue);border-color:var(--blueb)}
+.dm .t-res{background:var(--greenbg);color:var(--green);border-color:var(--greenb)}
+.dm .flag .q{color:var(--muted);margin:8px 0 10px;font-size:14px}
+.dm .flag .dec{font-size:14px;font-weight:700;margin-top:8px}
+.dm .btn{all:unset;cursor:pointer;display:inline-block;border:1px solid var(--line);border-radius:8px;padding:9px 14px;font-size:14px;font-weight:700;background:var(--paper);color:var(--ink)}
+.dm .btn:hover{border-color:var(--ink)}
+.dm .btn:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.dm .btn.pri{background:#0A0F1C;color:#fff;border-color:#0A0F1C}
+.dm .btn[disabled]{opacity:.45;cursor:default}
+.dm .opts{display:flex;gap:8px;flex-wrap:wrap}
+.dm .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.dm .kpi{border:1px solid var(--line);border-radius:10px;padding:12px}
+.dm .kpi b{display:block;font-size:26px;font-weight:800;letter-spacing:-.02em}
+.dm .kpi span{font-size:12px;color:var(--muted)}
+.dm .kpi.warn{border-color:var(--amberb);background:var(--amberbg)}.dm .kpi.warn b{color:var(--amber)}
+.dm .kpi.hold{border-color:var(--blueb);background:var(--bluebg)}.dm .kpi.hold b{color:var(--blue)}
+.dm .status{padding:12px 14px;border-radius:10px;font-weight:700;margin-bottom:14px}
+.dm .s-ready{background:var(--greenbg);color:var(--green);border:1px solid var(--greenb)}
+.dm .s-review{background:var(--amberbg);color:var(--amber);border:1px solid var(--amberb)}
+.dm .note{font-size:13px;color:var(--muted);margin-top:14px;line-height:1.55}
+.dm .nav2{display:flex;justify-content:space-between;gap:8px;margin-top:18px}
+.dm .cta{margin-top:40px;padding:26px;border-radius:14px;background:#0A0F1C;color:#EAEEF9}
+.dm .cta h2{color:#fff;font-size:24px;font-weight:800;letter-spacing:-.02em;margin:0 0 8px}
+.dm .cta p{color:#9AA6C4;margin:0 0 16px}
+.dm .cta a{display:inline-block;background:#00F33D;color:#071126;font-weight:800;text-decoration:none;padding:12px 18px;border-radius:10px}
+.dm [hidden]{display:none!important}
+@media (max-width:760px){.dm h1{font-size:30px}.dm .grid2{grid-template-columns:1fr}.dm .steps{grid-template-columns:repeat(2,1fr)}.dm .kpis{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="/" class="nav-logo">
+      <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="/five-leaks" class="hide-sm">Five leaks</a>
+      <a href="/the-ten-second-run" class="hide-sm">Case study</a>
+      <a href="/weekly-census-check-demo" class="hide-xs is-current">Example</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=census-demo" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+    </div>
+  </div>
+</nav>
+
+<main class="dm">
+  <span class="eyebrow">Example workflow · Behavioral health</span>
+  <h1>See an example of a weekly census check</h1>
+  <p class="lede">This synthetic walkthrough illustrates a workflow we can assess and implement around your existing systems. The Reporting Review identifies what needs fixing; implementation is scoped separately.</p>
+  <span class="label">Synthetic data. Every center, record and number below is made up.</span>
+
+  <div class="steps" role="tablist" aria-label="Walkthrough steps">
+    <button class="step" data-s="0" role="tab">1. Two sources<small>Attendance vs census</small></button>
+    <button class="step" data-s="1" role="tab">2. Flagged<small id="t2">Discrepancies found</small></button>
+    <button class="step" data-s="2" role="tab">3. Reviewed<small id="t3">A person decides</small></button>
+    <button class="step" data-s="3" role="tab">4. Report<small id="t4">Regenerated</small></button>
+  </div>
+
+  <section class="panel" data-p="0">
+    <h2>Two records that should agree</h2>
+    <p class="sub">The center logs attended minutes per client per day. The billing census is what claims are built from. Same clients, same days, two records kept by different people.</p>
+    <div class="grid2">
+      <div class="card"><h3>Attendance log <span>· Demo Center A · demo week</span></h3>
+        <div class="tbl"><table><thead><tr><th>Record</th><th>Program</th><th>Tue</th><th>Wed</th><th>Thu</th></tr></thead><tbody id="attBody"></tbody></table></div></div>
+      <div class="card"><h3>Billing census <span>· Demo Center A · demo week</span></h3>
+        <div class="tbl"><table><thead><tr><th>Record</th><th>Program</th><th>Tue</th><th>Wed</th><th>Thu</th></tr></thead><tbody id="cenBody"></tbody></table></div></div>
+    </div>
+    <div class="try">
+      <p><b>Try it by hand first.</b> Two census cells don't match attendance. Can you spot them?</p>
+      <button class="btn" id="reveal">Show me</button>
+    </div>
+  </section>
+
+  <section class="panel" data-p="1" hidden>
+    <h2>Discrepancies surface on their own</h2>
+    <p class="sub">The two records are matched by record ID and day. Where the minutes disagree, the cell goes on a short list instead of being entered silently. Nothing is changed automatically.</p>
+    <div id="flagList"></div>
+    <p class="note" id="matchNote"></p>
+  </section>
+
+  <section class="panel" data-p="2" hidden>
+    <h2>A person reviews each one</h2>
+    <p class="sub">The system compares and flags. It never bills. Pick an outcome for each discrepancy, or hold it until someone checks.</p>
+    <div id="reviewList"></div>
+  </section>
+
+  <section class="panel" data-p="3" hidden>
+    <h2>The weekly report, regenerated</h2>
+    <p class="sub">The summary below is rebuilt from the current records each time you open this step, including any decisions you made.</p>
+    <div class="status" id="status"></div>
+    <div class="kpis">
+      <div class="kpi"><b id="kDays"></b><span>Client-days compared</span></div>
+      <div class="kpi"><b id="kMatch"></b><span>Matched</span></div>
+      <div class="kpi" id="kOpenBox"><b id="kOpen"></b><span>Awaiting review</span></div>
+      <div class="kpi" id="kHeldBox"><b id="kHeld"></b><span>Held pending evidence</span></div>
+    </div>
+    <div class="card"><h3>Weekly census summary <span>· Demo Center A · demo week</span></h3>
+      <div class="tbl"><table><thead><tr><th>Day</th><th>Client-days</th><th>Census minutes</th><th>Attended minutes</th><th>Discrepancies left</th></tr></thead><tbody id="sumBody"></tbody></table></div></div>
+    <div class="card" style="margin-top:14px"><h3>Change log</h3>
+      <div class="tbl"><table><thead><tr><th>Record</th><th>Day</th><th>Decision</th><th>What changed</th></tr></thead><tbody id="logBody"></tbody></table></div></div>
+    <p class="note">Every decision is kept, so the census can be traced back to attendance and to the person who approved the change.</p>
+  </section>
+
+  <div class="nav2">
+    <button class="btn" id="prev">Back</button>
+    <button class="btn pri" id="next">Next</button>
+  </div>
+
+  <div class="cta">
+    <h2>Still rebuilding this report each week?</h2>
+    <p>Let's look at your workflow.</p>
+    <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=census-demo" target="_blank" rel="noopener">Book a 10-minute fit call</a>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-cols">
+      <div><h3>Behavioral health</h3><a href="/behavioral-health">Overview</a><a href="/the-ten-second-run">Case study</a><a href="/weekly-census-check-demo">Example workflow</a><a href="/five-leaks">The Five Leaks</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=census-demo" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+      <div><h3>Contact</h3><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
+      <span>Examples use synthetic data only. No patient data on this site.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var DAYS=['Tue','Wed','Thu'];
+  var DAYNAME={Tue:'Tuesday',Wed:'Wednesday',Thu:'Thursday'};
+  // Synthetic source records. Minutes in both sources. null = no entry.
+  function fresh(){return {
+    rows:[
+      {id:'DEMO-1042',prog:'IOP',att:{Tue:180,Wed:180,Thu:180},cen:{Tue:null,Wed:180,Thu:180}},
+      {id:'DEMO-1078',prog:'IOP',att:{Tue:180,Wed:60,Thu:180},cen:{Tue:180,Wed:180,Thu:180}},
+      {id:'DEMO-1105',prog:'PHP',att:{Tue:300,Wed:300,Thu:300},cen:{Tue:300,Wed:300,Thu:300}},
+      {id:'DEMO-1131',prog:'IOP',att:{Tue:180,Wed:null,Thu:180},cen:{Tue:180,Wed:null,Thu:180}}
+    ],
+    decisions:{},   // key -> {state:'resolved'|'held', text, change}
+    changed:{}      // "id|day|src" -> true
+  }}
+  var S=fresh(), cur=0, revealed=false;
+
+  // Review options for each kind of discrepancy
+  var OPTIONS={
+    missing:[
+      {v:'add',label:'Session documented: add to census',state:'resolved'},
+      {v:'hold',label:'Documentation not found yet: hold',state:'held'}
+    ],
+    over:[
+      {v:'census',label:'Attendance is right: correct census',state:'resolved'},
+      {v:'log',label:'Census is right: correct attendance log',state:'resolved'},
+      {v:'hold',label:'Unclear: hold for the center director',state:'held'}
+    ]
+  };
+
+  function fmt(m){return m==null?'(no entry)':m+' min'}
+  function key(r,d){return r.id+'|'+d}
+  function compare(){
+    var out=[];
+    S.rows.forEach(function(r){DAYS.forEach(function(d){
+      var a=r.att[d],c=r.cen[d];
+      if(a==null&&c==null) return;
+      if(a===c) return;
+      var kind=(c==null)?'missing':'over';
+      out.push({r:r,d:d,a:a,c:c,kind:kind,k:key(r,d)});
+    })});
+    return out;
+  }
+  // Discrepancies as found in the ORIGINAL data (so review items persist after resolution)
+  var ORIGINAL=null;
+  function originals(){ if(!ORIGINAL){ ORIGINAL=compare().map(function(x){return {id:x.r.id,d:x.d,a:x.a,c:x.c,kind:x.kind,k:x.k}}) } return ORIGINAL }
+
+  function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+  function td(text,cls){return el('td',cls||'',text)}
+
+  function renderSources(){
+    var flagged={};
+    if(revealed) compare().forEach(function(x){flagged[x.k]=true});
+    var att=document.getElementById('attBody'), cen=document.getElementById('cenBody');
+    var ar=[],cr=[];
+    S.rows.forEach(function(r){
+      var t1=el('tr'),t2=el('tr');
+      t1.append(td(r.id),td(r.prog)); t2.append(td(r.id),td(r.prog));
+      DAYS.forEach(function(d){
+        var a=td(fmt(r.att[d]), S.changed[r.id+'|'+d+'|att']?'chg':'');
+        var c=td(fmt(r.cen[d]), S.changed[r.id+'|'+d+'|cen']?'chg':(flagged[key(r,d)]?'hl':''));
+        t1.append(a); t2.append(c);
+      });
+      ar.push(t1); cr.push(t2);
+    });
+    att.replaceChildren.apply(att,ar); cen.replaceChildren.apply(cen,cr);
+  }
+
+  function stateOf(k){return S.decisions[k]?S.decisions[k].state:'open'}
+  function tag(state){
+    var m={open:['t-open','Awaiting review'],held:['t-held','Held pending evidence'],resolved:['t-res','Resolved']}[state];
+    return el('span','tag '+m[0],m[1]);
+  }
+  function describe(o){
+    return o.kind==='missing'
+      ? 'Attendance shows '+o.a+' min. The census has no entry for that day.'
+      : 'Attendance shows '+o.a+' min. The census shows '+o.c+' min.';
+  }
+  function title(o){return (o.kind==='missing'?'Attended, no census entry':'Census minutes exceed attendance')}
+
+  function renderFlags(){
+    var box=document.getElementById('flagList'), items=[];
+    originals().forEach(function(o){
+      var f=el('div','flag'+(stateOf(o.k)==='resolved'?' resolved':stateOf(o.k)==='held'?' held':''));
+      f.append(tag(stateOf(o.k)), el('b',null,o.id+' · '+DAYNAME[o.d]+' · '+title(o)), el('p','q',describe(o)));
+      items.push(f);
+    });
+    box.replaceChildren.apply(box,items);
+    var total=0; S.rows.forEach(function(r){DAYS.forEach(function(d){if(r.att[d]!=null||r.cen[d]!=null)total++})});
+    document.getElementById('matchNote').textContent=(total-originals().length)+' of '+total+' client-days matched and need no attention. The matching rule here (minutes must agree) is an example; each group\'s real rules are agreed with them first.';
+  }
+
+  function decide(o,opt){
+    var r=S.rows.filter(function(x){return x.id===o.id})[0], change='No change to records';
+    // undo any previous change for this item first
+    var prev=S.decisions[o.k];
+    if(prev&&prev.undo) prev.undo();
+    var undo=null;
+    if(opt.v==='add'){ r.cen[o.d]=o.a; S.changed[o.id+'|'+o.d+'|cen']=true; change='Census set to '+o.a+' min';
+      undo=function(){r.cen[o.d]=o.c; delete S.changed[o.id+'|'+o.d+'|cen']} }
+    if(opt.v==='census'){ r.cen[o.d]=o.a; S.changed[o.id+'|'+o.d+'|cen']=true; change='Census corrected from '+o.c+' to '+o.a+' min';
+      undo=function(){r.cen[o.d]=o.c; delete S.changed[o.id+'|'+o.d+'|cen']} }
+    if(opt.v==='log'){ r.att[o.d]=o.c; S.changed[o.id+'|'+o.d+'|att']=true; change='Attendance corrected from '+o.a+' to '+o.c+' min';
+      undo=function(){r.att[o.d]=o.a; delete S.changed[o.id+'|'+o.d+'|att']} }
+    S.decisions[o.k]={state:opt.state,text:opt.label,change:change,undo:undo};
+    renderAll();
+  }
+
+  function renderReview(){
+    var box=document.getElementById('reviewList'), items=[];
+    originals().forEach(function(o){
+      var st=stateOf(o.k);
+      var f=el('div','flag'+(st==='resolved'?' resolved':st==='held'?' held':''));
+      f.append(tag(st), el('b',null,o.id+' · '+DAYNAME[o.d]+' · '+title(o)), el('p','q',describe(o)+(o.kind==='missing'?' Check the chart: is the session documented?':' Which record is right?')));
+      var opts=el('div','opts');
+      OPTIONS[o.kind].forEach(function(opt){
+        var b=el('button','btn'+(S.decisions[o.k]&&S.decisions[o.k].text===opt.label?' pri':''),opt.label);
+        b.type='button'; b.addEventListener('click',function(){decide(o,opt)}); opts.append(b);
+      });
+      f.append(opts);
+      if(S.decisions[o.k]) f.append(el('div','dec','Decision: '+S.decisions[o.k].text+'. '+S.decisions[o.k].change+'. You can change it.'));
+      items.push(f);
+    });
+    box.replaceChildren.apply(box,items);
+  }
+
+  function counts(){
+    var open=0,held=0,res=0;
+    originals().forEach(function(o){var s=stateOf(o.k); if(s==='open')open++; else if(s==='held')held++; else res++;});
+    return {open:open,held:held,res:res};
+  }
+
+  function renderReport(){
+    var c=counts(), cmp=compare(), left={};
+    cmp.forEach(function(x){left[x.d]=(left[x.d]||0)+1});
+    var total=0,matched=0;
+    S.rows.forEach(function(r){DAYS.forEach(function(d){var a=r.att[d],ce=r.cen[d]; if(a==null&&ce==null)return; total++; if(a===ce)matched++;})});
+    document.getElementById('kDays').textContent=total;
+    document.getElementById('kMatch').textContent=matched;
+    document.getElementById('kOpen').textContent=c.open;
+    document.getElementById('kHeld').textContent=c.held;
+    document.getElementById('kOpenBox').className='kpi'+(c.open?' warn':'');
+    document.getElementById('kHeldBox').className='kpi'+(c.held?' hold':'');
+    var st=document.getElementById('status');
+    if(c.open===0&&c.held===0){st.className='status s-ready';st.textContent='Ready: every discrepancy has been resolved by a reviewer.';}
+    else{st.className='status s-review';st.textContent='Needs review: '+c.open+' awaiting review, '+c.held+' held pending evidence. The report is regenerated but should not be treated as final.';}
+    var sb=document.getElementById('sumBody'), rows=[];
+    DAYS.forEach(function(d){
+      var n=0,cm=0,am=0;
+      S.rows.forEach(function(r){var a=r.att[d],ce=r.cen[d]; if(a==null&&ce==null)return; n++; cm+=ce||0; am+=a||0;});
+      var tr=el('tr'); tr.append(td(DAYNAME[d]),td(String(n)),td(cm+' min'),td(am+' min'),td(String(left[d]||0)));
+      rows.push(tr);
+    });
+    sb.replaceChildren.apply(sb,rows);
+    var lb=document.getElementById('logBody'), lr=[];
+    originals().forEach(function(o){var dd=S.decisions[o.k]; if(!dd)return;
+      var tr=el('tr'); tr.append(td(o.id),td(DAYNAME[o.d]),td(dd.text),td(dd.change)); lr.push(tr);});
+    if(!lr.length){var tr=el('tr'),t=td('No decisions yet. Step 3 is where a reviewer decides.');t.colSpan=4;t.style.color='var(--muted)';tr.append(t);lr.push(tr);}
+    lb.replaceChildren.apply(lb,lr);
+  }
+
+  function renderTabs(){
+    var c=counts();
+    document.getElementById('t2').textContent=originals().length+' discrepancies found';
+    document.getElementById('t3').textContent=(c.open?c.open+' awaiting':'')+(c.open&&c.held?', ':'')+(c.held?c.held+' held':'')+(!c.open&&!c.held?'All resolved':'');
+    document.getElementById('t4').textContent=(c.open||c.held)?'Needs review':'Ready';
+  }
+
+  function renderAll(){renderSources();renderFlags();renderReview();renderReport();renderTabs()}
+
+  var panels=[].slice.call(document.querySelectorAll('.dm [data-p]'));
+  var tabs=[].slice.call(document.querySelectorAll('.dm .step'));
+  var prev=document.getElementById('prev'), next=document.getElementById('next');
+  function show(i){
+    cur=i;
+    panels.forEach(function(p){p.hidden=(+p.dataset.p!==i)});
+    tabs.forEach(function(t,k){t.classList.toggle('on',k===i);t.setAttribute('aria-selected',k===i?'true':'false')});
+    prev.disabled=(i===0);
+    next.textContent=(i===3)?'Start over':'Next';
+    if(i>=1&&!revealed){revealed=true}
+    renderAll();
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(+t.dataset.s)})});
+  prev.addEventListener('click',function(){show(Math.max(0,cur-1))});
+  next.addEventListener('click',function(){ if(cur===3){S=fresh();ORIGINAL=null;revealed=false;show(0)} else show(cur+1) });
+  document.getElementById('reveal').addEventListener('click',function(){revealed=true;renderSources()});
+  show(0);
+})();
+</script>
+<script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
+</body>
+</html>
