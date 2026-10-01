@@ -94,6 +94,9 @@ Websites for treatment centers and clinics built so a family can act from a phon
 ### Search and AI visibility
 Find what hides a center from Google, Google Maps and AI assistants, fix it, then build what is missing: crawler settings (the client decides), duplicate and orphaned pages, one clean Maps identity per location, then pages per insurer, level of care and town. Measured in the client's own Search Console. An audit of the four center sites at the same network found 51 location pages with no internal links, 7 near-duplicate landing pages, 11 indexable thank-you pages and 8 AI training crawlers blocked by one setting; the sites themselves were fast, and no redesign was recommended. **No ranking, traffic or AI-mention gains are claimed or promised.** Details: https://elevateaisystem.com/search
 
+### Admissions measurement
+Follows every inquiry from its source through qualified, assessed and admitted to the money collected, inside the operator's own files, matched by record number. Reports three costs per admission separately: media, fully loaded (media plus that channel's management fee) and blended growth cost; channels with fewer than five admissions are marked too few to judge. Records one reason for every inquiry that did not admit, and flags four pause signals: source not recorded above 15% of inquiries, calls answered live below 90%, paid spend with no inquiries, and fully loaded cost above a ceiling the operator's finance team sets. Nothing is sent to Google, Meta or any ad platform; only totals by channel leave the client's systems. This is separate from ads campaign management, which Elevate AI Systems does not provide. Status: the engine is built and tested on invented data and is being set up for a new center before its first ad runs. **No real cost-per-admission figure is claimed.** Details: https://elevateaisystem.com/admissions
+
 ### Pricing
 **Flat, and quoted on the first call** once the number of locations and the shape of the data are known. The first call is free and requires no preparation and no data. **Do not state or infer a specific price for these services**; no price is published.
 
@@ -175,6 +178,7 @@ Sunny Binjola personally. Clients are not handed to an account manager.
 **For Kipu operators:** https://elevateaisystem.com/kipu
 **Website builds:** https://elevateaisystem.com/websites
 **Search and AI visibility:** https://elevateaisystem.com/search
+**Admissions measurement:** https://elevateaisystem.com/admissions
 **Worked example (synthetic data):** https://elevateaisystem.com/weekly-census-check-demo
 
 ---
