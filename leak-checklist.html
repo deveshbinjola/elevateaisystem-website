@@ -54,6 +54,8 @@
     letter-spacing: 0.02em;
     flex-shrink: 0;
   }
+  /* Flex text columns may shrink below a write-in line's width on phones. */
+  #ck-instrument .flex > div { min-width: 0; }
   #ck-instrument .write-line {
     display: inline-block;
     min-width: 100px;
@@ -150,7 +152,7 @@
             <div class="mt-3 flex flex-wrap gap-4 text-sm">
               <span>IOP min hours: <span class="write-line">&nbsp;</span></span>
               <span>PHP min hours: <span class="write-line">&nbsp;</span></span>
-              <span>Intake day policy: <span class="write-line" style="min-width:10rem">&nbsp;</span></span>
+              <span>Intake day policy: <span class="write-line" style="min-width:min(10rem,calc(100% - 1rem))">&nbsp;</span></span>
             </div>
           </div>
         </div>
@@ -228,7 +230,7 @@
           </div>
           <div class="flex gap-4 items-start">
             <div class="w-5 h-5 border-2 border-[#0A0F1C] rounded flex-shrink-0 mt-1"></div>
-            <div>Now read the names, not the numbers. Note any client appearing more than twice. <span class="write-line" style="min-width:12rem">&nbsp;</span></div>
+            <div>Now read the names, not the numbers. Note any client appearing more than twice. <span class="write-line" style="min-width:min(12rem,calc(100% - 1rem))">&nbsp;</span></div>
           </div>
           <p class="text-xs text-slate-400 leading-relaxed">Repeat short days are not a billing problem. That is an engagement conversation for the site director, and it is worth more than the claim.</p>
         </div>
