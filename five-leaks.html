@@ -34,8 +34,8 @@
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"What happens if an IOP day is under 3 hours?","acceptedAnswer":{"@type":"Answer","text":"Reimbursement collapses below the level-of-care threshold. An IOP day under 3 hours, or a PHP day under 5 hours, can reimburse at roughly a tenth of full rate, while the day cost the same to deliver."}},
 {"@type":"Question","name":"What is billing above documentation?","acceptedAnswer":{"@type":"Answer","text":"A census line the clinical record cannot support. Undocumented services are not billable even when they occurred. It bills cleanly at first and returns later as a clawback rather than a denial."}},
-{"@type":"Question","name":"Why do identity mismatches happen in billing censuses?","acceptedAnswer":{"@type":"Answer","text":"Because attendance is matched to a client by name rather than medical record number. If the facility log has no MR number field, the link between a service and its billing episode is made from memory every week. Adding that column closes the class of error."}},
-{"@type":"Question","name":"Why does catching billing errors in the same week matter?","acceptedAnswer":{"@type":"Answer","text":"Because documentation can still be corrected. Errors found at denial time are 30 to 90 days old, when the chart can no longer be amended and the only decision left is how much to write off."}}]}
+{"@type":"Question","name":"Why do identity mismatches happen in billing censuses?","acceptedAnswer":{"@type":"Answer","text":"Because attendance is matched to a client by name rather than medical record number. If the facility log has no MR number field, the link between a service and its billing episode is made from memory every week. Adding that column lets services be matched by record number instead of memory."}},
+{"@type":"Question","name":"Why does catching billing errors in the same week matter?","acceptedAnswer":{"@type":"Answer","text":"Because documentation can still be corrected. Errors found at denial time are usually 30 to 90 days old, when correcting the record is harder and recovery is less likely."}}]}
 </script>
 
 <script>
@@ -220,7 +220,7 @@
         <p class="text-slate-600 text-sm leading-relaxed">The log has a name but no record number, so the service is matched to the wrong episode, or to a client discharged last month. Wrong client. The hardest one to defend.</p>
         <div class="bg-[#FAFAF8] p-4 rounded-lg border border-[#E0E0D8]">
           <span class="text-[10px] uppercase font-bold text-slate-400 block mb-2">Do this one first</span>
-          <p class="text-xs font-bold">Open the attendance log template. Look for an MRN column. Adding it closes the class of error permanently, for free.</p>
+          <p class="text-xs font-bold">Open the attendance log template. Look for an MRN column. Adding it lets every check match by record number. At the network in the case study, every log matched once it was added.</p>
         </div>
       </div>
 
@@ -283,7 +283,7 @@
       <p class="text-slate-500 mt-4 max-w-2xl mx-auto">Every leak above is findable. What decides the money is <b class="text-[#0A0F1C]">when</b> you find it. The error rate barely matters. The correction window is the whole game.</p>
     </div>
 
-    <div class="fl-timeline w-full bg-slate-100 mb-8" role="img" aria-label="A timeline from the day a service is delivered through a payer takeback window. Days zero to seven are the correction window. Day seven to thirty narrows. Day thirty to ninety is a write-off. Twelve to twenty-four months later a payer audit can still ask for the money back.">
+    <div class="fl-timeline w-full bg-slate-100 mb-8" role="img" aria-label="A timeline from the day a service is delivered through a payer takeback window. Days zero to seven are the correction window. Day seven to thirty narrows. Day thirty to ninety is often a denial that is hard to recover. Twelve to twenty-four months later a payer audit can still ask for the money back.">
       <div class="h-full bg-[#D6E8D6] border-r border-white flex flex-col items-center justify-center" style="width:15%">
         <span class="text-[10px] font-bold text-[#0B6E23]">DAY 0 TO 7</span>
         <span class="text-xs font-extrabold text-[#0B6E23]">CORRECTION</span>
@@ -294,14 +294,14 @@
       </div>
       <div class="h-full bg-red-100 border-r border-white flex flex-col items-center justify-center" style="width:30%">
         <span class="text-[10px] font-bold text-[#C1282B]">DAY 30 TO 90</span>
-        <span class="text-xs font-extrabold text-[#C1282B]">WRITE-OFF</span>
+        <span class="text-xs font-extrabold text-[#C1282B]">HARD TO RECOVER</span>
       </div>
       <div class="h-full bg-[#0A0F1C] flex flex-col items-center justify-center" style="width:30%">
         <span class="text-[10px] font-bold text-slate-400">12 TO 24 MONTHS</span>
         <span class="text-xs font-extrabold text-white">TAKEBACK</span>
       </div>
     </div>
-    <p class="text-center text-sm text-slate-500 mb-10"><b class="text-[#0A0F1C]">Same week is a correction. Ninety days is a write-off. Two years is a takeback.</b> A payer audit can still ask for the money 12 to 24 months later.</p>
+    <p class="text-center text-sm text-slate-500 mb-10"><b class="text-[#0A0F1C]">Same week, it is a correction. Ninety days in, it is often a denial that is hard to recover. Years later, it can come back as a takeback.</b> A payer audit can still ask for the money 12 to 24 months later.</p>
 
     <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
       <div class="bg-white border border-[#E0E0D8] p-6 rounded-xl">
@@ -419,7 +419,7 @@
 <section class="py-24 px-6 text-center">
   <div class="max-w-2xl mx-auto">
     <h2 class="text-4xl font-extrabold tracking-tight mb-6">Find out what yours is costing.</h2>
-    <p class="text-lg text-slate-500 mb-10">Start with a free thirty minute call. Walk me through how the work becomes money and I will tell you where I would look first. The paid audit comes after that, and only if it is worth it.</p>
+    <p class="text-lg text-slate-500 mb-10">Start with a free 20-minute call. Walk me through how the work becomes money and I will tell you where I would look first. The paid audit comes after that, and only if it is worth it.</p>
     <div class="flex flex-col sm:flex-row gap-4 justify-center">
       <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=five-leaks" target="_blank" rel="noopener" class="bg-[#0A0F1C] text-white px-8 py-4 rounded-xl font-bold hover:scale-[1.02] transition-transform">Book a free call</a>
       <a href="/the-ten-second-run" class="bg-white border-2 border-[#E0E0D8] text-[#0A0F1C] px-8 py-4 rounded-xl font-bold hover:border-[#0A0F1C] transition-colors">See the case study</a>
