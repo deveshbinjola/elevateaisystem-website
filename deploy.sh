@@ -91,7 +91,7 @@ EXCLUDES=(
   --exclude='.claude/' --exclude='.wrangler/' --exclude='.git/'
   --exclude='.gitignore' --exclude='.DS_Store'
   --exclude='blog/drafts/' --exclude='blog/_drafts/'
-  --exclude='deploy.sh'
+  --exclude='deploy.sh' --exclude='tailwind/'
   # Internal strategy docs. /deliverables/hermes-vugola-paperclip-playbook
   # was publicly readable and unlinked, naming a third party's stack.
   --exclude='deliverables/'

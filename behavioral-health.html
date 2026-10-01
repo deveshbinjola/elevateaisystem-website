@@ -39,13 +39,6 @@
 {"@type":"Question","name":"How long does it take?","acceptedAnswer":{"@type":"Answer","text":"Two to three weeks for the audit, four to six for the build. From the first call to a live system is typically under two months."}},
 {"@type":"Question","name":"What does the system produce?","acceptedAnswer":{"@type":"Answer","text":"Two screens. An operations worklist for the billing lead listing the client-days worth reviewing before claims go out, and a leadership dashboard showing census strength against break-even per facility with a trend and projection. The leadership view contains no patient data."}}]}
 </script>
-<script>
-  window.tailwind = window.tailwind || {};
-  tailwind.config = {
-    corePlugins: { preflight: false }
-  };
-</script>
-<script src="https://cdn.tailwindcss.com"></script>
 <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
 <style id="bh-superdesign-instrument">
   /* Superdesign Precision Instrument helpers only. Does not touch .nav / .hero. */
@@ -109,6 +102,8 @@
     top: 0;
   }
 </style>
+<!-- Compiled Tailwind (was the Play CDN). Rebuild with ./tailwind/build.sh. Kept last in head so utilities win the cascade as before. -->
+<link rel="stylesheet" href="/assets/tw-behavioral-health.css">
 </head>
 <body>
 
