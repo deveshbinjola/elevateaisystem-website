@@ -23,6 +23,7 @@
   const links = [
     { href: '/behavioral-health',                  label: 'Ops Engine' },
     { href: '/the-ten-second-run',                 label: 'Case study' },
+    { href: '/admissions',                         label: 'Admissions' },
     { href: '/about',                              label: 'About' }
   ];
   const linkHTML = links.map(function (l) {
@@ -70,6 +71,11 @@ img, svg, video, canvas, iframe { max-width: 100%; height: auto; }
 .mobile-nav a { font-size: .95rem; font-weight: 600; color: var(--text, #1A1A2E); padding: .5rem 0; text-decoration: none; }
 .mobile-nav .mobile-sub { padding-left: 1rem; font-size: .85rem; color: var(--text-muted, #5A5A6E); }
 .mobile-nav .nav-cta { text-align: center; margin-top: .5rem; }
+@media (max-width: 1000px) {
+  .nav-links { gap: 1.2rem; }
+  .nav-links a { letter-spacing: .04em; }
+  .nav-cta { padding: .6rem 1.1rem; }
+}
 @media (max-width: 768px) {
   .nav { padding: 0 1rem; }
   .nav-links { display: none; }
