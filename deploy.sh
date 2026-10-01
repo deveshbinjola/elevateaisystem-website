@@ -101,6 +101,10 @@ EXCLUDES=(
   --exclude='niches/'
   # Coach comparison, sales and signup fragments, retired 2026-09-28.
   --exclude='vs/' --exclude='sales/' --exclude='components/'
+  # Coach blog (117 posts + /blog index), retired 2026-10-01 on Sunny's call:
+  # all coach content, unlinked since the behavioral health pivot. _redirects
+  # sends /blog and /blog/* to the homepage; files stay in git.
+  --exclude='/blog/' --exclude='/blog.html'
   # Hidden working drafts (e.g. .bh-*.html snapshots) are never public.
   # Top-level only, so /.well-known/ still ships.
   --exclude='/.*.html'
@@ -189,6 +193,9 @@ fi
 for f in "${RETIRED[@]}"; do
   if [ -e "$STAGE/$f" ]; then echo "ABORT: retired page $f still staged" >&2; exit 1; fi
 done
+if [ -e "$STAGE/blog" ] || [ -e "$STAGE/blog.html" ]; then
+  echo "ABORT: the retired coach blog is still staged" >&2; exit 1
+fi
 
 echo "Staged $(find "$STAGE" -type f | wc -l | tr -d ' ') files. Deploying to production..."
 npx wrangler pages deploy "$STAGE" --project-name elevateai --branch main --commit-dirty=true

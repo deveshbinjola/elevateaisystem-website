@@ -88,3 +88,7 @@
 /components/*                  /   301
 /portal                        /   301
 /portal/*                      /   301
+# Coach blog retired 2026-10-01 (deploy.sh excludes blog/ and blog.html).
+/blog                          /   301
+/blog.html                     /   301
+/blog/*                        /   301
