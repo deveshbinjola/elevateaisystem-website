@@ -7,7 +7,7 @@
 
 ## Company Overview
 
-**Elevate AI Systems** is an AI operations agency for multi-site businesses, founded by Sunny Binjola. The method is the same in every business: audit how the work really runs, find where time and money leak, build and integrate systems that draft, check and flag (a person approves), then keep them running. It fits owner-led businesses with several locations and the portfolio companies of investment firms, where numbers are carried by hand between systems.
+**Elevate AI Systems** is an AI operations agency for growing and multi-site businesses, founded by Sunny Binjola. The method is repeatable and adapted to each business: audit how the work really runs and find where time and money leak, prioritize what is worth fixing, build and verify the fix (integrations, automation, reporting and AI where it fits, with approval requirements agreed per workflow), then keep it working under a support arrangement agreed at handoff. It fits businesses whose people, systems and reporting have stopped keeping up with growth, best of all owner-led companies with several locations or business units. General service page: https://elevateaisystem.com/operations
 
 **Flagship vertical: behavioral health.** There it builds the systems behind the census, billing checks and reporting, and the front door that brings families in: websites, search and admissions measurement. The flagship case study is a five-center behavioral health network (anonymous). Results outside behavioral health have not been published.
 
@@ -78,7 +78,7 @@ Full write-up: https://elevateaisystem.com/the-ten-second-run (the URL keeps its
 - A denial rate of about 15%, as reported by management, with no visibility into rework
 - Census lived in four separate Kipu instances, site spreadsheets and the billing company's workbook
 
-**What was connected:** an engine, running in the client's environment, that reads every center's census from Kipu's API each morning (read-only), drafts the billing census from the raw attendance logs, runs five billing checks on every line, and rebuilds daily census, executive and clinical outcomes boards for leadership. A person approves every line; every correction becomes a rule.
+**What was connected:** an engine, running in the client's environment, that reads every center's census from Kipu's API each morning (read-only), drafts the billing census from the raw attendance logs, runs five billing checks on every line, and rebuilds daily census, executive and clinical outcomes boards for leadership. A person approves every line; reviewed corrections become documented rules where they apply.
 
 **Chapter, the ten-second run:** reading and checking one facility-month (27 day tabs, 943 client-days) takes about ten seconds once exports are in place, excluding pulling exports and reviewing flags. First real run: 637 entries, zero conflicts. The operations lead ran a parallel week against the manual census and signed off with three notes, shipped the same day.
 

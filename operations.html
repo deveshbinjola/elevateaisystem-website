@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Operations Audit &amp; Workflow Automation | Elevate AI Systems</title>
+<meta name="description" content="An operations audit, workflow automation, system integrations and reporting for businesses whose systems have stopped keeping up with growth. We find where time and money leak, fix what matters most, and keep it working.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Sunny Binjola">
+<link rel="canonical" href="https://elevateaisystem.com/operations">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Operations audit and workflow automation">
+<meta property="og:description" content="We find where manual work, disconnected systems and unreliable reporting cost a business time and money, build the fix, and keep it working.">
+<meta property="og:url" content="https://elevateaisystem.com/operations">
+<meta property="og:site_name" content="Elevate AI Systems">
+<meta property="og:image" content="https://elevateaisystem.com/operations-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="When your systems stop keeping up with your growth. Operations audit and workflow automation by Elevate AI Systems.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Operations audit and workflow automation">
+<meta name="twitter:description" content="We find where time and money leak, fix what matters most, and keep it working.">
+<meta name="twitter:image" content="https://elevateaisystem.com/operations-og.png">
+<meta name="twitter:image:alt" content="When your systems stop keeping up with your growth. Operations audit and workflow automation by Elevate AI Systems.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/svc.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://elevateaisystem.com/"},{"@type":"ListItem","position":2,"name":"Operations audit and automation","item":"https://elevateaisystem.com/operations"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Service","name":"Operations audit and workflow automation","serviceType":"Operations audits, workflow automation, system integrations, reporting and ongoing support","provider":{"@type":"Organization","name":"Elevate AI Systems","url":"https://elevateaisystem.com/"},"areaServed":"US","audience":{"@type":"Audience","audienceType":"Growing and multi-site businesses whose people, systems and reporting have stopped keeping up"},"url":"https://elevateaisystem.com/operations"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What kinds of businesses is this for?", "acceptedAnswer": {"@type": "Answer", "text": "Growing businesses whose people, systems and reporting have stopped keeping up, especially owner-led companies with several locations or business units. Our flagship work is in behavioral health; results in other industries are not yet published."}}, {"@type": "Question", "name": "Is the answer always AI?", "acceptedAnswer": {"@type": "Answer", "text": "No. Sometimes the fix is AI. Often it is an integration, a matching rule, a missing field or a better process. The audit decides, and it says so if nothing is worth building."}}, {"@type": "Question", "name": "Do we need to replace our existing systems?", "acceptedAnswer": {"@type": "Answer", "text": "No. The work runs around the software you already use, through APIs where they exist and exports where they do not. We read rather than write wherever we can, and approval requirements are agreed for each workflow."}}, {"@type": "Question", "name": "What happens after launch?", "acceptedAnswer": {"@type": "Answer", "text": "Support is agreed in writing at handoff: which processes are monitored, who is notified when something fails, who approves rule changes, and what counts as new work. There is no open-ended or round-the-clock promise."}}, {"@type": "Question", "name": "What if Sunny is unavailable?", "acceptedAnswer": {"@type": "Answer", "text": "The rules are documented, the audit leaves an operating procedure your team can run, and support responsibilities are named for each engagement. Where the code runs and who holds it is agreed in writing."}}]}
+</script>
+<style>
+/* Operations page. Layout from svc.css. */
+.ba{display:flex;flex-direction:column;gap:.9rem}
+.ba-row h4{display:flex;justify-content:space-between;font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint);margin:0 0 .45rem}
+.ba-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.35rem;position:relative}
+.ba-flow span{position:relative;font-size:.74rem;font-weight:700;line-height:1.3;color:var(--navy);background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.55rem .5rem;text-align:center;display:flex;align-items:center;justify-content:center;min-height:3.4rem}
+.ba-row.before .ba-flow span{color:var(--text-muted);border-style:dashed}
+.ba-row.before .ba-flow span.slow{background:#FBEDEA;border-color:#F0CFC8;color:#9A2A20;border-style:solid}
+.ba-row.after .ba-flow span{background:var(--card-bg);border-color:var(--navy)}
+.ba-row.after .ba-flow span.person{background:var(--navy);color:#fff}
+.ba-flow span+span::before{content:"";position:absolute;left:-.35rem;top:50%;width:.35rem;height:2px;background:var(--text-faint)}
+.ba-note{font-size:.74rem;line-height:1.45;color:var(--text-muted)}
+
+.caps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem;margin-top:1.8rem}
+.caps div{padding:1rem 0;border-top:1px solid var(--border)}
+.caps b{display:block;font-size:1.02rem;color:var(--navy);letter-spacing:-.01em;margin-bottom:.25rem}
+.caps p{margin:0;font-size:.93rem;line-height:1.6;color:var(--text-muted)}
+.principle{margin-top:2rem;padding:1.1rem 1.3rem;border-left:4px solid var(--green-dark);background:var(--card-bg);border-radius:0 12px 12px 0;font-size:1.02rem;line-height:1.6;color:var(--text)}
+.principle b{color:var(--navy)}
+
+.fail{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.4rem}
+.fail li{position:relative;background:var(--card-bg);border:1px solid var(--border);border-radius:10px;padding:.75rem .65rem;font-size:.8rem;line-height:1.4;color:var(--text-muted)}
+.fail li b{display:block;color:var(--navy);font-size:.84rem;margin-bottom:.2rem}
+.fail li:first-child{border-color:#F0CFC8;background:#FBEDEA}
+.fail li:first-child b{color:#9A2A20}
+.today{list-style:none;padding:0;margin:1.4rem 0 0}
+.today li{position:relative;padding:.55rem 0 .55rem 1.6rem;border-top:1px solid var(--border);font-size:.93rem;line-height:1.55;color:var(--text-muted)}
+.today li::before{content:"";position:absolute;left:0;top:1rem;width:.75rem;height:.4rem;border-left:2px solid var(--green-dark);border-bottom:2px solid var(--green-dark);transform:rotate(-45deg)}
+.today li b{color:var(--navy)}
+@media(max-width:860px){.fail{grid-template-columns:1fr 1fr}.caps{grid-template-columns:1fr}}
+@media(max-width:560px){.ba-flow{grid-template-columns:1fr 1fr}.ba-flow span+span::before{display:none}.fail{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="/" class="nav-logo">
+      <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
+    </a>
+    <div class="nav-links">
+      <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
+        <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn is-current">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <a href="/operations" class="is-current"><b>Operations audit and automation</b><span>Any business: workflows, integrations, reporting</span></a>
+          <small class="nav-dd-group">Behavioral health</small>
+          <a href="/behavioral-health"><b>Ops Engine</b><span>Census drafting, billing checks, dashboards</span></a>
+          <a href="/websites"><b>Website design</b><span>Sites a family can act on from a phone</span></a>
+          <a href="/search"><b>SEO</b><span>Google, Maps and AI assistants</span></a>
+          <a href="/admissions"><b>Admissions strategy</b><span>Research, launch planning, measurement</span></a>
+        </div>
+      </div>
+      <a href="/#method" class="nav-text">How we work</a>
+      <a href="/the-ten-second-run" class="nav-text">Case study</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=operations&utm_content=nav" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+      <details class="nav-mob">
+        <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+        <div class="nav-mob-panel">
+          <small>Services</small>
+          <a href="/operations" class="sub">Operations audit and automation</a>
+          <small>Behavioral health</small>
+          <a href="/behavioral-health" class="sub">Ops Engine</a>
+          <a href="/websites" class="sub">Website design</a>
+          <a href="/search" class="sub">SEO</a>
+          <a href="/admissions" class="sub">Admissions strategy</a>
+          <a href="/#method">How we work</a>
+          <a href="/the-ten-second-run">Case study</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<header class="sv-hero">
+  <div class="sv-wrap">
+    <div>
+      <p class="sv-eyebrow">Operations · Any business</p>
+      <h1>When your systems stop keeping up with your growth.</h1>
+      <p class="sv-lede">We go into your business and find where manual work, disconnected systems and unreliable reporting cost you time and money.</p>
+      <p class="sv-body">Then we build the integrations, automation and AI tools that fix it, test them against the work your team already trusts, and support them after launch. Best fit: owner-led businesses with several locations or business units.</p>
+      <div class="hero-buttons">
+        <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=operations&utm_content=hero" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
+        <a href="#audit" class="hero-cta-secondary">What an audit delivers</a>
+      </div>
+      <p class="sv-fine">Our flagship work is with a five-center behavioral health network. Results in other industries are not yet published.</p>
+    </div>
+    <figure class="sv-fig">
+      <div class="fig-head"><b>The same week, before and after</b><span class="tag ill">Illustrative</span></div>
+      <div class="ba" role="img" aria-label="Before: separate systems, spreadsheet exports, manual reconciliation by one person, and a late report. After: connected sources, agreed checks, exceptions reviewed by a person, and a current report.">
+        <div class="ba-row before"><h4><span>Before</span><span>Days</span></h4><div class="ba-flow"><span>Separate systems</span><span>Spreadsheet exports</span><span class="slow">Reconciled by hand</span><span>Late report</span></div></div>
+        <div class="ba-row after"><h4><span>After</span><span>Each morning</span></h4><div class="ba-flow"><span>Connected sources</span><span>Agreed checks</span><span class="person">A person reviews exceptions</span><span>Current report</span></div></div>
+      </div>
+      <figcaption><span class="fig-n">Fig. 1</span> People stay in the loop where judgment matters. The checks do the carrying and comparing.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>01</span><small>Signs</small></div>
+    <div>
+      <h2>The problems this work is for.</h2>
+      <dl class="sv-dl">
+        <div><dt>Numbers carried by hand</dt><dd>Work finished in one system has to be retyped or exported into another before anyone can bill, pay, report or decide.</dd></div>
+        <div><dt>Reports nobody fully trusts</dt><dd>Leadership numbers arrive late, disagree between teams, or quietly include stale inputs.</dd></div>
+        <div><dt>One person holding it together</dt><dd>A critical weekly process lives in someone's head. When they are out, it waits.</dd></div>
+        <div><dt>Growth adds headcount, not capacity</dt><dd>Each new location or business unit adds the same manual work again.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>02</span><small>What we build</small></div>
+    <div>
+      <h2>What we build.</h2>
+      <p class="sv-p">Four kinds of work, scoped to what the audit finds. They are capabilities we build to order, not a package.</p>
+      <div class="caps">
+        <div><b>Workflow automation</b><p>Less repeated entry, routine preparation and manual handoffs. The system drafts; a person approves where it matters.</p></div>
+        <div><b>System integrations</b><p>Your existing software, APIs and spreadsheets connected, read-only wherever possible.</p></div>
+        <div><b>Reporting and dashboards</b><p>Performance, missing information and exceptions made visible, with each source's freshness shown.</p></div>
+        <div><b>AI-assisted work</b><p>Extracting, summarizing, classifying or preparing information, where AI is the right tool and your data agreements allow it.</p></div>
+      </div>
+      <p class="principle"><b>Sometimes the fix is AI. Sometimes it is a better process, a missing field, or two systems finally talking to each other.</b> At our flagship client, the most important fix was a column nobody had added: a record number on the attendance log.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec" id="method">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>03</span><small>How we work</small></div>
+    <div>
+      <h2>A repeatable method, adapted to the business.</h2>
+      <ol class="sv-steps" style="--n:4">
+        <li><b>Audit</b>Interview the people doing the work, map how it really runs, and find where time and money leak.</li>
+        <li><b>Prioritize</b>Rank each leak by impact, evidence, effort and dependencies, so the first build is the one worth doing.</li>
+        <li><b>Build and verify</b>Implement a focused fix and test it against the work your team already trusts.</li>
+        <li><b>Run and improve</b>Monitor the agreed processes, handle failures, and keep the rules documented.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt" id="audit">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>04</span><small>The audit</small></div>
+    <div>
+      <h2>What an audit delivers.</h2>
+      <p class="sv-p">Usually two to three weeks on your real files, not a demo. Quoted flat, and credited toward any build that follows.</p>
+      <figure class="sv-fig flat sv-gap">
+        <div class="fig-head"><b>Findings, in the form you receive them</b><span class="tag ill">Illustrative</span></div>
+        <table class="sv-table cards">
+          <thead><tr><th>Finding</th><th>Evidence</th><th>Business effect</th><th>Recommended action</th><th>Owner</th></tr></thead>
+          <tbody>
+            <tr><td class="lead"><b>Weekly report assembled by hand</b></td><td data-label="Evidence">Workflow observation and a time log</td><td data-label="Effect">Repeated preparation every week</td><td data-label="Action">Connect the sources and validate the output</td><td data-label="Owner">Operations lead</td></tr>
+            <tr><td class="lead"><b>Customer records do not match</b></td><td data-label="Evidence">A sample reconciliation</td><td data-label="Effect">Exceptions need investigating by hand</td><td data-label="Action">Agree identifiers and matching rules</td><td data-label="Owner">Systems owner</td></tr>
+            <tr><td class="lead"><b>Dashboard contains stale inputs</b></td><td data-label="Evidence">Source timestamps</td><td data-label="Effect">Decisions may use outdated figures</td><td data-label="Action">Add freshness checks and failure reporting</td><td data-label="Owner">Finance lead</td></tr>
+          </tbody>
+        </table>
+        <figcaption><span class="fig-n">Fig. 2</span> Invented findings, shaped like a real audit. Not from any client.</figcaption>
+      </figure>
+      <p class="sv-p sv-gap">Alongside the findings: a prioritized build scope, the assumptions it rests on, an operating procedure your team can run without us, and a named owner for every action. If nothing is worth building, the audit says so.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>05</span><small>Why it transfers</small></div>
+    <div>
+      <h2>Different businesses. Familiar operational problems.</h2>
+      <p class="sv-p">Our flagship work is in behavioral health, but what we found there is the shape of most growing operations.</p>
+      <figure class="sv-fig flat sv-gap">
+        <table class="sv-table cards">
+          <thead><tr><th>At the network</th><th>The broader pattern</th></tr></thead>
+          <tbody>
+            <tr><td class="lead">Attendance copied into a billing workbook</td><td data-label="Pattern">Work completed in one system must reach another</td></tr>
+            <tr><td class="lead">Four separate EMR instances</td><td data-label="Pattern">Each location keeps its own records</td></tr>
+            <tr><td class="lead">Census and executive dashboards</td><td data-label="Pattern">Leadership needs consistent, timely reporting</td></tr>
+            <tr><td class="lead">Attendance logs with no record number</td><td data-label="Pattern">Systems cannot reliably match the same customer or order</td></tr>
+            <tr><td class="lead">Exceptions reviewed by the operations lead</td><td data-label="Pattern">Automation needs clear escalation and accountability</td></tr>
+          </tbody>
+        </table>
+      </figure>
+      <p class="sv-p sv-gap">The full story is in <a href="/the-ten-second-run">the case study</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt" id="dashboards">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>06</span><small>Reporting</small></div>
+    <div>
+      <h2>What leadership reporting looks like.</h2>
+      <p class="sv-p">The four views built for the network, recreated with invented numbers. Each answers one question.</p>
+    <div class="dshow reveal" id="dshow">
+      <p class="dshow-status"><b class="pm-chip pm-run">Running</b> All four run today at a five-center network. Daily census and clinical outcomes rebuild every morning from Kipu. The numbers below are invented.</p>
+      <div class="dshow-tabs" role="tablist" aria-label="Dashboards">
+        <button class="dshow-tab" role="tab" id="dt-0" aria-controls="ds-0" aria-selected="true">Daily census</button>
+        <button class="dshow-tab" role="tab" id="dt-1" aria-controls="ds-1" aria-selected="false" tabindex="-1">Executive</button>
+        <button class="dshow-tab" role="tab" id="dt-2" aria-controls="ds-2" aria-selected="false" tabindex="-1">Clinical outcomes</button>
+        <button class="dshow-tab" role="tab" id="dt-3" aria-controls="ds-3" aria-selected="false" tabindex="-1">Center view</button>
+      </div>
+
+      <!-- 1 · Daily census -->
+      <div class="dslide dash" role="tabpanel" id="ds-0" aria-labelledby="dt-0">
+        <div class="dash-head">
+          <div><p class="dash-title">Which programs need attention today?</p><p class="dash-sub">Daily census · Source read 7:55 am, report built 8:02 am</p></div>
+          <span class="dash-badge">Sample data</span>
+        </div>
+        <div class="dash-kpis">
+          <div class="dash-kpi"><b>186</b><span>Enrolled across the network</span></div>
+          <div class="dash-kpi"><b>101%</b><span>Network vs break-even</span></div>
+          <div class="dash-kpi"><b>1</b><span>Site under break-even</span></div>
+          <div class="dash-kpi"><b>Today</b><span>Read from Kipu this morning</span></div>
+        </div>
+        <div class="dsg">
+          <div>
+            <h4>Census against break-even, by site</h4>
+            <div class="bar-row"><span class="lab">Fairmont</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="val">112%</span></div>
+            <div class="bar-row"><span class="lab">Northgate</span><span class="bar-track"><span class="bar-fill" style="width:93%"></span></span><span class="val">104%</span></div>
+            <div class="bar-row"><span class="lab">Lakeview</span><span class="bar-track"><span class="bar-fill" style="width:89%"></span></span><span class="val">100%</span></div>
+            <div class="bar-row"><span class="lab">Cedar Park</span><span class="bar-track"><span class="bar-fill bad" style="width:79%"></span></span><span class="val">88%</span></div>
+          </div>
+          <div>
+            <h4>By level of care</h4>
+            <div class="bar-row"><span class="lab">PHP</span><span class="bar-track"><span class="bar-fill" style="width:47%"></span></span><span class="val">48</span></div>
+            <div class="bar-row"><span class="lab">IOP</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="val">102</span></div>
+            <div class="bar-row"><span class="lab">OP</span><span class="bar-track"><span class="bar-fill" style="width:35%"></span></span><span class="val">36</span></div>
+          </div>
+        </div>
+        <p class="dash-note"><b>Cedar Park is three clients under break-even today.</b> Break-even is the census each site needs to cover its costs, shown only where finance confirmed the assumptions.</p>
+      </div>
+
+      <!-- 2 · Executive -->
+      <div class="dslide dash" role="tabpanel" id="ds-1" aria-labelledby="dt-1" hidden>
+        <div class="dash-head">
+          <div><p class="dash-title">Where is performance moving?</p><p class="dash-sub">Executive view · Aggregates only, no patient data</p></div>
+          <span class="dash-badge">Sample data</span>
+        </div>
+        <div class="dash-kpis">
+          <div class="dash-kpi"><b>$412K</b><span>Estimated value of care, month to date</span></div>
+          <div class="dash-kpi"><b>$596K</b><span>Projected by month end</span></div>
+          <div class="dash-kpi"><b>3 of 4</b><span>Sites at or above break-even</span></div>
+          <div class="dash-kpi"><b>&lt;24h</b><span>Data age</span></div>
+        </div>
+        <div class="dsg">
+          <div>
+            <h4>Census against break-even, month to date</h4>
+            <div class="bar-row"><span class="lab">Fairmont</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="val">110%</span></div>
+            <div class="bar-row"><span class="lab">Northgate</span><span class="bar-track"><span class="bar-fill" style="width:94%"></span></span><span class="val">103%</span></div>
+            <div class="bar-row"><span class="lab">Lakeview</span><span class="bar-track"><span class="bar-fill warn" style="width:91%"></span></span><span class="val">100%</span></div>
+            <div class="bar-row"><span class="lab">Cedar Park</span><span class="bar-track"><span class="bar-fill bad" style="width:80%"></span></span><span class="val">88%</span></div>
+          </div>
+          <div>
+            <h4>Value of care by month, with projection</h4>
+            <svg viewBox="0 0 320 84" width="100%" height="84" role="img" aria-label="Sample value of care by month, rising, with a dashed projection to month end">
+              <line x1="0" y1="42" x2="320" y2="42" stroke="rgba(255,255,255,.14)" stroke-width="1" stroke-dasharray="3 4"/>
+              <polyline points="6,58 58,50 110,54 162,38 214,30" fill="none" stroke="#00FF41" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="214,30 266,26 314,22" fill="none" stroke="#00FF41" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round" opacity=".55"/>
+              <circle cx="214" cy="30" r="4" fill="#00FF41"/>
+              <text x="6" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Jun</text>
+              <text x="196" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Sep</text>
+              <text x="276" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Proj.</text>
+            </svg>
+          </div>
+        </div>
+        <p class="dash-note"><b>Cedar Park has run under its break-even census for three straight weeks.</b> Estimated value of care is billed-rate value, not collected revenue or profit. The projection is a simple run-rate from the month to date, not a prediction of actual results.</p>
+      </div>
+
+      <!-- 3 · Clinical outcomes -->
+      <div class="dslide dash" role="tabpanel" id="ds-2" aria-labelledby="dt-2" hidden>
+        <div class="dash-head">
+          <div><p class="dash-title">What do the available outcome records show?</p><p class="dash-sub">Clinical outcomes · From discharge records, no client or staff names</p></div>
+          <span class="dash-badge">Sample data</span>
+        </div>
+        <div class="dash-kpis">
+          <div class="dash-kpi"><b>124</b><span>Active caseload</span></div>
+          <div class="dash-kpi"><b>46%</b><span>Completed treatment (n=212)</span></div>
+          <div class="dash-kpi"><b>31 days</b><span>Median length of stay</span></div>
+          <div class="dash-kpi"><b>38</b><span>Admissions this month</span></div>
+        </div>
+        <div class="dsg">
+          <div>
+            <h4>Completed treatment, by site</h4>
+            <div class="bar-row"><span class="lab">Fairmont</span><span class="bar-track"><span class="bar-fill" style="width:52%"></span></span><span class="val">52% <small style="opacity:.55">n61</small></span></div>
+            <div class="bar-row"><span class="lab">Northgate</span><span class="bar-track"><span class="bar-fill" style="width:47%"></span></span><span class="val">47% <small style="opacity:.55">n58</small></span></div>
+            <div class="bar-row"><span class="lab">Lakeview</span><span class="bar-track"><span class="bar-fill" style="width:44%"></span></span><span class="val">44% <small style="opacity:.55">n50</small></span></div>
+            <div class="bar-row"><span class="lab">Cedar Park</span><span class="bar-track"><span class="bar-fill warn" style="width:38%"></span></span><span class="val">38% <small style="opacity:.55">n43</small></span></div>
+          </div>
+          <div>
+            <h4>How discharges ended, last 90 days</h4>
+            <div class="bar-row wide"><span class="lab">Completed</span><span class="bar-track"><span class="bar-fill" style="width:46%"></span></span><span class="val">46%</span></div>
+            <div class="bar-row wide"><span class="lab">Against advice</span><span class="bar-track"><span class="bar-fill bad" style="width:24%"></span></span><span class="val">24%</span></div>
+            <div class="bar-row wide"><span class="lab">Administrative</span><span class="bar-track"><span class="bar-fill warn" style="width:13%"></span></span><span class="val">13%</span></div>
+            <div class="bar-row wide"><span class="lab">Transferred</span><span class="bar-track"><span class="bar-fill" style="width:12%;opacity:.6"></span></span><span class="val">12%</span></div>
+            <div class="bar-row wide"><span class="lab">Medical</span><span class="bar-track"><span class="bar-fill" style="width:5%;opacity:.6"></span></span><span class="val">5%</span></div>
+          </div>
+        </div>
+        <p class="dash-note"><b>Every rate shows its sample size.</b> Descriptive only: completion and length of stay are not a ranking of care quality.</p>
+      </div>
+
+      <!-- 4 · Center view -->
+      <div class="dslide dash" role="tabpanel" id="ds-3" aria-labelledby="dt-3" hidden>
+        <div class="dash-head">
+          <div><p class="dash-title">What needs review this week?</p><p class="dash-sub">Center view · Patient-level, so it stays inside your environment and never reaches a leadership board. Invented record codes.</p></div>
+          <span class="dash-badge">Sample data</span>
+        </div>
+        <div class="dsg">
+          <div style="overflow-x:auto">
+            <table class="dweek">
+              <thead><tr><th scope="col">Client</th><th scope="col">Mon</th><th scope="col">Tue</th><th scope="col">Wed</th><th scope="col">Thu</th><th scope="col">Fri</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">MR-4417</th><td class="wg-full">3.0h</td><td class="wg-under">2.0h</td><td class="wg-under">1.5h</td><td class="wg-under">2.0h</td><td class="wg-full">3.0h</td></tr>
+                <tr><th scope="row">MR-2298</th><td class="wg-full">5.0h</td><td class="wg-full">5.0h</td><td class="wg-loc">LOC</td><td class="wg-under">3.0h</td><td class="wg-full">5.0h</td></tr>
+                <tr><th scope="row">MR-7741</th><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-empty">&mdash;</td><td class="wg-under">2.0h</td><td class="wg-full">3.0h</td></tr>
+                <tr><th scope="row">MR-3871</th><td class="wg-full">3.0h</td><td class="wg-nonote">NO NOTE</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td></tr>
+                <tr><th scope="row">MR-5502</th><td class="wg-dc">DC</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-full">3.0h</td><td class="wg-empty">&mdash;</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h4>This week's list for the director</h4>
+            <ul class="dlist">
+              <li><b>MR-4417</b> · three short IOP days in a row. An engagement conversation, not a billing fix.</li>
+              <li><b>MR-3871</b> · Tuesday attended, no signed note yet.</li>
+              <li><b>MR-2298</b> · stepped down on Wednesday. Check the authorization caught up.</li>
+              <li><b>MR-7741</b> · Wednesday never entered.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="dshow-ctrl">
+        <button class="dshow-btn" type="button" id="dsPrev" aria-label="Previous dashboard">Prev</button>
+        <button class="dshow-btn" type="button" id="dsNext" aria-label="Next dashboard">Next</button>
+      </div>
+      <p class="dshow-note">Shown with invented numbers. Nothing here is a real client, and no patient data appears anywhere on this site.</p>
+    </div>
+
+    <div class="srcflow reveal">
+      <h3>Where the numbers come from</h3>
+      <p>At a five-center network, the implemented Kipu census connection removes the manual export step for that feed. We only read. Nothing is written back to your EMR.</p>
+      <div class="srcs" role="img" aria-label="Kipu, connected by API and live; Sunwave and other EMRs through the exports your team already pulls; each site's own spreadsheets and paper logs. All flow into the engine, which produces the billing census, the dashboards and the Monday worklist.">
+        <div class="srcs-col">
+          <div class="src api"><b>Kipu</b><span class="tag live">API · Live</span><small>Census read directly, every center, read-only</small></div>
+          <div class="src"><b>Sunwave and other EMRs</b><span class="tag exp">Exports</span><small>From the reports your team already pulls</small></div>
+          <div class="src"><b>Site logs</b><span class="tag exp">As-is</span><small>Each site's own spreadsheets and paper logs</small></div>
+        </div>
+        <div class="sarrow" aria-hidden="true"></div>
+        <div class="sengine"><b>The engine</b><span>reads · drafts · checks <br>in your environment</span></div>
+        <div class="sarrow" aria-hidden="true"></div>
+        <div class="srcs-col">
+          <div class="sout">Billing census, drafted</div>
+          <div class="sout">The four dashboards</div>
+          <div class="sout">Monday worklist</div>
+        </div>
+      </div>
+      <p class="sfoot">Kipu's API is switched on per account. Where it is not, the same engine works from exports.</p>
+    </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec" id="running">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>07</span><small>Support</small></div>
+    <div>
+      <h2>Keeping it working.</h2>
+      <p class="sv-p">Businesses change, sources change, and systems fail. Support is agreed at handoff, in writing, around these questions.</p>
+      <figure class="sv-fig flat sv-gap">
+        <div class="fig-head"><b>When a source fails</b><span class="tag plan">Proposed operating model</span></div>
+        <ol class="fail">
+          <li><b>Source unavailable</b>A scheduled pull fails or arrives empty.</li>
+          <li><b>Report marked stale</b>The report shows when its data was last read.</li>
+          <li><b>Owner notified</b>A named person on each side hears about it.</li>
+          <li><b>Last good output kept</b>Nobody works from a half-built report.</li>
+          <li><b>Recovery checked</b>The next run is verified before it is trusted.</li>
+        </ol>
+        <figcaption><span class="fig-n">Fig. 3</span> The model we agree for each engagement. Not every step is automated everywhere today.</figcaption>
+      </figure>
+      <dl class="sv-dl">
+        <div><dt>What is monitored</dt><dd>The processes named at handoff, each with an owner. Not everything, and never a promise of round-the-clock watching.</dd></div>
+        <div><dt>When a source changes</dt><dd>Keeping an agreed process working is support. A new workflow, source or report is scoped as new work.</dd></div>
+        <div><dt>Who approves a rule change</dt><dd>Your named owner. Rules are documented, so the logic does not live only in our heads.</dd></div>
+        <div><dt>What you keep</dt><dd>The documented rules, the operating procedure, and your own accounts and data. Where code runs and who holds it is agreed in writing for each engagement.</dd></div>
+      </dl>
+      <h3 style="font-size:1.05rem;font-weight:800;color:var(--navy);margin:2rem 0 0">Running today at the network</h3>
+      <ul class="today">
+        <li><b>A scheduled morning run</b> reads every center's census and rebuilds the daily boards.</li>
+        <li><b>The manual export still works</b> as a fallback on any day the API does not.</li>
+        <li><b>Corrections are reviewed weekly</b> and logged as documented rules where they apply.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>08</span><small>Who</small></div>
+    <div>
+      <h2>Engineering-led, and accountable.</h2>
+      <p class="sv-p">Sunny Binjola spent ten years building production software before founding Elevate AI Systems. He leads the technical work and is on every client call, from the first review to launch. For specialist work, such as paid-search execution, the delivery team and responsibilities are agreed before launch.</p>
+      <p class="sv-p">Founder-led should not mean founder-dependent. That is why the rules are documented, the audit leaves an operating procedure your team can run, and support responsibilities are named at handoff. <a href="/about">More about Sunny</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>09</span><small>Questions</small></div>
+    <div>
+      <h2>What owners ask first.</h2>
+      <div class="faq">
+        <details><summary>What kinds of businesses is this for?</summary><p>Growing businesses whose people, systems and reporting have stopped keeping up, especially owner-led companies with several locations or business units. Our flagship work is in behavioral health; results in other industries are not yet published.</p></details>
+        <details><summary>Is the answer always AI?</summary><p>No. Sometimes the fix is AI. Often it is an integration, a matching rule, a missing field or a better process. The audit decides, and it says so if nothing is worth building.</p></details>
+        <details><summary>Do we need to replace our existing systems?</summary><p>No. The work runs around the software you already use, through APIs where they exist and exports where they do not. We read rather than write wherever we can, and approval requirements are agreed for each workflow.</p></details>
+        <details><summary>What happens after launch?</summary><p>Support is agreed in writing at handoff: which processes are monitored, who is notified when something fails, who approves rule changes, and what counts as new work. There is no open-ended or round-the-clock promise.</p></details>
+        <details><summary>What if Sunny is unavailable?</summary><p>The rules are documented, the audit leaves an operating procedure your team can run, and support responsibilities are named for each engagement. Where the code runs and who holds it is agreed in writing.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="section-inner">
+    <h2 class="section-title">What is taking too much manual work, or too much guesswork?</h2>
+    <p class="section-subtitle">Bring one problem to a free 20-minute call. We will tell you what we would look at first, or that it is not worth building. No data needed.</p>
+    <div class="hero-buttons">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=operations&utm_content=final" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
+      <a href="/the-ten-second-run" class="hero-cta-secondary">Read the case study</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-cols">
+      <div><h3>Operations</h3><a href="/operations">Operations audit</a><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a></div>
+      <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=operations&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
+      <span>Client identity anonymized. No patient data on this site.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Dashboard slideshow
+(function () {
+  const root = document.getElementById('dshow');
+  if (!root) return;
+  const tabs = [...root.querySelectorAll('.dshow-tab')];
+  const slides = [...root.querySelectorAll('.dslide')];
+  const pauseBtn = document.getElementById('dsPause');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let i = 0, timer = null, paused = true, hover = false;
+
+  // One 7s timeout per slide, restarted on every change, so the timer bar on
+  // the active tab (CSS, keyed to .is-playing) always matches the real advance.
+  function schedule() {
+    clearTimeout(timer);
+    const playing = !paused && !hover;
+    root.classList.remove('is-playing');
+    if (!playing) return;
+    void root.offsetWidth;            // restart the bar animation
+    root.classList.add('is-playing');
+    timer = setTimeout(() => show(i + 1), 7000);
+  }
+  function show(n, focusTab) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, k) => { s.hidden = k !== i; });
+    tabs.forEach((t, k) => {
+      t.setAttribute('aria-selected', k === i ? 'true' : 'false');
+      t.tabIndex = k === i ? 0 : -1;
+    });
+    if (focusTab) tabs[i].focus();
+    schedule();
+  }
+  function setPaused(p) {
+    paused = p;
+    if (pauseBtn) {
+      pauseBtn.textContent = p ? 'Play' : 'Pause';
+      pauseBtn.setAttribute('aria-pressed', p ? 'true' : 'false');
+    }
+    schedule();
+  }
+
+  tabs.forEach((t, k) => {
+    t.addEventListener('click', () => { show(k); setPaused(true); });
+    t.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); show(i + 1, true); setPaused(true); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); show(i - 1, true); setPaused(true); }
+    });
+  });
+  document.getElementById('dsPrev').addEventListener('click', () => { show(i - 1); setPaused(true); });
+  document.getElementById('dsNext').addEventListener('click', () => { show(i + 1); setPaused(true); });
+  if (pauseBtn) pauseBtn.addEventListener('click', () => setPaused(!paused));
+  root.addEventListener('mouseenter', () => { hover = true; schedule(); });
+  root.addEventListener('mouseleave', () => { hover = false; schedule(); });
+  root.addEventListener('focusin', () => { hover = true; schedule(); });
+  root.addEventListener('focusout', () => { hover = false; schedule(); });
+
+  setPaused(paused);
+  show(0);
+})();
+</script>
+<script src="/assets/reveal.js" defer></script>
+<script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
+</body>
+</html>

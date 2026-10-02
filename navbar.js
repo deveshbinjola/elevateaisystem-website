@@ -20,23 +20,28 @@
   // ── Nav links ──
   // Since 2026-09-28 the site has no coach offer, so the Coach Assistant and
   // blog links are gone. "Ops Engine" is the behavioral-health page.
+  // 2026-10-02: general operations first, then the behavioral health group.
   const services = [
-    { href: '/behavioral-health', label: 'Operations (Ops Engine)', desc: 'Census drafting, billing checks, dashboards' },
+    { href: '/operations',        label: 'Operations audit and automation', desc: 'Any business: workflows, integrations, reporting' },
+    { group: 'Behavioral health' },
+    { href: '/behavioral-health', label: 'Ops Engine',              desc: 'Census drafting, billing checks, dashboards' },
     { href: '/websites',          label: 'Website design',          desc: 'Sites a family can act on from a phone' },
-    { href: '/search',            label: 'SEO',       desc: 'Google, Maps and AI assistants' },
-    { href: '/admissions',        label: 'Admissions measurement',  desc: 'Cost per admission, by channel' }
+    { href: '/search',            label: 'SEO',                     desc: 'Google, Maps and AI assistants' },
+    { href: '/admissions',        label: 'Admissions strategy',     desc: 'Research, launch planning, measurement' }
   ];
   const links = [
-    { href: '/the-ten-second-run', label: 'Case study' },
-    { href: '/five-leaks',         label: 'Five leaks' }
+    { href: '/#method',            label: 'How we work' },
+    { href: '/the-ten-second-run', label: 'Case study' }
   ];
   const svcHTML = services.map(function (l) {
+    if (l.group) return '<span class="dropdown-group">' + l.group + '</span>';
     return '<a href="' + l.href + '"><span><b>' + l.label + '</b><span class="dropdown-desc">' + l.desc + '</span></span></a>';
   }).join('');
   const linkHTML = links.map(function (l) {
     return '<a href="' + l.href + '">' + l.label + '</a>';
   }).join('\n      ');
   const mobileSvcHTML = '<span class="mobile-label">Services</span>' + services.map(function (l) {
+    if (l.group) return '<span class="mobile-label">' + l.group + '</span>';
     return '<a href="' + l.href + '" class="mobile-sub">' + l.label + '</a>';
   }).join('');
 
@@ -76,6 +81,7 @@ img, svg, video, canvas, iframe { max-width: 100%; height: auto; }
 .dropdown-menu a:hover { background: var(--bg-alt, #F2F2EE); }
 .dropdown-menu a::after { display: none !important; }
 .dropdown-icon { width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: .75rem; font-weight: 800; flex-shrink: 0; }
+.dropdown-group { display: block; font-size: .6rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--text-faint, #6A6A60); padding: .55rem 1rem .15rem; margin-top: .3rem; border-top: 1px solid var(--border, #E0E0D8); }
 .dropdown-desc { font-size: .72rem; font-weight: 400; color: var(--text-muted, #5A5A6E); margin-top: 2px; }
 .mobile-menu { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 12px; z-index: 101; -webkit-tap-highlight-color: transparent; }
 .mobile-menu span { display: block; width: 26px; height: 3px; background: var(--navy, #0A0F1C); border-radius: 2px; transition: all .3s; }
