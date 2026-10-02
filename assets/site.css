@@ -1161,3 +1161,9 @@ td b{color:var(--navy)}
 .bg-\[\#0A0F1C\] .text-slate-400,.bg-\[\#0A0F1C\] .text-slate-500,.bg-\[\#0A0F1C\] .text-slate-600,
 .bg-slate-900 .text-slate-400,.bg-slate-900 .text-slate-500,
 .bg-slate-800 .text-slate-400,.bg-slate-800 .text-slate-500{color:rgba(255,255,255,.62)!important}
+
+/* Button variants for dark closing sections (2026-10-01): same shape as .hero-cta. */
+.hero-cta-green{background:var(--green);color:var(--navy)!important}
+.hero-cta-green:hover{background:var(--white);color:var(--navy)!important}
+.hero-cta-ghost{background:transparent;color:var(--white)!important;border:2px solid rgba(255,255,255,.25)}
+.hero-cta-ghost:hover{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.5)}

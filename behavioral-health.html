@@ -143,7 +143,7 @@
 <!-- Hero (Superdesign Precision Instrument) -->
 <header class="paper-grid border-b border-[#E0E0D8] pt-28 pb-20 px-8 bg-[#FAFAF8]">
   <div class="max-w-[1200px] mx-auto text-center">
-    <div class="inline-flex items-center gap-2.5 bg-[#F2F2EE] text-[#0A0F1C] text-[0.7rem] font-[800] tracking-[0.14em] uppercase px-4 py-2 border border-[#E0E0D8] mb-10">
+    <div class="inline-flex items-center gap-2.5 bg-[#F2F2EE] text-[#0A0F1C] text-[0.7rem] font-[800] tracking-[0.14em] uppercase px-4 py-2 border border-[#E0E0D8] rounded-full mb-10">
       <iconify-icon icon="lucide:activity" class="text-[#0B6E23]"></iconify-icon>
       IOP and PHP Operations &middot; Founder-Led &middot; Two to Twelve Sites
     </div>
@@ -155,8 +155,8 @@
       At a five-site network, one operations lead spent over a day every week retyping attendance, from Kipu or a paper log, into the billing census their biller works from. Errors surfaced as denials, or as a takeback months later. <b class="text-[#0A0F1C] font-[700] border-b-2 border-[#00F33D]">Nothing here replaces your EHR or your biller.</b>
     </p>
     <div class="flex justify-center gap-5 flex-wrap">
-      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health&utm_content=hero" target="_blank" rel="noopener" class="bg-[#0A0F1C] text-white px-10 py-5 font-[800] text-[1.1rem] uppercase tracking-widest hover:bg-[#1A2035] transition-all">Book a free call</a>
-      <a href="/leak-checklist" class="bg-white text-[#0A0F1C] px-10 py-5 font-[800] text-[1.1rem] uppercase tracking-widest border-2 border-[#0A0F1C] hover:bg-[#F2F2EE] transition-all">Check last month</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health&utm_content=hero" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
+      <a href="/leak-checklist" class="hero-cta-secondary">Check last month</a>
     </div>
     <p class="text-[0.8rem] text-[#6A6A60] mt-10 uppercase tracking-widest font-[600]">
       BAA signed first &middot; Runs local &middot; A person approves every line
@@ -191,54 +191,53 @@
 <section class="bg-[#F2F2EE] py-24 px-8 border-b border-[#E0E0D8]">
   <div class="max-w-[1200px] mx-auto">
     <div class="mb-16">
-      <p class="text-[0.7rem] font-[800] tracking-[0.2em] uppercase text-[#0B6E23] mb-4">Ops Instrument &middot; Diagnosis</p>
+      <p class="text-[0.7rem] font-[800] tracking-[0.2em] uppercase text-[#0B6E23] mb-4">The five leaks</p>
       <h2 class="text-[clamp(2rem,4vw,3.2rem)] font-[800] leading-none tracking-tight text-[#0A0F1C] mb-8">Money leaves a manual census five ways.</h2>
       <p class="text-[1.15rem] text-[#5A5A6E] max-w-[700px] leading-relaxed">
-        Attendance lives in one system (Kipu, Sunwave, or paper logs). Money lives in another (the billing workbook). A person carries it across by hand every week. Errors are inevitable.
+        Attendance lives in one system (Kipu, Sunwave, or paper logs). Money lives in another (the billing workbook). A person carries it across by hand every week, and nothing makes the two agree.
       </p>
     </div>
 
-    <div class="bg-white border border-[#E0E0D8] overflow-x-auto">
+    <div class="bg-white border border-[#E0E0D8] rounded-[12px] overflow-x-auto">
       <table class="w-full">
         <tbody class="divide-y divide-[#E0E0D8]">
           <tr>
             <td class="py-8 px-8 w-[120px]"><div class="leak-chip bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
-            <td class="py-8 px-8 w-[300px]"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 01</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">Unbilled attendance</b></td>
+            <td class="py-8 px-8 w-[300px]"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 01</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] tracking-tight">Unbilled attendance</b></td>
             <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">Delivered, documented, never entered. No claim was ever made, so nothing downstream ever asks.</td>
           </tr>
           <tr>
             <td class="py-8 px-8"><div class="leak-chip bg-[#B45028] text-white">NO NOTE</div></td>
-            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 02</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">Billing above documentation</b></td>
+            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 02</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] tracking-tight">Billing above documentation</b></td>
             <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">A line the chart cannot support. It bills cleanly today and returns later as a clawback.</td>
           </tr>
           <tr>
             <td class="py-8 px-8"><div class="leak-chip bg-[#F4E8C4] text-[#B45028]">2.0h</div></td>
-            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 03</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">Threshold days</b></td>
+            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 03</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] tracking-tight">Threshold days</b></td>
             <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">An IOP day under three hours, a PHP day under five. At the network we studied, paid at about a tenth of full rate. Costs you full price.</td>
           </tr>
           <tr>
             <td class="py-8 px-8"><div class="leak-chip bg-[#8C40B4] text-white">LOC</div></td>
-            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 04</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">LOC Conflicts</b></td>
-            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">A step-up recorded in one system, with an authorization that never caught up. Denied ninety days later.</td>
+            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 04</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] tracking-tight">Level-of-care conflicts</b></td>
+            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">A step-up recorded in one system, with an authorization that never caught up. Often denied months later.</td>
           </tr>
           <tr>
             <td class="py-8 px-8"><div class="leak-chip bg-[#C1282B] text-white">DC</div></td>
-            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 05</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] uppercase tracking-tight">Identity mismatches</b></td>
+            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 05</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] tracking-tight">Identity mismatches</b></td>
             <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">Matched by name instead of record number, or a client discharged last month. Hardest to defend.</td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <div class="mt-12 bg-[#0A0F1C] text-white p-10">
+    <div class="mt-12 bg-[#0A0F1C] text-white p-10 rounded-[12px]">
       <div class="flex items-start gap-8 flex-wrap">
-        <div class="bg-[#C1282B] text-white px-3 py-1 font-[800] text-[0.7rem] tracking-widest uppercase shrink-0">Audit Warning</div>
-        <div class="flex-1 min-w-[240px]">
+                <div class="flex-1 min-w-[240px]">
           <h3 class="text-[1.4rem] font-[800] mb-4">The visibility gap costs more than the billing error.</h3>
           <p class="text-[#C8C8D4] leading-relaxed text-[1.05rem]">
-            You find out at denial time, ninety days late, from someone else's report. Same week, it is a correction. Ninety days in, it is often a denial that is hard to recover. Years later, it can come back as a takeback.
+            Most teams find out at denial time, months later, from someone else's report. Same week, it is a correction. Ninety days in, it is often a denial that is hard to recover. Years later, it can come back as a takeback.
           </p>
-          <a href="/five-leaks" class="inline-block mt-6 text-[#00F33D] font-[800] uppercase tracking-widest text-[0.9rem] hover:underline">Check your leaks this week &rarr;</a>
+          <a href="/five-leaks" class="inline-block mt-6 text-[#00F33D] font-[700] text-[1rem] hover:underline">Check your leaks this week</a>
         </div>
       </div>
     </div>
@@ -393,9 +392,9 @@
 
 <section class="py-24 px-8 bg-[#FAFAF8]">
   <div class="max-w-[1200px] mx-auto">
-    <div class="bg-white border border-[#E0E0D8] p-6 sm:p-10">
+    <div class="bg-white border border-[#E0E0D8] rounded-[12px] p-6 sm:p-10">
       <div class="flex justify-between items-baseline mb-8 flex-wrap gap-3">
-         <h3 class="text-[1.2rem] font-[800] uppercase tracking-tight text-[#0A0F1C]">Current Week Attendance Audit</h3>
+         <h3 class="text-[1.2rem] font-[800] tracking-tight text-[#0A0F1C]">This week&#x27;s attendance, by client</h3>
          <span class="text-[0.7rem] text-[#6A6A60] font-[700] uppercase">Sample &middot; client references only</span>
       </div>
       <p class="text-[0.9rem] text-[#5A5A6E] mb-6 font-[500]">Each cell is a client-day. Full IOP is 3 hours, full PHP is 5. Empty is unbilled. You read the week in one look.</p>
@@ -551,7 +550,7 @@
     </div>
 
     <div class="hero-buttons reveal" style="justify-content:flex-start;margin-top:2rem">
-      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health&utm_content=body" target="_blank" rel="noopener" class="hero-cta">Book a free call</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health&utm_content=body" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
     </div>
     <p class="section-subtitle reveal" style="margin-top:1.1rem">Pricing is flat and quoted on that call. If the audit finds nothing much, I tell you that, you keep the SOP, and we build nothing. That is a good outcome.</p>
   </div>
@@ -614,7 +613,7 @@
       Twenty minutes, free. Walk me through how a session becomes a paid claim at one facility, and I will tell you where I would look first. If you are not a fit, I will say so on that call. And if the audit finds nothing much, you keep the SOP and we build nothing.
     </p>
     <div class="flex justify-center">
-      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health&utm_content=final" target="_blank" rel="noopener" class="bg-[#00F33D] text-[#0A0F1C] px-12 py-5 font-[800] text-[1.1rem] uppercase tracking-widest hover:bg-white transition-all">Book a free call &rarr;</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health&utm_content=final" target="_blank" rel="noopener" class="hero-cta hero-cta-green">Book a free 20-minute call</a>
     </div>
   </div>
 </section>
