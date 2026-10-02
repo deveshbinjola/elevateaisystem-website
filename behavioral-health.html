@@ -4,106 +4,97 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Behavioral Health Billing &amp; Census Automation | Elevate AI Systems</title>
-<meta name="description" content="Custom billing census automation for IOP and PHP programs. Drafts the census from Kipu, Sunwave or paper logs, reconciles it five ways and holds every mismatch for a person. Works alongside your EMR and billing company.">
+<meta name="description" content="Connect attendance, billing census and operational reporting. Custom automation and dashboards for behavioral health groups, built around the systems you already use.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Sunny Binjola">
-<meta name="keywords" content="billing census automation, behavioral health billing errors, IOP PHP threshold billing, treatment network operations, claim denial prevention, census reconciliation, multi-site treatment billing">
 <link rel="canonical" href="https://elevateaisystem.com/behavioral-health">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Billing Census Automation for Behavioral Health | ElevateAI">
-<meta property="og:description" content="Your billing company bills whatever you send them. The engine makes sure what you send is right. IOP and PHP networks, two to twelve sites. BAA first, runs local, never auto-bills.">
+<meta property="og:title" content="Less census retyping. A clearer view of every center.">
+<meta property="og:description" content="Billing census automation and operational dashboards for behavioral health groups with two to twelve locations.">
 <meta property="og:url" content="https://elevateaisystem.com/behavioral-health">
 <meta property="og:site_name" content="Elevate AI Systems">
 <meta property="og:image" content="https://elevateaisystem.com/behavioral-health-og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Less census retyping. A clearer view of every center. Elevate AI Systems.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Billing Census Automation for Behavioral Health">
-<meta name="twitter:description" content="Your billing company bills whatever you send them. The engine makes sure what you send is right.">
+<meta name="twitter:title" content="Less census retyping. A clearer view of every center.">
+<meta name="twitter:description" content="Billing census automation and operational dashboards for behavioral health groups.">
 <meta name="twitter:image" content="https://elevateaisystem.com/behavioral-health-og.png">
+<meta name="twitter:image:alt" content="Less census retyping. A clearer view of every center. Elevate AI Systems.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/brand.css?v=53f6cc22">
-<link rel="stylesheet" href="/assets/site.css?v=83395525">
+<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/svc.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Service","name":"Ops Audit and Billing Engine","serviceType":"Billing census automation and operations audit for multi-site treatment networks","provider":{"@type":"Organization","name":"Elevate AI Systems"},"areaServed":"United States","audience":{"@type":"Audience","audienceType":"Multi-site behavioral health, addiction treatment and outpatient networks with 2 to 12 locations"},"description":"An audit of the weekly billing census against real data, followed by an engine that drafts the census, checks every line against the operator's own rules, and produces an operations worklist plus a leadership dashboard containing no patient data. First call to live in under two months.","offers":{"@type":"Offer","description":"Flat pricing, quoted on the first call once site count and log formats are known. The first call is free."}}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://elevateaisystem.com/"},{"@type":"ListItem","position":2,"name":"Billing census automation","item":"https://elevateaisystem.com/behavioral-health"}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is billing census reconciliation?","acceptedAnswer":{"@type":"Answer","text":"Checking the billing census, the sheet your biller builds claims from, against what actually happened: attendance in your EMR or each site's log, the documentation behind each day, and each client's level of care. Every line that disagrees goes on a list for a person before the census is sent."}},{"@type":"Question","name":"Can you automate this without replacing our EMR?","acceptedAnswer":{"@type":"Answer","text":"Yes. The engine reads what your EMR and sites already produce, through Kipu's API where it is switched on or the exports your team pulls today, and writes the census in your biller's format. Your EMR, your billing company and your claims process stay as they are."}},{"@type":"Question","name":"What happens when attendance records disagree?","acceptedAnswer":{"@type":"Answer","text":"The line is held, not guessed. The engine shows both sources side by side, for example attended 180 minutes but no census entry, and a person decides: correct the census, document it, or hold it. Nothing reaches your biller until that decision is made."}},{"@type":"Question","name":"Does patient data leave our environment?","acceptedAnswer":{"@type":"Answer","text":"No. The tooling runs locally in your environment. Only aggregate counts and patterns travel, with no names, no medical record numbers and no dates of service. A BAA is signed before anything begins."}},{"@type":"Question","name":"What about 42 CFR Part 2?","acceptedAnswer":{"@type":"Answer","text":"Substance use records carry a second federal rule on top of HIPAA, and the updated Part 2 rule has been in force since February 2026. The tooling runs in your environment on your own files and only counts travel. A BAA is signed first, plus a qualified service organization agreement where Part 2 applies. No patient data goes to an ad platform. Your privacy lead decides what the agreements must cover. This is not legal advice."}},{"@type":"Question","name":"Does the system bill claims automatically?","acceptedAnswer":{"@type":"Answer","text":"No, deliberately. It drafts the census and flags exceptions. A person reviews and approves every line before anything reaches your billing company."}},{"@type":"Question","name":"How do we know it works?","acceptedAnswer":{"@type":"Answer","text":"A parallel run. Your person does one normal week by hand, the system does the same week, and the two are compared line by line. You see every agreement and every difference before relying on it."}},{"@type":"Question","name":"How long does it take?","acceptedAnswer":{"@type":"Answer","text":"Two to three weeks for the audit, four to six for the build. From the first call to a live system is typically under two months."}},{"@type":"Question","name":"What does the system produce?","acceptedAnswer":{"@type":"Answer","text":"Two screens. An operations worklist for the billing lead listing the client-days worth reviewing before claims go out, and a leadership dashboard showing census strength against break-even per facility with a trend and projection. The leadership view contains no patient data."}}]}
+{"@context":"https://schema.org","@type":"Service","name":"Behavioral health billing census automation and dashboards","serviceType":"Billing census automation, reconciliation and operational reporting for behavioral health groups","provider":{"@type":"Organization","name":"Elevate AI Systems","url":"https://elevateaisystem.com/"},"areaServed":"US","audience":{"@type":"Audience","audienceType":"Behavioral health and addiction treatment operators with two to twelve locations"},"url":"https://elevateaisystem.com/behavioral-health"}
 </script>
-<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
-<style id="bh-superdesign-instrument">
-  /* Superdesign Precision Instrument helpers only. Does not touch .nav / .hero. */
-  #bh-instrument {
-    --sd-bg: #FAFAF8;
-    --sd-bg-alt: #F2F2EE;
-    --sd-navy: #0A0F1C;
-    --sd-border: #E0E0D8;
-    --sd-heat-over: #0B6E23;
-    --sd-heat-ok: #2E8C40;
-    --sd-heat-warn: #D4A830;
-    --sd-heat-low: #CC6228;
-    --sd-heat-under: #C1282B;
-    --sd-heat-full-bg: #D6E8D6;
-    --sd-heat-under-bg: #F4E8C4;
-    --sd-heat-empty: #E8E6DE;
-    --sd-heat-loc: #8C40B4;
-    --sd-heat-nonote: #B45028;
-    --sd-heat-dc: #C1282B;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    color: var(--sd-navy);
-    -webkit-font-smoothing: antialiased;
-  }
-  #bh-instrument .paper-grid {
-    background-image: radial-gradient(rgba(10,15,28,.08) 1px, transparent 0);
-    background-size: 24px 24px;
-  }
-  #bh-instrument .leak-chip {
-    width: 72px;
-    height: 38px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: 800;
-    font-size: 0.75rem;
-    border-radius: 4px;
-  }
-  #bh-instrument .heat-cell {
-    min-width: 48px;
-    padding: 10px 4px;
-    font-weight: 700;
-    font-size: 0.85rem;
-    text-align: center;
-    border-radius: 2px;
-  }
-  #bh-instrument .week-cell {
-    min-width: 58px;
-    height: 42px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: 700;
-    font-size: 0.8rem;
-    border-radius: 2px;
-  }
-  #bh-instrument .ticket-indicator {
-    width: 4px;
-    height: 100%;
-    position: absolute;
-    left: 0;
-    top: 0;
-  }
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is billing census reconciliation?","acceptedAnswer":{"@type":"Answer","text":"Comparing the attendance your sites record with the billing census your biller works from, line by line, so that services delivered, documented and billed agree before claims are built. Each disagreement is held for a person to review."}},
+{"@type":"Question","name":"Does this replace our EMR or billing company?","acceptedAnswer":{"@type":"Answer","text":"No. It works with agreed inputs and outputs around the systems you keep. We first check whether your existing tools already solve the problem."}},
+{"@type":"Question","name":"Does it submit claims?","acceptedAnswer":{"@type":"Answer","text":"No. Census preparation and discrepancy review are separate from claims submission."}},
+{"@type":"Question","name":"Are all dashboards real time?","acceptedAnswer":{"@type":"Answer","text":"No. Each view should show the source observation date and refresh status. A newly generated report can still contain older source data."}},
+{"@type":"Question","name":"Can it tell us our profit?","acceptedAnswer":{"@type":"Answer","text":"Only with suitable, reconciled financial inputs. Census targets and estimated billed-rate value do not establish profit."}}
+]}
+</script>
+<style>
+/* Ops Engine page. Layout from svc.css. */
+.flow{display:flex;flex-direction:column;gap:.5rem}
+.flow-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem}
+.fnode{border:1px solid var(--border);border-radius:10px;padding:.6rem .7rem;background:var(--bg)}
+.fnode b{display:block;font-size:.8rem;color:var(--navy);line-height:1.3}
+.fnode small{display:block;font-size:.68rem;color:var(--text-muted);line-height:1.35;margin-top:.15rem}
+.fdown{height:20px;position:relative}
+.fdown::before{content:"";position:absolute;left:50%;top:2px;bottom:6px;width:2px;background:var(--text-faint)}
+.fdown::after{content:"";position:absolute;left:calc(50% - 5px);bottom:0;border:5px solid transparent;border-top-color:var(--text-faint);border-bottom:0}
+.fcore{background:var(--navy);color:#fff;border-radius:12px;padding:.9rem 1rem;text-align:center}
+.fcore b{display:block;font-size:.92rem}
+.fcore small{display:block;font-size:.7rem;color:rgba(255,255,255,.6);margin-top:.2rem}
+.flow-out{display:grid;grid-template-columns:1fr 1fr;gap:.45rem}
+.fout{border:1.5px solid var(--navy);border-radius:10px;padding:.65rem .75rem;background:var(--card-bg)}
+.fout b{display:block;font-size:.82rem;color:var(--navy)}
+.fout small{display:block;font-size:.68rem;color:var(--text-muted);margin-top:.15rem;line-height:1.35}
+.fout em{font-style:normal;display:inline-block;margin-top:.4rem;font-size:.58rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--green-dark)}
+
+.cmp td .bar{display:block;height:7px;border-radius:99px;background:var(--bg-alt);overflow:hidden;margin-top:.35rem;min-width:90px}
+.cmp td .bar i{display:block;height:100%;border-radius:99px;background:var(--navy)}
+.cmp td .bar i.low{background:#B23A2E}
+.cmp td.na{color:var(--text-faint);font-style:italic}
+.cmp .fresh{display:inline-flex;align-items:center;gap:.35rem;white-space:nowrap}
+.cmp .fresh::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green-dark)}
+.cmp .fresh.stale::before{background:#C98A12}
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.1rem;font-size:.78rem;line-height:1.5;color:var(--text-muted)}
+.legend b{display:block;color:var(--navy);font-size:.8rem}
+
+.fivechk{list-style:none;padding:0;margin:1.4rem 0 0;counter-reset:ck}
+.fivechk li{counter-increment:ck;display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.6rem;padding:.7rem 0;border-top:1px solid var(--border);font-size:.95rem;line-height:1.5;color:var(--text)}
+.fivechk li::before{content:"0" counter(ck);font-size:.75rem;font-weight:800;color:var(--green-dark);padding-top:.15rem}
+.fivechk li:last-child{border-bottom:1px solid var(--border)}
+
+.evrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12);border-radius:14px;overflow:hidden;margin-top:2rem}
+.evrow>div{background:var(--navy);padding:1.3rem 1.2rem}
+.evrow b{display:block;font-size:1.9rem;font-weight:800;color:var(--green);letter-spacing:-.03em;line-height:1}
+.evrow span{display:block;margin-top:.55rem;font-size:.84rem;line-height:1.5;color:rgba(255,255,255,.7)}
+.evrow small{display:block;margin-top:.5rem;font-size:.72rem;color:rgba(255,255,255,.45);line-height:1.45}
+.dk-status{list-style:none;padding:0;margin:1.8rem 0 0}
+.dk-status li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:1rem;padding:.8rem 0;border-top:1px solid rgba(255,255,255,.12);font-size:.93rem;line-height:1.5;color:rgba(255,255,255,.78)}
+.dk-status .pm-chip{justify-self:start;margin:0}
+.dk-status .pm-chip.pm-build{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+@media(max-width:700px){.evrow{grid-template-columns:1fr}.dk-status li{grid-template-columns:1fr;gap:.35rem}.legend{grid-template-columns:1fr}.flow-row{grid-template-columns:1fr}.flow-out{grid-template-columns:1fr}}
 </style>
-<!-- Compiled Tailwind (was the Play CDN). Rebuild with ./tailwind/build.sh. Kept last in head so utilities win the cascade as before. -->
-<link rel="stylesheet" href="/assets/tw-behavioral-health.css">
 </head>
 <body>
 
 <nav class="nav">
   <div class="nav-in">
-    <a href="/behavioral-health" class="nav-logo">
+    <a href="/" class="nav-logo">
       <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
       <span class="nav-logo-text">Elevate<span>AI</span></span>
     </a>
@@ -138,482 +129,193 @@
 
 <main>
 
-<div id="bh-instrument">
-
-<!-- Hero (Superdesign Precision Instrument) -->
-<header class="paper-grid border-b border-[#E0E0D8] pt-28 pb-20 px-8 bg-[#FAFAF8]">
-  <div class="max-w-[1200px] mx-auto text-center">
-    <div class="inline-flex items-center gap-2.5 bg-[#F2F2EE] text-[#0A0F1C] text-[0.7rem] font-[800] tracking-[0.14em] uppercase px-4 py-2 border border-[#E0E0D8] rounded-full mb-10">
-      <iconify-icon icon="lucide:activity" class="text-[#0B6E23]"></iconify-icon>
-      IOP and PHP Operations &middot; Founder-Led &middot; Two to Twelve Sites
+<header class="sv-hero">
+  <div class="sv-wrap">
+    <div>
+      <p class="sv-eyebrow">Behavioral health operations · Two to twelve locations</p>
+      <h1>Less census retyping. A clearer view of every center.</h1>
+      <p class="sv-lede">We connect attendance records, billing workbooks and available EMR data so your team can review discrepancies and see performance across locations.</p>
+      <p class="sv-body">Billing census automation prepares the work for review. Daily census, executive and clinical dashboards make the available numbers easier to use. Your team keeps responsibility for clinical and billing decisions.</p>
+      <div class="hero-buttons">
+        <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health&utm_content=hero" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
+        <a href="/the-ten-second-run" class="hero-cta-secondary">See the case study</a>
+      </div>
+      <p class="sv-fine">Works alongside your EMR and billing company. It replaces neither, and it never submits claims. A BAA is signed before any patient data is touched.</p>
     </div>
-    <h1 class="text-[#0A0F1C] font-[800] leading-[1.05] tracking-tight text-[clamp(2.4rem,5.5vw,4rem)] max-w-[20ch] mx-auto mb-6">
-      Your billing company bills whatever you send them.
-    </h1>
-    <p class="text-[1.05rem] font-[700] leading-[1.6] text-[#0A0F1C] max-w-[720px] mx-auto mb-4">Custom billing census automation for behavioral health operators. It works alongside your EMR and your billing company; it replaces neither, and it never bills.</p>
-    <p class="text-[1.2rem] font-[500] leading-[1.6] text-[#5A5A6E] max-w-[720px] mx-auto mb-12">
-      At a five-site network, one operations lead spent over a day every week retyping attendance, from Kipu or a paper log, into the billing census their biller works from. Errors surfaced as denials, or as a takeback months later. <b class="text-[#0A0F1C] font-[700] border-b-2 border-[#00F33D]">Nothing here replaces your EHR or your biller.</b>
-    </p>
-    <div class="flex justify-center gap-5 flex-wrap">
-      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health&utm_content=hero" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
-      <a href="/leak-checklist" class="hero-cta-secondary">Check last month</a>
-    </div>
-    <p class="text-[0.8rem] text-[#6A6A60] mt-10 uppercase tracking-widest font-[600]">
-      BAA signed first &middot; Runs local &middot; A person approves every line
-    </p>
-    <p class="text-[0.9rem] mt-6"><a href="/weekly-census-check-demo" class="text-[#0B6E23] font-[700] hover:underline">See an example of a weekly census check</a></p>
+    <figure class="sv-fig">
+      <div class="fig-head"><b>From source records to a decision</b><span class="tag ill">Illustrative</span></div>
+      <div class="flow" role="img" aria-label="Attendance logs, EMR data and the billing workbook flow into documented rules and reconciliation, which produce a census draft with a review list for a person, and operational dashboards for leadership.">
+        <div class="flow-row">
+          <div class="fnode"><b>Attendance</b><small>Site spreadsheets or paper logs</small></div>
+          <div class="fnode"><b>EMR data</b><small>API where access exists, else exports</small></div>
+          <div class="fnode"><b>Billing workbook</b><small>Your biller's format</small></div>
+        </div>
+        <div class="fdown" aria-hidden="true"></div>
+        <div class="fcore"><b>Documented rules and reconciliation</b><small>Your thresholds, rates and site conventions, in config</small></div>
+        <div class="fdown" aria-hidden="true"></div>
+        <div class="flow-out">
+          <div class="fout"><b>Census draft and review list</b><small>Every disagreement held for a person</small><em>A person approves</em></div>
+          <div class="fout"><b>Operational dashboards</b><small>Enrollment, targets, trends, data freshness</small><em>Aggregates only</em></div>
+        </div>
+      </div>
+      <figcaption><span class="fig-n">Fig. 1</span> Inputs vary by client. The implementation is scoped around the records your team actually maintains.</figcaption>
+    </figure>
   </div>
 </header>
 
-<!-- Stat bar -->
-<div class="bg-[#FAFAF8] border-b border-[#E0E0D8] py-16 px-8">
-  <div class="max-w-[1200px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
-    <div class="border-l-2 border-[#0A0F1C] pl-6">
-      <div class="text-[2.5rem] font-[800] tracking-tighter leading-none mb-2 text-[#0A0F1C]">1</div>
-      <div class="text-[0.75rem] font-[700] text-[#5A5A6E] uppercase tracking-widest leading-relaxed">Person holding the <br>census together by hand</div>
-    </div>
-    <div class="border-l-2 border-[#0A0F1C] pl-6">
-      <div class="text-[2.5rem] font-[800] tracking-tighter leading-none mb-2 text-[#0A0F1C]">1.5 days</div>
-      <div class="text-[0.75rem] font-[700] text-[#5A5A6E] uppercase tracking-widest leading-relaxed">Of retyping <br>every single week</div>
-    </div>
-    <div class="border-l-2 border-[#0A0F1C] pl-6">
-      <div class="text-[2.5rem] font-[800] tracking-tighter leading-none mb-2 text-[#0A0F1C]">15%</div>
-      <div class="text-[0.75rem] font-[700] text-[#5A5A6E] uppercase tracking-widest leading-relaxed">Denial rate with <br>no rework visibility</div>
-    </div>
-    <div class="border-l-2 border-[#0A0F1C] pl-6">
-      <div class="text-[2.5rem] font-[800] tracking-tighter leading-none mb-2 text-[#0A0F1C]">6 figures</div>
-      <div class="text-[0.75rem] font-[700] text-[#5A5A6E] uppercase tracking-widest leading-relaxed">A month in ads <br>feeding admissions</div>
-    </div>
-  </div>
-</div>
-
-<!-- Five billing checks table -->
-<section class="bg-[#F2F2EE] py-24 px-8 border-b border-[#E0E0D8]">
-  <div class="max-w-[1200px] mx-auto">
-    <div class="mb-16">
-      <p class="text-[0.7rem] font-[800] tracking-[0.2em] uppercase text-[#0B6E23] mb-4">The five billing checks</p>
-      <h2 class="text-[clamp(2rem,4vw,3.2rem)] font-[800] leading-none tracking-tight text-[#0A0F1C] mb-8">Money leaves a manual census five ways.</h2>
-      <p class="text-[1.15rem] text-[#5A5A6E] max-w-[700px] leading-relaxed">
-        Attendance lives in one system (Kipu, Sunwave, or paper logs). Money lives in another (the billing workbook). A person carries it across by hand every week, and nothing makes the two agree.
-      </p>
-    </div>
-
-    <div class="bg-white border border-[#E0E0D8] rounded-[12px] overflow-x-auto">
-      <table class="w-full">
-        <tbody class="divide-y divide-[#E0E0D8]">
-          <tr>
-            <td class="py-8 px-8 w-[120px]"><div class="leak-chip bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
-            <td class="py-8 px-8 w-[300px]"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 01</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] tracking-tight">Unbilled attendance</b></td>
-            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">Delivered, documented, never entered. No claim was ever made, so nothing downstream ever asks.</td>
-          </tr>
-          <tr>
-            <td class="py-8 px-8"><div class="leak-chip bg-[#B45028] text-white">NO NOTE</div></td>
-            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 02</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] tracking-tight">Billing above documentation</b></td>
-            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">A line the chart cannot support. It bills cleanly today and returns later as a clawback.</td>
-          </tr>
-          <tr>
-            <td class="py-8 px-8"><div class="leak-chip bg-[#F4E8C4] text-[#B45028]">2.0h</div></td>
-            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 03</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] tracking-tight">Threshold days</b></td>
-            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">An IOP day under three hours, a PHP day under five. At the network we studied, paid at about a tenth of full rate. Costs you full price.</td>
-          </tr>
-          <tr>
-            <td class="py-8 px-8"><div class="leak-chip bg-[#8C40B4] text-white">LOC</div></td>
-            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 04</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] tracking-tight">Level-of-care conflicts</b></td>
-            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">A step-up recorded in one system, with an authorization that never caught up. Often denied months later.</td>
-          </tr>
-          <tr>
-            <td class="py-8 px-8"><div class="leak-chip bg-[#C1282B] text-white">DC</div></td>
-            <td class="py-8 px-8"><span class="block text-[0.7rem] font-[800] text-[#6A6A60] mb-1">LEAK 05</span><b class="text-[1.1rem] font-[800] text-[#0A0F1C] tracking-tight">Identity mismatches</b></td>
-            <td class="py-8 px-8 text-[#5A5A6E] leading-relaxed font-[500]">Matched by name instead of record number, or a client discharged last month. Hardest to defend.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="mt-12 bg-[#0A0F1C] text-white p-10 rounded-[12px]">
-      <div class="flex items-start gap-8 flex-wrap">
-                <div class="flex-1 min-w-[240px]">
-          <h3 class="text-[1.4rem] font-[800] mb-4">The visibility gap costs more than the billing error.</h3>
-          <p class="text-[#C8C8D4] leading-relaxed text-[1.05rem]">
-            Most teams find out at denial time, months later, from someone else's report. Same week, it is a correction. Ninety days in, it is often a denial that is hard to recover. Years later, it can come back as a takeback.
-          </p>
-          <a href="/guides/billing-census-checks" class="inline-block mt-6 text-[#00F33D] font-[700] text-[1rem] hover:underline">Run the five billing checks this week</a>
-        </div>
-      </div>
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>01</span><small>Two jobs</small></div>
+    <div>
+      <h2>Two jobs, one connected foundation.</h2>
+      <dl class="sv-dl">
+        <div><dt>Prepare the census<small>For the operations lead</small></dt><dd>Read the attendance your sites record, apply the agreed rules, draft entries in the required format, and surface disagreements for review before claims are built.</dd></div>
+        <div><dt>Make operations visible<small>For leadership</small></dt><dd>Bring available API and spreadsheet data into reporting that shows enrollment, program targets, trends and source freshness. Include break-even comparisons where finance has confirmed the assumptions.</dd></div>
+      </dl>
+      <p class="sv-p sv-gap">APIs are used where suitable access exists, read-only. Exports and spreadsheets remain valid inputs. Nothing is written back to your EMR. Running on Kipu? See <a href="/kipu">custom Kipu reporting</a>.</p>
     </div>
   </div>
 </section>
 
-</div><!-- /bh-instrument pause for live proof section -->
-
-<!-- KEEP live: case study / honesty -->
-<section class="section">
-  <div class="section-inner">
-    <p class="section-label reveal">The proof</p>
-    <h2 class="section-title reveal wide">Over a day of retyping became a review pass.</h2>
-    <p class="section-subtitle reveal">Five facilities, four outpatient. One operations lead. Six figures a month in ad spend feeding admissions.</p>
-    <div class="case-card reveal">
-      <div class="case-header">
-        <p class="case-label">Anonymized · Behavioral health network</p>
-        <h3>What changed</h3>
-      </div>
-      <div class="case-body">
-        <div class="case-columns">
-          <div class="case-col before">
-            <h3>Before</h3>
-            <ul>
-              <li>One person retyping the census for over a day, every week</li>
-              <li>Seven people hunting discrepancies out loud every Monday</li>
-              <li>Errors found after the billing company, or after a denial</li>
-              <li>Four more facilities coming, scaling only by hiring</li>
-            </ul>
-          </div>
-          <div class="case-col after">
-            <h3>After</h3>
-            <ul>
-              <li>The census fills itself. The ops lead validates instead of typing</li>
-              <li>Each director arrives with their list. The meeting is a checklist</li>
-              <li>Caught the same week, while the chart can still be corrected</li>
-              <li>Every facility on the same engine. Headcount flat</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-    <p class="section-subtitle reveal" style="margin-top:1.6rem">Where it stands: the engine runs on three of the four outpatient sites, on real client data. The fourth is moving onto the shared census template first. I do not claim a recovered-dollars number until a full billing cycle proves one.</p>
-    <p class="section-subtitle reveal" style="margin-top:.6rem"><a href="/the-ten-second-run"><b>The full case study, including what I will not claim →</b></a></p>
-  </div>
-</section>
-
-<!-- Problem map: the rest of the work, each with its real status -->
-<section class="section alt" id="map">
-  <div class="section-inner">
-    <p class="section-label reveal">Where the work goes next</p>
-    <h2 class="section-title reveal wide">Census to cash is the first problem, not the only one.</h2>
-    <p class="section-subtitle reveal">What the network above needed after the census, and what multi-site operators are dealing with in 2026. Each one is labelled with how far it actually is.</p>
-    <div class="pm-legend reveal">
-      <span><b class="pm-chip pm-run">Running</b> built, used on real data</span>
-      <span><b class="pm-chip pm-build">In build</b> contracted, underway</span>
-      <span><b class="pm-chip pm-audit">Audit scope</b> we look for it, nothing built</span>
-    </div>
-    <div class="pmap reveal">
-      <div class="pm-row"><div><b class="pm-chip pm-run">Running</b><span class="pm-pips" data-lv="4" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div><h3>Census to cash</h3><p>Attendance drafted into the billing census in your biller's format, checked five ways, with every disagreement held for a person. <i>At the network above: three of four outpatient sites, every week.</i></p></div></div>
-      <div class="pm-row"><div><b class="pm-chip pm-run">Running</b><span class="pm-pips" data-lv="4" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div><h3>The one person who knows the billing</h3><p>The rules move out of one head and into config, with a billing SOP written alongside the operations lead and a log of every correction. <i>At the network above: SOP in draft, corrections log live.</i></p></div></div>
-      <div class="pm-row"><div><b class="pm-chip pm-build">In build</b><span class="pm-pips" data-lv="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div><h3>Opening a new center</h3><p>The website, search and AI-answer visibility, and paid ads for a facility before it opens, with LegitScript certification in place before any paid search runs. <i>At the network above: the next center, underway now.</i> <a href="/websites"><b>Website design</b></a> &middot; <a href="/search"><b>SEO for treatment centers</b></a></p></div></div>
-      <div class="pm-row"><div><b class="pm-chip pm-run">Running</b><span class="pm-pips" data-lv="4" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div><h3>The owner's screens</h3><p>Daily census against each site's targets and break-even, an executive view with estimated value of care and a month-end projection, and clinical outcomes from discharge records. No patient names. <i>At the network above: published to leadership, with the daily census and clinical outcomes rebuilt every morning from Kipu.</i></p></div></div>
-      <div class="pm-row"><div><b class="pm-chip pm-audit">Audit scope</b><span class="pm-pips" data-lv="1" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div><h3>What an admission really costs</h3><p>From first inquiry to collected revenue, measured inside your own systems, by site and by source. Patient data never goes back to an ad platform.</p></div></div>
-      <div class="pm-row"><div><b class="pm-chip pm-audit">Audit scope</b><span class="pm-pips" data-lv="1" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div><h3>Approved days</h3><p>Authorizations about to expire and payer reviews coming up, by site and level of care, seen before they cost treatment days.</p></div></div>
-      <div class="pm-row"><div><b class="pm-chip pm-audit">Audit scope</b><span class="pm-pips" data-lv="1" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div><h3>Billing compliance, early</h3><p>Lines billed above what the notes support, unusual service counts, and gaps in record-number sequences. Alongside your counsel, never instead of them. <i>The first of these already runs inside the census checks.</i></p></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- Owner SaaS dashes: Executive summary + Patterns only -->
-<section class="section">
-  <div class="section-inner">
-    <p class="section-label reveal">What ownership sees</p>
-    <h2 class="section-title reveal wide">Two screens an owner can read on a phone.</h2>
-    <p class="section-subtitle reveal">Aggregate only. No patient names. Census vs break-even, the site going quiet, and the pattern that only shows up across a month.</p>
-    <p class="section-subtitle reveal" style="font-size:.85rem;color:var(--text-faint)">Shown with invented numbers. Nothing below is a real client, and no patient data appears anywhere on this site.</p>
-
-    <div class="dash reveal" style="max-width:560px;margin:2.5rem auto 0">
-      <div class="dash-head">
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>02</span><small>The checks</small></div>
+    <div>
+      <h2>What the checks look for.</h2>
+      <div class="sv-two" style="margin-top:.6rem">
         <div>
-          <p class="dash-title">Executive summary</p>
-          <p class="dash-sub">For ownership. No patient data, ever.</p>
+          <ol class="fivechk">
+            <li>Attendance without a corresponding census entry</li>
+            <li>Entries that need documentation review</li>
+            <li>Short sessions under the agreed billing rules</li>
+            <li>Level-of-care disagreements</li>
+            <li>Identity and episode mismatches</li>
+          </ol>
+          <p class="sv-p" style="margin-top:1.2rem">A flag is a question to investigate, not a verdict. Thresholds and payment rules depend on your contracts and operation; they are not universal reimbursement rules.</p>
+          <p class="sv-p">The detail, with the arithmetic: <a href="/guides/billing-census-checks">the five billing census checks</a>. Or print <a href="/leak-checklist">the one-page checklist</a> and run it on last month.</p>
         </div>
-        <span class="dash-badge">Sample data</span>
+        <figure class="sv-fig flat">
+          <div class="fig-head"><b>Review list</b><span class="tag">Sample</span></div>
+          <table class="xrows" aria-label="Sample review list with four client-days: one attended but not in the census, one short session, one billed with no signed note, one matching.">
+            <thead><tr><th>Date</th><th>Record</th><th class="hide-sm">Log</th><th class="hide-sm">Census</th><th>Flag</th></tr></thead>
+            <tbody>
+              <tr><td>3/8</td><td>R-4417</td><td class="hide-sm">3.0h IOP</td><td class="hide-sm">blank</td><td><span class="xflag miss">Attended, not in census</span></td></tr>
+              <tr><td>3/8</td><td>R-2298</td><td class="hide-sm">2.0h IOP</td><td class="hide-sm">IOP</td><td><span class="xflag warn">Short session</span></td></tr>
+              <tr><td>3/9</td><td>R-7741</td><td class="hide-sm">none</td><td class="hide-sm">IOP</td><td><span class="xflag bad">Needs documentation review</span></td></tr>
+              <tr><td>3/10</td><td>R-5093</td><td class="hide-sm">5.0h PHP</td><td class="hide-sm">PHP</td><td><span class="xflag ok">Matches</span></td></tr>
+            </tbody>
+          </table>
+          <figcaption><span class="fig-n">Fig. 2</span> Patient-level, so it stays inside your environment and never reaches a leadership board. <b>Invented record codes.</b> <a class="sv-link" href="/weekly-census-check-demo">See a full worked example</a></figcaption>
+        </figure>
       </div>
-      <div class="dash-kpis">
-        <div class="dash-kpi"><b>4</b><span>Facilities</span></div>
-        <div class="dash-kpi"><b>100%</b><span>Census vs break-even</span></div>
-        <div class="dash-kpi"><b>&lt;24h</b><span>Data age</span></div>
-      </div>
-      <p class="dash-sub" style="margin-bottom:.9rem">Census strength against break-even, month to date</p>
-      <div class="bar-row"><span class="lab">Fairmont</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="val">112%</span></div>
-      <div class="bar-row"><span class="lab">Northgate</span><span class="bar-track"><span class="bar-fill" style="width:93%"></span></span><span class="val">104%</span></div>
-      <div class="bar-row"><span class="lab">Lakeview</span><span class="bar-track"><span class="bar-fill warn" style="width:87%"></span></span><span class="val">97%</span></div>
-      <div class="bar-row"><span class="lab">Cedar Park</span><span class="bar-track"><span class="bar-fill bad" style="width:79%"></span></span><span class="val">88%</span></div>
-
-      <p class="dash-sub" style="margin:1.3rem 0 .4rem">Network census trend, with projection to month end</p>
-      <svg viewBox="0 0 320 84" width="100%" height="84" role="img" aria-label="Sample census trend with a dashed projection to month end">
-        <line x1="0" y1="42" x2="320" y2="42" stroke="rgba(255,255,255,.14)" stroke-width="1" stroke-dasharray="3 4"/>
-        <polyline points="6,58 58,50 110,54 162,38 214,30" fill="none" stroke="#00FF41" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <polyline points="214,30 266,26 314,22" fill="none" stroke="#00FF41" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round" opacity=".55"/>
-        <circle cx="214" cy="30" r="4" fill="#00FF41"/>
-        <text x="6" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Wk 1</text>
-        <text x="196" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Today</text>
-        <text x="276" y="78" fill="rgba(255,255,255,.4)" font-size="9" font-family="sans-serif">Proj.</text>
-      </svg>
-      <p class="dash-note"><b>Cedar Park has run under break-even for three straight weeks.</b> At this trend it closes the month nine percent short. All aggregate, so it travels to a phone without a single patient name.</p>
-    </div>
-
-    <div class="dash dash-full reveal">
-      <div class="dash-head">
-        <div>
-          <p class="dash-title">Patterns you cannot see one week at a time</p>
-          <p class="dash-sub">Repeat under-threshold attendance this month, by client reference</p>
-        </div>
-        <span class="dash-badge">Sample data</span>
-      </div>
-      <div class="bar-row"><span class="lab">MR-4417</span><span class="bar-track"><span class="bar-fill bad" style="width:100%"></span></span><span class="val">6 days</span></div>
-      <div class="bar-row"><span class="lab">MR-2298</span><span class="bar-track"><span class="bar-fill warn" style="width:67%"></span></span><span class="val">4 days</span></div>
-      <div class="bar-row"><span class="lab">MR-7741</span><span class="bar-track"><span class="bar-fill warn" style="width:50%"></span></span><span class="val">3 days</span></div>
-      <div class="bar-row"><span class="lab">MR-5093</span><span class="bar-track"><span class="bar-fill" style="width:33%"></span></span><span class="val">2 days</span></div>
-      <p class="dash-note">Any single short day looks like nothing. <b>Six from one client in four weeks is not a billing problem, it is an engagement conversation</b> for the site director. Nobody catches that reading one week at a time, which is exactly why nobody was catching it.</p>
-    </div>
-
-    <div class="fitline reveal">
-      <b>Built for</b> two to twelve locations, founder-led, with one operations person and a spreadsheet sitting between the work and the money.
-      <br><span class="no">Not for</span> fifty-site roll-ups, hospital systems, or anyone already live end to end on a modern RCM platform. If that is you, I will say so on the first call.
     </div>
   </div>
 </section>
 
-<!-- Week attendance audit kept from Superdesign (ops week grid) -->
-<div id="bh-instrument-boards">
-<style>
-  #bh-instrument-boards {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    color: #0A0F1C;
-    -webkit-font-smoothing: antialiased;
-  }
-  #bh-instrument-boards .week-cell {
-    min-width: 58px;
-    height: 42px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: 700;
-    font-size: 0.8rem;
-    border-radius: 2px;
-  }
-</style>
-
-<section class="py-24 px-8 bg-[#FAFAF8]">
-  <div class="max-w-[1200px] mx-auto">
-    <div class="bg-white border border-[#E0E0D8] rounded-[12px] p-6 sm:p-10">
-      <div class="flex justify-between items-baseline mb-8 flex-wrap gap-3">
-         <h3 class="text-[1.2rem] font-[800] tracking-tight text-[#0A0F1C]">This week&#x27;s attendance, by client</h3>
-         <span class="text-[0.7rem] text-[#6A6A60] font-[700] uppercase">Sample &middot; client references only</span>
-      </div>
-      <p class="text-[0.9rem] text-[#5A5A6E] mb-6 font-[500]">Each cell is a client-day. Full IOP is 3 hours, full PHP is 5. Empty is unbilled. You read the week in one look.</p>
-
-      <div class="overflow-x-auto">
-        <table class="w-full border-separate border-spacing-[4px]">
-          <thead>
-            <tr class="text-[0.65rem] font-[800] text-[#6A6A60] uppercase tracking-widest text-center">
-              <th class="text-left w-[220px]">Client Ref</th><th>Mon 8</th><th>Tue 9</th><th>Wed 10</th><th>Thu 11</th><th>Fri 12</th>
-            </tr>
-          </thead>
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>03</span><small>Leadership view</small></div>
+    <div>
+      <h2>The questions leadership should be able to answer.</h2>
+      <p class="sv-p">Which programs are below their operating targets? How current is each center's data? Which figures are comparable? What needs review before the next billing handoff?</p>
+      <figure class="sv-fig sv-gap">
+        <div class="fig-head"><b>Centers this morning</b><span class="tag">Sample data</span></div>
+        <table class="sv-table cards cmp">
+          <thead><tr><th>Center</th><th>Enrolled vs target</th><th>Vs break-even</th><th>Source data as of</th></tr></thead>
           <tbody>
-            <tr>
-              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-4417 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site c / iop</span></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">2.0h</div></td>
-              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">1.5h</div></td>
-              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">2.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-            </tr>
-            <tr>
-              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-2298 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site a / php</span></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">5.5h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">5.0h</div></td>
-              <td><div class="week-cell bg-[#8C40B4] text-white">LOC</div></td>
-              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">3.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">5.0h</div></td>
-            </tr>
-            <tr>
-              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-7741 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site b / iop</span></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
-              <td><div class="week-cell bg-[#F4E8C4] text-[#B45028]">2.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-            </tr>
-            <tr>
-              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-5093 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site b / iop</span></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.5h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-            </tr>
-            <tr>
-              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-5502 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site d / iop</span></td>
-              <td><div class="week-cell bg-[#C1282B] text-white">DC</div></td>
-              <td><div class="week-cell bg-[#C1282B] text-white">DC</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
-            </tr>
-            <tr>
-              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-3871 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site b / iop</span></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#B45028] text-white">NO NOTE</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-            </tr>
-            <tr>
-              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-6130 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site b / iop</span></td>
-              <td><div class="week-cell bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#E8E6DE] text-[#6A6A60]">&mdash;</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-            </tr>
-            <tr>
-              <td class="py-3 pr-4 text-[0.75rem] font-[800] text-[#0A0F1C] uppercase">MR-8022 <span class="font-[600] text-[#6A6A60] lowercase ml-2">site a / iop</span></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-              <td><div class="week-cell bg-[#D6E8D6] text-[#0B6E23]">3.0h</div></td>
-            </tr>
+            <tr><td class="lead"><b>Fairmont</b></td><td data-label="Enrolled vs target">42 of 38 · 111%<span class="bar"><i style="width:100%"></i></span></td><td data-label="Vs break-even">112%</td><td data-label="Data as of"><span class="fresh">Today, 7:55</span></td></tr>
+            <tr><td class="lead"><b>Northgate</b></td><td data-label="Enrolled vs target">36 of 35 · 103%<span class="bar"><i style="width:93%"></i></span></td><td data-label="Vs break-even">104%</td><td data-label="Data as of"><span class="fresh">Today, 7:55</span></td></tr>
+            <tr><td class="lead"><b>Lakeview</b></td><td data-label="Enrolled vs target">30 of 31 · 97%<span class="bar"><i style="width:87%"></i></span></td><td data-label="Vs break-even" class="na">Not available</td><td data-label="Data as of"><span class="fresh">Today, 7:55</span></td></tr>
+            <tr><td class="lead"><b>Cedar Park</b></td><td data-label="Enrolled vs target">26 of 32 · 81%<span class="bar"><i class="low" style="width:73%"></i></span></td><td data-label="Vs break-even">88%</td><td data-label="Data as of"><span class="fresh stale">2 days ago</span></td></tr>
           </tbody>
         </table>
-      </div>
-
-      <div class="mt-10 flex flex-wrap gap-x-8 gap-y-4 text-[0.65rem] font-[800] text-[#5A5A6E] uppercase tracking-widest border-t border-[#E0E0D8] pt-6">
-        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#D6E8D6] rounded-sm"></span>Full Day</div>
-        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#F4E8C4] rounded-sm"></span>Under 3h / 5h</div>
-        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#E8E6DE] rounded-sm"></span>Never Entered</div>
-        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#C1282B] rounded-sm"></span>After Discharge</div>
-        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#8C40B4] rounded-sm"></span>LOC vs Auth</div>
-        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#B45028] rounded-sm"></span>No Signed Note</div>
-      </div>
-      <p class="mt-6 text-[0.85rem] font-[600] text-[#5A5A6E]">Every colour has a number or a code in it. Colour without a number is decoration.</p>
+        <div class="legend">
+          <div><b>Target</b>The enrollment target leadership set for each program.</div>
+          <div><b>Break-even</b>Shown only where finance confirmed the cost assumptions. Otherwise it says not available.</div>
+          <div><b>Freshness</b>When the source was last read. A new report can still carry old data.</div>
+        </div>
+        <figcaption><span class="fig-n">Fig. 3</span> Invented centers and numbers. Aggregates only: no names, no record codes.</figcaption>
+      </figure>
+      <p class="sv-p sv-gap">Where confirmed cost assumptions are available, the dashboard can also show position against break-even. Estimated care value, submitted claims, collected cash and profit are different measures. Missing inputs are shown as missing.</p>
     </div>
   </div>
 </section>
-</div><!-- /bh-instrument-boards -->
 
-<!-- KEEP live: trust / honesty -->
-<section class="section dark">
+<section class="sv-sec dark">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>04</span><small>Evidence</small></div>
+    <div>
+      <h2>Evidence from a five-center network.</h2>
+      <div class="evrow">
+        <div><b>~10 sec</b><span>One measured run: a facility-month of 27 tabs and 943 client-days.</span><small>Excludes collecting the source files and human review.</small></div>
+        <div><b>1 week</b><span>Parallel run against the manual census. The operations lead signed off with corrections, which were incorporated.</span><small>Every correction since is logged as a rule.</small></div>
+        <div><b>5 centers</b><span>Daily census and clinical reporting implemented; executive reporting published.</span><small>Read from the EMR's API each morning, read-only.</small></div>
+      </div>
+      <ul class="dk-status">
+        <li><b class="pm-chip pm-run">Running</b><span>Census automation at 3 of 4 outpatient sites. The fourth is moving onto the shared template first.</span></li>
+        <li><b class="pm-chip pm-run">Running</b><span>Daily census, executive and clinical dashboards for all five centers.</span></li>
+        <li><b class="pm-chip pm-build">Not claimed</b><span>Recovered revenue. That needs a financial reconciliation over a full billing cycle, which has not been done.</span></li>
+      </ul>
+      <p class="sv-p sv-gap">Status as of October 1, 2026. The <a href="/the-ten-second-run">case study</a> records the dated rollout and what remains open.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>05</span><small>Prove it</small></div>
+    <div>
+      <h2>Prove it against your existing work.</h2>
+      <p class="sv-p">Before anyone relies on the output, it has to match the work your team already trusts.</p>
+      <ol class="sv-steps" style="--n:4">
+        <li><b>Map one period</b>Take one completed month and document the rules your team applies.</li>
+        <li><b>Generate</b>Draft the census for that month from the same source records.</li>
+        <li><b>Compare</b>Set it beside the census your team built by hand and investigate every difference.</li>
+        <li><b>Agree the line</b>Correct the rules, and agree what must remain a human decision.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt" id="how">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>06</span><small>Engagement</small></div>
+    <div>
+      <h2>How an engagement works.</h2>
+      <div class="sv-three">
+        <div><h3><small>Usually 2 to 3 weeks</small>Audit</h3><p>Inspect sources, map the workflow, identify exceptions and produce a scoped recommendation and a billing SOP your team can run. Quoted flat and credited toward the build.</p></div>
+        <div><h3><small>Usually 4 to 6 weeks</small>Build</h3><p>Implement the agreed census and reporting workflows, document their rules, and validate them with your team against a period you trust.</p></div>
+        <div><h3><small>Agreed at handoff</small>Support</h3><p>Refresh schedules, failure handling, rule changes and who is responsible for review.</p></div>
+      </div>
+      <p class="sv-p sv-gap">Timing and price follow the scope. If the existing workflow already meets your needs, the audit should say so.</p>
+      <p class="sv-p"><b>A fit:</b> two to twelve locations, founder-led, one operations person and a spreadsheet between the work and the money. <b>Not a fit:</b> fifty-site groups, hospital systems, or anyone already live end to end on a modern revenue-cycle platform.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>07</span><small>Questions</small></div>
+    <div>
+      <h2>What operators ask first.</h2>
+      <div class="faq">
+        <details><summary>What is billing census reconciliation?</summary><p>Comparing the attendance your sites record with the billing census your biller works from, line by line, so that services delivered, documented and billed agree before claims are built. Each disagreement is held for a person to review.</p></details>
+        <details><summary>Does this replace our EMR or billing company?</summary><p>No. It works with agreed inputs and outputs around the systems you keep. We first check whether your existing tools already solve the problem.</p></details>
+        <details><summary>Does it submit claims?</summary><p>No. Census preparation and discrepancy review are separate from claims submission.</p></details>
+        <details><summary>Are all dashboards real time?</summary><p>No. Each view should show the source observation date and refresh status. A newly generated report can still contain older source data.</p></details>
+        <details><summary>Can it tell us our profit?</summary><p>Only with suitable, reconciled financial inputs. Census targets and estimated billed-rate value do not establish profit.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
   <div class="section-inner">
-    <p class="section-label reveal">The part that matters</p>
-    <h2 class="section-title reveal">You do not have to trust it.</h2>
-    <p class="philosophy-quote reveal">Operators should not hand revenue to automation on faith, and I would not ask you to. The system proves itself against your own work before you rely on it.</p>
-    <div class="prose reveal" style="margin-top:2rem">
-      <h3>It grades itself first</h3>
-      <p>Everywhere your person already filled a cell, the engine composes its own answer and compares. That agreement rate is the trust number, and you see it before anything goes live. <b>First real run at the network above: 637 entries, zero conflicts.</b></p>
-      <h3>Then you run them side by side</h3>
-      <p>Your person does one normal week by hand. The system does the same week. You read every agreement and every difference. <b>The diff decides, not me.</b> At that network, the client proposed the parallel run themselves. The operations lead ran it and signed off with three notes, and all three were in the engine the same day.</p>
-      <h3>The disagreements are findings</h3>
-      <p>At another site in the same network, 430 entries matched the operations lead's own work. Most of the ones that did not were real: services documented and never billed, and days billed at a higher tier than the attendance log supports. A disagreement goes on a list for a person, never straight into the census.</p>
-      <h3>Every correction becomes a rule</h3>
-      <p>When a person changes something the engine produced, the change is logged with the rule it became and a check that the rule is still in the code. Sixteen corrections so far, reviewed every week, so a fix made once is checked on every run after it.</p>
-    </div>
-  </div>
-</section>
-
-<!-- KEEP live: how it works -->
-<section class="section" id="how">
-  <div class="section-inner">
-    <p class="section-label reveal">How it works</p>
-    <h2 class="section-title reveal wide">From first call to live in under two months.</h2>
-    <p class="section-subtitle reveal">The audit reads your actual data and tells you where the money goes. The build turns those findings into the engine and the two dashboards. Nothing is guessed, because the audit is what scopes the build.</p>
-
-    <div class="phase-grid">
-      <div class="phase-card reveal">
-        <span class="phase-connector"></span>
-                <h3>Ops Audit</h3>
-        <p class="price">Two to three weeks</p>
-        <p>Your real census, not a demo. Ends with the leaks quantified and a billing SOP your team can run without the person who normally does it.</p>
-      </div>
-      <div class="phase-card reveal">
-        <span class="phase-connector"></span>
-                <h3>Ops Engine</h3>
-        <p class="price">Four to six weeks</p>
-        <p>Your rules go into config: rates, tiers, thresholds, and each site's spreadsheet dialect. It fills the census in your exact format and builds both dashboards.</p>
-      </div>
-      <div class="phase-card reveal">
-                <h3>Ongoing support</h3>
-        <p class="price">Then it just runs</p>
-        <p>Runs every morning, your list waiting before the day starts. Rules recalibrated as payers move, new facilities onto the same engine.</p>
-      </div>
-    </div>
-
-    <div class="pull reveal">
-      <h3>Why it goes this fast</h3>
-      <p>Nothing gets replaced. No new platform, no migration. It reads the spreadsheets and logs you already keep, in the formats your sites already use, and writes into the census your billing company already reads.</p>
-      <p><b>The slow part of most software projects is change management, and there is almost none here.</b> The people doing the work keep doing it in the same place. What changes is that they review instead of retype.</p>
-    </div>
-
-    <div class="trustline reveal">
-      <span><b>BAA</b> signed first</span>
-      <span><b>Runs local</b>, on your files</span>
-      <span><b>No PHI travels</b>, counts only</span>
-      <span><b>HIPAA and Part 2</b>, records stay put</span>
-      <span><b>Never auto-bills</b>, you approve</span>
-    </div>
-
-    <div class="hero-buttons reveal" style="justify-content:flex-start;margin-top:2rem">
-      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health&utm_content=body" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
-    </div>
-    <p class="section-subtitle reveal" style="margin-top:1.1rem">Pricing is flat and quoted on that call. If the audit finds nothing much, I tell you that, you keep the SOP, and we build nothing. That is a good outcome.</p>
-  </div>
-</section>
-
-<!-- KEEP live: estimator door -->
-<section class="section" id="estimate">
-  <div class="section-inner">
-    <p class="section-label reveal">The arithmetic</p>
-    <h2 class="section-title reveal">Run it on your own numbers.</h2>
-    <p class="section-subtitle reveal">I will not tell you what you are losing. The estimator lives in the billing census checks guide. It computes in the browser and is sent nowhere. The $391,176 figure there is an example on sample inputs, not a finding.</p>
-    <div class="door reveal">
-      <div class="door-txt">
-        <h3>One estimator. In the billing guide.</h3>
-        <p>Put your figures in there. Nothing is stored or sent.</p>
-      </div>
-      <a href="/guides/billing-census-checks#estimate" class="hero-cta-secondary">Open the estimator</a>
-    </div>
-  </div>
-</section>
-
-<!-- KEEP live: FAQ -->
-<section class="section alt">
-  <div class="section-inner">
-    <p class="section-label reveal">Questions</p>
-    <h2 class="section-title reveal">What operators ask first.</h2>
-    <div class="faq reveal">
-      <details><summary>What is billing census reconciliation?</summary><p>Checking the billing census, the sheet your biller builds claims from, against what actually happened: attendance in your EMR or each site&#x27;s log, the documentation behind each day, and each client&#x27;s level of care. Every line that disagrees goes on a list for a person before the census is sent.</p></details>
-      <details><summary>Can you automate this without replacing our EMR?</summary><p>Yes. The engine reads what your EMR and sites already produce, through Kipu&#x27;s API where it is switched on or the exports your team pulls today, and writes the census in your biller&#x27;s format. Your EMR, your billing company and your claims process stay as they are.</p></details>
-      <details><summary>What happens when attendance records disagree?</summary><p>The line is held, not guessed. The engine shows both sources side by side, for example attended 180 minutes but no census entry, and a person decides: correct the census, document it, or hold it. Nothing reaches your biller until that decision is made.</p></details>
-      <details><summary>We already have a billing company.</summary><p>Keep them. They bill what you send. This makes sure what you send is right, and at the network above, the billing company liked it, because their input got cleaner.</p></details>
-      <details><summary>We already run Kipu, or Kipu RCM, or CMD.</summary><p>Good. Keep those too. Between attendance in your EMR and the file your biller reads, a person still carries the week across by hand. This checks that week before it leaves the building. Nothing gets replaced. Where Kipu's API is switched on, we read the census from it directly, read-only, so nobody downloads an export. At the network above, every center now runs that way.</p></details>
-      <details><summary>Are you another AI note vendor?</summary><p>No. We do not write clinical notes and we do not touch claims. The engine drafts the census from attendance you already recorded, runs five checks, and holds the ugly lines for a person to decide.</p></details>
-      <details><summary>Our data is too sensitive for AI.</summary><p>Agreed, which is why in the setup we run, patient-level data stays in your infrastructure. Local scripts, BAA signed, only totals leave. Ask any vendor where the data physically goes. Any other arrangement would need a written agreement with you first.</p></details>
-      <details><summary>What about 42 CFR Part 2?</summary><p>Substance use records carry a second federal rule on top of HIPAA, and the updated Part 2 rule has been in force since February 2026. That is why the records stay where they already live: the tooling runs in your environment, on your own files, and only counts travel. A BAA is signed first, plus a qualified service organization agreement where Part 2 applies. No patient data goes to an ad platform either, including to measure ads. Your privacy lead decides what the agreements must cover. This is not legal advice.</p></details>
-      <details><summary>We are too messy, and every site does it differently.</summary><p>Messy is the qualification, not the disqualification. If your spreadsheets were clean you would not need me. Each site has its own dialect of colours, time slots and naming, and the parser learns all of them before anyone talks about standardising.</p></details>
-      <details><summary>How do we know it works?</summary><p>Parallel run. Your person does one normal week by hand, the system does the same week, and we compare line by line before you rely on it.</p></details>
-      <details><summary>What if our billing person leaves?</summary><p>That is the real risk today, and a reason to start rather than wait. The rules come out of their head into config, plus an SOP we write together. The system runs the rules and a human confirms the edge cases.</p></details>
-      <details><summary>What does it cost?</summary><p>The audit is quoted flat before you commit, on the free call. The engine is a flat build, quoted after the audit, and the audit is credited toward it. If the audit finds nothing much, you keep the SOP and buy nothing.</p></details>
-      <details><summary>Who does the work?</summary><p>I do. Sunny Binjola. The person writing the code is the person on your calls.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- KEEP live: who -->
-<section class="section">
-  <div class="section-inner">
-    <figure class="who reveal">
-      <img src="/sunny-560.jpg" alt="Sunny Binjola" width="120" height="120" loading="lazy">
-      <p><b>Sunny Binjola.</b> I sat with the operations lead, asked what actually goes wrong every week, and wrote the five checks from the answers. A decade as a software engineer before this. The person writing the code is the person on your calls, and the person reading your first month.</p>
-    </figure>
-  </div>
-</section>
-
-<!-- Closing CTA (Superdesign look) -->
-<section class="bg-[#0A0F1C] py-28 px-8 text-center text-white relative overflow-hidden" style="font-family:'Plus Jakarta Sans',sans-serif">
-  <div class="max-w-[800px] mx-auto relative z-10">
-    <h2 class="text-[clamp(2rem,4vw,3.5rem)] font-[800] leading-tight tracking-tight mb-8">Bring one completed month.</h2>
-    <p class="text-[1.2rem] text-[#C8C8D4] mb-12 leading-relaxed">
-      Twenty minutes, free. Walk me through how a session becomes a paid claim at one facility, and I will tell you where I would look first. If you are not a fit, I will say so on that call. And if the audit finds nothing much, you keep the SOP and we build nothing.
-    </p>
-    <div class="flex justify-center">
-      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health&utm_content=final" target="_blank" rel="noopener" class="hero-cta hero-cta-green">Book a free 20-minute call</a>
+    <h2 class="section-title">Show us where the week gets copied by hand.</h2>
+    <p class="section-subtitle">Start with a walkthrough of one center's workflow. No patient files are needed for the introductory call.</p>
+    <div class="hero-buttons">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health&utm_content=final" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
+      <a href="/guides/billing-census-checks" class="hero-cta-secondary">Explore the billing checks</a>
     </div>
   </div>
 </section>
@@ -623,10 +325,9 @@
 <footer class="footer">
   <div class="footer-in">
     <div class="footer-cols">
-      <div><h3>Behavioral health</h3><a href="/behavioral-health">Overview</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/leak-checklist">Billing checklist</a></div>
+      <div><h3>Operations</h3><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a></div>
       <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
-      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health&utm_content=footer" target="_blank" rel="noopener">Book a call</a></div>
-            <div><h3>Contact</h3><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
     </div>
     <div class="footer-bot">
       <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
@@ -634,7 +335,8 @@
     </div>
   </div>
 </footer>
-<script src="/assets/reveal.js?v=0a454e04" defer></script>
+
+<script src="/assets/reveal.js" defer></script>
 <script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
 </body>
 </html>

@@ -14,9 +14,9 @@ TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 printf '@tailwind base;\n@tailwind components;\n@tailwind utilities;\n' > "$TMP/in.css"
 
-# five-leaks and the-ten-second-run moved to site.css on 2026-10-01; the old
+# five-leaks, the-ten-second-run and behavioral-health moved to site.css (+svc.css) on 2026-10-01; the old
 # five-leaks content now lives at guides/billing-census-checks.
-for p in index behavioral-health leak-checklist guides/billing-census-checks; do
+for p in index leak-checklist guides/billing-census-checks; do
   n="$(basename "$p")"
   pf=false; [ "$p" = index ] && pf=true
   printf 'module.exports={content:["%s/%s.html"],corePlugins:{preflight:%s}}\n' "$SITE" "$p" "$pf" > "$TMP/cfg-$n.js"
