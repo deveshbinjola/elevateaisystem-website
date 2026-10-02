@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Billing Census Automation for Behavioral Health | ElevateAI</title>
-<meta name="description" content="Your billing company bills whatever you send them. The Ops Engine drafts the billing census from attendance in Kipu, Sunwave or paper logs, runs five checks, and holds the ugly lines for a person. For IOP and PHP networks, two to twelve sites. BAA first, runs local, never auto-bills.">
+<title>Behavioral Health Billing &amp; Census Automation | Elevate AI Systems</title>
+<meta name="description" content="Custom billing census automation for IOP and PHP programs. Drafts the census from Kipu, Sunwave or paper logs, reconciles it five ways and holds every mismatch for a person. Works alongside your EMR and billing company.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Sunny Binjola">
 <meta name="keywords" content="billing census automation, behavioral health billing errors, IOP PHP threshold billing, treatment network operations, claim denial prevention, census reconciliation, multi-site treatment billing">
@@ -31,13 +31,7 @@
 {"@context":"https://schema.org","@type":"Service","name":"Ops Audit and Billing Engine","serviceType":"Billing census automation and operations audit for multi-site treatment networks","provider":{"@type":"Organization","name":"Elevate AI Systems"},"areaServed":"United States","audience":{"@type":"Audience","audienceType":"Multi-site behavioral health, addiction treatment and outpatient networks with 2 to 12 locations"},"description":"An audit of the weekly billing census against real data, followed by an engine that drafts the census, checks every line against the operator's own rules, and produces an operations worklist plus a leadership dashboard containing no patient data. First call to live in under two months.","offers":{"@type":"Offer","description":"Flat pricing, quoted on the first call once site count and log formats are known. The first call is free."}}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Does patient data leave our environment?","acceptedAnswer":{"@type":"Answer","text":"No. The tooling runs locally in your environment. Only aggregate counts and patterns travel, with no names, no medical record numbers and no dates of service. A BAA is signed before anything begins."}},
-{"@type":"Question","name":"What about 42 CFR Part 2?","acceptedAnswer":{"@type":"Answer","text":"Substance use records carry a second federal rule on top of HIPAA, and the updated Part 2 rule has been in force since February 2026. The tooling runs in your environment on your own files and only counts travel. A BAA is signed first, plus a qualified service organization agreement where Part 2 applies. No patient data goes to an ad platform. Your privacy lead decides what the agreements must cover. This is not legal advice."}},
-{"@type":"Question","name":"Does the system bill claims automatically?","acceptedAnswer":{"@type":"Answer","text":"No, deliberately. It drafts the census and flags exceptions. A person reviews and approves every line before anything reaches your billing company."}},
-{"@type":"Question","name":"How do we know it works?","acceptedAnswer":{"@type":"Answer","text":"A parallel run. Your person does one normal week by hand, the system does the same week, and the two are compared line by line. You see every agreement and every difference before relying on it."}},
-{"@type":"Question","name":"How long does it take?","acceptedAnswer":{"@type":"Answer","text":"Two to three weeks for the audit, four to six for the build. From the first call to a live system is typically under two months."}},
-{"@type":"Question","name":"What does the system produce?","acceptedAnswer":{"@type":"Answer","text":"Two screens. An operations worklist for the billing lead listing the client-days worth reviewing before claims go out, and a leadership dashboard showing census strength against break-even per facility with a trend and projection. The leadership view contains no patient data."}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is billing census reconciliation?","acceptedAnswer":{"@type":"Answer","text":"Checking the billing census, the sheet your biller builds claims from, against what actually happened: attendance in your EMR or each site's log, the documentation behind each day, and each client's level of care. Every line that disagrees goes on a list for a person before the census is sent."}},{"@type":"Question","name":"Can you automate this without replacing our EMR?","acceptedAnswer":{"@type":"Answer","text":"Yes. The engine reads what your EMR and sites already produce, through Kipu's API where it is switched on or the exports your team pulls today, and writes the census in your biller's format. Your EMR, your billing company and your claims process stay as they are."}},{"@type":"Question","name":"What happens when attendance records disagree?","acceptedAnswer":{"@type":"Answer","text":"The line is held, not guessed. The engine shows both sources side by side, for example attended 180 minutes but no census entry, and a person decides: correct the census, document it, or hold it. Nothing reaches your biller until that decision is made."}},{"@type":"Question","name":"Does patient data leave our environment?","acceptedAnswer":{"@type":"Answer","text":"No. The tooling runs locally in your environment. Only aggregate counts and patterns travel, with no names, no medical record numbers and no dates of service. A BAA is signed before anything begins."}},{"@type":"Question","name":"What about 42 CFR Part 2?","acceptedAnswer":{"@type":"Answer","text":"Substance use records carry a second federal rule on top of HIPAA, and the updated Part 2 rule has been in force since February 2026. The tooling runs in your environment on your own files and only counts travel. A BAA is signed first, plus a qualified service organization agreement where Part 2 applies. No patient data goes to an ad platform. Your privacy lead decides what the agreements must cover. This is not legal advice."}},{"@type":"Question","name":"Does the system bill claims automatically?","acceptedAnswer":{"@type":"Answer","text":"No, deliberately. It drafts the census and flags exceptions. A person reviews and approves every line before anything reaches your billing company."}},{"@type":"Question","name":"How do we know it works?","acceptedAnswer":{"@type":"Answer","text":"A parallel run. Your person does one normal week by hand, the system does the same week, and the two are compared line by line. You see every agreement and every difference before relying on it."}},{"@type":"Question","name":"How long does it take?","acceptedAnswer":{"@type":"Answer","text":"Two to three weeks for the audit, four to six for the build. From the first call to a live system is typically under two months."}},{"@type":"Question","name":"What does the system produce?","acceptedAnswer":{"@type":"Answer","text":"Two screens. An operations worklist for the billing lead listing the client-days worth reviewing before claims go out, and a leadership dashboard showing census strength against break-even per facility with a trend and projection. The leadership view contains no patient data."}}]}
 </script>
 <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
 <style id="bh-superdesign-instrument">
@@ -118,8 +112,8 @@
         <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn is-current">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
         <div class="nav-dd-menu">
           <a href="/behavioral-health" class="is-current"><b>Operations (Ops Engine)</b><span>Census drafting, billing checks, dashboards</span></a>
-          <a href="/websites"><b>Website builds</b><span>Sites a family can act on from a phone</span></a>
-          <a href="/search"><b>Search visibility</b><span>Google, Maps and AI assistants</span></a>
+          <a href="/websites"><b>Website design</b><span>Sites a family can act on from a phone</span></a>
+          <a href="/search"><b>SEO</b><span>Google, Maps and AI assistants</span></a>
           <a href="/admissions"><b>Admissions measurement</b><span>Cost per admission, by channel</span></a>
         </div>
       </div>
@@ -132,8 +126,8 @@
         <div class="nav-mob-panel">
           <small>Services</small>
           <a href="/behavioral-health" class="sub">Operations (Ops Engine)</a>
-          <a href="/websites" class="sub">Website builds</a>
-          <a href="/search" class="sub">Search visibility</a>
+          <a href="/websites" class="sub">Website design</a>
+          <a href="/search" class="sub">SEO</a>
           <a href="/admissions" class="sub">Admissions measurement</a>
           <a href="/the-ten-second-run">Case study</a>
           <a href="/five-leaks">Five leaks</a>
@@ -158,6 +152,7 @@
     <h1 class="text-[#0A0F1C] font-[800] leading-[1.05] tracking-tight text-[clamp(2.4rem,5.5vw,4rem)] max-w-[20ch] mx-auto mb-6">
       Your billing company bills whatever you send them.
     </h1>
+    <p class="text-[1.05rem] font-[700] leading-[1.6] text-[#0A0F1C] max-w-[720px] mx-auto mb-4">Custom billing census automation for behavioral health operators. It works alongside your EMR and your billing company; it replaces neither, and it never bills.</p>
     <p class="text-[1.2rem] font-[500] leading-[1.6] text-[#5A5A6E] max-w-[720px] mx-auto mb-12">
       At a five-site network, one operations lead spent over a day every week retyping attendance, from Kipu or a paper log, into the billing census their biller works from. Errors surfaced as denials, or as a takeback months later. <b class="text-[#0A0F1C] font-[700] border-b-2 border-[#00F33D]">Nothing here replaces your EHR or your biller.</b>
     </p>
@@ -168,6 +163,7 @@
     <p class="text-[0.8rem] text-[#6A6A60] mt-10 uppercase tracking-widest font-[600]">
       BAA signed first &middot; Runs local &middot; A person approves every line
     </p>
+    <p class="text-[0.9rem] mt-6"><a href="/weekly-census-check-demo" class="text-[#0B6E23] font-[700] hover:underline">See an example of a weekly census check</a></p>
   </div>
 </header>
 
@@ -306,7 +302,7 @@
     <div class="pmap reveal">
       <div class="pm-row"><div><b class="pm-chip pm-run">Running</b><span class="pm-pips" data-lv="4" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div><h3>Census to cash</h3><p>Attendance drafted into the billing census in your biller's format, checked five ways, with every disagreement held for a person. <i>At the network above: three of four outpatient sites, every week.</i></p></div></div>
       <div class="pm-row"><div><b class="pm-chip pm-run">Running</b><span class="pm-pips" data-lv="4" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div><h3>The one person who knows the billing</h3><p>The rules move out of one head and into config, with a billing SOP written alongside the operations lead and a log of every correction. <i>At the network above: SOP in draft, corrections log live.</i></p></div></div>
-      <div class="pm-row"><div><b class="pm-chip pm-build">In build</b><span class="pm-pips" data-lv="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div><h3>Opening a new center</h3><p>The website, search and AI-answer visibility, and paid ads for a facility before it opens, with LegitScript certification in place before any paid search runs. <i>At the network above: the next center, underway now.</i> <a href="/websites"><b>Website builds</b></a> &middot; <a href="/search"><b>Search and AI visibility</b></a></p></div></div>
+      <div class="pm-row"><div><b class="pm-chip pm-build">In build</b><span class="pm-pips" data-lv="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div><h3>Opening a new center</h3><p>The website, search and AI-answer visibility, and paid ads for a facility before it opens, with LegitScript certification in place before any paid search runs. <i>At the network above: the next center, underway now.</i> <a href="/websites"><b>Website design</b></a> &middot; <a href="/search"><b>SEO for treatment centers</b></a></p></div></div>
       <div class="pm-row"><div><b class="pm-chip pm-run">Running</b><span class="pm-pips" data-lv="4" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div><h3>The owner's screens</h3><p>Daily census against each site's targets and break-even, an executive view with estimated value of care and a month-end projection, and clinical outcomes from discharge records. No patient names. <i>At the network above: published to leadership, with the daily census and clinical outcomes rebuilt every morning from Kipu.</i></p></div></div>
       <div class="pm-row"><div><b class="pm-chip pm-audit">Audit scope</b><span class="pm-pips" data-lv="1" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div><h3>What an admission really costs</h3><p>From first inquiry to collected revenue, measured inside your own systems, by site and by source. Patient data never goes back to an ad platform.</p></div></div>
       <div class="pm-row"><div><b class="pm-chip pm-audit">Audit scope</b><span class="pm-pips" data-lv="1" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div><h3>Approved days</h3><p>Authorizations about to expire and payer reviews coming up, by site and level of care, seen before they cost treatment days.</p></div></div>
@@ -585,6 +581,9 @@
     <p class="section-label reveal">Questions</p>
     <h2 class="section-title reveal">What operators ask first.</h2>
     <div class="faq reveal">
+      <details><summary>What is billing census reconciliation?</summary><p>Checking the billing census, the sheet your biller builds claims from, against what actually happened: attendance in your EMR or each site&#x27;s log, the documentation behind each day, and each client&#x27;s level of care. Every line that disagrees goes on a list for a person before the census is sent.</p></details>
+      <details><summary>Can you automate this without replacing our EMR?</summary><p>Yes. The engine reads what your EMR and sites already produce, through Kipu&#x27;s API where it is switched on or the exports your team pulls today, and writes the census in your biller&#x27;s format. Your EMR, your billing company and your claims process stay as they are.</p></details>
+      <details><summary>What happens when attendance records disagree?</summary><p>The line is held, not guessed. The engine shows both sources side by side, for example attended 180 minutes but no census entry, and a person decides: correct the census, document it, or hold it. Nothing reaches your biller until that decision is made.</p></details>
       <details><summary>We already have a billing company.</summary><p>Keep them. They bill what you send. This makes sure what you send is right, and at the network above, the billing company liked it, because their input got cleaner.</p></details>
       <details><summary>We already run Kipu, or Kipu RCM, or CMD.</summary><p>Good. Keep those too. Between attendance in your EMR and the file your biller reads, a person still carries the week across by hand. This checks that week before it leaves the building. Nothing gets replaced. Where Kipu's API is switched on, we read the census from it directly, read-only, so nobody downloads an export. At the network above, every center now runs that way.</p></details>
       <details><summary>Are you another AI note vendor?</summary><p>No. We do not write clinical notes and we do not touch claims. The engine drafts the census from attendance you already recorded, runs five checks, and holds the ugly lines for a person to decide.</p></details>
@@ -628,7 +627,7 @@
   <div class="footer-in">
     <div class="footer-cols">
       <div><h3>Behavioral health</h3><a href="/behavioral-health">Overview</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/leak-checklist">Leak checklist</a></div>
-      <div><h3>Getting found</h3><a href="/websites">Website builds</a><a href="/search">Search and AI visibility</a><a href="/admissions">Admissions measurement</a></div>
+      <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
       <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=behavioral-health&utm_content=footer" target="_blank" rel="noopener">Book a call</a></div>
             <div><h3>Contact</h3><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
     </div>

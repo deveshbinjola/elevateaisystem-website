@@ -1141,3 +1141,9 @@ td b{color:var(--navy)}
 .section.tight .section-title{font-size:clamp(1.45rem,2.8vw,2.05rem);max-width:28ch;margin-bottom:.6rem}
 .section.tight .faq{margin-top:1.4rem}
 @media(max-width:560px){.section.tight{padding:3rem 1.1rem}}
+
+/* ===== Plain service lines (2026-10-01) =====
+   One sentence under a memorable headline that says exactly what the service is. */
+.hero-plain{max-width:640px;margin:-.3rem auto 1rem;font-size:clamp(1rem,1.5vw,1.12rem);font-weight:700;line-height:1.5;color:var(--navy);text-wrap:balance}
+.demo-intro{max-width:760px;margin:0 0 1.8rem;font-size:1.05rem;line-height:1.6;color:var(--text-muted)}
+.demo-intro b{color:var(--navy)}

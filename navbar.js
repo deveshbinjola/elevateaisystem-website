@@ -22,8 +22,8 @@
   // blog links are gone. "Ops Engine" is the behavioral-health page.
   const services = [
     { href: '/behavioral-health', label: 'Operations (Ops Engine)', desc: 'Census drafting, billing checks, dashboards' },
-    { href: '/websites',          label: 'Website builds',          desc: 'Sites a family can act on from a phone' },
-    { href: '/search',            label: 'Search visibility',       desc: 'Google, Maps and AI assistants' },
+    { href: '/websites',          label: 'Website design',          desc: 'Sites a family can act on from a phone' },
+    { href: '/search',            label: 'SEO',       desc: 'Google, Maps and AI assistants' },
     { href: '/admissions',        label: 'Admissions measurement',  desc: 'Cost per admission, by channel' }
   ];
   const links = [
