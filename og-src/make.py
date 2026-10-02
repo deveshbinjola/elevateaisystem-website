@@ -1,0 +1,70 @@
+"""Render 1200x630 share images in the existing behavioral-health-og.png style."""
+import html, subprocess, pathlib
+
+OUT = pathlib.Path('/Users/sunnybinjola/Desktop/Jarvis/elevate-ai-project/Website')
+HERE = pathlib.Path(__file__).parent
+CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+
+LEAF = ('<svg width="34" height="34" viewBox="0 0 48 48" fill="none"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/>'
+        '<path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/>'
+        '<path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>')
+
+CARDS = [
+    ('behavioral-health-og.png', 'IOP and PHP · two to twelve sites',
+     'Your billing company bills whatever you send them.',
+     'The engine makes sure what you send is right. BAA first. Runs local. Never auto-bills.',
+     '637', 'entries in the first real run, zero conflicts'),
+    ('websites-og.png', 'Website builds · treatment centers',
+     'Your website is the first call, before anyone calls.',
+     'Built so a family can call in one tap, ask about their insurance and see who will care for them.',
+     '0 vs 17', 'tap-to-call links: a center we audited vs its market leader'),
+    ('search-og.png', 'Search and AI visibility',
+     'Families ask Google, Maps and ChatGPT before they call.',
+     'We find what keeps your pages out of reach, fix it, and measure each surface with its own evidence.',
+     '51', 'location pages nothing linked to, at one network'),
+    ('admissions-og.png', 'Admissions measurement',
+     'Your ads buy clicks. We count admissions.',
+     'Cost per admission by channel, inside your own systems. No patient data goes to ad platforms.',
+     '3 costs', 'media, media + management, blended. Never one number'),
+]
+
+PAGE = """<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=block" rel="stylesheet">
+<style>
+*{{margin:0;padding:0;box-sizing:border-box}}
+html,body{{width:1200px;height:630px;overflow:hidden}}
+body{{font-family:'Plus Jakarta Sans',sans-serif;background:#FAFAF8;position:relative;
+ background-image:radial-gradient(#E3E3DC 1.2px,transparent 1.2px);background-size:24px 24px}}
+.bar{{position:absolute;left:0;top:0;bottom:0;width:14px;background:#0B6E23}}
+.wrap{{position:absolute;left:86px;top:78px;right:80px}}
+.brand{{display:flex;align-items:center;gap:16px;font-weight:800;letter-spacing:.14em;color:#0B6E23;font-size:21px}}
+.pill{{display:inline-block;margin-top:30px;border:2px solid #8FBF98;border-radius:999px;padding:9px 22px;
+ font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#0B6E23;font-size:18px;background:#FAFAF8}}
+h1{{margin-top:30px;font-size:62px;line-height:1.04;font-weight:800;letter-spacing:-.035em;color:#0A0F1C;max-width:900px}}
+p.sub{{margin-top:18px;font-size:25px;line-height:1.4;font-weight:500;color:#5A5A6E;max-width:820px}}
+.url{{position:absolute;left:86px;bottom:52px;font-size:20px;font-weight:600;color:#8A8A80}}
+.stat{{position:absolute;right:48px;bottom:48px;background:#fff;border:1px solid #E0E0D8;border-left:4px solid #0B6E23;
+ border-radius:14px;padding:22px 32px 20px;text-align:right;box-shadow:0 6px 24px rgba(10,15,28,.06);max-width:420px}}
+.stat b{{display:block;font-size:52px;font-weight:800;letter-spacing:-.03em;color:#0B6E23;line-height:1}}
+.stat span{{display:block;margin-top:10px;font-size:16px;font-weight:600;color:#3A3A48;line-height:1.35}}
+</style></head><body>
+<div class="bar"></div>
+<div class="wrap">
+ <div class="brand">{leaf}ELEVATE AI SYSTEMS</div>
+ <div class="pill">{pill}</div>
+ <h1>{h1}</h1>
+ <p class="sub">{sub}</p>
+</div>
+<div class="url">elevateaisystem.com</div>
+<div class="stat"><b>{stat}</b><span>{statl}</span></div>
+</body></html>"""
+
+for fn, pill, h1, sub, stat, statl in CARDS:
+    page = HERE / (fn.replace('.png', '.html'))
+    page.write_text(PAGE.format(leaf=LEAF, pill=html.escape(pill), h1=html.escape(h1),
+                                sub=html.escape(sub), stat=html.escape(stat), statl=html.escape(statl)))
+    subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--hide-scrollbars',
+                    '--window-size=1200,630', '--virtual-time-budget=4000',
+                    f'--screenshot={OUT / fn}', page.as_uri()],
+                   check=True, capture_output=True)
+    print('rendered', fn)
