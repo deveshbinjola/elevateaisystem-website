@@ -1100,3 +1100,35 @@ td b{color:var(--navy)}
 .faq-h{font-size:1.2rem;font-weight:800;color:var(--navy);margin:3rem 0 0;letter-spacing:-.01em}
 @media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.steps,.case-nums{grid-template-columns:1fr}.case-status li{grid-template-columns:1fr;gap:.35rem}}
+
+/* ===== Shared nav: Services menu + phone menu (2026-10-01) =====
+   Desktop: the Services menu opens on hover or keyboard focus (no JS).
+   Phone (<=860px): text links fold into a <details> menu beside the CTA. */
+.nav-dd{position:relative}
+.nav-dd-btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;color:var(--text-muted);font-weight:600;font-size:.9rem;white-space:nowrap}
+.nav-dd-btn svg{width:12px;height:12px;transition:transform .2s}
+.nav-dd-btn:focus-visible{outline:2px solid var(--green-dark);outline-offset:3px;border-radius:4px}
+.nav-dd:hover .nav-dd-btn,.nav-dd:focus-within .nav-dd-btn,.nav-dd-btn.is-current{color:var(--navy)}
+.nav-dd:hover .nav-dd-btn svg,.nav-dd:focus-within .nav-dd-btn svg{transform:rotate(180deg)}
+.nav-dd-menu{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);min-width:270px;background:var(--white);border:1px solid var(--border);border-radius:12px;padding:.45rem;box-shadow:0 12px 40px rgba(10,15,28,.1);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s;z-index:120}
+.nav-dd-menu::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.nav-dd:hover .nav-dd-menu,.nav-dd:focus-within .nav-dd-menu{opacity:1;visibility:visible}
+.nav-links .nav-dd-menu a{display:block;padding:.6rem .75rem;border-radius:8px;white-space:normal}
+.nav-dd-menu a:hover,.nav-dd-menu a:focus-visible{background:var(--bg-alt);outline:none}
+.nav-dd-menu b{display:block;color:var(--navy);font-size:.88rem;font-weight:700}
+.nav-dd-menu span{display:block;color:var(--text-muted);font-size:.76rem;font-weight:500;margin-top:.1rem}
+.nav-dd-menu a.is-current b{color:var(--green-dark)}
+.nav-mob{display:none;position:static}
+.nav-mob summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:4px;padding:.55rem .35rem}
+.nav-mob summary::-webkit-details-marker{display:none}
+.nav-mob summary i{display:block;width:22px;height:2.5px;border-radius:2px;background:var(--navy);transition:transform .2s,opacity .2s}
+.nav-mob[open] summary i:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.nav-mob[open] summary i:nth-child(2){opacity:0}
+.nav-mob[open] summary i:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.nav-mob-panel{position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--border);box-shadow:0 12px 30px rgba(10,15,28,.08);padding:.8rem 1.1rem 1.1rem;display:flex;flex-direction:column}
+.nav-links .nav-mob-panel a{padding:.6rem 0;border-top:1px solid var(--border);color:var(--navy);font-weight:600;white-space:normal}
+.nav-links .nav-mob-panel a:first-child{border-top:0}
+.nav-mob-panel small{display:block;font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin:.6rem 0 .1rem}
+.nav-links .nav-mob-panel a.sub{padding-left:.8rem;font-weight:500;color:var(--text)}
+@media(max-width:860px){.nav{position:sticky}.nav-dd,.nav-links a.nav-text{display:none}.nav-mob{display:block}}
+@media print{.nav-mob,.nav-dd-menu{display:none!important}}

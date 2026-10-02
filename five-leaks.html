@@ -32,7 +32,7 @@
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"What happens if an IOP day is under 3 hours?","acceptedAnswer":{"@type":"Answer","text":"Reimbursement collapses below the level-of-care threshold. An IOP day under 3 hours, or a PHP day under 5 hours, can reimburse at roughly a tenth of full rate, while the day cost the same to deliver."}},
+{"@type":"Question","name":"What happens if an IOP day is under 3 hours?","acceptedAnswer":{"@type":"Answer","text":"It can fall below the level-of-care threshold. An IOP day under 3 hours, or a PHP day under 5 hours, is paid at a lower rate set by each payer contract. At the network we studied, the rate table put it at roughly a tenth of full rate, for a day that cost the same to deliver."}},
 {"@type":"Question","name":"What is billing above documentation?","acceptedAnswer":{"@type":"Answer","text":"A census line the clinical record cannot support. Undocumented services are not billable even when they occurred. It bills cleanly at first and returns later as a clawback rather than a denial."}},
 {"@type":"Question","name":"Why do identity mismatches happen in billing censuses?","acceptedAnswer":{"@type":"Answer","text":"Because attendance is matched to a client by name rather than medical record number. If the facility log has no MR number field, the link between a service and its billing episode is made from memory every week. Adding that column lets services be matched by record number instead of memory."}},
 {"@type":"Question","name":"Why does catching billing errors in the same week matter?","acceptedAnswer":{"@type":"Answer","text":"Because documentation can still be corrected. Errors found at denial time are usually 30 to 90 days old, when correcting the record is harder and recovery is less likely."}}]}
@@ -99,10 +99,32 @@
       <span class="nav-logo-text">Elevate<span>AI</span></span>
     </a>
     <div class="nav-links">
-      <a href="/five-leaks" class="hide-sm is-current">Five leaks</a>
-      <a href="/the-ten-second-run" class="hide-sm">Case study</a>
-      <a href="/leak-checklist" class="hide-xs">Checklist</a>
+      <div class="nav-dd">
+        <button type="button" class="nav-dd-btn">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <a href="/behavioral-health"><b>Operations (Ops Engine)</b><span>Census drafting, billing checks, dashboards</span></a>
+          <a href="/websites"><b>Website builds</b><span>Sites a family can act on from a phone</span></a>
+          <a href="/search"><b>Search visibility</b><span>Google, Maps and AI assistants</span></a>
+          <a href="/admissions"><b>Admissions measurement</b><span>Cost per admission, by channel</span></a>
+        </div>
+      </div>
+      <a href="/the-ten-second-run" class="nav-text">Case study</a>
+      <a href="/five-leaks" class="nav-text is-current">Five leaks</a>
+      <a href="/about" class="nav-text">About</a>
       <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=five-leaks" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+      <details class="nav-mob">
+        <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+        <div class="nav-mob-panel">
+          <small>Services</small>
+          <a href="/behavioral-health" class="sub">Operations (Ops Engine)</a>
+          <a href="/websites" class="sub">Website builds</a>
+          <a href="/search" class="sub">Search visibility</a>
+          <a href="/admissions" class="sub">Admissions measurement</a>
+          <a href="/the-ten-second-run">Case study</a>
+          <a href="/five-leaks">Five leaks</a>
+          <a href="/about">About</a>
+        </div>
+      </details>
     </div>
   </div>
 </nav>
@@ -248,7 +270,7 @@
           <div class="flex items-center gap-2 mb-2"><span class="fl-chip under">2.0h</span><span class="text-xs font-extrabold text-[#A07C12]">LEAK 03</span></div>
           <h3 class="text-xl font-extrabold">Threshold days</h3>
         </div>
-        <p class="text-slate-600 text-sm leading-relaxed">An IOP day under 3 hours, a PHP day under 5. In the census sheet it looks identical to a full day. Reimbursement collapses to roughly a tenth, while the day cost the same to deliver.</p>
+        <p class="text-slate-600 text-sm leading-relaxed">An IOP day under 3 hours, a PHP day under 5. In the census sheet it looks identical to a full day. At the network we studied, its rate table pays a short day at roughly a tenth of full rate, while the day cost the same to deliver. Your own contracts set your figure.</p>
         <div class="bg-[#FAFAF8] p-4 rounded-lg border border-[#E0E0D8]">
           <span class="text-[10px] uppercase font-bold text-slate-400 block mb-2">The check</span>
           <p class="text-xs font-bold">Sort last month by hours delivered. Read the bottom of the list, then read the names on it.</p>

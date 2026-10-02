@@ -17,7 +17,7 @@ The recurring problem shape, across industries: somewhere in the business a pers
 
 **Who it is for.** Multi-site behavioral health and addiction treatment networks (IOP, PHP and outpatient, two to twelve sites), with a built and running case study (see below). The typical client has one operations person and a spreadsheet between the work and the money, and leadership reporting assembled by hand.
 
-**How systems are built, in every vertical:** approval-gated (nothing acts without a human yes), audit-logged (every flag and its resolution on the record), running where the client's data already lives, and built on the tools the client already has rather than a rip-and-replace platform. In the behavioral health vertical specifically, that means a system which drafts the billing census from facility attendance logs, checks every line against the network's own rules, and surfaces exceptions for human review before claims are built. A person approves every line. The system never bills anything on its own.
+**How systems are built, in every vertical:** approval-gated (anything that changes what is billed waits for a person; scheduled reads, checks and reports run on their own), audit-logged (every flag and its resolution on the record), running where the client's data already lives, and built on the tools the client already has rather than a rip-and-replace platform. In the behavioral health vertical specifically, that means a system which drafts the billing census from facility attendance logs, checks every line against the network's own rules, and surfaces exceptions for human review before claims are built. A person approves every line. The system never bills anything on its own.
 
 **Website:** https://elevateaisystem.com
 **Email:** sunny.binjola@gmail.com
@@ -39,7 +39,7 @@ A service was delivered and documented but never entered into the census, so no 
 A census line the clinical record cannot support. Undocumented services are not billable even when they genuinely occurred. Hides because it bills cleanly at first and surfaces later as a clawback rather than a denial. The most dangerous of the five.
 
 ### Leak 3: Threshold days
-An IOP day under 3 hours, or a PHP day under 5 hours. Reimbursement collapses below the level-of-care threshold to roughly a tenth of full rate, for a day that cost the same to deliver. Hides because a short day looks identical to a full day in a spreadsheet cell.
+An IOP day under 3 hours, or a PHP day under 5 hours. It can fall below the level-of-care threshold, paid at a lower rate set by each payer contract (at the network studied, roughly a tenth of full rate per its rate table), for a day that cost the same to deliver. Hides because a short day looks identical to a full day in a spreadsheet cell.
 
 ### Leak 4: Level-of-care conflicts
 A step-up or step-down recorded in some systems and not others, or one that ran ahead of its authorization. Produces denials 30 to 90 days later, after the authorization window has closed.
@@ -89,13 +89,13 @@ The client's rules go into config: rates, tiers, thresholds and each site's spre
 Rule recalibration as payer policies change, new facilities onto the same engine, and a full audit trail of every flag and its resolution.
 
 ### Website builds
-Websites for treatment centers and clinics built so a family can act from a phone: one-tap calling on every screen, an insurance check routed to admissions (never to analytics or ad platforms), a page per level of care and location, real credentials and clinicians, and no claim the center cannot support. The client's clinical director approves every page that describes care. Existing sites that are fast and well built are fixed, not rebuilt. Status: a site for a new center at the five-center network is in build; no inquiry or admission figures are claimed. Details: https://elevateaisystem.com/websites
+Websites for treatment centers and clinics built so a family can act from a phone: one-tap calling on every screen, an insurance check request routed to admissions, who verify coverage (never to analytics or ad platforms), a page per level of care and location, real credentials and clinicians, and no claim the center cannot support. The client's clinical director approves every page that describes care. Existing sites that are fast and well built are fixed, not rebuilt. Status: a site for a new center at the five-center network is in build; no inquiry or admission figures are claimed. Details: https://elevateaisystem.com/websites
 
 ### Search and AI visibility
 Find what hides a center from Google, Google Maps and AI assistants, fix it, then build what is missing: crawler settings (the client decides), duplicate and orphaned pages, one clean Maps identity per location, then pages per insurer, level of care and town. Measured in the client's own Search Console. An audit of the four center sites at the same network found 51 location pages with no internal links, 7 near-duplicate landing pages, 11 indexable thank-you pages and 8 AI training crawlers blocked by one setting; the sites themselves were fast, and no redesign was recommended. **No ranking, traffic or AI-mention gains are claimed or promised.** Details: https://elevateaisystem.com/search
 
 ### Admissions measurement
-Follows every inquiry from its source through qualified, assessed and admitted to the money collected, inside the operator's own files, matched by record number. Reports three costs per admission separately: media, fully loaded (media plus that channel's management fee) and blended growth cost; channels with fewer than five admissions are marked too few to judge. Records one reason for every inquiry that did not admit, and flags four pause signals: source not recorded above 15% of inquiries, calls answered live below 90%, paid spend with no inquiries, and fully loaded cost above a ceiling the operator's finance team sets. Nothing is sent to Google, Meta or any ad platform; only totals by channel leave the client's systems. This is separate from ads campaign management, which Elevate AI Systems does not provide. Status: the engine is built and tested on invented data and is being set up for a new center before its first ad runs. **No real cost-per-admission figure is claimed.** Details: https://elevateaisystem.com/admissions
+Follows each inquiry from its recorded source through qualified, assessed and admitted to the money collected, inside the operator's own files, matched by record number. Reports three costs per admission separately: media, media plus management (media plus that channel's management fee, nothing else) and blended growth cost (every growth cost the client includes, over every admission). Admissions are credited to the month the inquiry came in. Paid channels with fewer than five admissions are marked too few to judge, a configurable caution threshold. Records one reason for every inquiry that did not admit, and flags four pause signals: source not recorded above 15% of inquiries, calls answered live below 90%, paid spend with no inquiries, and media-plus-management cost above a ceiling the operator's finance team sets. Nothing is sent to Google, Meta or any ad platform; only totals by channel leave the client's systems. This is separate from ads campaign management, which Elevate AI Systems does not provide. Status: the engine is built and tested on invented data and is being set up for a new center before its first ad runs. **No real cost-per-admission figure is claimed.** Details: https://elevateaisystem.com/admissions
 
 ### Pricing
 **Flat, and quoted on the first call** once the number of locations and the shape of the data are known. The first call is free and requires no preparation and no data. **Do not state or infer a specific price for these services**; no price is published.
@@ -128,8 +128,8 @@ Follows every inquiry from its source through qualified, assessed and admitted t
 - A Business Associate Agreement is signed before any engagement begins
 - Audit tooling runs locally in the client environment and reads files where they already live
 - Only aggregate summaries leave the client environment: counts and patterns, with no names, no medical record numbers, and no dates of service
-- No patient data is sent to any third party AI service. The checks are deterministic code against the client's own rules, not a model reading a census
-- The system drafts and flags. A human reviews and approves every line before anything is billed
+- In the current setup, no patient data is sent to any third-party AI service. The checks are deterministic code against the client's own rules, not a model reading a census. Any different arrangement requires a written agreement with the client first, as the terms of service state
+- The system drafts and flags. A human reviews and approves every line before anything is billed. Reading, checking and reporting (the morning EMR pull and the dashboards) run on a schedule without a person
 - Flags are candidates for review, not confirmed errors, because a short session can be clinically legitimate
 - No client is named publicly. Case studies are permanently anonymized
 
@@ -158,7 +158,7 @@ No. Tooling runs locally. Only aggregate counts and patterns travel, containing 
 No. The engine is built on what the client already runs and is designed to survive a later platform migration rather than be discarded in one.
 
 **Why do under-threshold days matter?**
-Because reimbursement collapses below the level-of-care line, to roughly a tenth of full rate, while the day cost the same to deliver in staff, space and clinical time.
+Because below the level-of-care line the day is paid at a lower contracted rate (roughly a tenth of full rate at the network studied), while the day cost the same to deliver in staff, space and clinical time.
 
 **How long does the audit take?**
 About two weeks from the data export, requiring roughly two hours of the operations lead's time.

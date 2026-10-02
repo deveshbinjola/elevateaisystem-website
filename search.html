@@ -36,7 +36,7 @@
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Should we let AI crawlers back in?","acceptedAnswer":{"@type":"Answer","text":"That is your decision. Some operators block them on purpose. We show you which ones are blocked, what each one does, and what blocking costs, and you choose."}},
 {"@type":"Question","name":"What access do you need?","acceptedAnswer":{"@type":"Answer","text":"To start, read access to Google Search Console and your Google Business Profile listings. The outside-in review of your pages needs nothing from you."}},
-{"@type":"Question","name":"Can you promise rankings or AI mentions?","acceptedAnswer":{"@type":"Answer","text":"No, and be careful of anyone who does. We fix what is measurably wrong, build what is measurably missing, and report what Search Console shows before and after."}},
+{"@type":"Question","name":"Can you promise rankings or AI mentions?","acceptedAnswer":{"@type":"Answer","text":"No, and be careful of anyone who does. We fix what is measurably wrong, build what is measurably missing, and report the evidence for each surface before and after: Search Console for Google, Business Profile for Maps, documented checks for AI assistants."}},
 {"@type":"Question","name":"Do you write the pages with AI?","acceptedAnswer":{"@type":"Answer","text":"AI helps us draft. A person checks every page, and your clinical director approves anything that describes care."}}]}
 </script>
 <style>
@@ -52,8 +52,12 @@
 .svc-not li{position:relative;padding:.55rem 0 .55rem 1.6rem;border-top:1px solid var(--border);font-size:.92rem;color:var(--text);line-height:1.5}
 .svc-not li:first-child{border-top:0}
 .svc-not li::before{content:"";position:absolute;left:0;top:1.05rem;width:.8rem;height:2px;background:var(--pain,#B23A2E)}
+.evid{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:1.6rem}
+.evid div{border:1px solid var(--border);border-radius:var(--radius);padding:.9rem 1rem;background:var(--card-bg)}
+.evid b{display:block;font-size:.9rem;color:var(--navy);margin-bottom:.25rem}
+.evid span{font-size:.82rem;color:var(--text-muted);line-height:1.45}
 .svc-not li small{display:block;color:var(--text-muted);font-size:.82rem;margin-top:.15rem}
-@media(max-width:820px){.sstats{grid-template-columns:1fr 1fr}.svc-split{grid-template-columns:1fr}}
+@media(max-width:820px){.sstats,.evid{grid-template-columns:1fr 1fr}.svc-split{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -65,11 +69,32 @@
       <span class="nav-logo-text">Elevate<span>AI</span></span>
     </a>
     <div class="nav-links">
-      <a href="/behavioral-health" class="hide-sm">Ops Engine</a>
-      <a href="/websites" class="hide-sm">Websites</a>
-      <a href="/admissions" class="hide-sm">Admissions</a>
-      <a href="/about" class="hide-xs">About</a>
+      <div class="nav-dd">
+        <button type="button" class="nav-dd-btn is-current">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <a href="/behavioral-health"><b>Operations (Ops Engine)</b><span>Census drafting, billing checks, dashboards</span></a>
+          <a href="/websites"><b>Website builds</b><span>Sites a family can act on from a phone</span></a>
+          <a href="/search" class="is-current"><b>Search visibility</b><span>Google, Maps and AI assistants</span></a>
+          <a href="/admissions"><b>Admissions measurement</b><span>Cost per admission, by channel</span></a>
+        </div>
+      </div>
+      <a href="/the-ten-second-run" class="nav-text">Case study</a>
+      <a href="/five-leaks" class="nav-text">Five leaks</a>
+      <a href="/about" class="nav-text">About</a>
       <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=search" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+      <details class="nav-mob">
+        <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+        <div class="nav-mob-panel">
+          <small>Services</small>
+          <a href="/behavioral-health" class="sub">Operations (Ops Engine)</a>
+          <a href="/websites" class="sub">Website builds</a>
+          <a href="/search" class="sub">Search visibility</a>
+          <a href="/admissions" class="sub">Admissions measurement</a>
+          <a href="/the-ten-second-run">Case study</a>
+          <a href="/five-leaks">Five leaks</a>
+          <a href="/about">About</a>
+        </div>
+      </details>
     </div>
   </div>
 </nav>
@@ -82,19 +107,19 @@
     Search and AI visibility for treatment centers
   </div>
   <h1 class="hero-you" style="font-size:clamp(2.3rem,5vw,3.9rem);max-width:19ch;margin-inline:auto;margin-bottom:1.4rem">Families ask Google, Maps and ChatGPT before they call you.</h1>
-  <p class="hero-subhead">Most treatment centers are not hidden by a lack of content. They are hidden by settings, missing links and duplicate pages nobody has looked at. <b>We find what hides you, fix it, then build the pages families actually search for.</b></p>
+  <p class="hero-subhead">Before writing anything new, check what search engines can actually reach: settings, internal links, duplicate pages. <b>We find those problems, fix them, measure what changes, then build the pages families search for.</b></p>
   <div class="hero-buttons">
     <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=search" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
     <a href="/websites" class="hero-cta-secondary">Website builds</a>
   </div>
-  <p class="hero-note">An AI agency for behavioral health operators. No promised rankings. Measured in your own Search Console.</p>
+  <p class="hero-note">An AI agency for behavioral health operators. No promised rankings. Each surface measured with its own evidence.</p>
 </header>
 
 <section class="section">
   <div class="section-inner">
     <p class="section-label reveal">What we found</p>
-    <h2 class="section-title reveal wide">Four well-built center websites, at one network, hiding in plain sight.</h2>
-    <p class="section-subtitle reveal">An audit of the four center sites at a five-center network. The sites were fast and professionally built. What hid them was smaller, and cheaper to fix.</p>
+    <h2 class="section-title reveal wide">Four well-built center websites, at one network, with fixable problems.</h2>
+    <p class="section-subtitle reveal">An audit of the four center sites at a five-center network. The sites were fast and professionally built. What the audit found was smaller, and cheaper to fix. These are technical findings, not measured traffic loss.</p>
     <div class="sstats reveal">
       <div><b>51</b><span>location pages, 1,700 to 2,100 words each, with no links pointing to them from anywhere on the site</span></div>
       <div><b>8</b><span>AI training crawlers blocked by a single setting, on sites that had published a file written for AI assistants</span></div>
@@ -128,8 +153,8 @@
         <p class="fvis-cap"><b>51 location pages</b>, written and published, reachable only through the sitemap.</p>
       </div>
       <div>
-        <p class="section-subtitle" style="margin-top:0">A page with no links pointing to it tells search engines it does not matter, however good it is. Fifty-one of them were sitting there, already written.</p>
-        <p class="section-subtitle">Linking them from the pages that already rank costs a fraction of writing anything new. That is why it comes before any new content.</p>
+        <p class="section-subtitle" style="margin-top:0">A page with no links pointing to it is harder for search engines to find and weigh, however good it is. Fifty-one of them were sitting there, already written.</p>
+        <p class="section-subtitle">Linking them from the pages that already rank costs a fraction of writing anything new, so it is the first thing to test. Whether it moves traffic shows up in Search Console afterwards.</p>
       </div>
     </div>
   </div>
@@ -145,7 +170,12 @@
       <div><small>3 · Maps</small><b>One clean identity</b><span>Each location on Google Maps once, with the same name, address and phone as your site.</span></div>
       <div><small>4 · Build</small><b>What families search</b><span>A page for each insurer you accept, each level of care and each town you serve.</span></div>
     </div>
-    <p class="section-subtitle reveal" style="margin-top:1.4rem">Every step is measured in your own Search Console, before and after, so you can see what changed.</p>
+    <div class="evid reveal">
+      <div><b>Google search</b><span>Search Console: queries, pages, impressions and clicks, before and after.</span></div>
+      <div><b>Google Maps and listings</b><span>Business Profile performance and listing checks.</span></div>
+      <div><b>ChatGPT and other assistants</b><span>Documented citation checks, plus referral visits where they can be identified.</span></div>
+      <div><b>What it is worth</b><span>Qualified inquiries and admissions, where they can be measured.</span></div>
+    </div>
   </div>
 </section>
 
@@ -165,7 +195,7 @@
       <div>
         <p class="section-label" style="margin-bottom:.4rem">What we will not do</p>
         <ul class="svc-not">
-          <li>Promise rankings, AI mentions or traffic<small>Nobody controls them. We report what changed.</small></li>
+          <li>Promise rankings, AI mentions or traffic<small>Nobody controls them. We report what changed, surface by surface.</small></li>
           <li>Add review stars to your own pages<small>Google does not show stars for a business rating itself.</small></li>
           <li>Build near-copies of the same page for every condition<small>Search engines treat them as doorway pages, and they can drag the whole site down.</small></li>
           <li>Sell an AI-assistant file as a Google fix<small>It does not change how Google ranks you.</small></li>
@@ -182,7 +212,7 @@
     <div class="faq reveal">
       <details><summary>Should we let AI crawlers back in?</summary><p>That is your decision. Some operators block them on purpose. We show you which ones are blocked, what each one does, and what blocking costs, and you choose.</p></details>
       <details><summary>What access do you need?</summary><p>To start, read access to Google Search Console and your Google Business Profile listings. The outside-in review of your pages needs nothing from you.</p></details>
-      <details><summary>Can you promise rankings or AI mentions?</summary><p>No, and be careful of anyone who does. We fix what is measurably wrong, build what is measurably missing, and report what Search Console shows before and after.</p></details>
+      <details><summary>Can you promise rankings or AI mentions?</summary><p>No, and be careful of anyone who does. We fix what is measurably wrong, build what is measurably missing, and report the evidence for each surface before and after: Search Console for Google, Business Profile for Maps, documented checks for AI assistants.</p></details>
       <details><summary>Do you write the pages with AI?</summary><p>AI helps us draft. A person checks every page, and your clinical director approves anything that describes care.</p></details>
       <details><summary>What does it cost?</summary><p>A flat price, quoted once we know the scope: how many sites, locations and pages. The first 20-minute call is free.</p></details>
     </div>

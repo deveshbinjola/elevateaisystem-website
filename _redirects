@@ -25,70 +25,14 @@
 /ops-audit           /behavioral-health        301
 /billing-census      /behavioral-health        301
 
-# 4. Everything for coaches retired 2026-09-28. Files stay in git.
-# The Coach Assistant app lives on at app.elevateaisystem.com and is not
-# affected. /api/* Functions are untouched (the app still calls them).
-/coaches                       /   301
-/coach-platform                /   301
-/ai-audit                      /   301
-/ai-strategy-hour              /   301
-/apply                         /   301
-/faq                           /   301
-/services                      /   301
-/pricing                       /   301
-/links                         /   301
-/studio                        /   301
-/soma                          /   301
-/the-signal                    /   301
-/the-3-2-1                     /   301
-/3-2-1-beehiiv-template        /   301
-/3-2-1-issue-001               /   301
-/3-2-1-newsletter-framework    /   301
-/3-2-1-setup-guide             /   301
-/brand-os                      /   301
-/brand-os-agent                /   301
-/brand-os-quiz                 /   301
-/brand-os-session              /   301
-/brand-os-workbook             /   301
-/brand-os-workbook-read        /   301
-/build                         /   301
-/build-your-brand              /   301
-/augmented-coach               /   301
-/cohort-application            /   301
-/coach-launchpad               /   301
-/content-os                    /   301
-/growth-engine                 /   301
-/lead-os                       /   301
-/elevateai-site-map            /   301
-/elevateai-vs-coachvox         /   301
-/elevateai-vs-diy              /   301
-/elevateai-vs-hubspot          /   301
-/find-your-voice               /   301
-/funnel-quiz                   /   301
-/lead-clarity-score            /   301
-/lead-magnet-diagnostic        /   301
-/lead-magnet-playbook          /   301
-/quiz                          /   301
-/resonance-map                 /   301
-/resonance-society             /   301
-/score-audit                   /   301
-/scorecard                     /   301
-/seo-audit-landing-page        /   301
-/seo-offer                     /   301
-/seo-weekly-digest-2026-04-27  /   301
-/your-map                      /   301
-/free-map                      /   301
-/sprint                        /   301
-/sprint.html                   /   301
-/start                         /   301
-/start.html                    /   301
-/niches/*                      /   301
-/vs/*                          /   301
-/sales/*                       /   301
-/components/*                  /   301
-/portal                        /   301
-/portal/*                      /   301
-# Coach blog retired 2026-10-01 (deploy.sh excludes blog/ and blog.html).
-/blog                          /   301
-/blog.html                     /   301
-/blog/*                        /   301
+# 4. Everything for coaches retired 2026-09-28; the coach blog 2026-10-01.
+# Files stay in git, and deploy.sh keeps them out of the upload.
+# Changed 2026-10-01 after review: a retired page only redirects where a
+# relevant replacement exists. Everything else returns a plain 404, because
+# sending unrelated pages to the homepage is treated by Google as a soft 404
+# and misleads visitors. The Coach Assistant app at app.elevateaisystem.com
+# and /api/* Functions are untouched.
+/services                      /                    301
+/faq                           /#how-faq            301
+/seo-audit-landing-page        /search              301
+/seo-offer                     /search              301
