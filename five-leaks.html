@@ -3,92 +3,109 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>IOP &amp; PHP Billing Errors: The Five Census Leaks | Elevate AI Systems</title>
-<meta name="description" content="The five ways a manual billing census loses money: unbilled attendance, billing above documentation, threshold days, level-of-care conflicts and identity mismatches. With how to check each one this week.">
+<title>Five Places Treatment Center Performance Breaks Down | Elevate AI Systems</title>
+<meta name="description" content="Census, reporting, program targets, search visibility and admissions: five places a behavioral health operator loses money, time or opportunity, what we found at a five-center network, and what we built.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Sunny Binjola">
-<meta name="keywords" content="billing census errors, IOP under 3 hours reimbursement, PHP under 5 hours, unbilled attendance, clawback billing above documentation, level of care authorization denial, behavioral health revenue leakage">
 <link rel="canonical" href="https://elevateaisystem.com/five-leaks">
 <meta property="og:type" content="article">
-<meta property="og:title" content="The Five Leaks | Where Money Escapes a Manual Billing Census">
-<meta property="og:description" content="Five ways a manual census loses money, the arithmetic behind each, and how to check yours this week.">
+<meta property="og:title" content="Five places treatment center performance breaks down">
+<meta property="og:description" content="Census, reporting, program targets, search visibility and admissions. What we found at a five-center behavioral health network, and what we built.">
 <meta property="og:url" content="https://elevateaisystem.com/five-leaks">
 <meta property="og:site_name" content="Elevate AI Systems">
 <meta property="og:image" content="https://elevateaisystem.com/five-leaks-og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Five places treatment center performance breaks down. Elevate AI Systems.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The Five Leaks | Where Money Escapes a Manual Billing Census">
-<meta name="twitter:description" content="Five ways a manual census loses money, the arithmetic behind each, and how to check yours this week.">
+<meta name="twitter:title" content="Five places treatment center performance breaks down">
+<meta name="twitter:description" content="Census, reporting, program targets, search visibility and admissions. What we found, and what we built.">
 <meta name="twitter:image" content="https://elevateaisystem.com/five-leaks-og.png">
+<meta name="twitter:image:alt" content="Five places treatment center performance breaks down. Elevate AI Systems.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/brand.css?v=53f6cc22">
-<link rel="stylesheet" href="/assets/site.css?v=83395525">
+<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"The Five Leaks: where money escapes a manual billing census","description":"The five classes of billing error that hide in a manually built census at multi-site treatment networks.","author":{"@type":"Person","name":"Sunny Binjola"},"publisher":{"@type":"Organization","name":"Elevate AI Systems"},"mainEntityOfPage":"https://elevateaisystem.com/five-leaks","image":"https://elevateaisystem.com/five-leaks-og.png"}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://elevateaisystem.com/"},{"@type":"ListItem","position":2,"name":"The five leaks","item":"https://elevateaisystem.com/five-leaks"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Five places treatment center performance breaks down","description":"Census, reporting, program targets, search visibility and admissions: five places a behavioral health operator loses money, time or opportunity, with what was found and built at a five-center network.","author":{"@type":"Person","name":"Sunny Binjola","url":"https://elevateaisystem.com/about"},"publisher":{"@type":"Organization","name":"Elevate AI Systems","url":"https://elevateaisystem.com/"},"datePublished":"2026-10-01","dateModified":"2026-10-01","image":"https://elevateaisystem.com/five-leaks-og.png","mainEntityOfPage":"https://elevateaisystem.com/five-leaks"}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"What happens if an IOP day is under 3 hours?","acceptedAnswer":{"@type":"Answer","text":"It can fall below the level-of-care threshold. An IOP day under 3 hours, or a PHP day under 5 hours, is paid at a lower rate set by each payer contract. At the network we studied, the rate table put it at roughly a tenth of full rate, for a day that cost the same to deliver."}},
-{"@type":"Question","name":"What is billing above documentation?","acceptedAnswer":{"@type":"Answer","text":"A census line the clinical record cannot support. Undocumented services are not billable even when they occurred. It bills cleanly at first and returns later as a clawback rather than a denial."}},
-{"@type":"Question","name":"Why do identity mismatches happen in billing censuses?","acceptedAnswer":{"@type":"Answer","text":"Because attendance is matched to a client by name rather than medical record number. If the facility log has no MR number field, the link between a service and its billing episode is made from memory every week. Adding that column lets services be matched by record number instead of memory."}},
-{"@type":"Question","name":"Why does catching billing errors in the same week matter?","acceptedAnswer":{"@type":"Answer","text":"Because documentation can still be corrected. Errors found at denial time are usually 30 to 90 days old, when correcting the record is harder and recovery is less likely."}}]}
+{"@type":"Question","name":"What are the five leaks?","acceptedAnswer":{"@type":"Answer","text":"Five places a behavioral health operator can lose money, time or opportunity: care delivered but missing from the billing census, data spread across systems so answers arrive late, programs running below target without anyone seeing it in time, useful web pages that families never find, and marketing spend that cannot be traced to admissions."}},
+{"@type":"Question","name":"Are the findings from a real treatment network?","acceptedAnswer":{"@type":"Answer","text":"Yes. The findings come from work at one five-center behavioral health network, kept anonymous. The charts and records shown on the page are invented sample data shaped like the real ones. No patient data appears anywhere on the site."}},
+{"@type":"Question","name":"Where are the IOP and PHP billing checks?","acceptedAnswer":{"@type":"Answer","text":"The five billing census checks, including the 3-hour IOP and 5-hour PHP thresholds, the correction window and a browser-only estimator, are in the billing census checks guide at elevateaisystem.com/guides/billing-census-checks."}}
+]}
 </script>
+<style>
+/* Five leaks overview. Components come from site.css. */
+.journey{margin-top:2.6rem}
+.jrow{display:grid;grid-template-columns:repeat(5,1fr);gap:.55rem}
+.jstage{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:.85rem .6rem;text-align:center}
+.jstage b{display:block;font-size:.92rem;color:var(--navy);letter-spacing:-.01em}
+.jstage small{display:block;font-size:.7rem;color:var(--text-muted);margin-top:.15rem;line-height:1.35}
+.jleaks{display:grid;grid-template-columns:repeat(5,1fr);gap:.55rem;margin-top:.55rem}
+.jlk{display:flex;align-items:center;gap:.6rem;border:1px solid var(--border);border-radius:12px;padding:.65rem .8rem;background:var(--bg-alt);color:var(--navy);text-decoration:none;font-size:.82rem;font-weight:700;line-height:1.3;transition:border-color .15s,background .15s}
+.jlk:hover{border-color:var(--green-dark);background:var(--card-bg)}
+.jlk em{font-style:normal;flex:0 0 1.7rem;height:1.7rem;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-size:.78rem;font-weight:800}
+.jlk small{display:none}
+.jlk.l4{grid-column:1}.jlk.l5{grid-column:2/4}.jlk.l1{grid-column:4/6}
+.jband{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr 1fr;gap:.55rem;align-items:center;background:var(--navy);border-radius:12px;padding:.55rem}
+.jband>span{color:rgba(255,255,255,.6);font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:0 .6rem}
+.jband .jlk{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);color:#fff}
+.jband .jlk:hover{background:rgba(255,255,255,.12);border-color:var(--green)}
+.jband .jlk em{background:var(--green);color:var(--navy)}
+.jnote{font-size:.84rem;color:var(--text-muted);line-height:1.55;margin-top:1.1rem;max-width:720px}
 
-<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+.lgrid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:start;margin-top:2rem}
+.lkd{margin:0}
+.lkd>div{border-top:1px solid var(--border);padding:.95rem 0}
+.lkd>div:first-child{border-top:0;padding-top:0}
+.lkd dt{font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--green-dark);margin-bottom:.35rem;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.lkd dt .pm-chip{margin:0;letter-spacing:.1em}
+.lkd dd{margin:0;font-size:.95rem;color:var(--text);line-height:1.6}
+.lkd dd a{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-underline-offset:3px}
+.lkd dd+dd{margin-top:.5rem}
+.lvis .fvis{margin:0;background:var(--card-bg);border:1px solid var(--border);padding:1.1rem 1.1rem .85rem}
+.section.alt .lvis .fvis{background:var(--card-bg)}
 
-<style id="fl-superdesign">
-  /* Scoped Superdesign helpers. Does not redefine .nav. */
-  #fl-instrument {
-    --sd-bg: #FAFAF8;
-    --sd-navy: #0A0F1C;
-    --sd-border: #E0E0D8;
-    --sd-alt: #F2F2EE;
-    --sd-forest: #0B6E23;
-    --sd-heat-dc: #C1282B;
-    --sd-heat-nonote: #B45028;
-    --sd-heat-loc: #8C40B4;
-    --sd-heat-warn-bg: #F4E8C4;
-    --sd-heat-empty: #E8E6DE;
-    --sd-heat-ok-bg: #D6E8D6;
-    --sd-heat-ok: #2E8C40;
-    --sd-heat-warn: #D4A830;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    color: var(--sd-navy);
-    -webkit-font-smoothing: antialiased;
-    background: var(--sd-bg);
-  }
-  #fl-instrument .fl-chip {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: 800;
-    font-size: 0.7rem;
-    border-radius: 4px;
-    padding: 4px 8px;
-    letter-spacing: 0.02em;
-  }
-  #fl-instrument .fl-chip.dc { background: var(--sd-heat-dc); color: #fff; }
-  #fl-instrument .fl-chip.nonote { background: var(--sd-heat-nonote); color: #fff; }
-  #fl-instrument .fl-chip.loc { background: var(--sd-heat-loc); color: #fff; }
-  #fl-instrument .fl-chip.under { background: var(--sd-heat-warn-bg); color: var(--sd-heat-nonote); }
-  #fl-instrument .fl-chip.empty { background: var(--sd-heat-empty); color: #888; }
-  #fl-instrument .fl-timeline {
-    height: 48px;
-    display: flex;
-    border-radius: 8px;
-    overflow: hidden;
-    border: 1px solid var(--sd-border);
-  }
-  #fl-instrument .calc-fields input {
-    color: #fff;
-  }
+.xrows{width:100%;border-collapse:collapse;font-size:.78rem}
+.xrows th{background:transparent;font-size:.6rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-faint);text-align:left;padding:0 .4rem .5rem;border-bottom:1px solid var(--border)}
+.xrows td{padding:.6rem .4rem;border-bottom:1px solid var(--border);color:var(--text);white-space:nowrap}
+.xrows tr:last-child td{border-bottom:0}
+.xrows td:last-child{white-space:normal}
+.xflag{display:inline-block;font-size:.66rem;font-weight:800;padding:.22rem .5rem;border-radius:5px;line-height:1.3}
+.xflag.miss{background:#E8E6DE;color:#5A5A52}
+.xflag.warn{background:#F4E8C4;color:#8A5A12}
+.xflag.bad{background:#F6DCD8;color:#9A2A20}
+.xflag.ok{background:#D6E8D6;color:#0B6E23}
+
+.lvis .srcs{grid-template-columns:1.25fr 18px 88px 18px 1fr;gap:.3rem}
+.lvis .sengine{min-width:0;padding:.85rem .5rem}
+.lvis .sengine b{font-size:.84rem}
+.lvis .src{padding:.55rem .65rem}
+.lvis .src b{font-size:.8rem}
+.lvis .sout{font-size:.74rem;padding:.55rem .6rem;white-space:nowrap}
+
+.status5 li{grid-template-columns:110px 1fr}
+.lgrid .section-subtitle+.section-subtitle{margin-top:1rem}
+@media(max-width:860px){.lgrid{grid-template-columns:1fr;gap:1.6rem}}
+@media(max-width:700px){
+  .jrow{display:none}
+  .jleaks{grid-template-columns:1fr}
+  .jlk.l4,.jlk.l5,.jlk.l1{grid-column:auto}
+  .jband{grid-template-columns:1fr}
+  .jband>span{padding:.3rem .4rem 0}
+  .jlk small{display:block;font-size:.66rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:.08em;margin-top:.15rem}
+  .jband .jlk small{color:rgba(255,255,255,.5)}
+  .lvis .srcs{grid-template-columns:1fr}
+  .xrows .hide-sm{display:none}
+}
 </style>
-<!-- Compiled Tailwind (was the Play CDN). Rebuild with ./tailwind/build.sh. Kept last in head so utilities win the cascade as before. -->
-<link rel="stylesheet" href="/assets/tw-five-leaks.css">
 </head>
 <body>
 
@@ -127,341 +144,279 @@
   </div>
 </nav>
 
+<main>
 
-<main id="fl-instrument">
-
-<header class="pt-20 pb-16 px-6 border-b border-[#E0E0D8] bg-[#F2F2EE]/30">
-  <div class="max-w-4xl mx-auto text-center">
-    <span class="text-[10px] uppercase tracking-[0.2em] font-bold text-[#0B6E23] mb-4 block">The framework</span>
-    <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight text-[#0A0F1C] leading-[1.05]">
-      Five ways a census loses money.
-    </h1>
-    <p class="mt-8 text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed font-medium">
-      These are the five ways a manual billing census comes apart, found in a real five-facility network. <span class="text-[#0A0F1C] font-bold underline decoration-[#00F33D] decoration-4 underline-offset-4">You can check four of them yourself this week</span>, with one facility and one month.
-    </p>
+<header class="hero">
+  <div class="hero-badge">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>
+    The five leaks
   </div>
+  <h1 class="hero-you" style="font-size:clamp(2.3rem,5vw,3.9rem);max-width:20ch;margin-inline:auto;margin-bottom:1.4rem">Five places treatment center performance breaks down.</h1>
+  <p class="hero-plain">Census, reporting, program targets, search visibility and admissions. Where money, time or opportunity slips away between a family's first search and the final claim.</p>
+  <p class="hero-subhead">A center can deliver good care and still lose ground in the handoffs: between the room and the census, between systems that do not talk, between a page and the family looking for it. <b>These are the five we found at one five-center behavioral health network, and what we built for each.</b></p>
+  <div class="hero-buttons">
+    <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=five-leaks&utm_content=hero" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
+    <a href="/the-ten-second-run" class="hero-cta-secondary">Read the case study</a>
+  </div>
+  <p class="hero-note">Client kept anonymous. Charts on this page use invented numbers. No patient data on this site.</p>
 </header>
 
-<section class="py-24 px-6">
-  <div class="max-w-7xl mx-auto">
-    <div class="mb-16">
-      <span class="text-[10px] uppercase tracking-[0.2em] font-bold text-[#0B6E23] mb-2 block">First principles</span>
-      <h2 class="text-3xl font-extrabold tracking-tight">Three records that have to agree.</h2>
-      <p class="text-slate-500 mt-2 font-medium">A service is <b class="text-[#0A0F1C]">delivered</b>. It is <b class="text-[#0A0F1C]">documented</b>. It is <b class="text-[#0A0F1C]">billed</b>. Revenue is correct only when all three say the same thing.</p>
-    </div>
-
-    <div class="flex flex-col md:flex-row items-center justify-between gap-4 py-12 px-8 bg-white border border-[#E0E0D8] rounded-2xl shadow-sm" role="img" aria-label="Three records that have to agree: delivered, documented, billed. Leak chips hang at the break points.">
-      <div class="flex flex-col items-center gap-4">
-        <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Delivered</span>
-        <div class="p-6 border-2 border-dashed border-[#E0E0D8] rounded-xl bg-[#FAFAF8] relative w-48 text-center">
-          <span class="font-bold">Facility Logs</span>
-          <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 flex gap-1">
-            <span class="fl-chip dc" title="Identity / discharged">DC</span>
-          </div>
+<section class="section tight">
+  <div class="section-inner">
+    <p class="section-label reveal">The map</p>
+    <h2 class="section-title reveal wide">One family's path, and where each leak sits on it.</h2>
+    <div class="journey reveal">
+      <div class="jrow" aria-hidden="true">
+        <div class="jstage"><b>Discovery</b><small>A family searches</small></div>
+        <div class="jstage"><b>Inquiry</b><small>They call or write</small></div>
+        <div class="jstage"><b>Admission</b><small>They start care</small></div>
+        <div class="jstage"><b>Care</b><small>Services delivered</small></div>
+        <div class="jstage"><b>Billing</b><small>Claims built and paid</small></div>
+      </div>
+      <nav class="jleaks" aria-label="The five leaks">
+        <a class="jlk l4" href="#leak-4"><em>4</em><span>Useful pages, poor discovery<small>Discovery</small></span></a>
+        <a class="jlk l5" href="#leak-5"><em>5</em><span>Marketing spend, admissions unknown<small>Inquiry to admission</small></span></a>
+        <a class="jlk l1" href="#leak-1"><em>1</em><span>Care delivered, census incomplete<small>Care to billing</small></span></a>
+        <div class="jband">
+          <span>Across every stage</span>
+          <a class="jlk" href="#leak-2"><em>2</em><span>Data everywhere, answers late<small>Reporting</small></span></a>
+          <a class="jlk" href="#leak-3"><em>3</em><span>Programs below target, pressure hidden<small>Reporting</small></span></a>
         </div>
-      </div>
-
-      <div class="flex flex-col items-center">
-        <iconify-icon icon="lucide:arrow-right" class="text-2xl text-[#E0E0D8]"></iconify-icon>
-        <span class="fl-chip empty mt-2" title="Never entered">&mdash;</span>
-      </div>
-
-      <div class="flex flex-col items-center gap-4">
-        <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Documented</span>
-        <div class="p-6 border-2 border-[#0A0F1C] rounded-xl bg-white relative w-48 text-center shadow-sm">
-          <span class="font-bold">Kipu / Sunwave</span>
-          <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 flex gap-1">
-            <span class="fl-chip nonote" title="Billed, no signed note">NO NOTE</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="flex flex-col items-center">
-        <iconify-icon icon="lucide:arrow-right" class="text-2xl text-[#E0E0D8]"></iconify-icon>
-        <div class="flex gap-1 mt-2">
-          <span class="fl-chip under" title="Under threshold">2.0h</span>
-          <span class="fl-chip loc" title="LOC vs auth">LOC</span>
-        </div>
-      </div>
-
-      <div class="flex flex-col items-center gap-4">
-        <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Billed</span>
-        <div class="p-6 border-2 border-dashed border-[#E0E0D8] rounded-xl bg-[#FAFAF8] relative w-48 text-center">
-          <span class="font-bold">Billing Census</span>
-          <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 flex gap-1">
-            <span class="fl-chip nonote" title="Billing above documentation">NO NOTE</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
-      <div class="bg-[#D6E8D6] p-6 rounded-xl border border-[#2E8C40]/30">
-        <h4 class="font-bold text-[#0B6E23] flex items-center gap-2">
-          <iconify-icon icon="lucide:check-circle"></iconify-icon>
-          All three agree
-        </h4>
-        <p class="text-[#0B6E23] text-sm mt-1 font-medium">Revenue is correct. There is nothing to find.</p>
-      </div>
-      <div class="bg-[#F4E8C4] p-6 rounded-xl border border-[#D4A830]/30">
-        <h4 class="font-bold text-[#B45028] flex items-center gap-2">
-          <iconify-icon icon="lucide:alert-triangle"></iconify-icon>
-          Any one drifts
-        </h4>
-        <p class="text-[#B45028] text-sm mt-1 font-medium">Money leaves, and no alarm goes off.</p>
-      </div>
-    </div>
-
-    <div class="mt-12 max-w-3xl text-slate-600 leading-relaxed font-medium">
-      <p>Nothing in a manual process forces them to agree. Attendance lives in <a href="/kipu" class="text-[#0A0F1C] font-bold underline decoration-[#00F33D] underline-offset-4">Kipu</a>, Sunwave, or a paper log. Money lives in the census workbook. A person carries it across. One person compares a daily log against a chart against a spreadsheet, hundreds of rows, once a week, while doing four other jobs. The five leaks are not a list of mistakes. They are the five ways those three records come apart.</p>
+      </nav>
+      <p class="jnote">Five areas where money, time or opportunity can be lost. Some are confirmed findings. Others are risks the new measurement is built to test. Each section says which.</p>
     </div>
   </div>
 </section>
 
-<section class="py-24 px-6 bg-[#F2F2EE]">
-  <div class="max-w-7xl mx-auto">
-    <div class="text-center mb-16">
-      <span class="text-[10px] uppercase tracking-[0.2em] font-bold text-[#0B6E23] mb-2 block">The five</span>
-      <h2 class="text-4xl font-extrabold tracking-tight">Each leak, and how to catch it.</h2>
-      <p class="text-slate-500 mt-4 max-w-2xl mx-auto font-medium">One service, from the room it happened in to the money arriving. Each leak branches off at the exact point it happens.</p>
-    </div>
-
-    <div class="space-y-4">
-      <div class="bg-white border border-[#E0E0D8] p-8 rounded-2xl grid md:grid-cols-[250px_1fr_300px] gap-8 items-center border-l-4 border-l-[#0B6E23]">
-        <div>
-          <div class="flex items-center gap-2 mb-2"><span class="fl-chip dc">DC</span><span class="text-xs font-extrabold text-[#0B6E23]">LEAK 05</span></div>
-          <h3 class="text-xl font-extrabold">Identity mismatches</h3>
-        </div>
-        <p class="text-slate-600 text-sm leading-relaxed">The log has a name but no record number, so the service is matched to the wrong episode, or to a client discharged last month. Wrong client. The hardest one to defend.</p>
-        <div class="bg-[#FAFAF8] p-4 rounded-lg border border-[#E0E0D8]">
-          <span class="text-[10px] uppercase font-bold text-slate-400 block mb-2">Do this one first</span>
-          <p class="text-xs font-bold">Open the attendance log template. Look for an MRN column. Adding it lets every check match by record number. At the network in <a href="/the-ten-second-run" class="underline underline-offset-4">the case study</a>, every log matched once it was added.</p>
-        </div>
-      </div>
-
-      <div class="bg-white border border-[#E0E0D8] p-8 rounded-2xl grid md:grid-cols-[250px_1fr_300px] gap-8 items-center">
-        <div>
-          <div class="flex items-center gap-2 mb-2"><span class="fl-chip empty">&mdash;</span><span class="text-xs font-extrabold text-[#B45028]">LEAK 01</span></div>
-          <h3 class="text-xl font-extrabold">Unbilled attendance</h3>
-        </div>
-        <p class="text-slate-600 text-sm leading-relaxed">Delivered and documented, but it never gets entered into the census workbook. No claim is ever made, so nothing downstream triggers a warning. Full rate, gone.</p>
-        <div class="bg-[#FAFAF8] p-4 rounded-lg border border-[#E0E0D8]">
-          <span class="text-[10px] uppercase font-bold text-slate-400 block mb-2">The check</span>
-          <p class="text-xs font-bold">Reconcile facility log mark counts against billed entries for one completed month.</p>
-        </div>
-      </div>
-
-      <div class="bg-white border border-[#E0E0D8] p-8 rounded-2xl grid md:grid-cols-[250px_1fr_300px] gap-8 items-center border-l-4 border-l-[#C1282B]">
-        <div>
-          <div class="flex items-center gap-2 mb-2"><span class="fl-chip nonote">NO NOTE</span><span class="text-xs font-extrabold text-[#C1282B]">LEAK 02</span></div>
-          <h3 class="text-xl font-extrabold">Billing above documentation</h3>
-        </div>
-        <p class="text-slate-600 text-sm leading-relaxed">A line the chart cannot support. It bills cleanly and no denial ever fires. Returns later as a clawback rather than a denial.</p>
-        <div class="bg-[#FAFAF8] p-4 rounded-lg border border-[#E0E0D8]">
-          <span class="text-[10px] uppercase font-bold text-slate-400 block mb-2">The check</span>
-          <p class="text-xs font-bold">Pull twenty random billed lines. Trace every one to a signed clinical note.</p>
-        </div>
-      </div>
-
-      <div class="bg-white border border-[#E0E0D8] p-8 rounded-2xl grid md:grid-cols-[250px_1fr_300px] gap-8 items-center">
-        <div>
-          <div class="flex items-center gap-2 mb-2"><span class="fl-chip under">2.0h</span><span class="text-xs font-extrabold text-[#A07C12]">LEAK 03</span></div>
-          <h3 class="text-xl font-extrabold">Threshold days</h3>
-        </div>
-        <p class="text-slate-600 text-sm leading-relaxed">An IOP day under 3 hours, a PHP day under 5. In the census sheet it looks identical to a full day. At the network we studied, its rate table pays a short day at roughly a tenth of full rate, while the day cost the same to deliver. Your own contracts set your figure.</p>
-        <div class="bg-[#FAFAF8] p-4 rounded-lg border border-[#E0E0D8]">
-          <span class="text-[10px] uppercase font-bold text-slate-400 block mb-2">The check</span>
-          <p class="text-xs font-bold">Sort last month by hours delivered. Read the bottom of the list, then read the names on it.</p>
-        </div>
-      </div>
-
-      <div class="bg-white border border-[#E0E0D8] p-8 rounded-2xl grid md:grid-cols-[250px_1fr_300px] gap-8 items-center">
-        <div>
-          <div class="flex items-center gap-2 mb-2"><span class="fl-chip loc">LOC</span><span class="text-xs font-extrabold text-[#8C40B4]">LEAK 04</span></div>
-          <h3 class="text-xl font-extrabold">Level-of-care conflicts</h3>
-        </div>
-        <p class="text-slate-600 text-sm leading-relaxed">A step-up recorded in the clinical record, with an authorization that never caught up. Often denied months later, when it is hard to fix.</p>
-        <div class="bg-[#FAFAF8] p-4 rounded-lg border border-[#E0E0D8]">
-          <span class="text-[10px] uppercase font-bold text-slate-400 block mb-2">The check</span>
-          <p class="text-xs font-bold">Check every client whose LOC changed. Verify the effective date in all three systems.</p>
+<!-- LEAK 1 -->
+<section class="section alt" id="leak-1">
+  <div class="section-inner">
+    <p class="section-label reveal">Leak 1 · Care to billing</p>
+    <h2 class="section-title reveal wide">Care delivered. Census incomplete.</h2>
+    <div class="lgrid reveal">
+      <dl class="lkd">
+        <div><dt>The problem</dt><dd>A service happens in the room, gets documented in the EMR, and then has to be carried by hand into the billing census. Every handoff is a chance for a delivered day to go unbilled, or for a billed day to outrun its documentation.</dd></div>
+        <div><dt>What we found</dt><dd>One operations lead spent more than a day a week retyping attendance logs into the census. The logs carried no medical record number, only a name, so matching a service to its billing episode depended on memory.</dd></div>
+        <div><dt>What we built <b class="pm-chip pm-run">Running</b></dt><dd>The engine drafts the census from the raw logs and runs five billing checks on every line, holding anything it cannot confirm for a person. First real run: 637 entries, zero conflicts. The operations lead ran a parallel week against the manual census and signed off. Running today at 3 of 4 outpatient sites; the fourth is moving onto the shared template first.</dd></div>
+        <div><dt>What would prove it worked</dt><dd>Errors caught the same week, before claims are built. After a full billing cycle with rework tracked, fewer corrections and denials traced back to the census.</dd><dd>The five checks, the 3-hour IOP rule and an estimator are in <a href="/guides/billing-census-checks">the billing census checks guide</a>.</dd></div>
+      </dl>
+      <div class="lvis">
+        <div class="fvis">
+          <span class="fsample">Sample · Monday worklist</span>
+          <table class="xrows" aria-label="Sample worklist. Four client-days: one attended but not in the census, one under the 3-hour IOP line, one billed with no signed note, one matching.">
+            <thead><tr><th>Date</th><th>Record</th><th class="hide-sm">Log</th><th class="hide-sm">Census</th><th>Flag</th></tr></thead>
+            <tbody>
+              <tr><td>3/8</td><td>MR-4417</td><td class="hide-sm">3.0h IOP</td><td class="hide-sm">blank</td><td><span class="xflag miss">Attended, not in census</span></td></tr>
+              <tr><td>3/8</td><td>MR-2298</td><td class="hide-sm">2.0h IOP</td><td class="hide-sm">IOP</td><td><span class="xflag warn">Under 3 hours</span></td></tr>
+              <tr><td>3/9</td><td>MR-7741</td><td class="hide-sm">none</td><td class="hide-sm">IOP</td><td><span class="xflag bad">Billed, no signed note</span></td></tr>
+              <tr><td>3/10</td><td>MR-5093</td><td class="hide-sm">5.0h PHP</td><td class="hide-sm">PHP</td><td><span class="xflag ok">Matches</span></td></tr>
+            </tbody>
+          </table>
+          <p class="fvis-cap">Only the rows that need a person reach the list. <b>Invented records</b>, shaped like the real worklist.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="py-24 px-6 border-b border-[#E0E0D8]">
-  <div class="max-w-7xl mx-auto">
-    <div class="text-center mb-16">
-      <span class="text-[10px] uppercase tracking-[0.2em] font-bold text-[#0B6E23] mb-2 block">Why timing matters</span>
-      <h2 class="text-3xl font-extrabold">The correction window</h2>
-      <p class="text-slate-500 mt-4 max-w-2xl mx-auto">Every leak above is findable. What decides the money is <b class="text-[#0A0F1C]">when</b> you find it. How often errors happen matters less than when you find them.</p>
-    </div>
-
-    <div class="fl-timeline w-full bg-slate-100 mb-8" role="img" aria-label="A timeline from the day a service is delivered through a payer takeback window. Days zero to seven are the correction window. Day seven to thirty narrows. Day thirty to ninety is often a denial that is hard to recover. Twelve to twenty-four months later a payer audit can still ask for the money back.">
-      <div class="h-full bg-[#D6E8D6] border-r border-white flex flex-col items-center justify-center" style="width:15%">
-        <span class="text-[10px] font-bold text-[#0B6E23]">DAY 0 TO 7</span>
-        <span class="text-xs font-extrabold text-[#0B6E23]">CORRECTION</span>
-      </div>
-      <div class="h-full bg-[#F4E8C4] border-r border-white flex flex-col items-center justify-center" style="width:25%">
-        <span class="text-[10px] font-bold text-[#D4A830]">DAY 7 TO 30</span>
-        <span class="text-xs font-extrabold text-[#D4A830]">NARROWING</span>
-      </div>
-      <div class="h-full bg-red-100 border-r border-white flex flex-col items-center justify-center" style="width:30%">
-        <span class="text-[10px] font-bold text-[#C1282B]">DAY 30 TO 90</span>
-        <span class="text-xs font-extrabold text-[#C1282B]">HARD TO RECOVER</span>
-      </div>
-      <div class="h-full bg-[#0A0F1C] flex flex-col items-center justify-center" style="width:30%">
-        <span class="text-[10px] font-bold text-slate-400">12 TO 24 MONTHS</span>
-        <span class="text-xs font-extrabold text-white">TAKEBACK</span>
-      </div>
-    </div>
-    <p class="text-center text-sm text-slate-500 mb-10"><b class="text-[#0A0F1C]">Same week, it is a correction. Ninety days in, it is often a denial that is hard to recover. Years later, it can come back as a takeback.</b> A payer audit can still ask for the money 12 to 24 months later.</p>
-
-    <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-      <div class="bg-white border border-[#E0E0D8] p-6 rounded-xl">
-        <h4 class="font-bold text-[#0B6E23] mb-2">Found by a weekly check</h4>
-        <p class="text-sm text-slate-600">The note can still be written, the authorization still chased, the claim still corrected before it goes out. It costs an hour of someone's time.</p>
-      </div>
-      <div class="bg-white border border-[#E0E0D8] p-6 rounded-xl">
-        <h4 class="font-bold text-[#C1282B] mb-2">Found on a billing company report</h4>
-        <p class="text-sm text-slate-600">The same error, the same size, ninety days older. Often all that is left is an appeal or a write-off.</p>
+<!-- LEAK 2 -->
+<section class="section" id="leak-2">
+  <div class="section-inner">
+    <p class="section-label reveal">Leak 2 · Reporting</p>
+    <h2 class="section-title reveal wide">Data everywhere. Answers late.</h2>
+    <div class="lgrid reveal">
+      <dl class="lkd">
+        <div><dt>The problem</dt><dd>Census sits in the EMR, attendance in spreadsheets, billing in someone else's workbook. Every question from leadership becomes a request, and every answer is a week old by the time it arrives.</dd></div>
+        <div><dt>What we found</dt><dd>Five centers on four separate Kipu instances, plus site spreadsheets and the billing company's census. Seven people met on Monday and Tuesday to find discrepancies out loud, in a meeting.</dd></div>
+        <div><dt>What we built <b class="pm-chip pm-run">Running</b></dt><dd>A morning run reads every center's census from Kipu's API, read-only, and rebuilds the daily census, executive and clinical outcomes boards before leadership starts the day. Aggregates only, no patient names.</dd></div>
+        <div><dt>What would prove it worked</dt><dd>Leadership reads the same numbers on the same morning. Nobody rebuilds the weekly report by hand, and the Monday hunt gets shorter.</dd></div>
+      </dl>
+      <div class="lvis">
+        <div class="fvis">
+          <span class="fsample">How it connects</span>
+          <div class="srcs" role="img" aria-label="Four Kipu instances, read by API every morning, plus site spreadsheets and the billing workbook, flow into the engine, which produces the census board, the executive view, clinical outcomes and the billing census draft.">
+            <div class="srcs-col">
+              <div class="src api"><b>Kipu × 4</b><span class="tag live">API</span><small>Every center, read-only</small></div>
+              <div class="src"><b>Site spreadsheets</b><span class="tag exp">As-is</span><small>Attendance logs</small></div>
+              <div class="src"><b>Billing workbook</b><span class="tag exp">Export</span><small>The biller's format</small></div>
+            </div>
+            <div class="sarrow" aria-hidden="true"></div>
+            <div class="sengine"><b>Morning run</b><span>in the client's environment</span></div>
+            <div class="sarrow" aria-hidden="true"></div>
+            <div class="srcs-col">
+              <div class="sout">Daily census</div>
+              <div class="sout">Executive view</div>
+              <div class="sout">Clinical outcomes</div>
+              <div class="sout">Census draft</div>
+            </div>
+          </div>
+          <p class="fvis-cap">Nothing is written back to the EMR. <b>Patient data stays in the client's environment.</b></p>
+        </div>
       </div>
     </div>
-    <p class="text-center text-slate-500 mt-10 max-w-2xl mx-auto font-medium">That is the argument for running these checks weekly, upstream of your billing company.</p>
   </div>
 </section>
 
-<section class="py-24 px-6 bg-[#0A0F1C] text-white overflow-hidden" id="estimate">
-  <div class="max-w-4xl mx-auto relative">
-    <div class="absolute -top-12 -right-12 w-64 h-64 bg-[#00F33D] rounded-full blur-[100px] opacity-10"></div>
-
-    <div class="mb-12">
-      <div class="inline-block px-3 py-1 bg-slate-800 rounded text-[10px] font-bold tracking-widest mb-4">EXAMPLE</div>
-      <h2 class="text-4xl font-extrabold tracking-tight">Run it on your own numbers.</h2>
-      <p class="text-slate-400 mt-2 font-medium">I will not tell you what you are losing. Put your figures in. It computes in your browser and is sent nowhere.</p>
-    </div>
-
-    <div class="grid md:grid-cols-2 gap-12">
-      <div class="space-y-5 calc-fields">
-        <div>
-          <label for="cd" class="text-[10px] uppercase font-bold text-slate-500 mb-2 block">Billable client-days per month, all facilities</label>
-          <input id="cd" type="number" value="900" min="0" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 font-bold focus:outline-none focus:border-[#00F33D] transition-colors">
-        </div>
-        <div>
-          <label for="rate" class="text-[10px] uppercase font-bold text-slate-500 mb-2 block">Average reimbursement per full day ($)</label>
-          <input id="rate" type="number" value="400" min="0" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 font-bold focus:outline-none focus:border-[#00F33D] transition-colors">
-        </div>
-        <div>
-          <label for="thr" class="text-[10px] uppercase font-bold text-slate-500 mb-2 block">Days under the LOC threshold (%)</label>
-          <input id="thr" type="number" value="4" min="0" max="100" step="0.5" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 font-bold focus:outline-none focus:border-[#00F33D] transition-colors">
-        </div>
-        <div>
-          <label for="unb" class="text-[10px] uppercase font-bold text-slate-500 mb-2 block">Attended days never billed (%)</label>
-          <input id="unb" type="number" value="1" min="0" max="100" step="0.5" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 font-bold focus:outline-none focus:border-[#00F33D] transition-colors">
-        </div>
-        <div>
-          <label for="den" class="text-[10px] uppercase font-bold text-slate-500 mb-2 block">Denial rate (%)</label>
-          <input id="den" type="number" value="15" min="0" max="100" step="0.5" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 font-bold focus:outline-none focus:border-[#00F33D] transition-colors">
-        </div>
-        <div>
-          <label for="norw" class="text-[10px] uppercase font-bold text-slate-500 mb-2 block">Denials never reworked (%)</label>
-          <input id="norw" type="number" value="30" min="0" max="100" step="1" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 font-bold focus:outline-none focus:border-[#00F33D] transition-colors">
-        </div>
-      </div>
-
-      <div class="bg-slate-900/50 p-8 rounded-2xl border border-slate-800">
-        <div class="space-y-8">
-          <div>
-            <div class="flex justify-between items-baseline mb-2">
-              <span class="text-sm text-slate-400 font-medium">Threshold days, at the lower rate</span>
-              <span class="text-xl font-extrabold" id="o1">$12,960</span>
-            </div>
-            <div class="h-1 w-full bg-slate-800 rounded-full overflow-hidden" id="o1-bar" aria-hidden="true"><i></i></div>
+<!-- LEAK 3 -->
+<section class="section alt" id="leak-3">
+  <div class="section-inner">
+    <p class="section-label reveal">Leak 3 · Reporting</p>
+    <h2 class="section-title reveal wide">Programs below target. Pressure hidden.</h2>
+    <div class="lgrid reveal">
+      <dl class="lkd">
+        <div><dt>The problem</dt><dd>A program can run under its break-even census for weeks before anyone sees it, because the number that would show it is assembled after the month closes. By then the decision is late.</dd></div>
+        <div><dt>What we found</dt><dd>Leadership had a break-even census for each center. The census those comparisons depend on was built by hand once a week, so seeing a center against its own target meant waiting.</dd></div>
+        <div><dt>What we built <b class="pm-chip pm-run">Running</b></dt><dd>Each center measured against the break-even targets leadership supplied, every morning, with an estimated value of care and a month-end projection. Estimated value of care is not collections or profit, and the boards say so.</dd></div>
+        <div><dt>What would prove it worked</dt><dd>A center slipping under target is seen within days, not at month end, and the response is decided while it still changes the month.</dd></div>
+      </dl>
+      <div class="lvis">
+        <div class="dash">
+          <div class="dash-head">
+            <div><p class="dash-title">Census against break-even</p><p class="dash-sub">Month to date, by center. Aggregates only.</p></div>
+            <span class="dash-badge">Sample data</span>
           </div>
-          <div>
-            <div class="flex justify-between items-baseline mb-2">
-              <span class="text-sm text-slate-400 font-medium">Delivered but never billed</span>
-              <span class="text-xl font-extrabold" id="o2">$3,600</span>
-            </div>
-            <div class="h-1 w-full bg-slate-800 rounded-full overflow-hidden" id="o2-bar" aria-hidden="true"><i></i></div>
+          <div role="img" aria-label="Sample comparison: Fairmont 112 percent of break-even, Northgate 104, Lakeview 100, Cedar Park 88.">
+            <div class="bar-row"><span class="lab">Fairmont</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="val">112%</span></div>
+            <div class="bar-row"><span class="lab">Northgate</span><span class="bar-track"><span class="bar-fill" style="width:93%"></span></span><span class="val">104%</span></div>
+            <div class="bar-row"><span class="lab">Lakeview</span><span class="bar-track"><span class="bar-fill" style="width:89%"></span></span><span class="val">100%</span></div>
+            <div class="bar-row"><span class="lab">Cedar Park</span><span class="bar-track"><span class="bar-fill bad" style="width:79%"></span></span><span class="val">88%</span></div>
           </div>
-          <div>
-            <div class="flex justify-between items-baseline mb-2">
-              <span class="text-sm text-slate-400 font-medium">Denials never reworked</span>
-              <span class="text-xl font-extrabold" id="o3">$16,038</span>
-            </div>
-            <div class="h-1 w-full bg-slate-800 rounded-full overflow-hidden" id="o3-bar" aria-hidden="true"><i></i></div>
-          </div>
-          <div class="pt-8 border-t border-slate-800">
-            <span class="text-[10px] uppercase font-bold text-slate-500 block mb-1">Example annual exposure</span>
-            <span class="text-5xl font-extrabold text-[#00F33D] tracking-tighter" id="o4">$391,176</span>
-          </div>
+          <p class="dash-note"><b>Cedar Park has run under break-even for three straight weeks.</b> Written as a sentence, so nobody has to find it in a chart. Invented centers and numbers.</p>
         </div>
       </div>
     </div>
+  </div>
+</section>
 
-    <div class="mt-12 bg-slate-900 border border-slate-800 p-6 rounded-xl">
-      <p class="text-xs text-slate-400 leading-relaxed">
-        <b class="text-slate-200">The $391,176 is what these example inputs produce. It is not a finding about your business.</b> This is arithmetic on figures you typed. It leaves out clawback exposure entirely, because that follows audit risk rather than volume. Treat it as a reason to look, not a result.
-      </p>
+<!-- LEAK 4 -->
+<section class="section" id="leak-4">
+  <div class="section-inner">
+    <p class="section-label reveal">Leak 4 · Discovery</p>
+    <h2 class="section-title reveal wide">Useful pages. Poor discovery.</h2>
+    <div class="lgrid reveal">
+      <dl class="lkd">
+        <div><dt>The problem</dt><dd>Families search Google, Maps and AI assistants before they call. A center can pay for good pages that search engines barely reach, and never know.</dd></div>
+        <div><dt>What we found</dt><dd>An audit of the four existing center sites: 51 location pages with no links pointing to them, 7 near-duplicate landing pages, 11 thank-you pages open to search engines, and 8 AI training crawlers blocked by a single setting. The sites themselves were fast and well built. These are technical findings, not measured traffic loss.</dd></div>
+        <div><dt>What we built <b class="pm-chip pm-run">Audit done</b> <b class="pm-chip pm-build">In build</b></dt><dd>The audit is complete, every finding checked live. The website and SEO for the network's next center are in build, with search built in from the start.</dd></div>
+        <div><dt>What would prove it worked</dt><dd>Search Console impressions and clicks on the linked pages, before and after, and Business Profile actions per location. No ranking promised. <a href="/search">How we measure search</a>.</dd></div>
+      </dl>
+      <div class="lvis">
+        <div class="fvis">
+          <span class="fsample">From the audit</span>
+          <div class="lmap2" role="img" aria-label="A link map. The homepage links to four pages. Fifty-one location pages sit apart with no links pointing to them.">
+            <div class="lhub">
+              <svg viewBox="0 0 100 110" aria-hidden="true">
+                <line class="ln" x1="24" y1="55" x2="84" y2="14"/><line class="ln" x1="24" y1="55" x2="90" y2="41"/><line class="ln" x1="24" y1="55" x2="90" y2="69"/><line class="ln" x1="24" y1="55" x2="84" y2="96"/>
+                <circle cx="24" cy="55" r="19" fill="#0A0F1C"/><text x="24" y="58.5" fill="#fff" text-anchor="middle">Home</text>
+                <circle class="pg" cx="84" cy="14" r="7"/><circle class="pg" cx="90" cy="41" r="7"/><circle class="pg" cx="90" cy="69" r="7"/><circle class="pg" cx="84" cy="96" r="7"/>
+              </svg>
+              <span>linked</span>
+            </div>
+            <div class="lorph">
+              <div class="odots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <span>No links in</span>
+            </div>
+          </div>
+          <p class="fvis-cap"><b>51 location pages</b>, written and published, reachable only through the sitemap.</p>
+        </div>
+      </div>
     </div>
+  </div>
+</section>
 
-    <div class="mt-12 flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between bg-slate-900/40 border border-slate-800 p-6 rounded-xl">
+<!-- LEAK 5 -->
+<section class="section alt" id="leak-5">
+  <div class="section-inner">
+    <p class="section-label reveal">Leak 5 · Inquiry to admission</p>
+    <h2 class="section-title reveal wide">Marketing spend. Admissions unknown.</h2>
+    <div class="lgrid reveal">
+      <dl class="lkd">
+        <div><dt>The problem</dt><dd>Ad platforms count clicks and form fills. Nobody can say what an admission costs by channel, so budget follows the cheapest form fill, not the families who actually start care.</dd></div>
+        <div><dt>What we found</dt><dd>Ad reporting stopped at clicks and form fills. Nothing connected an inquiry's source to whether that family was admitted.</dd></div>
+        <div><dt>What we built <b class="pm-chip pm-design">Built</b> <b class="pm-chip pm-build">In build</b></dt><dd>A measurement engine that reports three costs per admission and the reasons inquiries drop, tested on invented data. Being set up for the network's next center, so every inquiry carries its source from the first day. Patient data never goes to an ad platform.</dd></div>
+        <div><dt>What would prove it worked</dt><dd>Cost per admission by channel, with inquiries of unknown source counted rather than guessed, and at least one budget decision made on admissions instead of form fills. <a href="/admissions">How we count admissions</a>.</dd></div>
+      </dl>
+      <div class="lvis">
+        <div class="fvis">
+          <span class="fsample">Sample</span>
+          <div role="img" aria-label="Sample funnel for one paid channel: 92 inquiries, 51 qualified, 34 assessed, 9 admitted, 4,000 dollars per admission in media plus management fee.">
+            <div class="ffun-row"><span>Inquiries</span><i style="width:100%"></i><b>92</b></div>
+            <div class="ffun-row"><span>Qualified</span><i style="width:55%"></i><b>51</b></div>
+            <div class="ffun-row"><span>Assessed</span><i style="width:37%"></i><b>34</b></div>
+            <div class="ffun-row adm"><span>Admitted</span><i style="width:10%"></i><b>9</b></div>
+            <div class="ffun-cost"><span>Media + management, per admission</span><b>$4,000</b></div>
+          </div>
+          <p class="fvis-cap">One paid channel, followed from <b>the first call to the admission</b>. Invented numbers.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <p class="section-label reveal">Where it stands</p>
+    <h2 class="section-title reveal wide">Five leaks, five different stages of proof.</h2>
+    <div class="lgrid reveal">
+      <div class="case-status status5">
+        <h3>At a five-center network, October 1, 2026</h3>
+        <ul>
+          <li><b class="pm-chip pm-run">Running</b><span><b>1 · Census.</b> Drafting and five billing checks at 3 of 4 outpatient sites</span></li>
+          <li><b class="pm-chip pm-run">Running</b><span><b>2 · Reporting.</b> Daily boards for all five centers, read from Kipu each morning</span></li>
+          <li><b class="pm-chip pm-run">Running</b><span><b>3 · Targets.</b> Each center against its break-even census, daily</span></li>
+          <li><b class="pm-chip pm-build">In build</b><span><b>4 · Discovery.</b> Audit done; website and SEO for the next center underway</span></li>
+          <li><b class="pm-chip pm-design">Built</b><span><b>5 · Admissions.</b> Engine tested on invented data; set up for the next center</span></li>
+        </ul>
+        <p class="case-note"><b>Not claimed:</b> a recovered-dollar figure, traffic gains or admission gains. Those need a full cycle of real data after go-live. When there is a real number, it will appear here.</p>
+      </div>
       <div>
-        <h3 class="text-xl font-extrabold mb-1">Go find the real number.</h3>
-        <p class="text-sm text-slate-400">The one page checklist that turns this into an afternoon of work. Print it and hand it to your operations lead. No email, no gate.</p>
+        <p class="section-subtitle" style="margin-top:0">Running means it works on real data every day. In build means contracted and underway. Built means finished and tested, but only on invented data so far.</p>
+        <p class="section-subtitle">The whole story, from billing spreadsheets to a connected view of five centers, is in <a href="/the-ten-second-run" style="color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-underline-offset:3px">the case study</a>.</p>
       </div>
-      <a href="/leak-checklist" class="shrink-0 bg-[#00F33D] text-[#0A0F1C] px-6 py-3 rounded-xl font-bold hover:scale-[1.02] transition-transform">Open the checklist</a>
     </div>
   </div>
 </section>
 
-<section class="py-24 px-6 bg-[#F2F2EE]">
-  <div class="max-w-3xl mx-auto text-center">
-    <span class="text-[10px] uppercase tracking-[0.2em] font-bold text-[#0B6E23] mb-2 block">The honest boundary</span>
-    <h2 class="text-3xl font-extrabold tracking-tight mb-6">A person can find these. A person cannot find all of them, every week, forever.</h2>
-    <p class="text-slate-600 font-medium leading-relaxed">Give someone this page, one facility and one completed month, and they will learn more in a day than in a quarter of dashboards. What nobody can do by hand is run it across every facility, every week, before the billing company opens the sheet. That is the only version that lands inside the correction window, and it is the only reason the engine exists.</p>
-    <div class="cov2" role="img" aria-label="Illustration over twelve weeks: by hand, a partial check at each month end; the engine, every week in full.">
-      <div class="cov2-row"><em>By hand<small>when there is time</small></em><div class="cov2-wk"><i></i><i></i><i></i><i class="part"></i><i></i><i></i><i></i><i class="part"></i><i></i><i></i><i></i><i class="part"></i></div></div>
-      <div class="cov2-row"><em>The engine<small>every site, every week</small></em><div class="cov2-wk"><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i><i class="all"></i></div></div>
-      <div class="cov2-ax"><span></span><span><em style="font-style:normal">Week 1</em><em style="font-style:normal">Week 12</em></span></div>
-      <p class="cov2-note">An illustration of coverage, not client data. Dashed = a partial check at month end.</p>
+<section class="section alt tight">
+  <div class="section-inner">
+    <p class="section-label reveal">Questions</p>
+    <h2 class="section-title reveal">What operators ask first.</h2>
+    <div class="faq reveal">
+      <details><summary>What are the five leaks?</summary><p>Five places a behavioral health operator can lose money, time or opportunity: care delivered but missing from the billing census, data spread across systems so answers arrive late, programs running below target without anyone seeing it in time, useful web pages that families never find, and marketing spend that cannot be traced to admissions.</p></details>
+      <details><summary>Are the findings from a real treatment network?</summary><p>Yes. The findings come from work at one five-center behavioral health network, kept anonymous. The charts and records shown on this page are invented sample data shaped like the real ones. No patient data appears anywhere on the site.</p></details>
+      <details><summary>Where are the IOP and PHP billing checks?</summary><p>The five billing census checks, including the 3-hour IOP and 5-hour PHP thresholds, the correction window and a browser-only estimator, are in <a href="/guides/billing-census-checks">the billing census checks guide</a>.</p></details>
     </div>
   </div>
 </section>
 
-<section class="py-24 px-6 text-center">
-  <div class="max-w-2xl mx-auto">
-    <h2 class="text-4xl font-extrabold tracking-tight mb-6">Find out what yours is costing.</h2>
-    <p class="text-lg text-slate-500 mb-10">Start with a free 20-minute call. Walk me through how the work becomes money and I will tell you where I would look first. The paid Ops Audit comes after that, and only if it is worth it. The Ops Engine, our <a href="/behavioral-health" class="text-[#0A0F1C] underline decoration-[#00F33D] decoration-4 underline-offset-4">billing census automation</a>, checks all five on every line.</p>
-    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+<section class="cta-band">
+  <div class="section-inner">
+    <h2 class="section-title">Which part of your operation still depends on someone joining the numbers by hand?</h2>
+    <p class="section-subtitle">Start there. Book a free 20-minute call. Nothing to prepare, no data to send.</p>
+    <div class="hero-buttons">
       <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=five-leaks&utm_content=final" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
-      <a href="/the-ten-second-run" class="hero-cta-secondary">See the case study</a>
+      <a href="/the-ten-second-run" class="hero-cta-secondary">Read the case study</a>
     </div>
   </div>
 </section>
 
 </main>
 
-
 <footer class="footer">
   <div class="footer-in">
     <div class="footer-cols">
-      <div><h3>Behavioral health</h3><a href="/behavioral-health">Overview</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/leak-checklist">Leak checklist</a></div>
+      <div><h3>Operations</h3><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a></div>
       <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
-      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=five-leaks&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
-      <div><h3>Contact</h3><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=five-leaks&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
     </div>
     <div class="footer-bot">
       <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
-      <span>Client details anonymized. No patient data on this site.</span>
+      <span>Client identity anonymized. No patient data on this site.</span>
     </div>
   </div>
 </footer>
 
-<script src="/assets/reveal.js?v=0a454e04" defer></script>
-<script src="/assets/estimator.js?v=63fd9d5a" defer></script>
+<script src="/assets/reveal.js" defer></script>
 <script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
 </body>
 </html>

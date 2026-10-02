@@ -26,6 +26,14 @@ CARDS = [
      'Your ads buy clicks. We count admissions.',
      'Cost per admission by channel, inside your own systems. No patient data goes to ad platforms.',
      '3 costs', 'media, media + management, blended. Never one number'),
+    ('five-leaks-og.png', 'The five leaks · behavioral health',
+     'Five places treatment center performance breaks down.',
+     'Census, reporting, program targets, search visibility and admissions. What we found, and what we built.',
+     '3 of 5', 'running on real data every day, at one five-center network'),
+    ('the-ten-second-run-og.png', 'Case study · five treatment centers',
+     'From billing spreadsheets to a connected view of five centers.',
+     'A census retyped by hand every week, replaced by daily boards read from Kipu. What runs, and what is not claimed.',
+     '637', 'entries in the first real run, zero conflicts'),
 ]
 
 PAGE = """<!doctype html><html><head><meta charset="utf-8">

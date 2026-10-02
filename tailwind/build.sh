@@ -14,9 +14,12 @@ TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 printf '@tailwind base;\n@tailwind components;\n@tailwind utilities;\n' > "$TMP/in.css"
 
-for p in index behavioral-health five-leaks the-ten-second-run leak-checklist; do
+# five-leaks and the-ten-second-run moved to site.css on 2026-10-01; the old
+# five-leaks content now lives at guides/billing-census-checks.
+for p in index behavioral-health leak-checklist guides/billing-census-checks; do
+  n="$(basename "$p")"
   pf=false; [ "$p" = index ] && pf=true
-  printf 'module.exports={content:["%s/%s.html"],corePlugins:{preflight:%s}}\n' "$SITE" "$p" "$pf" > "$TMP/cfg-$p.js"
-  npx --yes tailwindcss@3.4.17 -c "$TMP/cfg-$p.js" -i "$TMP/in.css" -o "assets/tw-$p.css" --minify 2>/dev/null
-  echo "built assets/tw-$p.css ($(wc -c < "assets/tw-$p.css") bytes)"
+  printf 'module.exports={content:["%s/%s.html"],corePlugins:{preflight:%s}}\n' "$SITE" "$p" "$pf" > "$TMP/cfg-$n.js"
+  npx --yes tailwindcss@3.4.17 -c "$TMP/cfg-$n.js" -i "$TMP/in.css" -o "assets/tw-$n.css" --minify 2>/dev/null
+  echo "built assets/tw-$n.css ($(wc -c < "assets/tw-$n.css") bytes)"
 done
