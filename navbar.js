@@ -28,8 +28,7 @@
   ];
   const links = [
     { href: '/the-ten-second-run', label: 'Case study' },
-    { href: '/five-leaks',         label: 'Five leaks' },
-    { href: '/about',              label: 'About' }
+    { href: '/five-leaks',         label: 'Five leaks' }
   ];
   const svcHTML = services.map(function (l) {
     return '<a href="' + l.href + '"><span><b>' + l.label + '</b><span class="dropdown-desc">' + l.desc + '</span></span></a>';

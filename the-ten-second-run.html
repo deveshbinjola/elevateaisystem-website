@@ -83,7 +83,6 @@
       </div>
       <a href="/the-ten-second-run" class="nav-text is-current">Case study</a>
       <a href="/five-leaks" class="nav-text">Five leaks</a>
-      <a href="/about" class="nav-text">About</a>
       <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=the-ten-second-run&utm_content=nav" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
       <details class="nav-mob">
         <summary aria-label="Menu"><i></i><i></i><i></i></summary>
@@ -95,7 +94,6 @@
           <a href="/admissions" class="sub">Admissions measurement</a>
           <a href="/the-ten-second-run">Case study</a>
           <a href="/five-leaks">Five leaks</a>
-          <a href="/about">About</a>
         </div>
       </details>
     </div>
@@ -125,8 +123,8 @@
       <span class="block text-xs font-bold text-slate-400 uppercase tracking-wider">Facilities, four outpatient, across two states</span>
     </div>
     <div class="space-y-1">
-      <span class="block text-3xl font-extrabold text-[#0A0F1C]">6 figures</span>
-      <span class="block text-xs font-bold text-slate-400 uppercase tracking-wider">Monthly ad spend feeding admissions</span>
+      <span class="block text-3xl font-extrabold text-[#0A0F1C]">4</span>
+      <span class="block text-xs font-bold text-slate-400 uppercase tracking-wider">Separate Kipu instances, now read daily by API</span>
     </div>
     <div class="space-y-1">
       <span class="block text-3xl font-extrabold text-[#0A0F1C]">1</span>
@@ -134,7 +132,7 @@
     </div>
     <div class="space-y-1">
       <span class="block text-3xl font-extrabold text-[#0A0F1C]">15%</span>
-      <span class="block text-xs font-bold text-slate-400 uppercase tracking-wider">Denial rate, with no rework visibility</span>
+      <span class="block text-xs font-bold text-slate-400 uppercase tracking-wider">Denial rate as reported by management, no rework visibility</span>
     </div>
   </div>
 </section>
@@ -183,7 +181,7 @@
 
 <section class="bg-[#F2F2EE] border-y border-[#E0E0D8] py-20">
   <div class="max-w-[1100px] mx-auto px-6">
-    <h2 class="text-sm font-extrabold uppercase tracking-widest text-[#0B6E23] mb-4">The audit</h2>
+    <h2 class="text-sm font-extrabold uppercase tracking-widest text-[#0B6E23] mb-4">The Ops Audit</h2>
     <h3 class="text-4xl font-extrabold text-[#0A0F1C] tracking-tight mb-4">Five checks, and one thing that was not an error at all.</h3>
     <p class="text-slate-500 font-medium mb-12 max-w-2xl">The checks came from sitting with the operations lead and asking what actually goes wrong, then writing one for each answer.</p>
 
@@ -201,7 +199,7 @@
       <div class="p-6 border border-[#E0E0D8] rounded-xl bg-white">
         <span class="block text-xs font-bold text-[#C1282B] mb-2">03</span>
         <h4 class="text-sm font-bold leading-tight mb-2">Threshold days</h4>
-        <p class="text-xs text-slate-500">IOP under 3 hours, PHP under 5, where the rate collapses</p>
+        <p class="text-xs text-slate-500">IOP under 3 hours, PHP under 5, where a lower rate applies</p>
       </div>
       <div class="p-6 border border-[#E0E0D8] rounded-xl bg-white">
         <span class="block text-xs font-bold text-[#C1282B] mb-2">04</span>
@@ -218,7 +216,7 @@
     <div class="bg-white border border-[#E0E0D8] rounded-2xl p-8 mb-12">
       <h3 class="text-2xl font-extrabold text-[#0A0F1C] mb-4">The finding that mattered most was a missing column</h3>
       <p class="text-slate-600 font-medium leading-relaxed mb-4">The facility attendance log carried no medical record number. Only a name. So every week, the link between a delivered service and its billing episode was made from one person's memory.</p>
-      <p class="text-slate-600 font-medium leading-relaxed mb-4">Every identity mismatch traced back to that. Not to carelessness. To a template that never had the field. <b class="text-[#0A0F1C]">One added column closed the whole class of error, permanently, at no cost.</b></p>
+      <p class="text-slate-600 font-medium leading-relaxed mb-4">Every identity mismatch traced back to that. Not to carelessness. To a template that never had the field. <b class="text-[#0A0F1C]">One added column closes that class of error at the source, at no cost.</b></p>
       <p class="text-slate-600 font-medium leading-relaxed">Nobody had seen it because nobody had ever looked at all four facilities in the same file on the same day. That is what an audit is for.</p>
     </div>
 
@@ -283,7 +281,7 @@
 </section>
 
 <section class="max-w-[1100px] mx-auto px-6 py-20">
-  <h2 class="text-sm font-extrabold uppercase tracking-widest text-[#0B6E23] mb-4">The engine</h2>
+  <h2 class="text-sm font-extrabold uppercase tracking-widest text-[#0B6E23] mb-4">The Ops Engine</h2>
   <h3 class="text-4xl font-extrabold text-[#0A0F1C] tracking-tight mb-8">Ten seconds. 943 client-days.</h3>
   <div class="space-y-6 text-slate-600 font-medium leading-relaxed max-w-3xl mb-12">
     <p>The system reads a full facility month, 27 day tabs and 943 client-days, drafts the census from the raw attendance logs, and runs all five checks against it. That takes about ten seconds.</p>
@@ -311,7 +309,7 @@
           <li>One person retyping the census for over a day, weekly</li>
           <li>Seven people hunting discrepancies out loud every Monday</li>
           <li>Errors found after the billing company, or after a denial</li>
-          <li>Under-threshold days quietly paying a fraction of full rate</li>
+          <li>Under-threshold days going unnoticed until the payment arrived</li>
           <li>Four more facilities coming, scaling only by hiring</li>
         </ul>
       </div>
@@ -319,10 +317,10 @@
         <h4 class="text-sm font-extrabold uppercase tracking-widest text-[#0B6E23] mb-4">After</h4>
         <ul class="space-y-3 text-sm text-slate-600 font-medium">
           <li>The census drafts itself. The job is review and approve</li>
-          <li>Each director arrives with their list. The meeting is a checklist</li>
+          <li>Every mismatch arrives as a short list, held for a person before claims are built</li>
           <li>Caught the same week, while the chart can still be fixed</li>
-          <li>Repeat patterns surface per client, for the site director</li>
-          <li>Every facility on the same engine. Headcount flat</li>
+          <li>Every correction becomes a rule the engine checks from then on</li>
+          <li>New facilities join the same engine; the fourth outpatient site is next</li>
         </ul>
       </div>
     </div>
@@ -399,7 +397,7 @@
       </p>
       <div class="flex flex-col md:flex-row items-center justify-center gap-4">
         <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=the-ten-second-run&utm_content=final" target="_blank" rel="noopener" class="w-full md:w-auto px-10 py-4 bg-[#00F33D] text-[#0A0F1C] font-black rounded-xl hover:scale-105 transition-all">
-          Book a free call
+          Book a free 20-minute call
         </a>
         <a href="/five-leaks" class="w-full md:w-auto px-10 py-4 border border-slate-700 text-white font-black rounded-xl hover:bg-white/5 transition-all">
           The five leaks

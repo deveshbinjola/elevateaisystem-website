@@ -1122,6 +1122,7 @@ td b{color:var(--navy)}
 .nav-mob{display:none;position:static}
 .nav-mob summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:4px;padding:.55rem .35rem}
 .nav-mob summary::-webkit-details-marker{display:none}
+.nav-mob summary:before,.nav-mob summary::after{content:none;display:none}
 .nav-mob summary i{display:block;width:22px;height:2.5px;border-radius:2px;background:var(--navy);transition:transform .2s,opacity .2s}
 .nav-mob[open] summary i:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
 .nav-mob[open] summary i:nth-child(2){opacity:0}
@@ -1145,3 +1146,18 @@ td b{color:var(--navy)}
 /* ===== Plain service lines (2026-10-01) =====
    One sentence under a memorable headline that says exactly what the service is. */
 .hero-plain{max-width:640px;margin:-.3rem auto 1rem;font-size:clamp(1rem,1.5vw,1.12rem);font-weight:700;line-height:1.5;color:var(--navy);text-wrap:balance}
+
+/* ===== One palette on the Tailwind-built pages (2026-10-01) =====
+   Five Leaks, the case study and the checklist were built with Tailwind's slate
+   greys, a cooler blue-grey than the rest of the site, and slate-400 failed
+   contrast on white. Map them onto the brand neutrals; dark sections get a
+   light grey instead. !important because the compiled Tailwind file loads last. */
+.text-slate-600,.text-slate-500{color:var(--text-muted)!important}
+.text-slate-400{color:var(--text-faint)!important}
+.bg-\[\#0A0F1C\] .text-slate-300,.bg-\[\#0A0F1C\] .text-slate-200,.bg-slate-900 .text-slate-300,.bg-slate-800 .text-slate-300{color:rgba(255,255,255,.72)!important}
+.bg-slate-50,.bg-slate-100{background-color:var(--bg-alt)!important}
+.bg-slate-800,.bg-slate-900{background-color:var(--navy-light)!important}
+.border-slate-700,.border-slate-800{border-color:rgba(255,255,255,.12)!important}
+.bg-\[\#0A0F1C\] .text-slate-400,.bg-\[\#0A0F1C\] .text-slate-500,.bg-\[\#0A0F1C\] .text-slate-600,
+.bg-slate-900 .text-slate-400,.bg-slate-900 .text-slate-500,
+.bg-slate-800 .text-slate-400,.bg-slate-800 .text-slate-500{color:rgba(255,255,255,.62)!important}
