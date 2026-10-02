@@ -1122,7 +1122,7 @@ td b{color:var(--navy)}
 .nav-mob{display:none;position:static}
 .nav-mob summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:4px;padding:.55rem .35rem}
 .nav-mob summary::-webkit-details-marker{display:none}
-.nav-mob summary:before,.nav-mob summary::after{content:none;display:none}
+details.nav-mob summary:before,details.nav-mob[open] summary:before,.nav-mob summary::after{content:none;display:none}
 .nav-mob summary i{display:block;width:22px;height:2.5px;border-radius:2px;background:var(--navy);transition:transform .2s,opacity .2s}
 .nav-mob[open] summary i:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
 .nav-mob[open] summary i:nth-child(2){opacity:0}
