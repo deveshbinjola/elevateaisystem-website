@@ -18,6 +18,7 @@
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://elevateaisystem.com/"},{"@type":"ListItem","position":2,"name":"Privacy Policy","item":"https://elevateaisystem.com/privacy"}]}
 </script>
 <link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/site.css">
 <style>
 :root {
   --bg: #FAFAF8; --bg-alt: #F2F2EE;
@@ -32,18 +33,9 @@ html { scroll-behavior: smooth; }
 body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; }
 a { text-decoration: none; color: inherit; }
 
-/* NAV */
-.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(10,15,28,0.97); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(0,255,65,0.1); }
-.nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 2rem; height: 68px; display: flex; align-items: center; justify-content: space-between; }
-.nav-logo { font-weight: 800; font-size: 1.1rem; color: #fff; }
-.nav-logo span { color: var(--green); }
-.nav-links { display: flex; gap: 2rem; }
-.nav-links a { color: rgba(255,255,255,.7); font-size: .9rem; font-weight: 500; transition: color .2s; }
-.nav-links a:hover { color: var(--green); }
-.nav-cta { background: var(--green); color: var(--navy); font-weight: 700; font-size: .85rem; padding: .5rem 1.25rem; border-radius: 8px; }
 
 /* HERO */
-.page-hero { background: var(--navy); padding: 7rem 2rem 4rem; text-align: center; }
+.page-hero { background: var(--navy); padding: 4.5rem 2rem 4rem; text-align: center; }
 .page-hero .label { display: inline-block; background: rgba(0,255,65,.1); color: var(--green); font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: .3rem .9rem; border-radius: 20px; margin-bottom: 1.25rem; }
 .page-hero h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; color: #fff; margin-bottom: .75rem; }
 .page-hero .meta { color: rgba(255,255,255,.5); font-size: .9rem; }
@@ -60,10 +52,6 @@ a { text-decoration: none; color: inherit; }
 .highlight-box { background: rgba(0,255,65,.06); border: 1px solid rgba(0,255,65,.2); border-radius: var(--radius); padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
 .highlight-box p { margin: 0; font-size: .95rem; }
 
-/* FOOTER */
-.footer { padding: 2.5rem 2rem; text-align: center; border-top: 1px solid var(--border); }
-.footer p { font-size: .82rem; color: var(--text-muted); font-weight: 500; margin-bottom: .4rem; }
-.footer span { color: var(--green-dark); }
 </style>
 <style>
 /* GLOBAL MOBILE SAFETY, prevents horizontal overflow */
@@ -74,14 +62,39 @@ img, svg, video, canvas, iframe { max-width: 100%; height: auto; }
 <body>
 
 <nav class="nav">
-  <div class="nav-inner">
-    <a href="/" class="nav-logo">Elevate<span>AI</span></a>
+  <div class="nav-in">
+    <a href="/" class="nav-logo">
+      <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
+    </a>
     <div class="nav-links">
-      <a href="/five-leaks">Five leaks</a>
-      <a href="/the-ten-second-run">Case study</a>
-      <a href="/about">About</a>
+      <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
+        <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <a href="/behavioral-health"><b>Operations (Ops Engine)</b><span>Census drafting, billing checks, dashboards</span></a>
+          <a href="/websites"><b>Website builds</b><span>Sites a family can act on from a phone</span></a>
+          <a href="/search"><b>Search visibility</b><span>Google, Maps and AI assistants</span></a>
+          <a href="/admissions"><b>Admissions measurement</b><span>Cost per admission, by channel</span></a>
+        </div>
+      </div>
+      <a href="/the-ten-second-run" class="nav-text">Case study</a>
+      <a href="/five-leaks" class="nav-text">Five leaks</a>
+      <a href="/about" class="nav-text">About</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=privacy&utm_content=nav" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+      <details class="nav-mob">
+        <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+        <div class="nav-mob-panel">
+          <small>Services</small>
+          <a href="/behavioral-health" class="sub">Operations (Ops Engine)</a>
+          <a href="/websites" class="sub">Website builds</a>
+          <a href="/search" class="sub">Search visibility</a>
+          <a href="/admissions" class="sub">Admissions measurement</a>
+          <a href="/the-ten-second-run">Case study</a>
+          <a href="/five-leaks">Five leaks</a>
+          <a href="/about">About</a>
+        </div>
+      </details>
     </div>
-    <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=privacy" class="nav-cta">Book a call</a>
   </div>
 </nav>
 
@@ -159,18 +172,21 @@ img, svg, video, canvas, iframe { max-width: 100%; height: auto; }
   <p>We may update this policy. The date at the top shows the latest version.</p>
 
   <h2>Contact</h2>
-  <p>To make a request or ask a question, email <a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a> or <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=privacy">book a 20-minute call</a>.</p>
+  <p>To make a request or ask a question, email <a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a> or <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=privacy&utm_content=body">book a 20-minute call</a>.</p>
 
 </div>
 
-<!-- COMPACT SITE LINKS (SEO internal links, auto-injected) -->
-<footer style="background:#FFFFFF;border-top:1px solid #E0E0D8;padding:.9rem 3rem .7rem;margin-top:0;" role="contentinfo">
-  <div style="display:flex;justify-content:space-between;align-items:flex-start;max-width:1100px;margin:0 auto .5rem;gap:.6rem;flex-wrap:wrap;">
-
-  </div>
-  <div style="border-top:1px solid #E0E0D8;padding-top:.6rem;text-align:center;max-width:1100px;margin:0 auto;">
-    <p style="font-size:.8rem;color:#5A5A6E;margin:0 0 .3rem"><a href="/" style="color:#5A5A6E;text-decoration:none">Home</a> &middot; <a href="/five-leaks" style="color:#5A5A6E;text-decoration:none">The Five Leaks</a> &middot; <a href="/the-ten-second-run" style="color:#5A5A6E;text-decoration:none">Case study</a> &middot; <a href="/about" style="color:#5A5A6E;text-decoration:none">About</a> &middot; <a href="/privacy" style="color:#5A5A6E;text-decoration:none">Privacy</a> &middot; <a href="/terms" style="color:#5A5A6E;text-decoration:none">Terms</a></p>
-    <p style="font-size:.75rem;color:#5A5A6E;margin:0">&copy; 2026 Elevate AI Systems &middot; <a href="mailto:sunny.binjola@gmail.com" style="color:#5A5A6E;text-decoration:none">sunny.binjola@gmail.com</a></p>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-cols">
+      <div><h3>Operations</h3><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/kipu">For Kipu operators</a></div>
+      <div><h3>Getting found</h3><a href="/websites">Website builds</a><a href="/search">Search and AI visibility</a><a href="/admissions">Admissions measurement</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=privacy&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
+      <span>Client identity anonymized. No patient data on this site.</span>
+    </div>
   </div>
 </footer>
 

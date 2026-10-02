@@ -1133,3 +1133,11 @@ td b{color:var(--navy)}
 .nav-links .nav-mob-panel a.sub{padding-left:.8rem;font-weight:500;color:var(--text)}
 @media(max-width:860px){.nav{position:sticky}.nav-dd,.nav-links a.nav-text{display:none}.nav-mob{display:block}}
 @media print{.nav-mob,.nav-dd-menu{display:none!important}}
+
+/* ===== Tight sections (2026-10-01) =====
+   Brief sections (FAQs, short lists, data-handling notes) get less padding and
+   a smaller heading, so long pages stop repeating one big rhythm. */
+.section.tight{padding:3.75rem 1.5rem}
+.section.tight .section-title{font-size:clamp(1.45rem,2.8vw,2.05rem);max-width:28ch;margin-bottom:.6rem}
+.section.tight .faq{margin-top:1.4rem}
+@media(max-width:560px){.section.tight{padding:3rem 1.1rem}}

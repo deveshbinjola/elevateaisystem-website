@@ -14,7 +14,7 @@
   const prefix = isSubfolder ? '../' : '';
   // Attribution: the nav CTA reports which page the click came from.
   const pageSlug = (path.replace(/^\/|\/$/g, '').replace(/\//g, '-') || 'home');
-  const ctaHref = 'https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=nav-' + pageSlug;
+  const ctaHref = 'https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=nav-' + pageSlug + '&utm_content=nav';
   const absPrefix = '/'; // Use absolute paths for nav links
 
   // ── Nav links ──
