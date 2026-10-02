@@ -72,12 +72,12 @@ img, svg, video, canvas, iframe { max-width: 100%; height: auto; }
 .nav-dropdown > a { cursor: pointer; display: flex; align-items: center; gap: 4px; }
 .nav-dropdown > a svg { width: 12px; height: 12px; transition: transform .2s; }
 .nav-dropdown:hover > a svg { transform: rotate(180deg); }
-.dropdown-menu { position: absolute; top: calc(100% + 12px); left: 50%; transform: translateX(-50%); background: var(--white, #FFFFFF); border: 1px solid var(--border, #E0E0D8); border-radius: 12px; padding: .5rem; min-width: 220px; box-shadow: 0 12px 40px rgba(0,0,0,.08); opacity: 0; visibility: hidden; transition: all .2s; }
+.dropdown-menu { position: absolute; top: calc(100% + 34px); left: 50%; transform: translateX(-50%); background: var(--white, #FFFFFF); border: 1px solid var(--border, #E0E0D8); border-radius: 12px; padding: .5rem; min-width: 330px; box-shadow: 0 12px 40px rgba(0,0,0,.08); opacity: 0; visibility: hidden; transition: all .2s; }
 .nav-dropdown:hover .dropdown-menu, .nav-dropdown:focus-within .dropdown-menu { opacity: 1; visibility: visible; }
-.dropdown-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 14px; }
+.dropdown-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -36px; height: 36px; }
 .dropdown-menu b { display: block; color: var(--navy, #0A0F1C); font-weight: 700; }
 .mobile-nav .mobile-label { font-size: .68rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--text-muted, #5A5A6E); margin-top: .25rem; }
-.dropdown-menu a { display: flex; align-items: center; gap: .75rem; padding: .75rem 1rem; border-radius: 8px; font-size: .82rem; font-weight: 600; text-transform: none; letter-spacing: 0; color: var(--text, #1A1A2E); transition: background .2s; }
+.dropdown-menu a { display: flex; align-items: center; gap: .75rem; white-space: normal; padding: .65rem 1rem; border-radius: 8px; font-size: .82rem; font-weight: 600; text-transform: none; letter-spacing: 0; color: var(--text, #1A1A2E); transition: background .2s; }
 .dropdown-menu a:hover { background: var(--bg-alt, #F2F2EE); }
 .dropdown-menu a::after { display: none !important; }
 .dropdown-icon { width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: .75rem; font-weight: 800; flex-shrink: 0; }
