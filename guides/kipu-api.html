@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kipu API Guide for Treatment Center Operators | Elevate AI Systems</title>
+<meta name="description" content="The Kipu API explained for treatment center owners and operations leaders: how API access works, what data you can read, what we observed connecting four Kipu instances, and what to decide before anyone connects to your EMR.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Sunny Binjola">
+<link rel="canonical" href="https://elevateaisystem.com/guides/kipu-api">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Kipu API, for the people who run treatment centers">
+<meta property="og:description" content="How Kipu API access works, what you can read, and what to decide before anyone connects to your EMR.">
+<meta property="og:url" content="https://elevateaisystem.com/guides/kipu-api">
+<meta property="og:site_name" content="Elevate AI Systems">
+<meta property="og:image" content="https://elevateaisystem.com/kipu-api-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Kipu API, for the people who run treatment centers. A guide by Elevate AI Systems.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Kipu API, for the people who run treatment centers">
+<meta name="twitter:description" content="How Kipu API access works, what you can read, and what to decide before anyone connects to your EMR.">
+<meta name="twitter:image" content="https://elevateaisystem.com/kipu-api-og.png">
+<meta name="twitter:image:alt" content="The Kipu API, for the people who run treatment centers. A guide by Elevate AI Systems.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/svc.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://elevateaisystem.com/"},{"@type":"ListItem","position":2,"name":"Kipu reporting","item":"https://elevateaisystem.com/kipu"},{"@type":"ListItem","position":3,"name":"Kipu API guide","item":"https://elevateaisystem.com/guides/kipu-api"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"The Kipu API, for the people who run treatment centers","description":"How Kipu API access works, what data you can read, what we observed connecting four Kipu instances, and what to decide before anyone connects to your EMR.","author":{"@type":"Person","name":"Sunny Binjola","url":"https://elevateaisystem.com/about"},"publisher":{"@type":"Organization","name":"Elevate AI Systems","url":"https://elevateaisystem.com/"},"datePublished":"2026-10-02","dateModified":"2026-10-02","image":"https://elevateaisystem.com/kipu-api-og.png","mainEntityOfPage":"https://elevateaisystem.com/guides/kipu-api","about":["Kipu EMR","Kipu API","behavioral health reporting"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Does Kipu have an API?","acceptedAnswer":{"@type":"Answer","text":"Yes. Kipu describes its API as a bridge that lets the Kipu EMR exchange data with other systems, for reading data and, on some endpoints, writing it. Kipu says 41 APIs are currently available."}},
+{"@type":"Question","name":"Does the Kipu API cost extra?","acceptedAnswer":{"@type":"Answer","text":"Kipu describes API use as a paid service. Ask your Kipu account contact for current pricing before you plan a project around it."}},
+{"@type":"Question","name":"Who can request Kipu API access?","acceptedAnswer":{"@type":"Answer","text":"According to Kipu, only Super Admins can open API Management in the EMR settings and submit an API request. If an outside developer will use the keys, Kipu may require an API agreement first."}},
+{"@type":"Question","name":"Can one integration read several Kipu instances?","acceptedAnswer":{"@type":"Answer","text":"Yes, but each Kipu instance needs its own API credentials, and one instance can hold several locations. A multi-site report has to request access for every instance and filter each one by location."}},
+{"@type":"Question","name":"Does reading from the Kipu API change the chart?","acceptedAnswer":{"@type":"Answer","text":"Reading does not. Some Kipu endpoints accept writes, so decide up front whether an integration may only read. Ours only reads."}},
+{"@type":"Question","name":"Is Elevate AI Systems affiliated with Kipu?","acceptedAnswer":{"@type":"Answer","text":"No. Elevate AI Systems is an independent agency. Kipu is a trademark of Kipu Health. This guide describes Kipu's published material and our own experience as a client's developer."}}
+]}
+</script>
+<style>
+/* Kipu API guide. Layout from svc.css. */
+.byline{display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.8rem;color:var(--text-faint);margin:0 0 1.6rem}
+.byline b{color:var(--navy)}
+.apath{list-style:none;padding:0;margin:0;counter-reset:ap}
+.apath li{counter-increment:ap;display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.75rem;padding:.75rem 0;border-top:1px solid var(--border)}
+.apath li:first-child{border-top:0;padding-top:.1rem}
+.apath li::before{content:counter(ap);width:1.6rem;height:1.6rem;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-size:.75rem;font-weight:800}
+.apath b{display:block;font-size:.9rem;color:var(--navy);margin-bottom:.1rem}
+.apath span{font-size:.8rem;line-height:1.45;color:var(--text-muted)}
+.apath em{font-style:normal;display:block;margin-top:.3rem;font-size:.6rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--green-dark)}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1.2rem}
+.chips span{font-size:.84rem;font-weight:700;color:var(--navy);background:var(--card-bg);border:1px solid var(--border);border-radius:8px;padding:.4rem .65rem}
+.fnotes{margin-top:1.8rem;border:1px solid var(--border);border-radius:14px;background:var(--card-bg);overflow:hidden}
+.fnotes-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem 1.2rem;border-bottom:1px solid var(--border);background:var(--bg-alt)}
+.fnotes-head b{font-size:.9rem;color:var(--navy)}
+.fnotes ul{list-style:none;padding:0;margin:0}
+.fnotes li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:1.2rem;padding:.95rem 1.2rem;border-top:1px solid var(--border);font-size:.92rem;line-height:1.55;color:var(--text-muted)}
+.fnotes li:first-child{border-top:0}
+.fnotes li b{color:var(--navy);font-size:.92rem}
+.fnotes code{font-size:.82rem;background:var(--bg-alt);border:1px solid var(--border);border-radius:5px;padding:.05rem .35rem;color:var(--navy)}
+.fnotes-foot{padding:.8rem 1.2rem;border-top:1px solid var(--border);font-size:.78rem;color:var(--text-faint);line-height:1.5}
+.cmp3 td:first-child{font-weight:800;color:var(--navy);white-space:nowrap}
+.decide{list-style:none;padding:0;margin:1.6rem 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}
+.decide li{padding:.85rem 0 .85rem 1.9rem;border-top:1px solid var(--border);position:relative;font-size:.92rem;line-height:1.55;color:var(--text-muted)}
+.decide li::before{content:"";position:absolute;left:0;top:1.05rem;width:1rem;height:1rem;border:1.5px solid var(--navy);border-radius:4px}
+.decide li b{display:block;color:var(--navy);margin-bottom:.1rem}
+.sources{margin:1.4rem 0 0;padding:0;list-style:none}
+.sources li{font-size:.86rem;line-height:1.55;color:var(--text-muted);padding:.45rem 0;border-top:1px solid var(--border)}
+.sources a{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-underline-offset:3px;word-break:break-word}
+@media(max-width:860px){.decide{grid-template-columns:1fr}}
+@media(max-width:700px){.fnotes li{grid-template-columns:1fr;gap:.25rem}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="/" class="nav-logo">
+      <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
+    </a>
+    <div class="nav-links">
+      <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
+        <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <a href="/behavioral-health"><b>Operations (Ops Engine)</b><span>Census drafting, billing checks, dashboards</span></a>
+          <a href="/websites"><b>Website design</b><span>Sites a family can act on from a phone</span></a>
+          <a href="/search"><b>SEO</b><span>Google, Maps and AI assistants</span></a>
+          <a href="/admissions"><b>Admissions measurement</b><span>Cost per admission, by channel</span></a>
+        </div>
+      </div>
+      <a href="/the-ten-second-run" class="nav-text">Case study</a>
+      <a href="/five-leaks" class="nav-text">Five leaks</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=kipu-api-guide&utm_content=nav" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+      <details class="nav-mob">
+        <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+        <div class="nav-mob-panel">
+          <small>Services</small>
+          <a href="/behavioral-health" class="sub">Operations (Ops Engine)</a>
+          <a href="/websites" class="sub">Website design</a>
+          <a href="/search" class="sub">SEO</a>
+          <a href="/admissions" class="sub">Admissions measurement</a>
+          <a href="/the-ten-second-run">Case study</a>
+          <a href="/five-leaks">Five leaks</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<header class="sv-hero">
+  <div class="sv-wrap">
+    <div>
+      <p class="sv-eyebrow">Guide · Kipu API</p>
+      <h1>The Kipu API, for the people who run treatment centers.</h1>
+      <p class="sv-lede">What the API is, how access works, what you can read from it, and what to decide before anyone connects a report to your EMR.</p>
+      <p class="byline"><span>By <b>Sunny Binjola</b></span><span>October 2, 2026</span><span>Not affiliated with Kipu Health</span></p>
+      <p class="sv-body">Written for owners and operations leaders, not developers. Where a fact comes from Kipu, it is cited. Where it comes from our own work connecting a client's Kipu instances, it is labelled as observed, with the date.</p>
+      <div class="hero-buttons">
+        <a href="#access" class="hero-cta">How access works</a>
+        <a href="/kipu" class="hero-cta-secondary">Custom Kipu reporting</a>
+      </div>
+    </div>
+    <figure class="sv-fig">
+      <div class="fig-head"><b>From request to a working report</b><span class="tag ill">Illustrative</span></div>
+      <ol class="apath">
+        <li><div><b>A Super Admin requests access</b><span>In the EMR: Settings, Integrations, API Management.</span><em>Source: Kipu</em></div></li>
+        <li><div><b>Kipu reviews the request</b><span>An outside developer may need a signed API agreement first.</span><em>Source: Kipu</em></div></li>
+        <li><div><b>Credentials arrive, one set per instance</b><span>Each Kipu instance is its own connection, even inside one group.</span><em>Observed, September 2026</em></div></li>
+        <li><div><b>The integration reads what it needs</b><span>Census, admissions, locations, filtered to each center.</span><em>Observed, September 2026</em></div></li>
+        <li><div><b>Reports rebuild on a schedule</b><span>The manual export stays as the fallback.</span><em>Observed, September 2026</em></div></li>
+      </ol>
+      <figcaption><span class="fig-n">Fig. 1</span> The order of events. Timings and fees are Kipu's to set.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>01</span><small>What it is</small></div>
+    <div>
+      <h2>What the Kipu API is.</h2>
+      <p class="sv-p">Kipu describes its API as a bridge that lets the Kipu EMR exchange data with other software. It supports reading data (GET) and, on some endpoints, changing it (POST and PATCH), mostly around patient information. Kipu says 41 APIs are currently available, with more added over time.</p>
+      <p class="sv-p">Kipu's help center lists the kinds of data the API covers. The ones operators ask about most:</p>
+      <div class="chips"><span>Census</span><span>Occupancy</span><span>Patients</span><span>Appointments</span><span>Utilization review</span><span>Insurance</span><span>Consents</span><span>Users</span><span>Settings</span></div>
+      <p class="sv-p sv-gap">The developer reference lives at <a href="https://api-hq.kipuworks.com/docs" rel="noopener" target="_blank">api-hq.kipuworks.com/docs</a>. Your developer works from that; this page is about the decisions around it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt" id="access">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>02</span><small>Access</small></div>
+    <div>
+      <h2>How access works.</h2>
+      <dl class="sv-dl">
+        <div><dt>Who asks</dt><dd>According to Kipu, only Super Admins can open API Management, under Settings, then Integrations, and submit the request. Kipu advises keeping that role to a few people, because it can change settings and records.</dd></div>
+        <div><dt>What it costs</dt><dd>Kipu describes API use as a paid service. Ask your Kipu contact for current pricing before planning a project around it. We do not know your contract's terms, and they can differ.</dd></div>
+        <div><dt>Outside developers</dt><dd>If a third party will use the keys, Kipu may require an API agreement. Kipu says it is typically sent for signature within three to five business days.</dd></div>
+        <div><dt>Who holds the keys</dt><dd>Kipu delivers credentials to a named owner by encrypted email. Decide who that owner is before you request, and where the keys will be stored.</dd></div>
+        <div><dt>Where to get help</dt><dd>Kipu runs API support at <a href="mailto:apisupport@kipuhealth.com">apisupport@kipuhealth.com</a>.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>03</span><small>Observed</small></div>
+    <div>
+      <h2>What we saw connecting four Kipu instances.</h2>
+      <p class="sv-p">In September 2026 we connected a five-center network's four Kipu instances, read-only, to replace a weekly manual export. These notes are our experience, confirmed with Kipu support at the time. Check them against Kipu's current documentation; details change.</p>
+      <div class="fnotes">
+        <div class="fnotes-head"><b>Field notes</b><span class="tag obs">Observed, Sept 2026</span></div>
+        <ul>
+          <li><b>One login per instance</b><span>A group running several Kipu instances needs credentials for each. One instance can also hold several locations, so every pull has to be filtered to the right center.</span></li>
+          <li><b>The current sign-in</b><span>The current gateway exchanged the Access ID and Secret Key for a token that lasted about a day. The separate "App ID" was a legacy site code and played no part. Older code samples online use an earlier host and request-signing method; mixing the two produced access errors until we moved fully to the current gateway.</span></li>
+          <li><b>Versioned requests</b><span>Requests named the API version they expected. Pin it, so a later version cannot quietly change your reports.</span></li>
+          <li><b>Pages, not one file</b><span>The census came back in pages. A report that reads only the first page will look complete and be wrong.</span></li>
+          <li><b>Ask for less</b><span>The census endpoint let the request choose how much patient detail came back. Ask for the least that the report needs.</span></li>
+          <li><b>Not every field in one place</b><span>Some fields from the familiar export, such as the assigned clinician, lived on a different endpoint. Map each column of the old export to its source before switching.</span></li>
+        </ul>
+        <p class="fnotes-foot">No client names, credentials or patient data appear in these notes. The endpoints and parameters are Kipu's to change.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>04</span><small>Options</small></div>
+    <div>
+      <h2>Kipu's own reports, exports, or the API.</h2>
+      <p class="sv-p">The API is not always the answer. Kipu has its own analytics and reports, and you should use them where they fit.</p>
+      <figure class="sv-fig flat sv-gap">
+        <table class="sv-table cards cmp3">
+          <thead><tr><th>Route</th><th>Good for</th><th>Watch for</th></tr></thead>
+          <tbody>
+            <tr><td class="lead">Kipu's reports</td><td data-label="Good for">Views inside one instance, with no extra build</td><td data-label="Watch for">Combining several instances, or joining Kipu to a billing workbook kept outside it</td></tr>
+            <tr><td class="lead">Exports</td><td data-label="Good for">Starting now, with no API request; a fallback when the API is down</td><td data-label="Watch for">Someone has to download them on time, every time</td></tr>
+            <tr><td class="lead">The API</td><td data-label="Good for">Scheduled reports across several instances and locations</td><td data-label="Watch for">Access requests, cost, credential care and maintenance when endpoints change</td></tr>
+          </tbody>
+        </table>
+        <figcaption><span class="fig-n">Fig. 2</span> Our view as builders, not a comparison Kipu has reviewed.</figcaption>
+      </figure>
+      <p class="sv-p sv-gap">At the network above, the census is now read from the API every morning for daily boards, and the export route still works on any day the API does not. The work started from exports, before any API request.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>05</span><small>Decide first</small></div>
+    <div>
+      <h2>Six decisions before anyone connects.</h2>
+      <ul class="decide">
+        <li><b>Read only, or write too</b>Some endpoints accept changes to the chart. Decide whether this integration may only read. Ours only reads.</li>
+        <li><b>The least patient detail</b>Request only the fields the report needs, and keep identifiable data out of anything that travels.</li>
+        <li><b>Where the data lands</b>Inside your environment, under your control, or somewhere you have approved in writing.</li>
+        <li><b>Agreements first</b>A BAA before any patient data is touched, plus a qualified service organization agreement where 42 CFR Part 2 applies. Your privacy lead decides. This is not legal advice.</li>
+        <li><b>Who owns the keys</b>A named person, a stored location, and what happens when that person leaves.</li>
+        <li><b>The day it breaks</b>Keep the export route working, and decide who notices when a scheduled pull fails.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>06</span><small>Questions</small></div>
+    <div>
+      <h2>What operators ask about the Kipu API.</h2>
+      <div class="faq">
+        <details><summary>Does Kipu have an API?</summary><p>Yes. Kipu describes its API as a bridge that lets the Kipu EMR exchange data with other systems, for reading data and, on some endpoints, writing it. Kipu says 41 APIs are currently available.</p></details>
+        <details><summary>Does the Kipu API cost extra?</summary><p>Kipu describes API use as a paid service. Ask your Kipu account contact for current pricing before you plan a project around it.</p></details>
+        <details><summary>Who can request Kipu API access?</summary><p>According to Kipu, only Super Admins can open API Management in the EMR settings and submit an API request. If an outside developer will use the keys, Kipu may require an API agreement first.</p></details>
+        <details><summary>Can one integration read several Kipu instances?</summary><p>Yes, but each Kipu instance needs its own API credentials, and one instance can hold several locations. A multi-site report has to request access for every instance and filter each one by location.</p></details>
+        <details><summary>Does reading from the Kipu API change the chart?</summary><p>Reading does not. Some Kipu endpoints accept writes, so decide up front whether an integration may only read. Ours only reads.</p></details>
+        <details><summary>Is Elevate AI Systems affiliated with Kipu?</summary><p>No. Elevate AI Systems is an independent agency. Kipu is a trademark of Kipu Health. This guide describes Kipu's published material and our own experience as a client's developer.</p></details>
+      </div>
+      <h3 style="font-size:1rem;font-weight:800;color:var(--navy);margin:2.4rem 0 0">Sources</h3>
+      <ul class="sources">
+        <li>Kipu Health, <a href="https://www.kipuhealth.com/partners-and-integrations/api/" target="_blank" rel="noopener">API</a> (41 APIs, how to request a key)</li>
+        <li>Kipu Health help center, <a href="https://kipuhealth.zendesk.com/hc/en-us/articles/19113157849755-Kipu-API-FAQ" target="_blank" rel="noopener">Kipu API FAQ</a> (what the API does, data covered, API support)</li>
+        <li>Kipu Health help center, <a href="https://kipuhealth.zendesk.com/hc/en-us/articles/360044470232-Users-Management-Disclaimer" target="_blank" rel="noopener">Users Management Disclaimer</a> (keeping the Super Admin role to a few people)</li>
+        <li>Kipu Health help center, <a href="https://kipuhealth.zendesk.com/hc/en-us/articles/28081319653531-API-Requests" target="_blank" rel="noopener">API Requests</a> (Super Admins, paid service, API agreements, credential delivery)</li>
+        <li>Kipu, <a href="https://api-hq.kipuworks.com/docs" target="_blank" rel="noopener">API developer reference</a></li>
+        <li>Elevate AI Systems field notes, September 2026, from a read-only connection to four Kipu instances</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="section-inner">
+    <h2 class="section-title">Running several Kipu instances and still joining them by hand?</h2>
+    <p class="section-subtitle">Book a free 20-minute call. Bring the report you rebuild every week; no patient data needed.</p>
+    <div class="hero-buttons">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=kipu-api-guide&utm_content=final" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
+      <a href="/kipu" class="hero-cta-secondary">Custom Kipu reporting</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-cols">
+      <div><h3>Operations</h3><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a></div>
+      <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=kipu-api-guide&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
+      <span>Client identity anonymized. No patient data on this site.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/reveal.js" defer></script>
+<script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
+</body>
+</html>
