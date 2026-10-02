@@ -1112,7 +1112,8 @@ td b{color:var(--navy)}
 .nav-dd:hover .nav-dd-btn svg,.nav-dd:focus-within .nav-dd-btn svg{transform:rotate(180deg)}
 .nav-dd-menu{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);min-width:270px;background:var(--white);border:1px solid var(--border);border-radius:12px;padding:.45rem;box-shadow:0 12px 40px rgba(10,15,28,.1);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s;z-index:120}
 .nav-dd-menu::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
-.nav-dd:hover .nav-dd-menu,.nav-dd:focus-within .nav-dd-menu{opacity:1;visibility:visible}
+.nav-dd:hover .nav-dd-menu,.nav-dd:focus-within .nav-dd-menu,.nav-dd.open .nav-dd-menu{opacity:1;visibility:visible}
+.nav-dd.open .nav-dd-btn svg{transform:rotate(180deg)}
 .nav-links .nav-dd-menu a{display:block;padding:.6rem .75rem;border-radius:8px;white-space:normal}
 .nav-dd-menu a:hover,.nav-dd-menu a:focus-visible{background:var(--bg-alt);outline:none}
 .nav-dd-menu b{display:block;color:var(--navy);font-size:.88rem;font-weight:700}
