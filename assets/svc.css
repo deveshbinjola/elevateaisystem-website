@@ -155,3 +155,5 @@
   .sv-table.cards td.lead::before{content:none}
   .xrows .hide-sm{display:none}
 }
+/* Grid children may shrink below their content (the websites mock pushed the hero to 368px at 320). 2026-10-02 */
+.sv-hero .sv-wrap>*,.sv-grid>*{min-width:0}

@@ -39,37 +39,213 @@
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What kinds of businesses is this for?", "acceptedAnswer": {"@type": "Answer", "text": "Growing businesses whose people, systems and reporting have stopped keeping up, especially owner-led companies with several locations or business units. Our flagship work is in behavioral health; results in other industries are not yet published."}}, {"@type": "Question", "name": "Is the answer always AI?", "acceptedAnswer": {"@type": "Answer", "text": "No. Sometimes the fix is AI. Often it is an integration, a matching rule, a missing field or a better process. The audit decides, and it says so if nothing is worth building."}}, {"@type": "Question", "name": "Do we need to replace our existing systems?", "acceptedAnswer": {"@type": "Answer", "text": "No. The work runs around the software you already use, through APIs where they exist and exports where they do not. We read rather than write wherever we can, and approval requirements are agreed for each workflow."}}, {"@type": "Question", "name": "What happens after launch?", "acceptedAnswer": {"@type": "Answer", "text": "Support is agreed in writing at handoff: which processes are monitored, who is notified when something fails, who approves rule changes, and what counts as new work. There is no open-ended or round-the-clock promise."}}, {"@type": "Question", "name": "What if Sunny is unavailable?", "acceptedAnswer": {"@type": "Answer", "text": "The rules are documented, the audit leaves an operating procedure your team can run, and support responsibilities are named for each engagement. Where the code runs and who holds it is agreed in writing."}}]}
 </script>
 <style>
-/* Operations page. Layout from svc.css. */
+/* Operations page: the long version of the homepage story (2026-10-02).
+   Layout from svc.css. Red = work done by hand, green = the connected flow,
+   navy = people. Every section carries one visual. */
+:root{--hand:#B23A2E;--hand-bg:#FBEDEA;--hand-line:#F0CFC8}
 .ba{display:flex;flex-direction:column;gap:.9rem}
 .ba-row h4{display:flex;justify-content:space-between;font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint);margin:0 0 .45rem}
 .ba-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.35rem;position:relative}
 .ba-flow span{position:relative;font-size:.74rem;font-weight:700;line-height:1.3;color:var(--navy);background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.55rem .5rem;text-align:center;display:flex;align-items:center;justify-content:center;min-height:3.4rem}
 .ba-row.before .ba-flow span{color:var(--text-muted);border-style:dashed}
-.ba-row.before .ba-flow span.slow{background:#FBEDEA;border-color:#F0CFC8;color:#9A2A20;border-style:solid}
+.ba-row.before .ba-flow span.slow{background:var(--hand-bg);border-color:var(--hand-line);color:#9A2A20;border-style:solid}
 .ba-row.after .ba-flow span{background:var(--card-bg);border-color:var(--navy)}
 .ba-row.after .ba-flow span.person{background:var(--navy);color:#fff}
 .ba-flow span+span::before{content:"";position:absolute;left:-.35rem;top:50%;width:.35rem;height:2px;background:var(--text-faint)}
-.ba-note{font-size:.74rem;line-height:1.45;color:var(--text-muted)}
-
-.caps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem;margin-top:1.8rem}
-.caps div{padding:1rem 0;border-top:1px solid var(--border)}
-.caps b{display:block;font-size:1.02rem;color:var(--navy);letter-spacing:-.01em;margin-bottom:.25rem}
-.caps p{margin:0;font-size:.93rem;line-height:1.6;color:var(--text-muted)}
 .principle{margin-top:2rem;padding:1.1rem 1.3rem;border-left:4px solid var(--green-dark);background:var(--card-bg);border-radius:0 12px 12px 0;font-size:1.02rem;line-height:1.6;color:var(--text)}
 .principle b{color:var(--navy)}
+.op-link{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-decoration-thickness:2px;text-underline-offset:3px;white-space:nowrap}
 
+/* 01 Growth adds the same work again */
+.grow{display:grid;gap:.9rem}
+.gr{display:grid;grid-template-columns:8rem minmax(0,1fr) 10rem;gap:1.2rem;align-items:center}
+.gr.head{gap:1.2rem;margin-bottom:-.3rem}
+.gm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem}
+.gr.head .gm span{font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint);text-align:center}
+.rl{font-size:.88rem;font-weight:800;color:var(--navy);line-height:1.25}
+.rl small{display:block;font-size:.74rem;font-weight:600;color:var(--text-muted);margin-top:.15rem}
+.man{background:var(--hand-bg);border:1px solid var(--hand-line);color:#9A2A20;border-radius:8px;font-size:.72rem;font-weight:700;text-align:center;padding:.6rem .35rem;line-height:1.3}
+.rules{grid-column:1/-1;background:var(--green-dark);color:#fff;border-radius:8px;font-size:.8rem;font-weight:800;text-align:center;padding:.55rem}
+.cfg{background:var(--card-bg);border:1px solid var(--navy);color:var(--navy);border-radius:6px;font-size:.66rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:.32rem}
+.res{font-size:.8rem;line-height:1.4;color:var(--text-muted)}
+.res b{display:block;font-size:.9rem;color:var(--navy)}
+.res.bad b{color:var(--hand)}
+.res.good b{color:var(--green-dark)}
+.gsep{height:1px;background:var(--border);margin:.2rem 0}
+
+/* 02 Where each kind of work sits in the flow */
+.spans{display:grid;gap:.55rem}
+.sp-head,.sp-row{display:grid;grid-template-columns:15rem repeat(5,minmax(0,1fr));column-gap:.4rem;align-items:center}
+.sp-head span{font-size:.6rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-faint);text-align:center;padding:.35rem .2rem;border-bottom:2px solid var(--green-dark)}
+.sp-head span:first-child{border:0}
+.sp-head span.you{color:#fff;background:var(--navy);border-radius:6px 6px 0 0;border-bottom-color:var(--navy)}
+.sp-row{padding:.55rem 0;border-top:1px solid var(--border)}
+.sp-l{grid-column:1;grid-row:1}
+.sp-l b{display:block;font-size:.95rem;color:var(--navy);letter-spacing:-.01em}
+.sp-l small{display:block;font-size:.8rem;line-height:1.45;color:var(--text-muted);margin-top:.15rem;padding-right:.6rem}
+.sp-bar{grid-row:1;align-self:center;background:var(--green-dark);color:#fff;border-radius:99px;font-size:.72rem;font-weight:800;text-align:center;padding:.45rem .6rem;line-height:1.25}
+.sp-bar.fit{background:transparent;border:2px dashed var(--green-dark);color:var(--green-dark)}
+.sp-cov{display:none}
+@media(min-width:861px){.sp-row{background:linear-gradient(90deg,transparent calc(40% + 9.4rem),rgba(10,15,28,.05) calc(40% + 9.4rem),rgba(10,15,28,.05) calc(60% + 6rem),transparent calc(60% + 6rem))}}
+
+/* 03 Priority matrix */
+.mx{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:2.4rem;align-items:center}
+.mx-wrap{display:grid;grid-template-columns:1.4rem minmax(0,1fr);grid-template-rows:minmax(0,1fr) 1.4rem;gap:.3rem}
+.mx-y{grid-row:1;grid-column:1;writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint)}
+.mx-x{grid-row:2;grid-column:2;text-align:center;font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint);align-self:end}
+.mx-plot{grid-row:1;grid-column:2;position:relative;aspect-ratio:1.25;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;border-left:2px solid var(--navy);border-bottom:2px solid var(--navy)}
+.mx-q{position:relative;padding:.5rem .6rem;font-size:.62rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-faint)}
+.mx-q:nth-child(1){background:rgba(11,110,35,.07);color:var(--green-dark);border-right:1px dashed var(--border);border-bottom:1px dashed var(--border)}
+.mx-q:nth-child(2){border-bottom:1px dashed var(--border);text-align:right}
+.mx-q:nth-child(3){border-right:1px dashed var(--border);display:flex;align-items:flex-end}
+.mx-q:nth-child(4){display:flex;align-items:flex-end;justify-content:flex-end}
+.mx-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.mx-lines line{stroke:var(--navy);stroke-width:1.5;stroke-dasharray:4 4;vector-effect:non-scaling-stroke}
+.mx-dot{position:absolute;width:1.7rem;height:1.7rem;margin:-.85rem 0 0 -.85rem;border-radius:50%;display:grid;place-items:center;font-size:.75rem;font-weight:800;background:var(--navy);color:#fff;border:2px solid var(--navy);box-shadow:0 0 0 4px var(--card-bg)}
+.mx-dot.weak{background:#fff;color:var(--navy)}
+.mx-legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.9rem;padding-top:.7rem;border-top:1px solid var(--border);font-size:.74rem;color:var(--text-muted)}
+.mx-legend span{display:inline-flex;align-items:center;gap:.4rem}
+.mx-legend i{display:inline-block;width:.75rem;height:.75rem;border-radius:50%;background:var(--navy);border:2px solid var(--navy)}
+.mx-legend i.weak{background:#fff}
+.mx-legend i.dep{width:1.3rem;height:0;border-radius:0;border:0;border-top:2px dashed var(--navy);background:none}
+.mx-key{list-style:none;padding:0;margin:0}
+.mx-key li{display:grid;grid-template-columns:1.7rem minmax(0,1fr);gap:.7rem;align-items:start;padding:.6rem 0;border-top:1px solid var(--border);font-size:.9rem;line-height:1.45;color:var(--text)}
+.mx-key li:first-child{border-top:0;padding-top:0}
+.mx-key li i{font-style:normal;width:1.5rem;height:1.5rem;border-radius:50%;display:grid;place-items:center;font-size:.7rem;font-weight:800;background:var(--navy);color:#fff;border:2px solid var(--navy)}
+.mx-key li i.weak{background:#fff;color:var(--navy)}
+.mx-key li small{display:block;font-size:.78rem;color:var(--text-muted);margin-top:.1rem}
+.mx-text h3{font-size:1.15rem;font-weight:800;letter-spacing:-.02em;color:var(--navy);margin:0 0 .5rem}
+.mx-text>p{font-size:.93rem;line-height:1.6;color:var(--text-muted);margin:0 0 1.1rem}
+
+/* 04 What you receive */
+.dlv{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.6rem}
+.dlv li{position:relative;background:var(--card-bg);border:1px solid var(--border);border-radius:4px 16px 4px 4px;padding:2.1rem .85rem .85rem;font-size:.8rem;line-height:1.4;color:var(--text-muted)}
+.dlv li::before{content:"";position:absolute;top:.9rem;left:.85rem;width:1.7rem;height:3px;border-radius:2px;background:var(--green-dark);box-shadow:0 6px 0 var(--border),0 12px 0 var(--border)}
+.dlv li b{display:block;color:var(--navy);font-size:.88rem;margin-bottom:.15rem}
+
+/* 05 At the network: timeline */
+.tl{list-style:none;padding:0;margin:2rem 0 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative}
+.tl::before{content:"";position:absolute;left:calc(100%/14);right:calc(100%/14);top:.62rem;height:3px;background:linear-gradient(90deg,var(--green-dark) 0%,var(--green-dark) 85.7%,var(--border) 85.7%)}
+.tl li{position:relative;padding:2rem .35rem 0;text-align:center;font-size:.78rem;line-height:1.4;color:var(--text-muted)}
+.tl li::before{content:"";position:absolute;left:50%;top:0;width:1.25rem;height:1.25rem;margin-left:-.625rem;box-sizing:border-box;border-radius:50%;background:var(--green-dark);box-shadow:0 0 0 4px var(--bg)}
+.tl li.next::before{background:var(--bg);border:2px dashed var(--navy)}
+.tl li b{display:block;color:var(--navy);font-size:.82rem;margin-bottom:.15rem}
+.tl-key{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:1rem;font-size:.74rem;color:var(--text-muted)}
+.tl-key span{display:inline-flex;align-items:center;gap:.4rem}
+.tl-key i{width:.8rem;height:.8rem;box-sizing:border-box;border-radius:50%;background:var(--green-dark);display:inline-block}
+.tl-key i.n{background:transparent;border:2px dashed var(--navy)}
+.op-h3{font-size:1.1rem;font-weight:800;letter-spacing:-.01em;color:var(--navy);margin:2.8rem 0 .3rem}
+.op-limit{margin-top:1.6rem;font-size:.95rem;line-height:1.6;color:var(--text-muted);padding-left:1rem;border-left:3px solid var(--navy);max-width:65ch}
+.op-limit b{color:var(--navy)}
+
+/* 07 Why it transfers: pattern map on navy */
+.map{margin-top:2rem;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:.55rem 0;align-items:center}
+.map .hd{font-size:.62rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.45);padding-bottom:.4rem}
+.map .hd.c{text-align:center}
+.map .l,.map .r{border-radius:10px;padding:.8rem 1rem;font-size:.9rem;line-height:1.4}
+.map .l{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.75)}
+.map .r{background:#fff;color:var(--navy);font-weight:600}
+.map .c{position:relative;padding:0 1.4rem;text-align:center}
+.map .c span{position:relative;z-index:1;display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);background:var(--green);border-radius:99px;padding:.35rem .75rem;white-space:nowrap}
+.map .c::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px dashed rgba(0,255,65,.45)}
+.map .hd.c::before{display:none}
+.map-foot{margin-top:1.4rem;font-size:.9rem;color:rgba(255,255,255,.6)}
+.map-foot a{color:var(--green);font-weight:700}
+
+/* 08 Keeping it working, and who is accountable */
 .fail{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.4rem}
 .fail li{position:relative;background:var(--card-bg);border:1px solid var(--border);border-radius:10px;padding:.75rem .65rem;font-size:.8rem;line-height:1.4;color:var(--text-muted)}
 .fail li b{display:block;color:var(--navy);font-size:.84rem;margin-bottom:.2rem}
-.fail li:first-child{border-color:#F0CFC8;background:#FBEDEA}
+.fail li:first-child{border-color:var(--hand-line);background:var(--hand-bg)}
 .fail li:first-child b{color:#9A2A20}
-.today{list-style:none;padding:0;margin:1.4rem 0 0}
+.today{list-style:none;padding:0;margin:1rem 0 0}
 .today li{position:relative;padding:.55rem 0 .55rem 1.6rem;border-top:1px solid var(--border);font-size:.93rem;line-height:1.55;color:var(--text-muted)}
 .today li::before{content:"";position:absolute;left:0;top:1rem;width:.75rem;height:.4rem;border-left:2px solid var(--green-dark);border-bottom:2px solid var(--green-dark);transform:rotate(-45deg)}
 .today li b{color:var(--navy)}
-@media(max-width:860px){.fail{grid-template-columns:1fr 1fr}.caps{grid-template-columns:1fr}}
-@media(max-width:560px){.ba-flow{grid-template-columns:1fr 1fr}.ba-flow span+span::before{display:none}.fail{grid-template-columns:1fr}}
+.acct{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:1.6rem;align-items:center;margin-top:2.8rem;padding:1.4rem;background:var(--card-bg);border:1px solid var(--border);border-radius:16px}
+.acct img{width:7rem;height:7rem;border-radius:50%;object-fit:cover;filter:grayscale(100%) contrast(1.05)}
+.acct h3{font-size:1.1rem;font-weight:800;color:var(--navy);margin:0 0 .35rem;letter-spacing:-.01em}
+.acct p{margin:0;font-size:.95rem;line-height:1.6;color:var(--text-muted)}
+
+@media(max-width:960px){
+  .mx{grid-template-columns:1fr;gap:1.6rem}
+  .dlv{grid-template-columns:1fr 1fr}
+  .tl{grid-template-columns:1fr;gap:0}
+  .tl::before{left:.6rem;right:auto;top:.6rem;bottom:.6rem;width:3px;height:auto;background:linear-gradient(180deg,var(--green-dark) 0%,var(--green-dark) 85%,var(--border) 85%)}
+  .tl li{text-align:left;padding:0 0 1rem 2.2rem}
+  .tl li::before{left:0;margin-left:0;top:.05rem}
+}
+@media(max-width:860px){
+  .fail{grid-template-columns:1fr 1fr}
+  .sp-head{display:none}
+  .sp-row{grid-template-columns:1fr}
+  .sp-bar{display:none}
+  .sp-cov{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.45rem}
+  .sp-cov span{font-size:.62rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--green-dark);border:1px solid #CFE6D4;background:#EEF6F0;border-radius:5px;padding:.15rem .4rem}
+  .sp-cov span.you{color:#fff;background:var(--navy);border-color:var(--navy)}
+}
+@media(max-width:760px){
+  .gr{grid-template-columns:1fr;gap:.5rem}
+  .gr.head{display:none}
+  .gsep{margin:.5rem 0}
+  .map{grid-template-columns:1fr;gap:.3rem}
+  .map .hd{display:none}
+  .map .c{padding:.3rem 0;text-align:left}
+  .map .c::before{display:none}
+  .map .r{margin-bottom:.9rem}
+}
+@media(max-width:560px){
+  .ba-flow{grid-template-columns:1fr 1fr}.ba-flow span+span::before{display:none}
+  .fail{grid-template-columns:1fr}
+  .gm{grid-template-columns:1fr 1fr}
+  .dlv{grid-template-columns:1fr}
+  .acct{grid-template-columns:1fr;text-align:left}
+  .acct img{width:5rem;height:5rem}
+  .mx-q{font-size:.52rem;padding:.35rem .4rem}
+  .mx-dot{width:1.45rem;height:1.45rem;margin:-.72rem 0 0 -.72rem;font-size:.68rem}
+}
 </style>
+<style>/* Census check example, moved from the homepage 2026-10-02 */
+  .cc{--cc-amber:#8A5300;--cc-amberbg:#FFF5E2;--cc-amberb:#F0D7A6;--cc-blue:#24508F;--cc-bluebg:#EEF3FB;--cc-blueb:#C9D8EE;--cc-gr:#0B6E23;--cc-grbg:#EEF6F0;--cc-grb:#CFE6D4;
+    margin-top:1.6rem;background:var(--white);border:1px solid var(--border);border-radius:18px;box-shadow:0 14px 40px rgba(10,15,28,.07);overflow:hidden;text-align:left}
+  .cc *{box-sizing:border-box}
+  .cc-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid var(--border);background:var(--bg-alt)}
+  .cc-bar b{font-size:.85rem;color:var(--navy)}
+  .cc-tag{font-size:.7rem;font-weight:700;color:var(--text-muted);border:1px solid var(--border);border-radius:999px;padding:3px 10px;background:var(--white)}
+  .cc-body{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0}
+  .cc-col{padding:18px;min-width:0}
+  .cc-col+.cc-col{border-left:1px solid var(--border)}
+  .cc-h{font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin:0 0 10px}
+  .cc table{border-collapse:collapse;width:100%;font-size:.8rem}
+  .cc th,.cc td{padding:7px 8px;border-bottom:1px solid var(--border);text-align:left;white-space:nowrap}
+  .cc th{font-size:.7rem;color:var(--text-muted);font-weight:700}
+  .cc td.cc-src{color:var(--text-muted);font-weight:600}
+  .cc td.hl{background:var(--cc-amberbg);box-shadow:inset 0 0 0 2px var(--cc-amberb);font-weight:800;color:var(--navy)}
+  .cc td.chg{background:var(--cc-grbg);box-shadow:inset 0 0 0 2px var(--cc-grb);font-weight:800;color:var(--cc-gr)}
+  .cc-flag{border:1px solid var(--border);border-radius:12px;padding:12px;margin-bottom:10px}
+  .cc-flag.resolved{background:var(--cc-grbg);border-color:var(--cc-grb)}
+  .cc-flag.held{background:var(--cc-bluebg);border-color:var(--cc-blueb)}
+  .cc-pill{display:inline-block;font-size:.65rem;font-weight:800;padding:2px 8px;border-radius:999px;border:1px solid;margin-bottom:6px}
+  .cc-p-open{background:var(--cc-amberbg);color:var(--cc-amber);border-color:var(--cc-amberb)}
+  .cc-p-held{background:var(--cc-bluebg);color:var(--cc-blue);border-color:var(--cc-blueb)}
+  .cc-p-res{background:var(--cc-grbg);color:var(--cc-gr);border-color:var(--cc-grb)}
+  .cc-flag p{margin:0 0 8px;font-size:.82rem;color:var(--navy);line-height:1.45}
+  .cc-flag p span{color:var(--text-muted)}
+  .cc-opts{display:flex;gap:6px;flex-wrap:wrap}
+  .cc-btn{all:unset;cursor:pointer;font-size:.75rem;font-weight:700;border:1px solid var(--border);border-radius:8px;padding:6px 10px;background:var(--white);color:var(--navy)}
+  .cc-btn:hover{border-color:var(--navy)}
+  .cc-btn:focus-visible{outline:2px solid var(--cc-gr);outline-offset:2px}
+  .cc-btn.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .cc-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 18px;border-top:1px solid var(--border)}
+  .cc-status{font-size:.85rem;font-weight:800;padding:6px 12px;border-radius:10px}
+  .cc-s-review{background:var(--cc-amberbg);color:var(--cc-amber)}
+  .cc-s-ready{background:var(--cc-grbg);color:var(--cc-gr)}
+  .cc-links{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .cc-links a{font-size:.85rem;font-weight:700;color:var(--navy);text-decoration:none;border-bottom:2px solid var(--green)}
+  .cc-reset{all:unset;cursor:pointer;font-size:.8rem;color:var(--text-muted);text-decoration:underline}
+  @media (max-width:480px){.cc-col{padding:14px}.cc th,.cc td{padding:6px 5px}}
+  @media (max-width:820px){.cc-body{grid-template-columns:minmax(0,1fr)}.cc-col+.cc-col{border-left:0;border-top:1px solid var(--border)}}
+  </style>
 </head>
 <body>
 
@@ -120,9 +296,9 @@
       <p class="sv-eyebrow">Operations · Any business</p>
       <h1>When your systems stop keeping up with your growth.</h1>
       <p class="sv-lede">We go into your business and find where manual work, disconnected systems and unreliable reporting cost you time and money.</p>
-      <p class="sv-body">Then we build the integrations, automation and AI tools that fix it, test them against the work your team already trusts, and support them after launch. Best fit: owner-led businesses with several locations or business units.</p>
+      <p class="sv-body">Then we connect the information, automate the repeated work and help you see what is working, tested against the work your team already trusts. Best fit: owner-led businesses with several locations or business units.</p>
       <div class="hero-buttons">
-        <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=operations&utm_content=hero" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
+        <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=operations&utm_content=hero" target="_blank" rel="noopener" class="hero-cta">Talk through one problem</a>
         <a href="#audit" class="hero-cta-secondary">What an audit delivers</a>
       </div>
       <p class="sv-fine">Our flagship work is with a five-center behavioral health network. Results in other industries are not yet published.</p>
@@ -140,14 +316,32 @@
 
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>01</span><small>Signs</small></div>
+    <div class="sv-k"><span>01</span><small>The problem</small></div>
     <div>
-      <h2>The problems this work is for.</h2>
+      <h2>Growth adds the same work again.</h2>
+      <p class="sv-p">It usually starts small: one export, one spreadsheet, one person who knows how it fits together. Each new location or team adds another copy of that work, until the business runs on people carrying information by hand.</p>
+      <figure class="sv-fig flat sv-gap">
+        <div class="fig-head"><b>Four sites, two ways to grow</b><span class="tag ill">Illustrative</span></div>
+        <div class="grow" role="img" aria-label="By hand: each of four sites exports, retypes and reconciles its own numbers, so the business carries four copies of the same weekly work. Connected: one set of rules and checks runs for every site, and each site adds a configuration, not a copy of the work.">
+          <div class="gr head"><span></span><div class="gm"><span>Site 1</span><span>Site 2</span><span>Site 3</span><span>Site 4</span></div><span></span></div>
+          <div class="gr">
+            <div class="rl">By hand<small>Each site adds a copy</small></div>
+            <div class="gm"><span class="man">Export, retype, reconcile</span><span class="man">Export, retype, reconcile</span><span class="man">Export, retype, reconcile</span><span class="man">Export, retype, reconcile</span></div>
+            <div class="res bad"><b>Four copies</b>of the same weekly work</div>
+          </div>
+          <div class="gsep"></div>
+          <div class="gr">
+            <div class="rl">Connected<small>Each site adds a configuration</small></div>
+            <div class="gm"><span class="rules">One set of rules and checks</span><span class="cfg">Config</span><span class="cfg">Config</span><span class="cfg">Config</span><span class="cfg">Config</span></div>
+            <div class="res good"><b>One system</b>set up per site</div>
+          </div>
+        </div>
+        <figcaption><span class="fig-n">Fig. 2</span> At our flagship client, three outpatient sites run on one shared census template, and the fourth is moving onto it.</figcaption>
+      </figure>
       <dl class="sv-dl">
-        <div><dt>Numbers carried by hand</dt><dd>Work finished in one system has to be retyped or exported into another before anyone can bill, pay, report or decide.</dd></div>
+        <div><dt>Numbers carried by hand</dt><dd>Work finished in one system is retyped or exported into another before anyone can bill, pay, report or decide.</dd></div>
         <div><dt>Reports nobody fully trusts</dt><dd>Leadership numbers arrive late, disagree between teams, or quietly include stale inputs.</dd></div>
         <div><dt>One person holding it together</dt><dd>A critical weekly process lives in someone's head. When they are out, it waits.</dd></div>
-        <div><dt>Growth adds headcount, not capacity</dt><dd>Each new location or business unit adds the same manual work again.</dd></div>
       </dl>
     </div>
   </div>
@@ -157,14 +351,19 @@
   <div class="sv-wrap sv-grid">
     <div class="sv-k"><span>02</span><small>What we build</small></div>
     <div>
-      <h2>What we build.</h2>
-      <p class="sv-p">Four kinds of work, scoped to what the audit finds. They are capabilities we build to order, not a package.</p>
-      <div class="caps">
-        <div><b>Workflow automation</b><p>Less repeated entry, routine preparation and manual handoffs. The system drafts; a person approves where it matters.</p></div>
-        <div><b>System integrations</b><p>Your existing software, APIs and spreadsheets connected, read-only wherever possible.</p></div>
-        <div><b>Reporting and dashboards</b><p>Performance, missing information and exceptions made visible, with each source's freshness shown.</p></div>
-        <div><b>AI-assisted work</b><p>Extracting, summarizing, classifying or preparing information, where AI is the right tool and your data agreements allow it.</p></div>
-      </div>
+      <h2>What we build, and where it sits in the work.</h2>
+      <p class="sv-p">Four kinds of work, scoped to what the audit finds. Each one covers part of the same flow: information comes in, gets checked, a person decides, the team acts, and the result is measured.</p>
+      <figure class="sv-fig flat sv-gap">
+        <div class="fig-head"><b>The flow, and what each kind of work covers</b><span class="tag ill">Illustrative</span></div>
+        <div class="spans">
+          <div class="sp-head" aria-hidden="true"><span></span><span>Sources</span><span>Collect and check</span><span class="you">Review: you decide</span><span>Act</span><span>Measure</span></div>
+          <div class="sp-row"><div class="sp-l"><b>System integrations</b><small>Your software, APIs and spreadsheets, connected. Read-only wherever possible.</small><div class="sp-cov"><span>Sources</span><span>Collect and check</span></div></div><div class="sp-bar" style="grid-column:2/4" aria-hidden="true">Connect and read</div></div>
+          <div class="sp-row"><div class="sp-l"><b>AI-assisted work</b><small>Extracting, summarizing, classifying or preparing information, where AI fits and your data agreements allow it.</small><div class="sp-cov"><span>Collect and check</span></div></div><div class="sp-bar fit" style="grid-column:3/4" aria-hidden="true">Where it fits</div></div>
+          <div class="sp-row"><div class="sp-l"><b>Workflow automation</b><small>Less repeated entry and preparation. The system drafts; a person approves where it matters.</small><div class="sp-cov"><span>Collect and check</span><span class="you">Review</span><span>Act</span></div></div><div class="sp-bar" style="grid-column:3/6" aria-hidden="true">Draft, flag, prepare</div></div>
+          <div class="sp-row"><div class="sp-l"><b>Reporting and dashboards</b><small>Performance, missing information and exceptions, with each source's freshness shown.</small><div class="sp-cov"><span>Act</span><span>Measure</span></div></div><div class="sp-bar" style="grid-column:5/7" aria-hidden="true">Show what changed</div></div>
+        </div>
+        <figcaption><span class="fig-n">Fig. 3</span> A person on your team decides at the review step. The system never submits, approves or pays on its own.</figcaption>
+      </figure>
       <p class="principle"><b>Sometimes the fix is AI. Sometimes it is a better process, a missing field, or two systems finally talking to each other.</b> At our flagship client, the most important fix was a column nobody had added: a record number on the attendance log.</p>
     </div>
   </div>
@@ -174,13 +373,43 @@
   <div class="sv-wrap sv-grid">
     <div class="sv-k"><span>03</span><small>How we work</small></div>
     <div>
-      <h2>A repeatable method, adapted to the business.</h2>
+      <h2>A repeatable method. The audit decides what is worth building.</h2>
       <ol class="sv-steps" style="--n:4">
-        <li><b>Audit</b>Interview the people doing the work, map how it really runs, and find where time and money leak.</li>
-        <li><b>Prioritize</b>Rank each leak by impact, evidence, effort and dependencies, so the first build is the one worth doing.</li>
+        <li><b>Audit</b>Interview the people doing the work, map how it really runs, and find where time and money slip.</li>
+        <li><b>Prioritize</b>Rank each finding by impact, evidence, effort and dependencies.</li>
         <li><b>Build and verify</b>Implement a focused fix and test it against the work your team already trusts.</li>
         <li><b>Run and improve</b>Monitor the agreed processes, handle failures, and keep the rules documented.</li>
       </ol>
+      <div class="mx sv-gap">
+        <figure class="sv-fig flat">
+          <div class="fig-head"><b>Step 2: ranking what an audit finds</b><span class="tag ill">Illustrative</span></div>
+          <div class="mx-wrap" role="img" aria-label="A two by two matrix with impact rising upward and effort rising to the right. Do first, top left: 1, a record number missing from a log, and 2, numbers retyped every week, which depends on fixing 1. Plan next, top right: 3, a leadership report rebuilt by hand. Quick fixes, bottom left: 4, two teams keeping the same list, evidence still needed. Later, bottom right: 5, a one-off custom dashboard, evidence still needed.">
+            <div class="mx-y">Impact</div>
+            <div class="mx-plot">
+              <div class="mx-q">Do first</div><div class="mx-q">Plan next</div><div class="mx-q">Quick fixes</div><div class="mx-q">Later, or not at all</div>
+              <svg class="mx-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="18" y1="18" x2="40" y2="12"/></svg>
+              <span class="mx-dot" style="left:18%;top:18%">1</span>
+              <span class="mx-dot" style="left:40%;top:12%">2</span>
+              <span class="mx-dot" style="left:72%;top:28%">3</span>
+              <span class="mx-dot weak" style="left:24%;top:70%">4</span>
+              <span class="mx-dot weak" style="left:80%;top:78%">5</span>
+            </div>
+            <div class="mx-x">Effort</div>
+          </div>
+          <div class="mx-legend"><span><i></i>Strong evidence</span><span><i class="weak"></i>Needs evidence</span><span><i class="dep"></i>Depends on</span></div>
+        </figure>
+        <div class="mx-text">
+          <h3>An audit finds plenty. Prioritizing decides what is worth building.</h3>
+          <p>Every finding is placed by its impact, the effort to fix it, how strong the evidence is, and what it depends on. The first build has the strongest case and nothing it is waiting on. Some findings are left alone on purpose.</p>
+          <ol class="mx-key">
+            <li><i>1</i><span>A record number missing from a log<small>Cheap to fix, and the fix that makes matching possible</small></span></li>
+            <li><i>2</i><span>Numbers retyped every week<small>The most hours lost; depends on 1</small></span></li>
+            <li><i>3</i><span>A leadership report rebuilt by hand<small>Worth it, once the data underneath is right</small></span></li>
+            <li><i class="weak">4</i><span>Two teams keeping the same list<small>Quick, but confirm it costs anything first</small></span></li>
+            <li><i class="weak">5</i><span>A one-off custom dashboard<small>Asked for once; probably not worth building</small></span></li>
+          </ol>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -201,32 +430,60 @@
             <tr><td class="lead"><b>Dashboard contains stale inputs</b></td><td data-label="Evidence">Source timestamps</td><td data-label="Effect">Decisions may use outdated figures</td><td data-label="Action">Add freshness checks and failure reporting</td><td data-label="Owner">Finance lead</td></tr>
           </tbody>
         </table>
-        <figcaption><span class="fig-n">Fig. 2</span> Invented findings, shaped like a real audit. Not from any client.</figcaption>
+        <figcaption><span class="fig-n">Fig. 4</span> Invented findings, shaped like a real audit. Not from any client.</figcaption>
       </figure>
-      <p class="sv-p sv-gap">Alongside the findings: a prioritized build scope, the assumptions it rests on, an operating procedure your team can run without us, and a named owner for every action. If nothing is worth building, the audit says so.</p>
+      <h3 class="op-h3">What you receive</h3>
+      <ul class="dlv">
+        <li><b>The findings</b>Each with its evidence and business effect</li>
+        <li><b>A build scope</b>Prioritized, with what it depends on</li>
+        <li><b>The assumptions</b>What the scope rests on, written down</li>
+        <li><b>An operating procedure</b>Your team can run it without us</li>
+        <li><b>Named owners</b>One for every recommended action</li>
+      </ul>
+      <p class="sv-p sv-gap">If nothing is worth building, the audit says so.</p>
     </div>
   </div>
 </section>
 
-<section class="sv-sec">
+<section class="sv-sec" id="network">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>05</span><small>Why it transfers</small></div>
+    <div class="sv-k"><span>05</span><small>The proof</small></div>
     <div>
-      <h2>Different businesses. Familiar operational problems.</h2>
-      <p class="sv-p">Our flagship work is in behavioral health, but what we found there is the shape of most growing operations.</p>
-      <figure class="sv-fig flat sv-gap">
-        <table class="sv-table cards">
-          <thead><tr><th>At the network</th><th>The broader pattern</th></tr></thead>
-          <tbody>
-            <tr><td class="lead">Attendance copied into a billing workbook</td><td data-label="Pattern">Work completed in one system must reach another</td></tr>
-            <tr><td class="lead">Four separate EMR instances</td><td data-label="Pattern">Each location keeps its own records</td></tr>
-            <tr><td class="lead">Census and executive dashboards</td><td data-label="Pattern">Leadership needs consistent, timely reporting</td></tr>
-            <tr><td class="lead">Attendance logs with no record number</td><td data-label="Pattern">Systems cannot reliably match the same customer or order</td></tr>
-            <tr><td class="lead">Exceptions reviewed by the operations lead</td><td data-label="Pattern">Automation needs clear escalation and accountability</td></tr>
-          </tbody>
-        </table>
-      </figure>
-      <p class="sv-p sv-gap">The full story is in <a href="/the-ten-second-run">the case study</a>.</p>
+      <h2>What it looked like at a five-center network.</h2>
+      <p class="sv-p">One operations lead carried attendance from four EMR instances into the billing census by hand, more than a day a week, and leadership reports waited on that work. Here is what happened, in order.</p>
+      <ol class="tl" aria-label="What happened, in order">
+        <li><b>Audit</b>With the operations lead and every center's files</li>
+        <li><b>Root cause</b>Attendance logs had no record number</li>
+        <li><b>Census engine</b>Drafted and checked five ways</li>
+        <li><b>Parallel week</b>Run beside the manual census, signed off</li>
+        <li><b>EMR by API</b>Every center read each morning, read-only</li>
+        <li><b>Daily boards</b>Census, executive and clinical views</li>
+        <li class="next"><b>Next</b>The fourth site and a new center</li>
+      </ol>
+      <div class="tl-key"><span><i></i>Done and running</span><span><i class="n"></i>In progress</span></div>
+      <h3 class="op-h3">Try the weekly check, on made-up data</h3>
+      <p class="sv-p">When attendance and the billing census disagree, the check flags it, a person decides, and the report updates. Reviewed corrections become documented rules where they apply.</p>
+      <div class="cc reveal" id="cc">
+      <div class="cc-bar"><b>Weekly census check · Demo Center A</b><span class="cc-tag">Synthetic data</span></div>
+      <div class="cc-body">
+        <div class="cc-col">
+          <p class="cc-h">1 · Two records, same week (minutes)</p>
+          <div style="overflow-x:auto"><table>
+            <thead><tr><th>Record</th><th>Source</th><th>Tue</th><th>Wed</th><th>Thu</th></tr></thead>
+            <tbody id="ccGrid"><!-- static first state, so the example reads without JavaScript; render() replaces it --><tr><td>DEMO-1042</td><td class="cc-src">Attendance</td><td>180</td><td>180</td><td>180</td></tr><tr><td></td><td class="cc-src">Census</td><td class="hl">none</td><td>180</td><td>180</td></tr><tr><td>DEMO-1078</td><td class="cc-src">Attendance</td><td>180</td><td>60</td><td>180</td></tr><tr><td></td><td class="cc-src">Census</td><td>180</td><td class="hl">180</td><td>180</td></tr></tbody>
+          </table></div>
+        </div>
+        <div class="cc-col">
+          <p class="cc-h">2 · Flagged · 3 · A person decides</p>
+          <div id="ccFlags"><div class="cc-flag"><span class="cc-pill cc-p-open">Awaiting review</span><p>DEMO-1042 · Tue <span>Attended 180 min. No census entry.</span></p></div><div class="cc-flag"><span class="cc-pill cc-p-open">Awaiting review</span><p>DEMO-1078 · Wed <span>Attended 60 min. Census says 180.</span></p></div></div>
+        </div>
+      </div>
+      <div class="cc-foot">
+        <span class="cc-status cc-s-review" id="ccStatus" role="status" aria-live="polite">Needs review: 2 awaiting, 0 held</span>
+        <span class="cc-links"><button class="cc-reset" type="button" id="ccReset">Reset</button><a href="/weekly-census-check-demo">Open the full walkthrough</a></span>
+      </div>
+    </div>
+      <p class="op-limit"><b>Operational workflows are running. Financial outcomes have not yet been established.</b> <a class="op-link" href="/the-ten-second-run">Full case study and rollout status</a></p>
     </div>
   </div>
 </section>
@@ -235,7 +492,7 @@
   <div class="sv-wrap sv-grid">
     <div class="sv-k"><span>06</span><small>Reporting</small></div>
     <div>
-      <h2>What leadership reporting looks like.</h2>
+      <h2>What leadership sees each morning.</h2>
       <p class="sv-p">The four views built for the network, recreated with invented numbers. Each answers one question.</p>
     <div class="dshow reveal" id="dshow">
       <p class="dshow-status"><b class="pm-chip pm-run">Running</b> All four run today at a five-center network. Daily census and clinical outcomes rebuild every morning from Kipu. The numbers below are invented.</p>
@@ -392,7 +649,7 @@
           <div class="src"><b>Site logs</b><span class="tag exp">As-is</span><small>Each site's own spreadsheets and paper logs</small></div>
         </div>
         <div class="sarrow" aria-hidden="true"></div>
-        <div class="sengine"><b>The engine</b><span>reads · drafts · checks <br>in your environment</span></div>
+        <div class="sengine"><b>The engine</b><span>reads · drafts · checks</span></div>
         <div class="sarrow" aria-hidden="true"></div>
         <div class="srcs-col">
           <div class="sout">Billing census, drafted</div>
@@ -407,11 +664,30 @@
   </div>
 </section>
 
+<section class="sv-sec dark">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>07</span><small>Why it transfers</small></div>
+    <div>
+      <h2>Different businesses. Familiar operational problems.</h2>
+      <p class="sv-p">What we found in behavioral health is a common shape in growing operations. The details differ, and the audit checks which ones apply to you.</p>
+      <div class="map" role="table" aria-label="What we found at the network, and the broader pattern it stands for">
+        <div class="hd" role="columnheader">At the network</div><div class="hd c" role="columnheader">The pattern</div><div class="hd" role="columnheader">In any growing business</div>
+        <div class="l" role="cell">Attendance copied into a billing workbook</div><div class="c" role="cell"><span>Handoffs</span></div><div class="r" role="cell">Work done in one system must reach another</div>
+        <div class="l" role="cell">Four separate EMR instances</div><div class="c" role="cell"><span>Locations</span></div><div class="r" role="cell">Each location keeps its own records</div>
+        <div class="l" role="cell">Census and executive dashboards</div><div class="c" role="cell"><span>Reporting</span></div><div class="r" role="cell">Leadership needs consistent, timely numbers</div>
+        <div class="l" role="cell">Attendance logs with no record number</div><div class="c" role="cell"><span>Identity</span></div><div class="r" role="cell">Systems cannot match the same customer or order</div>
+        <div class="l" role="cell">Exceptions reviewed by the operations lead</div><div class="c" role="cell"><span>Oversight</span></div><div class="r" role="cell">Automation needs clear escalation and an owner</div>
+      </div>
+      <p class="map-foot">Results outside behavioral health are not yet published. Bring yours to a call and we will describe it in your own terms.</p>
+    </div>
+  </div>
+</section>
+
 <section class="sv-sec" id="running">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>07</span><small>Support</small></div>
+    <div class="sv-k"><span>08</span><small>Support</small></div>
     <div>
-      <h2>Keeping it working.</h2>
+      <h2>Keeping it working, and who is accountable.</h2>
       <p class="sv-p">Businesses change, sources change, and systems fail. Support is agreed at handoff, in writing, around these questions.</p>
       <figure class="sv-fig flat sv-gap">
         <div class="fig-head"><b>When a source fails</b><span class="tag plan">Proposed operating model</span></div>
@@ -422,7 +698,7 @@
           <li><b>Last good output kept</b>Nobody works from a half-built report.</li>
           <li><b>Recovery checked</b>The next run is verified before it is trusted.</li>
         </ol>
-        <figcaption><span class="fig-n">Fig. 3</span> The model we agree for each engagement. Not every step is automated everywhere today.</figcaption>
+        <figcaption><span class="fig-n">Fig. 5</span> The model we agree for each engagement. Not every step is automated everywhere today.</figcaption>
       </figure>
       <dl class="sv-dl">
         <div><dt>What is monitored</dt><dd>The processes named at handoff, each with an owner. Not everything, and never a promise of round-the-clock watching.</dd></div>
@@ -430,28 +706,24 @@
         <div><dt>Who approves a rule change</dt><dd>Your named owner. Rules are documented, so the logic does not live only in our heads.</dd></div>
         <div><dt>What you keep</dt><dd>The documented rules, the operating procedure, and your own accounts and data. Where code runs and who holds it is agreed in writing for each engagement.</dd></div>
       </dl>
-      <h3 style="font-size:1.05rem;font-weight:800;color:var(--navy);margin:2rem 0 0">Running today at the network</h3>
+      <h3 class="op-h3">Running today at the network</h3>
       <ul class="today">
         <li><b>A scheduled morning run</b> reads every center's census and rebuilds the daily boards.</li>
         <li><b>The manual export still works</b> as a fallback on any day the API does not.</li>
         <li><b>Corrections are reviewed weekly</b> and logged as documented rules where they apply.</li>
       </ul>
+      <div class="acct">
+        <img src="sunny.jpg" alt="Sunny Binjola, founder of Elevate AI Systems" loading="lazy">
+        <div>
+          <h3>Engineering-led, and accountable</h3>
+          <p>Sunny Binjola spent ten years building production software. He leads the investigation and the technical build, and is on every client call from the first review to launch. Founder-led should not mean founder-dependent: the rules are documented, your team gets an operating procedure, and support responsibilities are named at handoff. <a class="op-link" href="/about">More about Sunny</a></p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="sv-sec alt">
-  <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>08</span><small>Who</small></div>
-    <div>
-      <h2>Engineering-led, and accountable.</h2>
-      <p class="sv-p">Sunny Binjola spent ten years building production software before founding Elevate AI Systems. He leads the technical work and is on every client call, from the first review to launch. For specialist work, such as paid-search execution, the delivery team and responsibilities are agreed before launch.</p>
-      <p class="sv-p">Founder-led should not mean founder-dependent. That is why the rules are documented, the audit leaves an operating procedure your team can run, and support responsibilities are named at handoff. <a href="/about">More about Sunny</a>.</p>
-    </div>
-  </div>
-</section>
-
-<section class="sv-sec">
   <div class="sv-wrap sv-grid">
     <div class="sv-k"><span>09</span><small>Questions</small></div>
     <div>
@@ -469,7 +741,7 @@
 
 <section class="cta-band">
   <div class="section-inner">
-    <h2 class="section-title">What is taking too much manual work, or too much guesswork?</h2>
+    <h2 class="section-title">What does your team keep chasing, checking or rebuilding?</h2>
     <p class="section-subtitle">Bring one problem to a free 20-minute call. We will tell you what we would look at first, or that it is not worth building. No data needed.</p>
     <div class="hero-buttons">
       <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=operations&utm_content=final" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
@@ -554,6 +826,65 @@
   show(0);
 })();
 </script>
+<script>
+// Weekly census check example (synthetic data only)
+  (function(){
+    var DAYS=['Tue','Wed','Thu'];
+    function fresh(){return [
+      {id:'DEMO-1042',att:{Tue:180,Wed:180,Thu:180},cen:{Tue:null,Wed:180,Thu:180}},
+      {id:'DEMO-1078',att:{Tue:180,Wed:60,Thu:180},cen:{Tue:180,Wed:180,Thu:180}}
+    ]}
+    var FLAGS=[
+      {k:'a',id:'DEMO-1042',d:'Tue',text:'Attended 180 min. No census entry.',opts:[
+        {v:'add',label:'Documented: add',state:'resolved',apply:function(R){R[0].cen.Tue=180}},
+        {v:'hold',label:'Hold',state:'held'}]},
+      {k:'b',id:'DEMO-1078',d:'Wed',text:'Attended 60 min. Census says 180.',opts:[
+        {v:'fix',label:'Correct census',state:'resolved',apply:function(R){R[1].cen.Wed=60}},
+        {v:'hold',label:'Hold',state:'held'}]}
+    ];
+    var R=fresh(), dec={};
+    var BASE=JSON.stringify(fresh());
+    function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+    function rebuild(){R=fresh();FLAGS.forEach(function(f){var d=dec[f.k];if(!d)return;var o=f.opts.filter(function(x){return x.v===d})[0];if(o.apply)o.apply(R)})}
+    function render(){
+      rebuild();
+      var base=JSON.parse(BASE), g=document.getElementById('ccGrid'), rows=[];
+      R.forEach(function(r,i){
+        ['att','cen'].forEach(function(src){
+          var tr=el('tr');
+          tr.append(el('td',src==='att'?'':'',src==='att'?r.id:''), el('td','cc-src',src==='att'?'Attendance':'Census'));
+          DAYS.forEach(function(d){
+            var v=r[src][d], cls='';
+            if(src==='cen'){
+              if(v!==base[i].cen[d]) cls='chg';
+              else if(r.att[d]!==v) cls='hl';
+            }
+            tr.append(el('td',cls,v==null?'none':String(v)));
+          });
+          rows.push(tr);
+        });
+      });
+      g.replaceChildren.apply(g,rows);
+      var box=document.getElementById('ccFlags'), items=[], open=0, held=0;
+      FLAGS.forEach(function(f){
+        var d=dec[f.k], o=d?f.opts.filter(function(x){return x.v===d})[0]:null, st=o?o.state:'open';
+        if(st==='open')open++; if(st==='held')held++;
+        var card=el('div','cc-flag'+(st==='resolved'?' resolved':st==='held'?' held':''));
+        card.append(el('span','cc-pill '+({open:'cc-p-open',held:'cc-p-held',resolved:'cc-p-res'}[st]),{open:'Awaiting review',held:'Held pending evidence',resolved:'Resolved'}[st]));
+        var p=el('p'); p.append(document.createTextNode(f.id+' · '+f.d+' '), el('span',null,f.text)); card.append(p);
+        var opts=el('div','cc-opts');
+        f.opts.forEach(function(x){var b=el('button','cc-btn'+(d===x.v?' on':''),x.label);b.type='button';b.addEventListener('click',function(){dec[f.k]=x.v;render()});opts.append(b)});
+        card.append(opts); items.push(card);
+      });
+      box.replaceChildren.apply(box,items);
+      var s=document.getElementById('ccStatus');
+      if(!open&&!held){s.className='cc-status cc-s-ready';s.textContent='Report regenerated · Ready';}
+      else{s.className='cc-status cc-s-review';s.textContent='Report regenerated · Needs review: '+open+' awaiting, '+held+' held';}
+    }
+    document.getElementById('ccReset').addEventListener('click',function(){dec={};render()});
+    render();
+  })();
+  </script>
 <script src="/assets/reveal.js" defer></script>
 <script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
 </body>

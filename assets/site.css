@@ -1168,3 +1168,5 @@ details.nav-mob summary:before,details.nav-mob[open] summary:before,.nav-mob sum
 .hero-cta-green:hover{background:var(--white);color:var(--navy)!important}
 .hero-cta-ghost{background:transparent;color:var(--white)!important;border:2px solid rgba(255,255,255,.25)}
 .hero-cta-ghost:hover{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.5)}
+/* 320px phones: the nav (logo, call button, menu) measured 8px too wide. 2026-10-02 */
+@media(max-width:360px){.nav-in{padding:.8rem .85rem;gap:.5rem}.nav-links{gap:.55rem}.nav-cta{padding:.5rem .7rem;font-size:.8rem}}
