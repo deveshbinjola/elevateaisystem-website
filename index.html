@@ -44,7 +44,7 @@
 }
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who is this work best suited for?", "acceptedAnswer": {"@type": "Answer", "text": "Owners and operators of growing businesses whose people, systems and reporting have stopped keeping up, especially companies with several locations or business units. Behavioral health is our deepest vertical: there we also build websites, search and admissions measurement."}}, {"@type": "Question", "name": "Is this only for behavioral health?", "acceptedAnswer": {"@type": "Answer", "text": "No. The method is the same in any business: audit how the work runs and find the leaks, prioritize what is worth fixing, build and verify the fix, and keep it working. Our flagship and most detailed proof comes from a five-center behavioral health network; results in other industries are not yet published."}}, {"@type": "Question", "name": "Do we need to replace our existing systems?", "acceptedAnswer": {"@type": "Answer", "text": "No. The work runs around the systems you already have, such as your EMR or ERP, accounting, CRM and spreadsheets. Where a system has an API we read it; where it does not, we work from exports. We read rather than write wherever we can, and approval requirements are agreed for each workflow. In healthcare, a person approves every billing line."}}, {"@type": "Question", "name": "What is already running, and what is still being developed?", "acceptedAnswer": {"@type": "Answer", "text": "At a five-center behavioral health network: billing census automation on three of four outpatient sites, and every center's census read from the EMR each morning, read-only, with the daily census and clinical outcome boards rebuilt each morning and an executive view published to leadership. A website for the network's next center is in build. Search and admissions work is prepared, and the admissions measurement has been tested on invented data only. No recovered-revenue figure is claimed."}}, {"@type": "Question", "name": "How does an engagement start?", "acceptedAnswer": {"@type": "Answer", "text": "With a free 20-minute call about one problem. If there is a fit, the first paid step is usually an operations audit of two to three weeks, quoted flat and credited toward any build. Deliverables, price and responsibilities are agreed before paid work begins."}}, {"@type": "Question", "name": "Where does sensitive data go?", "acceptedAnswer": {"@type": "Answer", "text": "In the setup we run today, sensitive data stays in your environment: the tools run there, and only counts and totals leave it. In healthcare, a BAA is signed first, plus a qualified service organization agreement where 42 CFR Part 2 applies, and nothing goes to an ad platform. Any other arrangement, such as an outside AI service working on records, needs a written agreement with you first."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who is this work best suited for?", "acceptedAnswer": {"@type": "Answer", "text": "Owners and operators of growing businesses whose people, systems and reporting have stopped keeping up, especially companies with several locations or business units. Behavioral health is our deepest vertical: there we also build websites, search and admissions measurement."}}, {"@type": "Question", "name": "Is this only for behavioral health?", "acceptedAnswer": {"@type": "Answer", "text": "No. The method is the same in any business: audit how the work runs and find the leaks, prioritize what is worth fixing, build and verify the fix, and keep it working. Our flagship and most detailed proof comes from a five-center behavioral health network; results in other industries are not yet published."}}, {"@type": "Question", "name": "Do we need to replace our existing systems?", "acceptedAnswer": {"@type": "Answer", "text": "No. The work runs around the systems you already have, such as your EMR or ERP, accounting, CRM and spreadsheets. Where a system has an API we read it; where it does not, we work from exports. We read rather than write wherever we can, and approval requirements are agreed for each workflow. In healthcare, a person approves every billing line."}}, {"@type": "Question", "name": "What is already running, and what is still being developed?", "acceptedAnswer": {"@type": "Answer", "text": "At a five-center behavioral health network: billing census automation on three of four outpatient sites, and every center's census read from the EMR each morning, read-only, with the daily census and clinical outcome boards rebuilt each morning and an executive view published to leadership. A website for the network's next center is in build. Search and admissions work is prepared, and the admissions measurement has been tested on invented data only. No recovered-revenue figure is claimed."}}, {"@type": "Question", "name": "How does an engagement start?", "acceptedAnswer": {"@type": "Answer", "text": "With a free 20-minute call about one problem. If there is a fit, the first paid step is usually an operations audit of two to three weeks, quoted flat and credited toward any build. Deliverables, price and responsibilities are agreed before paid work begins."}}, {"@type": "Question", "name": "Where does sensitive data go?", "acceptedAnswer": {"@type": "Answer", "text": "Where sensitive data is processed, who can access it and what leaves your systems are agreed in writing before any of it is touched. In healthcare, a BAA is signed first, plus a qualified service organization agreement where 42 CFR Part 2 applies. Nothing goes to an ad platform, and no outside AI service works on records without a written agreement with you."}}]}
 </script>
 <!-- Organization + Service Schema -->
 <script type="application/ld+json">
@@ -334,283 +334,162 @@ html{scroll-behavior:smooth}
 
 
 <style>
-/* ===== Homepage sections added 2026-10-01 (path map, the work, engagement).
-   Open layouts with hairline rules; bounded panels only for tools and evidence. ===== */
+/* ===== Homepage story (2026-10-02, Astra review 5): the problem, how we work,
+   the proof, who builds it, the invitation. Red marks work done by hand,
+   green marks the connected flow, navy marks people. Panels only for
+   examples and evidence. ===== */
+:root{--hand:#B23A2E;--hand-bg:#FBEDEA;--hand-line:#F0CFC8}
 .hero .hm-note{font-size:.85rem;font-style:normal;color:var(--text-faint);margin:1.6rem auto 0;max-width:520px;line-height:1.5;animation:none}
-
-.hm-path{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:0;row-gap:.6rem;margin-top:2.6rem;padding-bottom:.4rem}
-.hm-path::before{content:"";position:absolute;inset:2.4rem 0 0 0;pointer-events:none;
-  background-image:linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:20% 100%;background-position:0 0}
-.hm-stages{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--navy);margin-bottom:.3rem}
-.hm-stages span{font-size:.66rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--text-muted);padding:.65rem .7rem 0}
-.hm-svc{position:relative;background:var(--card-bg);border:1px solid var(--border);border-radius:10px;padding:.85rem 1rem .8rem;margin:0 .35rem}
-.hm-svc h3{font-size:1rem;font-weight:800;letter-spacing:-.01em;margin:0 0 .25rem}
-.hm-svc h3 a{color:var(--navy);text-decoration:none;border-bottom:2px solid var(--green-dark)}
-.hm-svc h3 a:hover{border-bottom-color:var(--navy)}
-.hm-svc p{font-size:.86rem;line-height:1.5;color:var(--text-muted);margin:0}
-.hm-svc .hm-lk{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.55rem}
-.hm-svc .hm-lk a{font-size:.66rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--text-muted);text-decoration:none;border:1px solid var(--border);border-radius:5px;padding:.15rem .4rem;background:var(--bg)}
-.hm-svc .hm-lk a:hover{color:var(--navy);border-color:var(--navy)}
-.hm-svc small.st{display:none}
-.s-search{grid-column:1/2;grid-row:2}
-.s-web{grid-column:1/3;grid-row:3}
-.s-adm{grid-column:2/5;grid-row:4}
-.s-ops{grid-column:4/6;grid-row:5}
-.hm-path-note{margin-top:1.4rem;font-size:.95rem;color:var(--text-muted);max-width:640px;line-height:1.6}
-.hm-path-note a{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-decoration-thickness:2px;text-underline-offset:3px}
-
-.hm-ledger{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:2.4rem;border-top:2px solid var(--navy)}
-.hm-ledger>div{padding:1.1rem 1.4rem 0 0}
-.hm-ledger>div+div{padding-left:1.4rem;border-left:1px solid var(--border)}
-.hm-ledger h3{font-size:.68rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin:0 0 .8rem;color:var(--navy);display:flex;align-items:center;gap:.5rem}
-.hm-ledger h3 i{width:9px;height:9px;border-radius:2px;display:inline-block;background:var(--green-dark)}
-.hm-ledger div:nth-child(2) h3 i{background:var(--navy)}
-.hm-ledger div:nth-child(3) h3 i{background:transparent;border:1.5px solid var(--navy)}
-.hm-ledger ul{list-style:none;padding:0;margin:0}
-.hm-ledger li{font-size:.92rem;line-height:1.5;color:var(--text);padding:.6rem 0;border-top:1px solid var(--border)}
-.hm-ledger li:first-child{border-top:0;padding-top:0}
-.hm-ledger li small{display:block;color:var(--text-muted);font-size:.8rem;margin-top:.15rem}
-.hm-proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2.2rem}
-.hm-proof div{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:1.05rem 1.1rem}
-.hm-proof b{display:block;font-size:1.6rem;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1}
-.hm-proof span{display:block;margin-top:.45rem;font-size:.85rem;line-height:1.5;color:var(--text-muted)}
-.hm-proof small{display:block;margin-top:.4rem;font-size:.75rem;line-height:1.45;color:var(--text-faint)}
-.hm-asof{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;align-items:baseline;margin-top:1.4rem;font-size:.85rem;color:var(--text-muted)}
-.hm-asof a{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-decoration-thickness:2px;text-underline-offset:3px}
-
-.hm-start{width:100%;border-collapse:collapse;margin-top:2rem;font-size:.92rem}
-.hm-start th{background:transparent;font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint);text-align:left;padding:0 .9rem .6rem 0;border-bottom:2px solid var(--navy)}
-.hm-start td{padding:1rem .9rem 1rem 0;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.55;color:var(--text-muted)}
-.hm-start td:first-child{font-weight:800;color:var(--navy);white-space:nowrap}
-.hm-start td:first-child a{color:var(--navy);text-decoration:none;border-bottom:2px solid var(--green-dark)}
-.hm-start td:nth-child(2){color:var(--text);font-weight:600}
-.hm-fit{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:1.8rem}
-.hm-fit p{font-size:.93rem;line-height:1.6;color:var(--text-muted);margin:0}
-.hm-fit b{color:var(--navy)}
 .hm-mail{display:block;margin-top:1.2rem;font-size:.9rem;color:rgba(255,255,255,.6)}
 .hm-mail a{color:#fff;text-decoration:underline;text-underline-offset:3px}
-
-
-/* ===== 2026-10-02 (Astra 4): what we build, transfer table, keeping it working ===== */
-.hm-build{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:2.6rem;align-items:start;margin-top:2.2rem}
-.hm-caps>div{padding:.95rem 0;border-top:1px solid var(--border)}
-.hm-caps>div:first-child{border-top:2px solid var(--navy)}
-.hm-caps b{display:block;font-size:1.02rem;color:var(--navy);letter-spacing:-.01em;margin-bottom:.2rem}
-.hm-caps p{margin:0;font-size:.92rem;line-height:1.55;color:var(--text-muted)}
-.hm-fig{margin:0;background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.2rem .9rem}
-.hm-fig .fh{display:flex;justify-content:space-between;align-items:center;gap:.8rem;margin-bottom:.9rem}
-.hm-fig .fh b{font-size:.9rem;color:var(--navy)}
-.hm-fig .tg{font-size:.58rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:.22rem .5rem;border-radius:5px;border:1px dashed var(--border);color:var(--text-muted);white-space:nowrap}
-.hm-fig .tg.plan{border-style:solid;border-color:var(--navy);color:var(--navy)}
-.hm-fig figcaption{margin-top:.9rem;padding-top:.7rem;border-top:1px solid var(--border);font-size:.76rem;line-height:1.5;color:var(--text-muted)}
-.hm-ba h4{display:flex;justify-content:space-between;font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint);margin:0 0 .45rem}
-.hm-ba+.hm-ba{margin-top:.9rem}
-.hm-ba .fl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.35rem}
-.hm-ba .fl span{position:relative;font-size:.74rem;font-weight:700;line-height:1.3;color:var(--navy);background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.55rem .45rem;text-align:center;display:flex;align-items:center;justify-content:center;min-height:3.4rem}
-.hm-ba.before .fl span{color:var(--text-muted);border-style:dashed}
-.hm-ba.before .fl span.slow{background:#FBEDEA;border:1px solid #F0CFC8;color:#9A2A20}
-.hm-ba.after .fl span{background:#fff;border-color:var(--navy)}
-.hm-ba.after .fl span.person{background:var(--navy);color:#fff}
-.hm-principle{margin-top:1.4rem;font-size:.95rem;line-height:1.6;color:var(--text);padding-left:1rem;border-left:3px solid var(--green-dark)}
+.hm-link{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-decoration-thickness:2px;text-underline-offset:3px}
+.hm-link:hover{text-decoration-color:var(--navy)}
+.hm-tg{font-size:.58rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:.22rem .5rem;border-radius:5px;border:1px dashed var(--border);color:var(--text-muted);white-space:nowrap}
+.hm-principle{margin-top:2.2rem;font-size:1rem;line-height:1.6;color:var(--text);padding-left:1rem;border-left:3px solid var(--green-dark);max-width:680px}
 .hm-principle b{color:var(--navy)}
-.hm-bridge{width:100%;border-collapse:collapse;margin-top:2rem;font-size:.95rem}
-.hm-bridge th{background:transparent;font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint);text-align:left;padding:0 1rem .6rem 0;border-bottom:2px solid var(--navy)}
-.hm-bridge td{padding:.85rem 1rem .85rem 0;border-bottom:1px solid var(--border);color:var(--text-muted);line-height:1.5;vertical-align:top}
-.hm-bridge td:first-child{color:var(--navy);font-weight:700;width:45%}
-.hm-limit{margin-top:1.4rem;font-size:.95rem;line-height:1.6;color:var(--text-muted);padding-left:1rem;border-left:3px solid #B23A2E;max-width:640px}
+
+/* 1. The problem: information in three places, one person carrying it */
+.hm-scatter{margin:2.6rem 0 0}
+.sc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,.9fr);column-gap:3.2rem;row-gap:.7rem}
+.sc-h{font-size:.62rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--text-faint)}
+.sc-src{display:grid;gap:.6rem}
+.sc-s,.sc-o{position:relative;background:var(--card-bg);border:1px solid var(--border);border-radius:10px;padding:.75rem 1rem}
+.sc-s b,.sc-o b{display:block;font-size:.95rem;color:var(--navy)}
+.sc-s small,.sc-o small{display:block;font-size:.8rem;color:var(--text-muted);margin-top:.1rem;line-height:1.4}
+.sc-s::after{content:"";position:absolute;left:100%;top:50%;width:3.2rem;border-top:2px dashed var(--hand)}
+.sc-who{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:.75rem;background:var(--hand-bg);border:1px solid var(--hand-line);border-radius:14px;padding:1.2rem 1rem}
+.sc-who b{font-size:1rem;color:var(--hand)}
+.sc-loop{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem}
+.sc-loop li{font-size:.72rem;font-weight:800;letter-spacing:.04em;color:#fff;background:var(--hand);border-radius:99px;padding:.3rem .7rem}
+.sc-who small{font-size:.78rem;color:#7A2A20}
+.sc-out{align-self:center;position:relative}
+.sc-o{border-style:dashed;border-color:#C9C9C0}
+.sc-o::before{content:"";position:absolute;right:100%;top:50%;width:3.2rem;border-top:2px dashed var(--hand)}
+.sc-o::after{content:"";position:absolute;left:-8px;top:50%;margin-top:-5px;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--hand)}
+.hm-scatter figcaption{margin-top:1rem;font-size:.78rem;color:var(--text-muted)}
+.hm-sits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 2rem;margin-top:2.8rem}
+.hm-sits>div{border-top:2px solid var(--navy);padding-top:1rem}
+.hm-sits b{display:block;font-size:1.05rem;color:var(--navy);letter-spacing:-.01em;line-height:1.35}
+.hm-sits p{margin:.4rem 0 .7rem;font-size:.92rem;line-height:1.55;color:var(--text-muted)}
+.hm-jump{font-size:.82rem;font-weight:700;color:var(--green-dark);text-decoration:none;border-bottom:2px solid currentColor}
+.hm-jump:hover{color:var(--navy)}
+
+/* 2. How we work: one connected flow, then three examples */
+.hm-flow{margin-top:2.6rem}
+.hm-flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.2rem;position:relative}
+.hm-flow ol::before{content:"";position:absolute;left:10%;right:10%;top:1.35rem;height:3px;background:var(--green-dark);border-radius:2px}
+.hm-flow li{position:relative;text-align:center}
+.hm-flow li i{position:relative;z-index:1;display:grid;place-items:center;width:2.7rem;height:2.7rem;margin:0 auto .7rem;border-radius:50%;background:var(--card-bg);border:3px solid var(--green-dark);font-style:normal;font-weight:800;font-size:.8rem;color:var(--green-dark)}
+.hm-flow li.you i{background:var(--navy);border-color:var(--navy);color:#fff}
+.hm-flow li b{display:block;font-size:.95rem;color:var(--navy)}
+.hm-flow li small{display:block;font-size:.8rem;line-height:1.4;color:var(--text-muted);margin-top:.2rem}
+.hm-flow .back{margin:1.1rem 10% 0;height:1.1rem;border:2px dashed var(--green-dark);border-top:0;border-radius:0 0 14px 14px;position:relative}
+.hm-flow .back span{position:absolute;left:50%;bottom:-.72rem;transform:translateX(-50%);background:var(--bg-alt);padding:0 .7rem;font-size:.78rem;font-weight:700;color:var(--green-dark);white-space:nowrap}
+.hm-ex{margin-top:3.6rem;scroll-margin-top:90px}
+.hm-ex h3{font-size:1.25rem;font-weight:800;letter-spacing:-.02em;color:var(--navy);margin:0 0 .8rem}
+.hm-tablist{display:flex;gap:1.8rem;border-bottom:1px solid var(--border);overflow-x:auto;scrollbar-width:none}
+.hm-tablist::-webkit-scrollbar{display:none}
+.hm-tablist button{font:inherit;font-size:.95rem;font-weight:700;color:var(--text-muted);background:none;border:0;border-bottom:3px solid transparent;padding:.8rem 0;cursor:pointer;white-space:nowrap;margin-bottom:-1px}
+.hm-tablist button[aria-selected="true"]{color:var(--navy);border-bottom-color:var(--green-dark)}
+.hm-tablist button:hover{color:var(--navy)}
+.hm-tablist button:focus-visible{outline:2px solid var(--green-dark);outline-offset:3px;border-radius:3px}
+.hm-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.8rem;align-items:start;padding-top:1.8rem}
+.hm-panel[hidden]{display:none}
+.hm-what{margin:0}
+.hm-what dt{font-size:.62rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--text-faint);margin:0 0 .3rem}
+.hm-what dd{margin:0 0 1.3rem;font-size:.98rem;line-height:1.6;color:var(--text)}
+.hm-st{display:block;font-size:.84rem;line-height:1.5;color:var(--text-muted);padding:.6rem .85rem;border-radius:9px;border:1px solid var(--border);background:var(--card-bg)}
+.hm-st b{display:block;font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.hm-st.run b{color:var(--green-dark)}
+.hm-st.scope b{color:var(--navy)}
+.hm-art{margin:0;background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.1rem 1.2rem 1rem;box-shadow:0 10px 30px rgba(10,15,28,.06)}
+.art-h{display:flex;justify-content:space-between;align-items:center;gap:.8rem;padding-bottom:.75rem;margin-bottom:.85rem;border-bottom:1px solid var(--border)}
+.art-h b{font-size:.92rem;color:var(--navy)}
+.hm-art figcaption{margin-top:.9rem;padding-top:.7rem;border-top:1px solid var(--border);font-size:.76rem;line-height:1.5;color:var(--text-muted)}
+.brief{margin:0}
+.brief>div{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:.8rem;padding:.55rem 0;border-top:1px solid var(--border)}
+.brief>div:first-child{border-top:0;padding-top:0}
+.brief dt{font-size:.6rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-faint);padding-top:.22rem}
+.brief dd{margin:0;font-size:.88rem;line-height:1.5;color:var(--text)}
+.brief dd u{text-decoration-color:var(--green-dark);text-decoration-thickness:2px;text-underline-offset:3px}
+.xl-top{font-size:.88rem;color:var(--text-muted);margin:0 0 .75rem}
+.xl-top b{color:var(--green-dark);font-size:1.2rem;margin-right:.2rem}
+.xl{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.xl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.8rem;align-items:center;font-size:.85rem;line-height:1.45;color:var(--text-muted);padding:.6rem .75rem;border-radius:9px;border:1px solid var(--border);border-left:3px solid var(--navy);background:#fff}
+.xl li b{color:var(--navy)}
+.xl li em{font-style:normal;font-size:.6rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
+.xl li.ok{border-color:#CFE6D4;border-left-color:var(--green-dark);background:#EEF6F0}
+.xl li.ok em{color:var(--green-dark)}
+.wk{width:100%;border-collapse:collapse;font-size:.85rem}
+.wk th{background:none;font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint);text-align:left;padding:0 .6rem .5rem 0;border-bottom:1px solid var(--border)}
+.wk td{padding:.6rem .6rem .6rem 0;border-bottom:1px solid var(--border);color:var(--text);white-space:nowrap}
+.wk td:first-child{font-weight:700;color:var(--navy)}
+.wk .b{display:inline-block;vertical-align:middle;width:4.6rem;height:7px;border-radius:99px;background:var(--bg-alt);margin-right:.5rem;overflow:hidden}
+.wk .b i{display:block;height:100%;background:var(--green-dark);border-radius:99px}
+.wk .b i.lo{background:var(--hand)}
+.wk td.stale{color:#8A5300;font-weight:700}
+.nextq{margin:.9rem 0 0;padding:.7rem .85rem;border-radius:9px;background:var(--bg-alt);font-size:.86rem;line-height:1.5;color:var(--text)}
+.nextq b{display:block;font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--green-dark);margin-bottom:.2rem}
+
+/* 3. The proof: three facts beside one dashboard */
+.hm-ev{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:3rem;align-items:start;margin-top:2.4rem}
+.hm-facts{list-style:none;margin:0;padding:0;border-top:2px solid var(--navy)}
+.hm-facts li{display:grid;grid-template-columns:6.4rem minmax(0,1fr);gap:1rem;align-items:baseline;padding:1rem 0;border-bottom:1px solid var(--border)}
+.hm-facts b{white-space:nowrap;font-size:1.85rem;font-weight:800;letter-spacing:-.03em;color:var(--green-dark);line-height:1}
+.hm-facts span{font-size:.93rem;line-height:1.5;color:var(--text)}
+.hm-facts small{display:block;font-size:.78rem;color:var(--text-muted);margin-top:.2rem}
+.hm-limit{margin-top:1.3rem;font-size:.92rem;line-height:1.6;color:var(--text-muted);padding-left:1rem;border-left:3px solid var(--navy)}
 .hm-limit b{color:var(--navy)}
-.hm-fail{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.4rem}
-.hm-fail li{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.7rem .6rem;font-size:.78rem;line-height:1.4;color:var(--text-muted)}
-.hm-fail li b{display:block;color:var(--navy);font-size:.82rem;margin-bottom:.2rem}
-.hm-fail li:first-child{border-color:#F0CFC8;background:#FBEDEA}
-.hm-fail li:first-child b{color:#9A2A20}
-.hm-today{list-style:none;padding:0;margin:1.6rem 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 1.6rem}
-.hm-today li{padding:.8rem 0 0;border-top:2px solid var(--navy);font-size:.9rem;line-height:1.55;color:var(--text-muted)}
-.hm-today li b{display:block;color:var(--navy);margin-bottom:.15rem}
-@media(max-width:900px){.hm-build{grid-template-columns:1fr}.hm-fail{grid-template-columns:1fr 1fr}.hm-today{grid-template-columns:1fr;gap:1rem}}
-@media(max-width:560px){.hm-ba .fl{grid-template-columns:1fr 1fr}.hm-fail{grid-template-columns:1fr}.hm-bridge thead{display:none}.hm-bridge,.hm-bridge tbody,.hm-bridge tr,.hm-bridge td{display:block;width:100%}.hm-bridge tr{padding:.7rem 0;border-bottom:1px solid var(--border)}.hm-bridge td{border:0;padding:.1rem 0}.hm-bridge td:first-child{width:100%}}
+.hm-ev-links a{white-space:nowrap}
+.hm-ev-links{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin-top:1.3rem;font-size:.92rem}
+.hm-asof{margin-top:1rem;font-size:.78rem;color:var(--text-faint)}
+.hm-dash.dash{background:var(--navy);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius-lg);padding:1.5rem 1.6rem;box-shadow:0 20px 50px rgba(10,15,28,.14);overflow:visible}
+.hm-dash-cap{margin-top:.8rem;font-size:.8rem;line-height:1.5;color:var(--text-muted)}
 
-/* ===== Story pass (2026-10-02): leak map, self-check, proof timeline, pattern map, roadmap ===== */
-:root{--leak:#B23A2E;--leak-bg:#FBEDEA;--leak-line:#F0CFC8}
-.hm-chap{display:inline-flex;align-items:center;gap:.55rem}
-.hm-chap b{display:inline-grid;place-items:center;min-width:1.7rem;height:1.7rem;padding:0 .35rem;border-radius:6px;background:var(--navy);color:#fff;font-size:.68rem;letter-spacing:.04em}
-.section.dark .hm-chap b,.hm-dark .hm-chap b{background:var(--green);color:var(--navy)}
+/* 4. Who builds it: photo beside the delivery sequence */
+.hm-acc{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:3.6rem;align-items:center}
+.hm-acc .founder-frame{max-width:400px}
+.hm-acc .lead{font-size:1.05rem;line-height:1.7;color:var(--text-muted);margin:1rem 0 0;max-width:600px}
+.hm-seq{list-style:none;margin:2.2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
+.hm-seq::before{content:"";position:absolute;left:.7rem;right:calc(25% - .7rem);top:.68rem;height:2px;background:var(--navy)}
+.hm-seq li{position:relative;padding:2.1rem .9rem 0 0;font-size:.82rem;line-height:1.45;color:var(--text-muted)}
+.hm-seq li::before{content:"";position:absolute;left:0;top:0;width:1.4rem;height:1.4rem;box-sizing:border-box;border-radius:50%;background:var(--navy);box-shadow:0 0 0 4px var(--bg-alt)}
+.hm-seq li:last-child::before{background:var(--bg-alt);border:2px dashed var(--navy)}
+.hm-seq small{display:block;font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--green-dark);margin-bottom:.2rem}
+.hm-seq b{display:block;color:var(--navy);font-size:.92rem;margin-bottom:.2rem;line-height:1.3}
+.hm-support{margin-top:1.6rem;font-size:.92rem;line-height:1.6;color:var(--text-muted)}
+.hm-support a{margin-left:.2rem;white-space:nowrap}
 
-/* 01 The problem: leak map */
-.hm-leak{margin-top:2.4rem;background:var(--card-bg);border:1px solid var(--border);border-radius:16px;padding:1.6rem 1.6rem 1.2rem}
-.hm-pipe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative}
-.hm-pipe::before{content:"";position:absolute;left:6%;right:6%;top:50%;height:6px;margin-top:-3px;background:linear-gradient(90deg,var(--navy),var(--navy));border-radius:3px;opacity:.12}
-.hm-pipe div{position:relative;z-index:1;justify-self:center;text-align:center;background:var(--navy);color:#fff;border-radius:12px;padding:.75rem 1rem;min-width:9.5rem}
-.hm-pipe div b{display:block;font-size:.95rem}
-.hm-pipe div small{display:block;font-size:.7rem;color:rgba(255,255,255,.6);margin-top:.15rem}
-.hm-drips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.7rem;margin-top:1.6rem}
-.hm-drips div{position:relative;background:var(--leak-bg);border:1px solid var(--leak-line);border-radius:10px;padding:.8rem .8rem .7rem;font-size:.8rem;line-height:1.45;color:var(--text-muted)}
-.hm-drips div::before{content:"";position:absolute;left:50%;top:-1.6rem;height:1.6rem;border-left:2px dashed var(--leak)}
-.hm-drips div::after{content:"";position:absolute;left:50%;top:-1.75rem;width:8px;height:8px;margin-left:-3px;border-radius:50%;background:var(--leak)}
-.hm-drips b{display:block;color:var(--leak);font-size:.86rem;margin-bottom:.2rem}
-.hm-drips em{display:inline-block;margin-top:.45rem;font-style:normal;font-size:.58rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--leak);border:1px solid var(--leak-line);background:#fff;border-radius:4px;padding:.12rem .4rem}
-.hm-leak figcaption{margin-top:1.1rem;padding-top:.8rem;border-top:1px solid var(--border);font-size:.8rem;color:var(--text-muted);line-height:1.5}
-.hm-leak figcaption b{color:var(--navy)}
-.hm-check{margin-top:2rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.6rem;align-items:center;background:var(--navy);border-radius:16px;padding:1.5rem 1.6rem;color:#fff}
-.hm-check h3{font-size:1.25rem;font-weight:800;letter-spacing:-.02em;margin:0 0 .35rem}
-.hm-check p{margin:0;font-size:.9rem;line-height:1.55;color:rgba(255,255,255,.7)}
-.hm-check ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
-.hm-check label{display:flex;gap:.7rem;align-items:flex-start;cursor:pointer;font-size:.92rem;line-height:1.45;color:rgba(255,255,255,.88);padding:.55rem .7rem;border-radius:9px;border:1px solid rgba(255,255,255,.14);transition:background .15s,border-color .15s}
-.hm-check label:hover{background:rgba(255,255,255,.05)}
-.hm-check input{appearance:none;-webkit-appearance:none;flex:0 0 1.15rem;height:1.15rem;margin-top:.12rem;border:2px solid rgba(255,255,255,.5);border-radius:4px;display:grid;place-items:center;cursor:pointer}
-.hm-check input:checked{background:var(--green);border-color:var(--green)}
-.hm-check input:checked::after{content:"";width:.32rem;height:.6rem;border:solid var(--navy);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
-.hm-check input:focus-visible{outline:2px solid var(--green);outline-offset:2px}
-.hm-check label:has(input:checked){border-color:var(--green);background:rgba(0,255,65,.06)}
-.hm-verdict{margin-top:.9rem;font-size:.9rem;line-height:1.5;color:rgba(255,255,255,.7);min-height:2.7rem}
-.hm-verdict b{color:var(--green)}
-.hm-verdict a{color:var(--green);font-weight:700}
-
-/* 04 The proof: timeline */
-.hm-tl{list-style:none;padding:0;margin:2rem 0 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative}
-.hm-tl::before{content:"";position:absolute;left:calc(100%/14);right:calc(100%/14);top:.62rem;height:3px;background:linear-gradient(90deg,var(--green-dark) 0%,var(--green-dark) 85.7%,var(--border) 85.7%)}
-.hm-tl li{position:relative;padding:2rem .35rem 0;text-align:center;font-size:.78rem;line-height:1.4;color:var(--text-muted)}
-.hm-tl li::before{content:"";position:absolute;left:50%;top:0;width:1.25rem;height:1.25rem;margin-left:-.625rem;border-radius:50%;background:var(--green-dark);box-shadow:0 0 0 4px var(--bg)}
-.hm-tl li.next::before{background:var(--bg);border:2px dashed var(--navy)}
-.hm-tl li b{display:block;color:var(--navy);font-size:.82rem;margin-bottom:.15rem}
-.hm-tl-key{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:1rem;font-size:.74rem;color:var(--text-muted)}
-.hm-tl-key span{display:inline-flex;align-items:center;gap:.4rem}
-.hm-tl-key i{width:.8rem;height:.8rem;border-radius:50%;background:var(--green-dark);display:inline-block}
-.hm-tl-key i.n{background:transparent;border:2px dashed var(--navy)}
-
-/* 05 Why it transfers: pattern map on navy */
-.hm-dark{background:var(--navy);border-top:0;border-bottom:0}
-.hm-dark .section-label{color:var(--green)}
-.hm-dark .section-title{color:#fff}
-.hm-dark .section-subtitle{color:rgba(255,255,255,.62)}
-.hm-map{margin-top:2.2rem;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:.55rem 0;align-items:center}
-.hm-map .hd{font-size:.62rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.45);padding-bottom:.4rem}
-.hm-map .hd.c{text-align:center}
-.hm-map .l,.hm-map .r{border-radius:10px;padding:.8rem 1rem;font-size:.9rem;line-height:1.4}
-.hm-map .l{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.75)}
-.hm-map .r{background:#fff;color:var(--navy);font-weight:600}
-.hm-map .c{position:relative;padding:0 1.6rem;text-align:center}
-.hm-map .c span{position:relative;z-index:1;display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);background:var(--green);border-radius:99px;padding:.35rem .75rem;white-space:nowrap}
-.hm-map .c::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px dashed rgba(0,255,65,.45)}
-.hm-map .hd.c::before{display:none}
-.hm-dark .hm-foot{margin-top:1.4rem;font-size:.85rem;color:rgba(255,255,255,.55)}
-.hm-dark .hm-foot a{color:var(--green);font-weight:700}
-
-/* 10 How we start: roadmap */
-.hm-road{margin-top:2rem}
-.hm-road .bar{display:grid;grid-template-columns:8fr 26fr 44fr 22fr;gap:4px;height:2.6rem}
-.hm-road .bar span{display:flex;align-items:center;padding:0 .75rem;font-size:.78rem;font-weight:800;color:#fff;border-radius:7px;white-space:nowrap;overflow:hidden}
-.hm-road .bar .s1{background:var(--green-dark)}
-.hm-road .bar .s2{background:var(--navy)}
-.hm-road .bar .s3{background:#1F2B4A}
-.hm-road .bar .s4{background:repeating-linear-gradient(135deg,var(--bg-alt) 0 6px,var(--card-bg) 6px 12px);color:var(--navy);border:2px dashed var(--navy)}
-.hm-road .lab{display:grid;grid-template-columns:8fr 26fr 44fr 22fr;gap:4px;margin-top:.6rem}
-.hm-road .lab div{font-size:.78rem;line-height:1.4;color:var(--text-muted);padding-right:.5rem}
-.hm-road .lab b{display:block;color:var(--navy);font-size:.8rem}
-
+@media(max-width:960px){.hm-ev{grid-template-columns:1fr;gap:2rem}}
 @media(max-width:900px){
-  .hm-drips{grid-template-columns:1fr 1fr}
-  .hm-drips div::before,.hm-drips div::after{display:none}
-  .hm-drips div{border-left:4px solid var(--leak)}
-  .hm-check{grid-template-columns:1fr}
-  .hm-tl{grid-template-columns:1fr;gap:0}
-  .hm-tl::before{left:.6rem;right:auto;top:.6rem;bottom:.6rem;width:3px;height:auto;background:linear-gradient(180deg,var(--green-dark) 0%,var(--green-dark) 85%,var(--border) 85%)}
-  .hm-tl li{text-align:left;padding:0 0 1rem 2.2rem}
-  .hm-tl li::before{left:0;margin-left:0;top:.05rem}
+  .hm-sits{grid-template-columns:1fr;gap:1.4rem}
+  .hm-panel{grid-template-columns:1fr;gap:1.6rem}
+  .hm-acc{grid-template-columns:1fr;gap:2rem}
+  .hm-acc .founder-frame{max-width:300px}
 }
-@media(max-width:700px){
-  .hm-pipe{grid-template-columns:1fr 1fr;gap:.6rem}
-  .hm-pipe::before{display:none}
-  .hm-pipe div{min-width:0;width:100%}
-  .hm-drips{grid-template-columns:1fr}
-  .hm-map{grid-template-columns:1fr;gap:.3rem}
-  .hm-map .hd{display:none}
-  .hm-map .c{padding:.3rem 0;text-align:left}
-  .hm-map .c::before{display:none}
-  .hm-map .r{margin-bottom:.9rem}
-  .hm-road .bar,.hm-road .lab{grid-template-columns:1fr}
-  .hm-road .bar{height:auto}
-  .hm-road .bar span{height:2.3rem}
-  .hm-road .lab{display:none}
-  .hm-road .bar span small{font-weight:600;opacity:.75;margin-left:.4rem}
+@media(max-width:760px){
+  .sc-grid{grid-template-columns:1fr;row-gap:0}
+  .sc-h{display:none}
+  .sc-s::after,.sc-o::before,.sc-o::after{display:none}
+  .sc-who{margin:1.8rem 0;position:relative}
+  .sc-who::before,.sc-out::before{content:"";position:absolute;left:50%;top:-1.8rem;height:1.8rem;border-left:2px dashed var(--hand)}
+  .hm-flow ol{grid-template-columns:1fr;gap:1rem}
+  .hm-flow ol::before{left:1.3rem;right:auto;top:1.3rem;bottom:1.3rem;width:3px;height:auto}
+  .hm-flow li{display:grid;grid-template-columns:2.7rem minmax(0,1fr);gap:.9rem;text-align:left;align-items:center}
+  .hm-flow li i{margin:0}
+  .hm-flow li small{margin-top:.1rem}
+  .hm-flow .back{margin:1rem 0 0;height:auto;border:0;padding-left:3.6rem}
+  .hm-flow .back span{position:static;transform:none;padding:0;background:none;white-space:normal}
+  .hm-tablist{gap:0 1.2rem;flex-wrap:wrap;overflow:visible}
+  .hm-tablist button{font-size:.88rem}
 }
-@media(min-width:701px){.hm-road .bar span small{display:none}}
-
-/* ===== Priority matrix (How we work, step 02), 2026-10-02 ===== */
-.hm-pm{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:2.4rem;align-items:center;margin-top:2.6rem}
-.hm-pm figure{margin:0;background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.2rem 1rem}
-.hm-pm .fh{display:flex;justify-content:space-between;align-items:center;gap:.8rem;margin-bottom:.8rem}
-.hm-pm .fh b{font-size:.9rem;color:var(--navy)}
-.hm-pm .fh span{font-size:.58rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:.22rem .5rem;border-radius:5px;border:1px dashed var(--border);color:var(--text-muted)}
-.pm-wrap{display:grid;grid-template-columns:1.4rem minmax(0,1fr);grid-template-rows:minmax(0,1fr) 1.4rem;gap:.3rem}
-.pm-y{grid-row:1;grid-column:1;writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint)}
-.pm-x{grid-row:2;grid-column:2;text-align:center;font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint);align-self:end}
-.pm-plot{grid-row:1;grid-column:2;position:relative;aspect-ratio:1.25;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;border-left:2px solid var(--navy);border-bottom:2px solid var(--navy)}
-.pm-q{position:relative;padding:.5rem .6rem;font-size:.62rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-faint)}
-.pm-q:nth-child(1){background:rgba(11,110,35,.07);color:var(--green-dark);border-right:1px dashed var(--border);border-bottom:1px dashed var(--border)}
-.pm-q:nth-child(2){border-bottom:1px dashed var(--border);text-align:right}
-.pm-q:nth-child(3){border-right:1px dashed var(--border);display:flex;align-items:flex-end}
-.pm-q:nth-child(4){display:flex;align-items:flex-end;justify-content:flex-end}
-.pm-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
-.pm-lines line{stroke:var(--navy);stroke-width:1.5;stroke-dasharray:4 4;vector-effect:non-scaling-stroke}
-.pm-dot{position:absolute;width:1.7rem;height:1.7rem;margin:-.85rem 0 0 -.85rem;border-radius:50%;display:grid;place-items:center;font-size:.75rem;font-weight:800;background:var(--navy);color:#fff;border:2px solid var(--navy);box-shadow:0 0 0 4px var(--card-bg)}
-.pm-dot.weak{background:#fff;color:var(--navy)}
-.pm-key{list-style:none;padding:0;margin:0;counter-reset:k}
-.pm-key li{display:grid;grid-template-columns:1.7rem minmax(0,1fr);gap:.7rem;align-items:start;padding:.6rem 0;border-top:1px solid var(--border);font-size:.9rem;line-height:1.45;color:var(--text)}
-.pm-key li:first-child{border-top:0;padding-top:0}
-.pm-key li i{font-style:normal;width:1.5rem;height:1.5rem;border-radius:50%;display:grid;place-items:center;font-size:.7rem;font-weight:800;background:var(--navy);color:#fff;border:2px solid var(--navy)}
-.pm-key li i.weak{background:#fff;color:var(--navy)}
-.pm-key li small{display:block;font-size:.78rem;color:var(--text-muted);margin-top:.1rem}
-.pm-legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.9rem;padding-top:.7rem;border-top:1px solid var(--border);font-size:.74rem;color:var(--text-muted)}
-.pm-legend span{display:inline-flex;align-items:center;gap:.4rem}
-.pm-legend i{display:inline-block;width:.75rem;height:.75rem;border-radius:50%;background:var(--navy);border:2px solid var(--navy)}
-.pm-legend i.weak{background:#fff}
-.pm-legend i.dep{width:1.3rem;height:0;border-radius:0;border:0;border-top:2px dashed var(--navy);background:none}
-.hm-pm-text h3{font-size:1.3rem;font-weight:800;letter-spacing:-.02em;color:var(--navy);margin:0 0 .6rem}
-.hm-pm-text>p{font-size:.95rem;line-height:1.6;color:var(--text-muted);margin:0 0 1.2rem}
-@media(max-width:900px){.hm-pm{grid-template-columns:1fr;gap:1.6rem}}
-@media(max-width:560px){.pm-q{font-size:.52rem;padding:.35rem .4rem}.pm-dot{width:1.45rem;height:1.45rem;margin:-.72rem 0 0 -.72rem;font-size:.68rem}}
-
-/* ===== How we work: the method, with the flagship example under each step (2026-10-02) ===== */
-.hm-method{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:2.6rem;border-top:2px solid var(--navy)}
-.hm-step{padding:1.2rem 1.3rem 0 0;position:relative}
-.hm-step+.hm-step{padding-left:1.3rem;border-left:1px solid var(--border)}
-.hm-step .n{font-size:.68rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--green-dark)}
-.hm-step h3{font-size:1.25rem;font-weight:800;letter-spacing:-.02em;color:var(--navy);margin:.35rem 0 .6rem}
-.hm-step p{font-size:.93rem;line-height:1.6;color:var(--text);margin:0}
-.hm-step .ex{margin-top:1rem;padding-top:.85rem;border-top:1px dashed var(--border);font-size:.85rem;line-height:1.55;color:var(--text-muted)}
-.hm-step .ex b{display:block;font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint);margin-bottom:.3rem}
-.hm-shape{margin-top:2.4rem;display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.2rem;align-items:start;background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:1.1rem 1.3rem}
-.hm-shape b.k{font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);padding-top:.25rem;white-space:nowrap}
-.hm-shape ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:.35rem 1.6rem}
-.hm-shape li{font-size:.92rem;line-height:1.5;color:var(--text-muted);padding-left:1.1rem;position:relative}
-.hm-shape li::before{content:"";position:absolute;left:0;top:.62rem;width:.55rem;height:2px;background:var(--green-dark)}
-@media(max-width:900px){
-  .hm-method{grid-template-columns:1fr 1fr}
-  .hm-step:nth-child(3){padding-left:0;border-left:0}
-  .hm-step:nth-child(n+3){margin-top:1.2rem;border-top:1px solid var(--border)}
-}
-@media(max-width:640px){
-  .hm-method{grid-template-columns:1fr}
-  .hm-step,.hm-step+.hm-step{padding:1.1rem 0 0;border-left:0}
-  .hm-step+.hm-step{margin-top:1.1rem;border-top:1px solid var(--border)}
-  .hm-shape{grid-template-columns:1fr;gap:.6rem}
-  .hm-shape ul{grid-template-columns:1fr}
-}
-@media(max-width:860px){
-  .hm-path{grid-template-columns:1fr;row-gap:.6rem}
-  .hm-path::before,.hm-stages{display:none}
-  .s-search,.s-web,.s-adm,.s-ops{grid-column:1;grid-row:auto}
-  .hm-svc{margin:0}
-  .hm-svc small.st{display:block;font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--green-dark);margin-bottom:.3rem}
-  .hm-ledger,.hm-proof,.hm-fit{grid-template-columns:1fr}
-  .hm-ledger>div,.hm-ledger>div+div{padding:1rem 0;border-left:0;border-bottom:1px solid var(--border)}
-}
-@media(max-width:640px){
-  .hm-start thead{display:none}
-  .hm-start,.hm-start tbody,.hm-start tr,.hm-start td{display:block;width:100%}
-  .hm-start tr{padding:.8rem 0;border-bottom:1px solid var(--border)}
-  .hm-start td{border:0;padding:.15rem 0}
+@media(max-width:600px){
+  .hm-seq{grid-template-columns:1fr 1fr;row-gap:1.4rem}
+  .hm-seq::before{display:none}
+  .brief>div{grid-template-columns:1fr;gap:.15rem}
+  .hm-facts li{grid-template-columns:5.4rem minmax(0,1fr)}
+  .hm-facts b{font-size:1.45rem}
+  .hm-dash.dash{padding:1.2rem 1.1rem}
 }
 </style>
 <!-- Compiled Tailwind (was the Play CDN). Rebuild with ./tailwind/build.sh. Kept last in head so utilities win the cascade as before. -->
@@ -626,428 +505,237 @@ html{scroll-behavior:smooth}
   <div class="hero-badge"><svg width="16" height="16" viewBox="0 0 48 48" fill="none"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg> An AI operations agency for growing businesses</div>
   <h1 class="hero-you">AI systems that do the work for<span class="sr-only"> operators, networks and growing companies</span></h1>
   <p class="hero-tagline" aria-hidden="true"><span class="rotating-text" id="rotatingText">operators</span></p>
-  <p class="hero-subhead"><b style="color:var(--navy);font-weight:700">We go into your business and find where manual work, disconnected systems and unreliable reporting cost you time and money.</b> Then we build the integrations, automation and AI tools that fix it, and support them after launch.</p>
+  <p class="hero-subhead"><b style="color:var(--navy);font-weight:700">We go into your business and find where manual work, disconnected systems and unreliable reporting cost you time and money.</b> Then we connect the information, automate the repeated work and help you see what is working.</p>
   <div class="hero-buttons">
-    <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=home&utm_content=hero" target="_blank" rel="noopener" class="hero-cta" style="background:var(--green);color:var(--navy);font-weight:800">Book a free 20-minute call</a>
-    <a href="#problem" class="hero-cta-secondary">See how we work</a>
+    <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=home&utm_content=hero" target="_blank" rel="noopener" class="hero-cta" style="background:var(--green);color:var(--navy);font-weight:800">Talk through one problem</a>
+    <a href="#problem" class="hero-cta-secondary">See how it works</a>
   </div>
-  <p class="hm-note">Nothing to prepare. Walk through one problem and leave knowing what we would look at first.</p>
+  <p class="hm-note">A free 20-minute call. Nothing to prepare.</p>
 </header>
 
-<!-- 01 THE PROBLEM: where time and money leak, plus a self-check -->
+<!-- 1 THE PROBLEM: information in three places, one person carrying it -->
 <section class="section" id="problem" style="padding-top:3rem;scroll-margin-top:80px">
   <div class="section-inner">
-    <p class="section-label reveal"><span class="hm-chap"><b>01</b>The problem</span></p>
+    <p class="section-label reveal">The problem</p>
     <h2 class="section-title reveal">Your business grew. Your systems did not.</h2>
-    <p class="section-subtitle reveal">The work still gets done. But between the systems, time and money leak out, and nobody sees it until a report is late or a payment comes back short.</p>
-    <figure class="hm-leak reveal">
-      <div class="hm-pipe" role="img" aria-label="Work flows from the work itself, into your systems, into reports, into decisions. Five leaks hang off it: retyped by hand, records that do not match, reports built late, one person holding it together, and errors found months later.">
-        <div><b>The work</b><small>visits, orders, shifts</small></div>
-        <div><b>Your systems</b><small>one per location or tool</small></div>
-        <div><b>The reports</b><small>built from the systems</small></div>
-        <div><b>Decisions</b><small>made on the reports</small></div>
+    <p class="section-subtitle reveal">Customers, competitors and daily operations keep moving. The information sits across software, spreadsheets, websites and people's heads. Your team spends its time collecting it before anyone can act.</p>
+    <figure class="hm-scatter reveal">
+      <div class="sc-grid" role="img" aria-label="Information sits in three places: your software, spreadsheets, and the outside world. One person collects, compares, chases and rebuilds it by hand, every week. Leadership gets an update that is late, partial and not fully trusted.">
+        <span class="sc-h">Where the information sits</span>
+        <span class="sc-h">Who connects it today</span>
+        <span class="sc-h">What leadership gets</span>
+        <div class="sc-src">
+          <div class="sc-s"><b>Your software</b><small>Records, orders, scheduling, accounting</small></div>
+          <div class="sc-s"><b>Spreadsheets</b><small>One per team or location</small></div>
+          <div class="sc-s"><b>The outside world</b><small>Competitors, markets, websites</small></div>
+        </div>
+        <div class="sc-who">
+          <b>One person, by hand</b>
+          <ol class="sc-loop"><li>Collect</li><li>Compare</li><li>Chase</li><li>Rebuild</li></ol>
+          <small>Every week, again</small>
+        </div>
+        <div class="sc-out"><div class="sc-o"><b>An update</b><small>Late, partial, and not fully trusted</small></div></div>
       </div>
-      <div class="hm-drips">
-        <div><b>Retyped by hand</b>The same numbers entered twice, every week.<br><em>Time</em></div>
-        <div><b>Records that do not match</b>The same customer or order, recorded two ways.<br><em>Money</em></div>
-        <div><b>One person holds it together</b>When they are out, the process waits.<br><em>Risk</em></div>
-        <div><b>Reports built late</b>Leadership sees last week, not today.<br><em>Decisions</em></div>
-        <div><b>Errors found months later</b>Caught after the window to fix them closed.<br><em>Money</em></div>
-      </div>
-      <figcaption><b>Red is where it leaks.</b> The rest of this page shows how we find those leaks, which ones we fix first, and how the fix keeps working.</figcaption>
+      <figcaption>Illustrative. Red is work your team does by hand.</figcaption>
     </figure>
-    <div class="hm-check reveal" id="selfcheck">
-      <div>
-        <h3>Sound familiar?</h3>
-        <p>Tick what is true for your business. Nothing is sent anywhere.</p>
-        <p class="hm-verdict" id="hmVerdict" aria-live="polite"></p>
-      </div>
-      <ul>
-        <li><label><input type="checkbox"> Numbers are carried by hand between two or more systems</label></li>
-        <li><label><input type="checkbox"> Reports arrive late, or leadership does not fully trust them</label></li>
-        <li><label><input type="checkbox"> One person holds a critical process together</label></li>
-        <li><label><input type="checkbox"> Each new location or team adds the same manual work again</label></li>
-      </ul>
+    <div class="hm-sits reveal">
+      <div><b>You keep looking up the same things.</b><p>Competitors, market changes, opportunities and industry activity.</p><a class="hm-jump" href="#examples" data-tab="0">How we handle this</a></div>
+      <div><b>You keep moving the same information.</b><p>Between teams, spreadsheets and systems, every week.</p><a class="hm-jump" href="#examples" data-tab="1">How we handle this</a></div>
+      <div><b>You still cannot see what is working.</b><p>Reports arrive late, disagree, or leave the important question unanswered.</p><a class="hm-jump" href="#examples" data-tab="2">How we handle this</a></div>
     </div>
   </div>
 </section>
 
-<!-- WHAT WE BUILD: four capabilities, with the before and after -->
-<section class="section alt" id="build" style="scroll-margin-top:80px">
+<!-- 2 HOW WE WORK: one connected flow, then three examples (manual tabs) -->
+<section class="section alt" id="method" style="scroll-margin-top:80px">
   <div class="section-inner">
-    <p class="section-label reveal"><span class="hm-chap"><b>02</b>What we build</span></p>
-    <h2 class="section-title reveal">Systems that carry the work your team carries by hand.</h2>
-    <div class="hm-build reveal">
-      <div>
-        <div class="hm-caps">
-          <div><b>Workflow automation</b><p>Less repeated entry, routine preparation and manual handoffs.</p></div>
-          <div><b>System integrations</b><p>Your existing software, APIs and spreadsheets, connected.</p></div>
-          <div><b>Reporting and dashboards</b><p>Performance, missing information and exceptions, visible in time to act.</p></div>
-          <div><b>AI-assisted work</b><p>Extracting, summarizing, classifying or preparing information, where AI fits and your data agreements allow it.</p></div>
-        </div>
-        <p class="hm-principle"><b>Sometimes the fix is AI. Sometimes it is a better process, a missing field, or two systems finally talking to each other.</b></p>
-      </div>
-      <figure class="hm-fig">
-        <div class="fh"><b>The same week, before and after</b><span class="tg">Illustrative</span></div>
-        <div role="img" aria-label="Before: separate systems, spreadsheet exports, reconciled by hand, a late report. After: connected sources, agreed checks, a person reviews exceptions, a current report.">
-          <div class="hm-ba before"><h4><span>Before</span><span>Days</span></h4><div class="fl"><span>Separate systems</span><span>Spreadsheet exports</span><span class="slow">Reconciled by hand</span><span>Late report</span></div></div>
-          <div class="hm-ba after"><h4><span>After</span><span>Each morning</span></h4><div class="fl"><span>Connected sources</span><span>Agreed checks</span><span class="person">A person reviews exceptions</span><span>Current report</span></div></div>
-        </div>
-        <figcaption>People stay in the loop where judgment matters. <a href="/operations" style="color:var(--navy);font-weight:700">Operations audit and automation</a></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- HOW WE WORK: the method; the flagship example under each step -->
-<section class="section" id="method" style="scroll-margin-top:80px">
-  <div class="section-inner">
-    <p class="section-label reveal"><span class="hm-chap"><b>03</b>How we work</span></p>
-    <h2 class="section-title reveal">Find the leaks. Fix what matters. Keep it working.</h2>
-    <p class="section-subtitle reveal">A repeatable method, adapted to the business. Under each step, what it looked like at our flagship client, a five-center behavioral health network.</p>
-    <div class="hm-method reveal">
-      <div class="hm-step"><span class="n">01 · Audit</span><h3>Find the leaks</h3><p>Interview the people doing the work, map how it really runs, and find where time and money slip.</p><p class="ex"><b>At the network</b>More than a day a week of retyping, attendance logs with no record number, four EMR instances nobody compared on the same day.</p></div>
-      <div class="hm-step"><span class="n">02 · Prioritize</span><h3>Choose what is worth fixing</h3><p>Rank each leak by impact, evidence, effort and dependencies, so the first build is the one worth doing.</p><p class="ex"><b>At the network</b>The billing census came first: the most hours each week and the clearest evidence. Reporting followed.</p></div>
-      <div class="hm-step"><span class="n">03 · Build and verify</span><h3>Test it against trusted work</h3><p>Connect the systems you already use, automate the checks, and compare the output with the work your team already trusts.</p><p class="ex"><b>At the network</b>The census drafted and checked five ways, then run beside the manual census for a week and signed off.</p></div>
-      <div class="hm-step"><span class="n">04 · Run and improve</span><h3>Keep it working</h3><p>Monitor the agreed processes, handle failures, and turn reviewed corrections into documented rules where they apply.</p><p class="ex"><b>At the network</b>Running at three of four outpatient sites, with corrections reviewed weekly.</p></div>
-    </div>
-    <div class="hm-pm reveal">
-      <figure>
-        <div class="fh"><b>Step 02: ranking what an audit finds</b><span>Illustrative</span></div>
-        <div class="pm-wrap" role="img" aria-label="A two by two matrix with impact rising upward and effort rising to the right. Do first, top left: 1, a record number missing from a log, and 2, numbers retyped every week, which depends on fixing 1. Plan next, top right: 3, a leadership report rebuilt by hand. Quick fixes, bottom left: 4, two teams keeping the same list, evidence still needed. Later, bottom right: 5, a one-off custom dashboard, evidence still needed.">
-          <div class="pm-y">Impact</div>
-          <div class="pm-plot">
-            <div class="pm-q">Do first</div><div class="pm-q">Plan next</div><div class="pm-q">Quick fixes</div><div class="pm-q">Later, or not at all</div>
-            <svg class="pm-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="18" y1="18" x2="40" y2="12"/></svg>
-          <span class="pm-dot" style="left:18%;top:18%">1</span>
-          <span class="pm-dot" style="left:40%;top:12%">2</span>
-          <span class="pm-dot" style="left:72%;top:28%">3</span>
-          <span class="pm-dot weak" style="left:24%;top:70%">4</span>
-          <span class="pm-dot weak" style="left:80%;top:78%">5</span>
-          </div>
-          <div class="pm-x">Effort</div>
-        </div>
-        <div class="pm-legend"><span><i></i>Strong evidence</span><span><i class="weak"></i>Needs evidence</span><span><i class="dep"></i>Depends on</span></div>
-      </figure>
-      <div class="hm-pm-text">
-        <h3>An audit finds plenty. Prioritizing decides what is worth building.</h3>
-        <p>Every finding is placed by its impact, the effort to fix it, how strong the evidence is, and what it depends on. The first build is the one that pays off soonest, and some findings are left alone on purpose.</p>
-        <ol class="pm-key">
-          <li><i>1</i><span>A record number missing from a log<small>Cheap to fix, and the fix that makes matching possible</small></span></li>
-          <li><i>2</i><span>Numbers retyped every week<small>The most hours lost; depends on 1</small></span></li>
-          <li><i>3</i><span>A leadership report rebuilt by hand<small>Worth it, once the data underneath is right</small></span></li>
-          <li><i class="weak">4</i><span>Two teams keeping the same list<small>Quick, but confirm it costs anything first</small></span></li>
-          <li><i class="weak">5</i><span>A one-off custom dashboard<small>Asked for once; probably not worth building</small></span></li>
-        </ol>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FLAGSHIP CASE STUDY: problem, what runs, one validation; full status on the case study page -->
-<section class="section alt" id="cases" style="scroll-margin-top:80px">
-  <div class="section-inner">
-    <p class="section-label reveal"><span class="hm-chap"><b>04</b>The proof: our flagship client</span></p>
-    <h2 class="section-title reveal">Connecting the operations of a five-center behavioral health network.</h2>
-    <p class="section-subtitle reveal">The starting point: one operations lead carried attendance from four EMR instances into the billing census by hand, more than a day a week, and leadership reports waited on that work.</p>
-    <div class="hm-proof reveal">
-      <div><b>3 of 4</b><span>outpatient sites running billing census automation.</span><small>The fourth is moving onto the shared template.</small></div>
-      <div><b>5 centers</b><span>read from the EMR every morning, read-only, into leadership dashboards.</span><small>Daily census and clinical boards rebuild each morning.</small></div>
-      <div><b>1 week</b><span>run beside the manual census, then signed off by the operations lead.</span><small>The first real run matched it on all 637 entries.</small></div>
-    </div>
-    <ol class="hm-tl reveal" aria-label="What happened, in order">
-      <li><b>Audit</b>With the operations lead and every center's files</li>
-      <li><b>Root cause</b>Attendance logs had no record number</li>
-      <li><b>Census engine</b>Drafted and checked five ways</li>
-      <li><b>Parallel week</b>Run beside the manual census, signed off</li>
-      <li><b>EMR by API</b>Every center read each morning, read-only</li>
-      <li><b>Daily boards</b>Census, executive and clinical views</li>
-      <li class="next"><b>Next</b>The fourth site and a new center</li>
-    </ol>
-    <div class="hm-tl-key reveal"><span><i></i>Done and running</span><span><i class="n"></i>In progress</span></div>
-    <!-- slot:client-endorsement (owner's approved quote, attributed "Owner, five-center behavioral health network"; never named; publish only once he approves the wording) -->
-    <p class="hm-limit reveal"><b>Operational workflows are running. Financial and acquisition outcomes have not yet been established.</b></p>
-    <p class="hm-asof reveal"><span>Status updated October 2, 2026. Client kept anonymous.</span><a href="/the-ten-second-run">Full case study and rollout status</a></p>
-  </div>
-</section>
-
-<!-- WHY IT TRANSFERS: the flagship, translated into the general pattern -->
-<section class="section hm-dark" id="transfer" style="scroll-margin-top:80px">
-  <div class="section-inner">
-    <p class="section-label reveal"><span class="hm-chap"><b>05</b>Why it transfers</span></p>
-    <h2 class="section-title reveal">Different businesses. Familiar operational problems.</h2>
-    <p class="section-subtitle reveal">What we found in behavioral health is the shape of most growing operations. The details change; the leaks do not.</p>
-    <div class="hm-map reveal" role="table" aria-label="What we found at the network, and the broader pattern it stands for">
-      <div class="hd" role="columnheader">At the network</div><div class="hd c" role="columnheader">The leak</div><div class="hd" role="columnheader">In any growing business</div>
-      <div class="l" role="cell">Attendance copied into a billing workbook</div><div class="c" role="cell"><span>Handoffs</span></div><div class="r" role="cell">Work done in one system must reach another</div>
-      <div class="l" role="cell">Four separate EMR instances</div><div class="c" role="cell"><span>Locations</span></div><div class="r" role="cell">Each location keeps its own records</div>
-      <div class="l" role="cell">Census and executive dashboards</div><div class="c" role="cell"><span>Reporting</span></div><div class="r" role="cell">Leadership needs consistent, timely numbers</div>
-      <div class="l" role="cell">Attendance logs with no record number</div><div class="c" role="cell"><span>Identity</span></div><div class="r" role="cell">Systems cannot match the same customer or order</div>
-      <div class="l" role="cell">Exceptions reviewed by the operations lead</div><div class="c" role="cell"><span>Oversight</span></div><div class="r" role="cell">Automation needs clear escalation and an owner</div>
-    </div>
-    <p class="hm-foot reveal">Bring yours to a call and we will name the leaks in your own terms. <a href="/operations">How an operations audit works</a></p>
-  </div>
-</section>
-
-<!-- CENSUS CHECK: compact interactive example, synthetic data only. Full version: /weekly-census-check-demo -->
-<section class="section" id="census-check" style="scroll-margin-top:80px">
-  <style>
-  .cc{--cc-amber:#8A5300;--cc-amberbg:#FFF5E2;--cc-amberb:#F0D7A6;--cc-blue:#24508F;--cc-bluebg:#EEF3FB;--cc-blueb:#C9D8EE;--cc-gr:#0B6E23;--cc-grbg:#EEF6F0;--cc-grb:#CFE6D4;
-    margin-top:1.6rem;background:var(--white);border:1px solid var(--border);border-radius:18px;box-shadow:0 14px 40px rgba(10,15,28,.07);overflow:hidden;text-align:left}
-  .cc *{box-sizing:border-box}
-  .cc-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid var(--border);background:var(--bg-alt)}
-  .cc-bar b{font-size:.85rem;color:var(--navy)}
-  .cc-tag{font-size:.7rem;font-weight:700;color:var(--text-muted);border:1px solid var(--border);border-radius:999px;padding:3px 10px;background:var(--white)}
-  .cc-body{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0}
-  .cc-col{padding:18px;min-width:0}
-  .cc-col+.cc-col{border-left:1px solid var(--border)}
-  .cc-h{font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin:0 0 10px}
-  .cc table{border-collapse:collapse;width:100%;font-size:.8rem}
-  .cc th,.cc td{padding:7px 8px;border-bottom:1px solid var(--border);text-align:left;white-space:nowrap}
-  .cc th{font-size:.7rem;color:var(--text-muted);font-weight:700}
-  .cc td.src{color:var(--text-muted);font-weight:600}
-  .cc td.hl{background:var(--cc-amberbg);box-shadow:inset 0 0 0 2px var(--cc-amberb);font-weight:800;color:var(--navy)}
-  .cc td.chg{background:var(--cc-grbg);box-shadow:inset 0 0 0 2px var(--cc-grb);font-weight:800;color:var(--cc-gr)}
-  .cc-flag{border:1px solid var(--border);border-radius:12px;padding:12px;margin-bottom:10px}
-  .cc-flag.resolved{background:var(--cc-grbg);border-color:var(--cc-grb)}
-  .cc-flag.held{background:var(--cc-bluebg);border-color:var(--cc-blueb)}
-  .cc-pill{display:inline-block;font-size:.65rem;font-weight:800;padding:2px 8px;border-radius:999px;border:1px solid;margin-bottom:6px}
-  .cc-p-open{background:var(--cc-amberbg);color:var(--cc-amber);border-color:var(--cc-amberb)}
-  .cc-p-held{background:var(--cc-bluebg);color:var(--cc-blue);border-color:var(--cc-blueb)}
-  .cc-p-res{background:var(--cc-grbg);color:var(--cc-gr);border-color:var(--cc-grb)}
-  .cc-flag p{margin:0 0 8px;font-size:.82rem;color:var(--navy);line-height:1.45}
-  .cc-flag p span{color:var(--text-muted)}
-  .cc-opts{display:flex;gap:6px;flex-wrap:wrap}
-  .cc-btn{all:unset;cursor:pointer;font-size:.75rem;font-weight:700;border:1px solid var(--border);border-radius:8px;padding:6px 10px;background:var(--white);color:var(--navy)}
-  .cc-btn:hover{border-color:var(--navy)}
-  .cc-btn:focus-visible{outline:2px solid var(--cc-gr);outline-offset:2px}
-  .cc-btn.on{background:var(--navy);color:#fff;border-color:var(--navy)}
-  .cc-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 18px;border-top:1px solid var(--border)}
-  .cc-status{font-size:.85rem;font-weight:800;padding:6px 12px;border-radius:10px}
-  .cc-s-review{background:var(--cc-amberbg);color:var(--cc-amber)}
-  .cc-s-ready{background:var(--cc-grbg);color:var(--cc-gr)}
-  .cc-links{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-  .cc-links a{font-size:.85rem;font-weight:700;color:var(--navy);text-decoration:none;border-bottom:2px solid var(--green)}
-  .cc-reset{all:unset;cursor:pointer;font-size:.8rem;color:var(--text-muted);text-decoration:underline}
-  @media (max-width:480px){.cc-col{padding:14px}.cc th,.cc td{padding:6px 5px}}
-  @media (max-width:820px){.cc-body{grid-template-columns:minmax(0,1fr)}.cc-col+.cc-col{border-left:0;border-top:1px solid var(--border)}}
-  </style>
-  <div class="section-inner">
-    <p class="section-label reveal"><span class="hm-chap"><b>06</b>Try it: a real build, on made-up data</span></p>
-    <h2 class="section-title reveal">When attendance and the billing census disagree.</h2>
-    <p class="section-subtitle reveal">This is the weekly check we built for a behavioral health group, shown here on synthetic records. Mismatches are flagged, a person decides, and the report updates. Reviewed corrections become documented rules and checks where they apply. Try it, then see <a href="/operations#dashboards" style="color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-underline-offset:3px">the leadership dashboards</a> built for the same network.</p>
-
-    <div class="cc reveal" id="cc">
-      <div class="cc-bar"><b>Weekly census check · Demo Center A</b><span class="cc-tag">Synthetic data</span></div>
-      <div class="cc-body">
-        <div class="cc-col">
-          <p class="cc-h">1 · Two records, same week (minutes)</p>
-          <div style="overflow-x:auto"><table>
-            <thead><tr><th>Record</th><th>Source</th><th>Tue</th><th>Wed</th><th>Thu</th></tr></thead>
-            <tbody id="ccGrid"><!-- static first state, so the example reads without JavaScript; render() replaces it --><tr><td>DEMO-1042</td><td class="src">Attendance</td><td>180</td><td>180</td><td>180</td></tr><tr><td></td><td class="src">Census</td><td class="hl">none</td><td>180</td><td>180</td></tr><tr><td>DEMO-1078</td><td class="src">Attendance</td><td>180</td><td>60</td><td>180</td></tr><tr><td></td><td class="src">Census</td><td>180</td><td class="hl">180</td><td>180</td></tr></tbody>
-          </table></div>
-        </div>
-        <div class="cc-col">
-          <p class="cc-h">2 · Flagged · 3 · A person decides</p>
-          <div id="ccFlags"><div class="cc-flag"><span class="cc-pill cc-p-open">Awaiting review</span><p>DEMO-1042 · Tue <span>Attended 180 min. No census entry.</span></p></div><div class="cc-flag"><span class="cc-pill cc-p-open">Awaiting review</span><p>DEMO-1078 · Wed <span>Attended 60 min. Census says 180.</span></p></div></div>
-        </div>
-      </div>
-      <div class="cc-foot">
-        <span class="cc-status cc-s-review" id="ccStatus" role="status" aria-live="polite">Needs review: 2 awaiting, 0 held</span>
-        <span class="cc-links"><button class="cc-reset" type="button" id="ccReset">Reset</button><a href="/weekly-census-check-demo">Open the full walkthrough</a></span>
-      </div>
-    </div>
-  </div>
-  <script>
-  (function(){
-    var DAYS=['Tue','Wed','Thu'];
-    function fresh(){return [
-      {id:'DEMO-1042',att:{Tue:180,Wed:180,Thu:180},cen:{Tue:null,Wed:180,Thu:180}},
-      {id:'DEMO-1078',att:{Tue:180,Wed:60,Thu:180},cen:{Tue:180,Wed:180,Thu:180}}
-    ]}
-    var FLAGS=[
-      {k:'a',id:'DEMO-1042',d:'Tue',text:'Attended 180 min. No census entry.',opts:[
-        {v:'add',label:'Documented: add',state:'resolved',apply:function(R){R[0].cen.Tue=180}},
-        {v:'hold',label:'Hold',state:'held'}]},
-      {k:'b',id:'DEMO-1078',d:'Wed',text:'Attended 60 min. Census says 180.',opts:[
-        {v:'fix',label:'Correct census',state:'resolved',apply:function(R){R[1].cen.Wed=60}},
-        {v:'hold',label:'Hold',state:'held'}]}
-    ];
-    var R=fresh(), dec={};
-    var BASE=JSON.stringify(fresh());
-    function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
-    function rebuild(){R=fresh();FLAGS.forEach(function(f){var d=dec[f.k];if(!d)return;var o=f.opts.filter(function(x){return x.v===d})[0];if(o.apply)o.apply(R)})}
-    function render(){
-      rebuild();
-      var base=JSON.parse(BASE), g=document.getElementById('ccGrid'), rows=[];
-      R.forEach(function(r,i){
-        ['att','cen'].forEach(function(src){
-          var tr=el('tr');
-          tr.append(el('td',src==='att'?'':'',src==='att'?r.id:''), el('td','src',src==='att'?'Attendance':'Census'));
-          DAYS.forEach(function(d){
-            var v=r[src][d], cls='';
-            if(src==='cen'){
-              if(v!==base[i].cen[d]) cls='chg';
-              else if(r.att[d]!==v) cls='hl';
-            }
-            tr.append(el('td',cls,v==null?'none':String(v)));
-          });
-          rows.push(tr);
-        });
-      });
-      g.replaceChildren.apply(g,rows);
-      var box=document.getElementById('ccFlags'), items=[], open=0, held=0;
-      FLAGS.forEach(function(f){
-        var d=dec[f.k], o=d?f.opts.filter(function(x){return x.v===d})[0]:null, st=o?o.state:'open';
-        if(st==='open')open++; if(st==='held')held++;
-        var card=el('div','cc-flag'+(st==='resolved'?' resolved':st==='held'?' held':''));
-        card.append(el('span','cc-pill '+({open:'cc-p-open',held:'cc-p-held',resolved:'cc-p-res'}[st]),{open:'Awaiting review',held:'Held pending evidence',resolved:'Resolved'}[st]));
-        var p=el('p'); p.append(document.createTextNode(f.id+' · '+f.d+' '), el('span',null,f.text)); card.append(p);
-        var opts=el('div','cc-opts');
-        f.opts.forEach(function(x){var b=el('button','cc-btn'+(d===x.v?' on':''),x.label);b.type='button';b.addEventListener('click',function(){dec[f.k]=x.v;render()});opts.append(b)});
-        card.append(opts); items.push(card);
-      });
-      box.replaceChildren.apply(box,items);
-      var s=document.getElementById('ccStatus');
-      if(!open&&!held){s.className='cc-status cc-s-ready';s.textContent='Report regenerated · Ready';}
-      else{s.className='cc-status cc-s-review';s.textContent='Report regenerated · Needs review: '+open+' awaiting, '+held+' held';}
-    }
-    document.getElementById('ccReset').addEventListener('click',function(){dec={};render()});
-    render();
-  })();
-  </script>
-</section>
-
-
-<!-- KEEPING IT WORKING: the support model, labelled as proposed -->
-<section class="section alt" id="running" style="scroll-margin-top:80px">
-  <div class="section-inner">
-    <p class="section-label reveal"><span class="hm-chap"><b>07</b>After launch</span></p>
-    <h2 class="section-title reveal">Then we keep it working.</h2>
-    <p class="section-subtitle reveal">Sources change and systems fail. What is monitored, who hears about it and who approves changes is agreed in writing at handoff.</p>
-    <figure class="hm-fig reveal" style="margin-top:2rem">
-      <div class="fh"><b>When a source fails</b><span class="tg plan">Proposed operating model</span></div>
-      <ol class="hm-fail">
-        <li><b>Source unavailable</b>A scheduled pull fails or arrives empty.</li>
-        <li><b>Report marked stale</b>It shows when its data was last read.</li>
-        <li><b>Owner notified</b>A named person on each side hears about it.</li>
-        <li><b>Last good output kept</b>Nobody works from a half-built report.</li>
-        <li><b>Recovery checked</b>The next run is verified before it is trusted.</li>
+    <p class="section-label reveal">How we work</p>
+    <h2 class="section-title reveal">Turn scattered information into work you can use.</h2>
+    <p class="section-subtitle reveal">We start with a question your business needs answered, or a process that takes too much effort. Then we build a reliable way to collect the information, check it, use it and track the result.</p>
+    <div class="hm-flow reveal" role="img" aria-label="The flow we build: sources, collected and checked on a schedule, a person on your team reviews what matters, your team acts with the work prepared, and the result is measured. What you learn sets the next question.">
+      <ol>
+        <li><i>1</i><div><b>Sources</b><small>Your systems, files and the web</small></div></li>
+        <li><i>2</i><div><b>Collect and check</b><small>On a schedule, against your rules</small></div></li>
+        <li class="you"><i>You</i><div><b>Review what matters</b><small>A person on your team decides</small></div></li>
+        <li><i>4</i><div><b>Act</b><small>With the work already prepared</small></div></li>
+        <li><i>5</i><div><b>Measure</b><small>Did it change anything?</small></div></li>
       </ol>
-      <figcaption>The model we agree per engagement. Not every step is automated everywhere today. <a href="/operations#running" style="color:var(--navy);font-weight:700">How support works</a></figcaption>
-    </figure>
-    <ul class="hm-today reveal">
-      <li><b>A scheduled morning run</b>reads every center's census and rebuilds the daily boards at the network.</li>
-      <li><b>The manual export still works</b>as a fallback on any day the API does not.</li>
-      <li><b>Corrections are reviewed weekly</b>and logged as documented rules where they apply.</li>
-    </ul>
-  </div>
-</section>
-
-
-
-
-
-<!-- PATH MAP: the four services on one family's path, with the five leaks -->
-<section class="section" id="work" style="scroll-margin-top:80px">
-  <div class="section-inner">
-    <p class="section-label reveal"><span class="hm-chap"><b>08</b>Specialist vertical</span></p>
-    <h2 class="section-title reveal">Behavioral health, end to end.</h2>
-    <p class="section-subtitle reveal">Our behavioral health work spans operations, websites, search and admissions preparation, from discovery and inquiry through reporting and billing preparation. Each service stands on its own.</p>
-    <div class="hm-path reveal">
-      <div class="hm-stages" aria-hidden="true"><span>Discovery</span><span>Inquiry</span><span>Admission</span><span>Care</span><span>Billing and reporting</span></div>
-      <div class="hm-svc s-search"><small class="st">Discovery</small><h3><a href="/search">Search visibility</a></h3><p>Improve how people find your services and locations.</p><div class="hm-lk"><a href="/five-leaks#leak-4">Leak 4</a></div></div>
-      <div class="hm-svc s-web"><small class="st">Discovery to inquiry</small><h3><a href="/websites">Treatment center websites</a></h3><p>Help families understand your care and reach admissions.</p><div class="hm-lk"><a href="/five-leaks#leak-4">Leak 4</a></div></div>
-      <div class="hm-svc s-adm"><small class="st">Inquiry to admission</small><h3><a href="/admissions">Admissions strategy and measurement</a></h3><p>Prepare acquisition tests and connect spending to admissions.</p><div class="hm-lk"><a href="/five-leaks#leak-5">Leak 5</a></div></div>
-      <div class="hm-svc s-ops"><small class="st">Care, billing and reporting</small><h3><a href="/behavioral-health">Operations and dashboards</a></h3><p>Reduce census retyping and see how each center is performing.</p><div class="hm-lk"><a href="/five-leaks#leak-1">Leak 1</a><a href="/five-leaks#leak-2">Leak 2</a><a href="/five-leaks#leak-3">Leak 3</a></div></div>
+      <div class="back"><span>What you learn sets the next question</span></div>
     </div>
-    <p class="hm-path-note reveal">The leak numbers point to <a href="/five-leaks">five places treatment center performance breaks down</a>, and what we found at one network.</p>
+
+    <div class="hm-ex reveal" id="examples">
+      <h3>Three examples of that flow</h3>
+      <div class="hm-tablist" role="tablist" aria-label="Examples">
+        <button type="button" role="tab" id="ht-0" aria-controls="hp-0" aria-selected="true">Keep up with your market</button>
+        <button type="button" role="tab" id="ht-1" aria-controls="hp-1" aria-selected="false" tabindex="-1">Connect the daily work</button>
+        <button type="button" role="tab" id="ht-2" aria-controls="hp-2" aria-selected="false" tabindex="-1">See what is working</button>
+      </div>
+
+      <div class="hm-panel" role="tabpanel" id="hp-0" aria-labelledby="ht-0">
+        <div>
+          <dl class="hm-what">
+            <dt>What the system does</dt><dd>Choose the questions and sources once. The system checks for updates on an agreed schedule, removes repetition and prepares a brief with links back to the evidence.</dd>
+            <dt>What your team receives</dt><dd>A short brief or alert showing what changed and why it may matter. Your team reviews the findings and decides what to do.</dd>
+          </dl>
+          <p class="hm-st scope"><b>A workflow we can scope</b>Not yet run as an ongoing service for a client.</p>
+        </div>
+        <figure class="hm-art">
+          <div class="art-h"><b>Weekly market brief</b><span class="hm-tg">Illustrative</span></div>
+          <dl class="brief">
+            <div><dt>What changed</dt><dd>A competitor opened a second location four miles from your busiest site.</dd></div>
+            <div><dt>Source and date</dt><dd><u>Their locations page</u>, checked this Monday</dd></div>
+            <div><dt>Why it may matter</dt><dd>Inquiries at that site could shift. Too early to say.</dd></div>
+            <div><dt>Check next</dt><dd>Inquiries at that site over the next four weeks.</dd></div>
+          </dl>
+          <figcaption>Invented example. Every line links back to its source.</figcaption>
+        </figure>
+      </div>
+
+      <div class="hm-panel" role="tabpanel" id="hp-1" aria-labelledby="ht-1" hidden>
+        <div>
+          <dl class="hm-what">
+            <dt>What the system does</dt><dd>Moves and reconciles information between the systems you already use, and checks it against your rules.</dd>
+            <dt>What your team receives</dt><dd>Prepared work, and a short list of exceptions for a person to review.</dd>
+          </dl>
+          <p class="hm-st run"><b>Running today</b>The billing census at our flagship client.</p>
+        </div>
+        <figure class="hm-art">
+          <div class="art-h"><b>This morning's run</b><span class="hm-tg">Invented numbers</span></div>
+          <p class="xl-top"><b>412</b>records matched across two systems</p>
+          <ul class="xl">
+            <li><span><b>Order 1042</b> is in the warehouse system, missing from billing</span><em>Review</em></li>
+            <li><span><b>Order 1078</b> shipped 60 units, billed 80</span><em>Review</em></li>
+            <li class="ok"><span><b>Order 1093</b> was corrected yesterday and now matches</span><em>Done</em></li>
+          </ul>
+          <figcaption>A person decides each exception. Reviewed corrections become documented rules where they apply.</figcaption>
+        </figure>
+      </div>
+
+      <div class="hm-panel" role="tabpanel" id="hp-2" aria-labelledby="ht-2" hidden>
+        <div>
+          <dl class="hm-what">
+            <dt>What the system does</dt><dd>Brings operational and commercial data into one consistent report, and shows how fresh each number is.</dd>
+            <dt>What your team receives</dt><dd>A dashboard showing performance, gaps and the next question to investigate.</dd>
+          </dl>
+          <p class="hm-st run"><b>Running today</b>Daily census, executive and clinical views at our flagship client.</p>
+        </div>
+        <figure class="hm-art">
+          <div class="art-h"><b>Weekly performance</b><span class="hm-tg">Invented numbers</span></div>
+          <table class="wk">
+            <thead><tr><th>Location</th><th>Against plan</th><th>Data</th></tr></thead>
+            <tbody>
+              <tr><td>North</td><td><span class="b"><i class="lo" style="width:80%"></i></span>88%</td><td>Today</td></tr>
+              <tr><td>Central</td><td><span class="b"><i style="width:95%"></i></span>104%</td><td>Today</td></tr>
+              <tr><td>South</td><td><span class="b"><i style="width:88%"></i></span>97%</td><td class="stale">3 days old</td></tr>
+            </tbody>
+          </table>
+          <p class="nextq"><b>Next question</b>Why is North under plan while inquiries held steady?</p>
+        </figure>
+      </div>
+    </div>
+    <p class="hm-principle reveal"><b>Sometimes the fix is AI. Sometimes it is a better process, a missing field, or two systems finally talking to each other.</b></p>
   </div>
 </section>
 
-    <!-- UPGRADED: FOUNDER -->
-    <section class="py-32 px-12 border-t border-[var(--border)]" id="founder">
-      <div class="max-w-[1100px] mx-auto">
-        <div class="grid lg:grid-cols-12 gap-16 items-center">
-          <div class="lg:col-span-5">
-            <div class="founder-frame shadow-2xl">
-              <img src="sunny.jpg" alt="Sunny Binjola, founder of Elevate AI Systems">
+<!-- 3 THE PROOF: three verified facts beside one dashboard (invented numbers) -->
+<section class="section" id="cases" style="scroll-margin-top:80px">
+  <div class="section-inner">
+    <p class="section-label reveal">The proof</p>
+    <h2 class="section-title reveal">Here is what that looked like in one business.</h2>
+    <p class="section-subtitle reveal">At a five-center behavioral health network, one operations lead was carrying attendance into billing spreadsheets by hand, more than a day a week. We connected the records, built census checks and created reporting for leadership.</p>
+    <div class="hm-ev reveal">
+      <div>
+        <ul class="hm-facts">
+          <li><b>3 of 4</b><span>outpatient sites running census automation.<small>The fourth is moving onto the shared template.</small></span></li>
+          <li><b>5</b><span>centers read from the EMR every morning, read-only.<small>Into daily census, executive and clinical boards.</small></span></li>
+          <li><b>1 week</b><span>run beside the manual census, then signed off by the operations lead.<small>The first real run matched it on all 637 entries.</small></span></li>
+        </ul>
+        <!-- slot:client-endorsement (owner's approved quote, attributed "Owner, five-center behavioral health network"; never named; publish only once he approves the wording) -->
+        <p class="hm-limit"><b>Financial impact has not yet been established.</b> The case study covers scope, validation and rollout status.</p>
+        <p class="hm-ev-links"><a class="hm-link" href="/the-ten-second-run">Read the case study</a><a class="hm-link" href="/behavioral-health">Explore our behavioral health work</a><a class="hm-link" href="/weekly-census-check-demo">Try the census check on sample data</a></p>
+        <p class="hm-asof">Status updated October 2, 2026. Client kept anonymous.</p>
+      </div>
+      <figure style="margin:0">
+        <div class="dash hm-dash">
+          <div class="dash-head">
+            <div><p class="dash-title">Which programs need attention today?</p><p class="dash-sub">Daily census · Source read 7:55 am, report built 8:02 am</p></div>
+            <span class="dash-badge">Invented numbers</span>
+          </div>
+          <div class="dash-kpis">
+            <div class="dash-kpi"><b>186</b><span>Enrolled across the network</span></div>
+            <div class="dash-kpi"><b>101%</b><span>Network vs break-even</span></div>
+            <div class="dash-kpi"><b>1</b><span>Site under break-even</span></div>
+            <div class="dash-kpi"><b>Today</b><span>Read from the EMR this morning</span></div>
+          </div>
+          <div class="dsg">
+            <div>
+              <h4>Census against break-even, by site</h4>
+              <div class="bar-row"><span class="lab">Fairmont</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="val">112%</span></div>
+              <div class="bar-row"><span class="lab">Northgate</span><span class="bar-track"><span class="bar-fill" style="width:93%"></span></span><span class="val">104%</span></div>
+              <div class="bar-row"><span class="lab">Lakeview</span><span class="bar-track"><span class="bar-fill" style="width:89%"></span></span><span class="val">100%</span></div>
+              <div class="bar-row"><span class="lab">Cedar Park</span><span class="bar-track"><span class="bar-fill bad" style="width:79%"></span></span><span class="val">88%</span></div>
+            </div>
+            <div>
+              <h4>By level of care</h4>
+              <div class="bar-row"><span class="lab">PHP</span><span class="bar-track"><span class="bar-fill" style="width:47%"></span></span><span class="val">48</span></div>
+              <div class="bar-row"><span class="lab">IOP</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="val">102</span></div>
+              <div class="bar-row"><span class="lab">OP</span><span class="bar-track"><span class="bar-fill" style="width:35%"></span></span><span class="val">36</span></div>
             </div>
           </div>
-          <div class="lg:col-span-7">
-            <span class="section-label"><span class="hm-chap"><b>09</b>Who is accountable</span></span>
-            <h2 class="text-4xl font-extrabold mb-6">You work directly with the person building the system.</h2>
-            <p class="text-lg text-[var(--text-muted)] leading-relaxed">
-              I'm Sunny Binjola. I spent a decade building production software before starting Elevate AI Systems. I lead the technical work and stay involved from the first review through implementation.
-            </p>
-            <ul class="founder-facts">
-              <li>Ten years shipping production software</li>
-              <li>On every client call, from the first review to launch</li>
-              <li>For specialist work such as paid-search execution, responsibilities and the delivery team are agreed before launch</li>
-              <li>Rules documented and an operating procedure your team can run, so the work does not depend on one person</li>
-            </ul>
-
-            <a href="/about" id="founder-more" class="mt-10 inline-flex items-center gap-2 text-[var(--navy)] font-bold border-b-2 border-[var(--green)] pb-1 hover:border-[var(--navy)] transition-colors">
-              Read the full story
-            </a>
-          </div>
+          <p class="dash-note"><b>Cedar Park is three clients under break-even today.</b> Break-even is shown only where finance confirmed the assumptions.</p>
         </div>
+        <figcaption class="hm-dash-cap">The daily census view built for the network, recreated with invented numbers. <a class="hm-link" href="/operations#dashboards">See all four views</a></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 4 WHO BUILDS IT: founder, the method as a delivery sequence, support agreed before handoff -->
+<section class="section alt" id="founder" style="scroll-margin-top:80px">
+  <div class="section-inner">
+    <div class="hm-acc">
+      <div class="founder-frame shadow-2xl reveal"><img src="sunny.jpg" alt="Sunny Binjola, founder of Elevate AI Systems"></div>
+      <div class="reveal">
+        <p class="section-label">Who builds it</p>
+        <h2 class="section-title">Built with your team. Verified against real work.</h2>
+        <p class="lead">I'm Sunny Binjola, and I spent ten years building production software. I lead the investigation and the technical build, working with the people who use the process every day. We agree what success looks like, check the system against trusted work, and document how it will run.</p>
+        <ol class="hm-seq" aria-label="How an engagement runs">
+          <li><small>Audit</small><b>Understand the problem</b>How the work really runs, and where it slips.</li>
+          <li><small>Prioritize</small><b>Choose one useful system</b>Ranked by impact, evidence and effort.</li>
+          <li><small>Build and verify</small><b>Check it against trusted work</b>Side by side, before anyone relies on it.</li>
+          <li><small>Run and improve</small><b>Agree ongoing support</b>Monitoring and changes, in writing.</li>
+        </ol>
+        <p class="hm-support">Monitoring, maintenance and responsibility for changes are agreed before handoff. <a class="hm-link" href="/operations#running">How support works</a> · <a class="hm-link" href="/about" id="founder-more">Read the full story</a></p>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <!-- HOW AN ENGAGEMENT STARTS + FAQ -->
-    <section class="section" id="how-faq">
-      <div class="section-inner">
-        <p class="section-label reveal"><span class="hm-chap"><b>10</b>How we start</span></p>
-        <h2 class="section-title reveal">Start with one problem. Build around the evidence.</h2>
-        <p class="section-subtitle reveal">Every engagement begins with a free 20-minute call. For most businesses the next step is an operations audit; in behavioral health it can also start with the website, search or admissions. Deliverables, price and responsibilities are agreed before paid work begins.</p>
-        <div class="hm-road reveal" role="img" aria-label="An engagement in order: a free 20-minute call, an audit of two to three weeks, a build of four to six weeks, then support agreed at handoff.">
-          <div class="bar"><span class="s1">Call<small>20 min, free</small></span><span class="s2">Audit<small>2 to 3 weeks</small></span><span class="s3">Build and verify<small>4 to 6 weeks</small></span><span class="s4">Support<small>agreed at handoff</small></span></div>
-          <div class="lab">
-            <div><b>20 minutes</b>Free. One problem.</div>
-            <div><b>2 to 3 weeks</b>Quoted flat, credited toward the build</div>
-            <div><b>4 to 6 weeks</b>Checked against work your team already trusts</div>
-            <div><b>Ongoing</b>Agreed in writing at handoff</div>
-          </div>
-        </div>
-        <table class="hm-start reveal">
-          <thead><tr><th>Service</th><th>Where it starts</th><th>What you get</th></tr></thead>
-          <tbody>
-            <tr><td><a href="/operations">Operations</a></td><td>An Ops Audit, usually two to three weeks</td><td>Your real workflow and files reviewed, the leaks found and written down, an SOP your team can run and a scoped build. Quoted flat and credited toward the build.</td></tr>
-            <tr><td><a href="/websites">Websites (behavioral health)</a></td><td>A review of your inquiry path, or the requirements for a new center</td><td>The page list, content responsibilities and launch checks, agreed before the build.</td></tr>
-            <tr><td><a href="/search">Search (behavioral health)</a></td><td>A technical audit of your existing sites</td><td>Each finding with an action and a way to check it, against a recorded baseline.</td></tr>
-            <tr><td><a href="/admissions">Admissions (behavioral health)</a></td><td>A market research brief and launch plan</td><td>Searches, competitors, inquiry tracking and spending limits, before any campaign runs.</td></tr>
-          </tbody>
-        </table>
-        <div class="hm-fit reveal">
-          <p><b>Operations work:</b> businesses whose people, systems and reporting have stopped keeping up with growth. Best fit: several locations or business units, owner-led.</p>
-          <p><b>Behavioral health:</b> all four services, from two to twelve locations. Websites, search and admissions also suit a single center, or one that has not opened yet.</p>
-        </div>
-        <h3 class="faq-h reveal">Questions operators ask first</h3>
-        <div class="faq reveal">
+<!-- QUESTIONS -->
+<section class="section" id="how-faq">
+  <div class="section-inner">
+    <h2 class="section-title reveal" style="font-size:clamp(1.6rem,3vw,2.1rem)">Questions owners ask first</h2>
+    <div class="faq reveal" style="margin-top:1.6rem">
       <details><summary>Who is this work best suited for?</summary><p>Owners and operators of growing businesses whose people, systems and reporting have stopped keeping up, especially companies with several locations or business units. Behavioral health is our deepest vertical: there we also build websites, search and admissions measurement.</p></details>
       <details><summary>Is this only for behavioral health?</summary><p>No. The method is the same in any business: audit how the work runs and find the leaks, prioritize what is worth fixing, build and verify the fix, and keep it working. Our flagship and most detailed proof comes from a five-center behavioral health network; results in other industries are not yet published.</p></details>
       <details><summary>Do we need to replace our existing systems?</summary><p>No. The work runs around the systems you already have, such as your EMR or ERP, accounting, CRM and spreadsheets. Where a system has an API we read it; where it does not, we work from exports. We read rather than write wherever we can, and approval requirements are agreed for each workflow. In healthcare, a person approves every billing line.</p></details>
       <details><summary>What is already running, and what is still being developed?</summary><p>At a five-center behavioral health network: billing census automation on three of four outpatient sites, and every center's census read from the EMR each morning, read-only, with the daily census and clinical outcome boards rebuilt each morning and an executive view published to leadership. A website for the network's next center is in build. Search and admissions work is prepared, and the admissions measurement has been tested on invented data only. No recovered-revenue figure is claimed.</p></details>
       <details><summary>How does an engagement start?</summary><p>With a free 20-minute call about one problem. If there is a fit, the first paid step is usually an operations audit of two to three weeks, quoted flat and credited toward any build. Deliverables, price and responsibilities are agreed before paid work begins.</p></details>
-      <details><summary>Where does sensitive data go?</summary><p>In the setup we run today, sensitive data stays in your environment: the tools run there, and only counts and totals leave it. In healthcare, a BAA is signed first, plus a qualified service organization agreement where 42 CFR Part 2 applies, and nothing goes to an ad platform. Any other arrangement, such as an outside AI service working on records, needs a written agreement with you first.</p></details>
-        </div>
-      </div>
-    </section>
+      <details><summary>Where does sensitive data go?</summary><p>Where sensitive data is processed, who can access it and what leaves your systems are agreed in writing before any of it is touched. In healthcare, a BAA is signed first, plus a qualified service organization agreement where 42 CFR Part 2 applies. Nothing goes to an ad platform, and no outside AI service works on records without a written agreement with you.</p></details>
+    </div>
+  </div>
+</section>
 
-    <!-- FINAL CTA -->
-    <section class="py-24 px-8 bg-[var(--navy)] text-white text-center relative overflow-hidden" id="final-cta">
-      <div class="relative max-w-2xl mx-auto">
-        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-8">What is taking too much manual work, or too much guesswork?</h2>
-        <p class="text-white/70 text-lg mb-10 leading-relaxed">
-          Tell me where your operation gets stuck: the numbers, the reporting, the handoffs between systems, or how customers find you. We will use twenty minutes to identify the first useful step. No data needed.
-        </p>
-        <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=home&utm_content=final" target="_blank" rel="noopener" id="cta-footer-call" class="inline-flex items-center gap-3 bg-[var(--green)] text-[var(--navy)] px-10 py-5 rounded-xl font-bold text-lg hover:scale-[1.02] transition-transform">Book a free 20-minute call</a>
-        <span class="hm-mail">Or email <a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></span>
-      </div>
-    </section>
+<!-- FINAL CTA -->
+<section class="py-24 px-8 bg-[var(--navy)] text-white text-center relative overflow-hidden" id="final-cta">
+  <div class="relative max-w-2xl mx-auto">
+    <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-8">What does your team keep chasing, checking or rebuilding?</h2>
+    <p class="text-white/70 text-lg mb-10 leading-relaxed">A recurring research task. A spreadsheet nobody trusts. A report that takes half a day. Start with one problem, and we will talk through what is worth changing.</p>
+    <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=home&utm_content=final" target="_blank" rel="noopener" id="cta-footer-call" class="inline-flex items-center gap-3 bg-[var(--green)] text-[var(--navy)] px-10 py-5 rounded-xl font-bold text-lg hover:scale-[1.02] transition-transform">Book a free 20-minute call</a>
+    <span class="hm-mail">Or email <a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></span>
+  </div>
+</section>
 
-    
 <!-- FOOTER -->
 <footer style="background:#FFFFFF;border-top:1px solid #E0E0D8;padding:.9rem 3rem .7rem;margin-top:0;" role="contentinfo">
   <div style="display:flex;justify-content:space-between;align-items:flex-start;max-width:1100px;margin:0 auto .5rem;gap:.6rem;flex-wrap:wrap;">
@@ -1109,78 +797,27 @@ rotEl.style.transition = 'opacity .3s ease, transform .3s ease';
 if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(rotateWord, 2500);
 
 
-// Self-check (chapter 01): purely local, nothing is sent.
+// Example tabs: manual only, arrow keys move between tabs; the three
+// "How we handle this" links open the matching example.
 (function(){
-  var box=document.getElementById('selfcheck'); if(!box) return;
-  var out=document.getElementById('hmVerdict');
-  var cal='https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=home&utm_content=selfcheck';
-  function upd(){
-    var n=box.querySelectorAll('input:checked').length;
-    if(!n){out.textContent='';return}
-    out.innerHTML = n>=2
-      ? '<b>'+n+' of 4.</b> That is the pattern we fix. <a href="'+cal+'" target="_blank" rel="noopener">Bring one of them to a free 20-minute call</a>.'
-      : '<b>1 of 4.</b> One leak can still be worth fixing. The method below shows how we decide.';
+  var list=document.querySelector('.hm-tablist'); if(!list) return;
+  var tabs=[].slice.call(list.querySelectorAll('[role=tab]'));
+  var panels=tabs.map(function(t){return document.getElementById(t.getAttribute('aria-controls'))});
+  function show(i,focus){
+    tabs.forEach(function(t,k){var on=k===i;t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;panels[k].hidden=!on});
+    if(focus) tabs[i].focus();
   }
-  box.addEventListener('change',upd);
-})();
-
-// Dashboard slideshow
-(function () {
-  const root = document.getElementById('dshow');
-  if (!root) return;
-  const tabs = [...root.querySelectorAll('.dshow-tab')];
-  const slides = [...root.querySelectorAll('.dslide')];
-  const pauseBtn = document.getElementById('dsPause');
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let i = 0, timer = null, paused = true, hover = false;
-
-  // One 7s timeout per slide, restarted on every change, so the timer bar on
-  // the active tab (CSS, keyed to .is-playing) always matches the real advance.
-  function schedule() {
-    clearTimeout(timer);
-    const playing = !paused && !hover;
-    root.classList.remove('is-playing');
-    if (!playing) return;
-    void root.offsetWidth;            // restart the bar animation
-    root.classList.add('is-playing');
-    timer = setTimeout(() => show(i + 1), 7000);
-  }
-  function show(n, focusTab) {
-    i = (n + slides.length) % slides.length;
-    slides.forEach((s, k) => { s.hidden = k !== i; });
-    tabs.forEach((t, k) => {
-      t.setAttribute('aria-selected', k === i ? 'true' : 'false');
-      t.tabIndex = k === i ? 0 : -1;
-    });
-    if (focusTab) tabs[i].focus();
-    schedule();
-  }
-  function setPaused(p) {
-    paused = p;
-    if (pauseBtn) {
-      pauseBtn.textContent = p ? 'Play' : 'Pause';
-      pauseBtn.setAttribute('aria-pressed', p ? 'true' : 'false');
-    }
-    schedule();
-  }
-
-  tabs.forEach((t, k) => {
-    t.addEventListener('click', () => { show(k); setPaused(true); });
-    t.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowRight') { e.preventDefault(); show(i + 1, true); setPaused(true); }
-      if (e.key === 'ArrowLeft') { e.preventDefault(); show(i - 1, true); setPaused(true); }
+  tabs.forEach(function(t,k){
+    t.addEventListener('click',function(){show(k)});
+    t.addEventListener('keydown',function(e){
+      var n=null,L=tabs.length;
+      if(e.key==='ArrowRight')n=(k+1)%L; else if(e.key==='ArrowLeft')n=(k-1+L)%L; else if(e.key==='Home')n=0; else if(e.key==='End')n=L-1;
+      if(n!==null){e.preventDefault();show(n,true)}
     });
   });
-  document.getElementById('dsPrev').addEventListener('click', () => { show(i - 1); setPaused(true); });
-  document.getElementById('dsNext').addEventListener('click', () => { show(i + 1); setPaused(true); });
-  if (pauseBtn) pauseBtn.addEventListener('click', () => setPaused(!paused));
-  root.addEventListener('mouseenter', () => { hover = true; schedule(); });
-  root.addEventListener('mouseleave', () => { hover = false; schedule(); });
-  root.addEventListener('focusin', () => { hover = true; schedule(); });
-  root.addEventListener('focusout', () => { hover = false; schedule(); });
-
-  setPaused(paused);
-  show(0);
+  document.querySelectorAll('.hm-jump[data-tab]').forEach(function(a){
+    a.addEventListener('click',function(){show(+a.getAttribute('data-tab'))});
+  });
 })();
 
 // Scroll reveal
