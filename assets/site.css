@@ -1145,5 +1145,3 @@ td b{color:var(--navy)}
 /* ===== Plain service lines (2026-10-01) =====
    One sentence under a memorable headline that says exactly what the service is. */
 .hero-plain{max-width:640px;margin:-.3rem auto 1rem;font-size:clamp(1rem,1.5vw,1.12rem);font-weight:700;line-height:1.5;color:var(--navy);text-wrap:balance}
-.demo-intro{max-width:760px;margin:0 0 1.8rem;font-size:1.05rem;line-height:1.6;color:var(--text-muted)}
-.demo-intro b{color:var(--navy)}
