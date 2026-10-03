@@ -77,6 +77,47 @@
 .sources a{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-underline-offset:3px;word-break:break-word}
 @media(max-width:860px){.decide{grid-template-columns:1fr}}
 @media(max-width:700px){.fnotes li{grid-template-columns:1fr;gap:.25rem}}
+
+/* ===== Visual pass 2026-10-02 ===== */
+/* Read versus change */
+.kr{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.6rem}
+.kr>div{border-radius:12px;padding:1rem 1.1rem}
+.kr small{display:block;font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.3rem}
+.kr b{display:block;font-size:1.05rem;margin-bottom:.25rem}
+.kr p{margin:0;font-size:.88rem;line-height:1.5}
+.kr .rd{background:#EEF6F0;border:2px solid var(--green-dark)}
+.kr .rd small{color:var(--green-dark)}.kr .rd b{color:var(--navy)}.kr .rd p{color:var(--text)}
+.kr .ch{background:var(--card-bg);border:2px dashed #C9C9C0}
+.kr .ch small{color:#9A2A20}.kr .ch b{color:var(--navy)}.kr .ch p{color:var(--text-muted)}
+.kr-foot{margin:.6rem 0 1.6rem;font-size:.8rem;color:var(--text-muted)}
+.kr-foot a{color:var(--navy);font-weight:700}
+/* Access, as cited cards */
+.kc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin-top:1.6rem}
+.kc>div{position:relative;background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:.95rem 1.05rem 2.1rem}
+.kc>div.wide{grid-column:1/-1;padding-bottom:.95rem;display:flex;flex-wrap:wrap;gap:.3rem 1rem;align-items:baseline}
+.kc h3{font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);margin:0 0 .35rem}
+.kc p{margin:0;font-size:.9rem;line-height:1.55;color:var(--text-muted)}
+.kc p a{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-underline-offset:3px}
+.kc em{position:absolute;left:1.05rem;bottom:.8rem;font-style:normal;font-size:.58rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--green-dark)}
+.kc .wide em{position:static}
+/* One group, several instances, several locations */
+.ki{margin-top:1.6rem;background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.3rem 1rem}
+.ki-top{display:flex;justify-content:space-between;align-items:center;gap:.8rem;margin-bottom:1rem}
+.ki-top b{font-size:.9rem;color:var(--navy)}
+.ki-g{justify-self:center;display:block;width:max-content;margin:0 auto;background:var(--navy);color:#fff;font-weight:800;font-size:.82rem;border-radius:8px;padding:.45rem 1.1rem;position:relative}
+.ki-g::after{content:"";position:absolute;left:50%;top:100%;height:.9rem;border-left:2px solid var(--navy)}
+.ki-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin-top:.9rem;padding-top:.9rem;position:relative}
+.ki-row::before{content:"";position:absolute;top:0;left:12.5%;right:12.5%;border-top:2px solid var(--navy)}
+.ki-i{position:relative;border:1px solid var(--border);background:var(--bg);border-radius:10px;padding:.6rem .6rem .55rem;text-align:center}
+.ki-i::before{content:"";position:absolute;left:50%;bottom:100%;height:.9rem;border-left:2px solid var(--navy)}
+.ki-i b{display:block;font-size:.8rem;color:var(--navy)}
+.ki-i small{display:block;font-size:.66rem;color:var(--text-faint);margin:.1rem 0 .45rem}
+.ki-i span{display:inline-block;font-size:.62rem;font-weight:800;color:var(--text-muted);background:#fff;border:1px solid var(--border);border-radius:5px;padding:.12rem .35rem;margin:.1rem}
+.ki-i span.on{color:#fff;background:var(--green-dark);border-color:var(--green-dark)}
+.ki-cap{margin-top:.9rem;padding-top:.7rem;border-top:1px solid var(--border);font-size:.78rem;line-height:1.5;color:var(--text-muted)}
+/* Our choice, where it is true */
+.decide li i{display:inline-block;margin-top:.35rem;font-style:normal;font-size:.62rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--green-dark);border-radius:5px;padding:.15rem .45rem}
+@media(max-width:700px){.kr,.kc{grid-template-columns:1fr}.ki-row{grid-template-columns:1fr 1fr;padding-top:0}.ki-row::before,.ki-i::before,.ki-g::after{display:none}}
 </style>
 </head>
 <body>
@@ -154,7 +195,12 @@
     <div class="sv-k"><span>01</span><small>What it is</small></div>
     <div>
       <h2>What the Kipu API is.</h2>
-      <p class="sv-p">Kipu describes its API as a bridge that lets the Kipu EMR exchange data with other software. It supports reading data (GET) and, on some endpoints, changing it (POST and PATCH), mostly around patient information. Kipu says 41 APIs are currently available, with more added over time.</p>
+      <p class="sv-p">Kipu describes its API as a bridge that lets the Kipu EMR exchange data with other software. Kipu says 41 APIs are currently available, with more added over time. They do two different things:</p>
+      <div class="kr" role="img" aria-label="Read, using GET: what reporting needs. Change, using POST and PATCH: available on some endpoints, mostly around patient information, and a separate decision.">
+        <div class="rd"><small>Read · GET</small><b>What reporting needs</b><p>Pull census, admissions and other data out to build a report. Nothing in the chart changes.</p></div>
+        <div class="ch"><small>Change · POST and PATCH</small><b>A separate decision</b><p>On some endpoints, mostly around patient information, a connection can write back to the chart.</p></div>
+      </div>
+      <p class="kr-foot">Source: Kipu. Whether an integration may only read is the first of <a href="#decide">six decisions below</a>.</p>
       <p class="sv-p">Kipu's help center lists the kinds of data the API covers. The ones operators ask about most:</p>
       <div class="chips"><span>Census</span><span>Occupancy</span><span>Patients</span><span>Appointments</span><span>Utilization review</span><span>Insurance</span><span>Consents</span><span>Users</span><span>Settings</span></div>
       <p class="sv-p sv-gap">The developer reference lives at <a href="https://api-hq.kipuworks.com/docs" rel="noopener" target="_blank">api-hq.kipuworks.com/docs</a>. Your developer works from that; this page is about the decisions around it.</p>
@@ -167,13 +213,13 @@
     <div class="sv-k"><span>02</span><small>Access</small></div>
     <div>
       <h2>How access works.</h2>
-      <dl class="sv-dl">
-        <div><dt>Who asks</dt><dd>According to Kipu, only Super Admins can open API Management, under Settings, then Integrations, and submit the request. Kipu advises keeping that role to a few people, because it can change settings and records.</dd></div>
-        <div><dt>What it costs</dt><dd>Kipu describes API use as a paid service. Ask your Kipu contact for current pricing before planning a project around it. We do not know your contract's terms, and they can differ.</dd></div>
-        <div><dt>Outside developers</dt><dd>If a third party will use the keys, Kipu may require an API agreement. Kipu says it is typically sent for signature within three to five business days.</dd></div>
-        <div><dt>Who holds the keys</dt><dd>Kipu delivers credentials to a named owner by encrypted email. Decide who that owner is before you request, and where the keys will be stored.</dd></div>
-        <div><dt>Where to get help</dt><dd>Kipu runs API support at <a href="mailto:apisupport@kipuhealth.com">apisupport@kipuhealth.com</a>.</dd></div>
-      </dl>
+      <div class="kc">
+        <div><h3>Who asks</h3><p>Only Super Admins can open API Management, under Settings, then Integrations, and submit the request. Kipu advises keeping that role to a few people, because it can change settings and records.</p><em>Source: Kipu</em></div>
+        <div><h3>What it costs</h3><p>Kipu describes API use as a paid service. Ask your Kipu contact for current pricing before planning a project around it. We do not know your contract's terms, and they can differ.</p><em>Source: Kipu</em></div>
+        <div><h3>Outside developers</h3><p>If a third party will use the keys, Kipu may require an API agreement, typically sent for signature within three to five business days.</p><em>Source: Kipu</em></div>
+        <div><h3>Who holds the keys</h3><p>Kipu delivers credentials to a named owner by encrypted email. Decide who that owner is before you request, and where the keys will be stored.</p><em>Source: Kipu</em></div>
+        <div class="wide"><h3>Where to get help</h3><p>Kipu runs API support at <a href="mailto:apisupport@kipuhealth.com">apisupport@kipuhealth.com</a>.</p><em>Source: Kipu</em></div>
+      </div>
     </div>
   </div>
 </section>
@@ -184,6 +230,19 @@
     <div>
       <h2>What we saw connecting four Kipu instances.</h2>
       <p class="sv-p">In September 2026 we connected a five-center network's four Kipu instances, read-only, to replace a weekly manual export. These notes are our experience, confirmed with Kipu support at the time. Check them against Kipu's current documentation; details change.</p>
+      <figure class="ki" style="margin-bottom:0">
+        <div class="ki-top"><b>One group, four connections</b><span class="tag obs">Observed, Sept 2026</span></div>
+        <div role="img" aria-label="One treatment group runs four separate Kipu instances. Each instance needs its own credentials, and one instance can hold more than one location, so every pull is filtered to one center.">
+          <span class="ki-g">One treatment group</span>
+          <div class="ki-row">
+            <div class="ki-i"><b>Instance A</b><small>Own credentials</small><span class="on">Center 1</span><span>Center 2</span></div>
+            <div class="ki-i"><b>Instance B</b><small>Own credentials</small><span>Center 3</span></div>
+            <div class="ki-i"><b>Instance C</b><small>Own credentials</small><span>Center 4</span></div>
+            <div class="ki-i"><b>Instance D</b><small>Own credentials</small><span>Center 5</span></div>
+          </div>
+        </div>
+        <figcaption class="ki-cap">Shape only: which center sits in which instance is illustrative. The highlighted center shows a pull filtered to one location.</figcaption>
+      </figure>
       <div class="fnotes">
         <div class="fnotes-head"><b>Field notes</b><span class="tag obs">Observed, Sept 2026</span></div>
         <ul>
@@ -226,14 +285,14 @@
   <div class="sv-wrap sv-grid">
     <div class="sv-k"><span>05</span><small>Decide first</small></div>
     <div>
-      <h2>Six decisions before anyone connects.</h2>
+      <h2 id="decide" style="scroll-margin-top:90px">Six decisions before anyone connects.</h2>
       <ul class="decide">
-        <li><b>Read only, or write too</b>Some endpoints accept changes to the chart. Decide whether this integration may only read. Ours only reads.</li>
+        <li><b>Read only, or write too</b>Some endpoints accept changes to the chart. Decide whether this integration may only read.<br><i>Ours: read only</i></li>
         <li><b>The least patient detail</b>Request only the fields the report needs, and keep identifiable data out of anything that travels.</li>
         <li><b>Where the data lands</b>Inside your environment, under your control, or somewhere you have approved in writing.</li>
-        <li><b>Agreements first</b>A BAA before any patient data is touched, plus a qualified service organization agreement where 42 CFR Part 2 applies. Your privacy lead decides. This is not legal advice.</li>
+        <li><b>Agreements first</b>A BAA before any patient data is touched, plus a qualified service organization agreement where 42 CFR Part 2 applies. Your privacy lead decides. This is not legal advice.<br><i>Ours: signed before any patient data</i></li>
         <li><b>Who owns the keys</b>A named person, a stored location, and what happens when that person leaves.</li>
-        <li><b>The day it breaks</b>Keep the export route working, and decide who notices when a scheduled pull fails.</li>
+        <li><b>The day it breaks</b>Keep the export route working, and decide who notices when a scheduled pull fails.<br><i>Ours: the export still works</i></li>
       </ul>
     </div>
   </div>
