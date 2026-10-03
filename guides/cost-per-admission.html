@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Treatment Center Cost per Admission | Elevate AI Systems</title>
+<meta name="description" content="How a treatment center can calculate cost per admission by channel without sending patient data to ad platforms: the stages, three costs, and review signals.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Sunny Binjola">
+<link rel="canonical" href="https://elevateaisystem.com/guides/cost-per-admission">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cost per admission without sending patient data to ad platforms">
+<meta property="og:description" content="How a treatment center can calculate cost per admission by channel without sending patient data to ad platforms: the stages, three costs, and review signals.">
+<meta property="og:url" content="https://elevateaisystem.com/guides/cost-per-admission">
+<meta property="og:site_name" content="Elevate AI Systems">
+<meta property="og:image" content="https://elevateaisystem.com/cost-per-admission-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cost per admission without sending patient data to ad platforms. A guide by Elevate AI Systems.">
+<meta property="article:published_time" content="2026-10-03">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cost per admission without sending patient data to ad platforms">
+<meta name="twitter:description" content="How a treatment center can calculate cost per admission by channel without sending patient data to ad platforms: the stages, three costs, and review signals.">
+<meta name="twitter:image" content="https://elevateaisystem.com/cost-per-admission-og.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/svc.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://elevateaisystem.com/"}, {"@type": "ListItem", "position": 2, "name": "Admissions strategy and measurement", "item": "https://elevateaisystem.com/admissions"}, {"@type": "ListItem", "position": 3, "name": "Cost per admission", "item": "https://elevateaisystem.com/guides/cost-per-admission"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "How to calculate cost per admission without sending patient data to ad platforms", "description": "How a treatment center can calculate cost per admission by channel without sending patient data to ad platforms: the stages, three costs, and review signals.", "author": {"@type": "Person", "name": "Sunny Binjola", "url": "https://elevateaisystem.com/about"}, "publisher": {"@type": "Organization", "name": "Elevate AI Systems", "url": "https://elevateaisystem.com/"}, "datePublished": "2026-10-03", "dateModified": "2026-10-03", "image": "https://elevateaisystem.com/cost-per-admission-og.png", "mainEntityOfPage": "https://elevateaisystem.com/guides/cost-per-admission", "about": ["cost per admission", "treatment center marketing attribution", "HIPAA and advertising"]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a good cost per admission?", "acceptedAnswer": {"@type": "Answer", "text": "We do not publish a benchmark. It depends on the level of care, payer mix, market and what the center can afford. Finance sets the ceiling, and the report compares against it."}}, {"@type": "Question", "name": "Is Google Ads HIPAA compliant?", "acceptedAnswer": {"@type": "Answer", "text": "Treat an ad platform as a place patient information never goes: no patient identifiers, no admission records, no audiences built from patient data. Addiction treatment advertisers also need certification before ads can run, in the US through LegitScript. Your privacy lead decides which tracking is used. This is not legal advice."}}, {"@type": "Question", "name": "Do we need HIPAA-compliant call tracking?", "acceptedAnswer": {"@type": "Answer", "text": "If a call tracking vendor records, transcribes or stores anything about a caller, treat it as handling patient information: a BAA, plus a qualified service organization agreement where 42 CFR Part 2 applies, before it goes live. Record where the call came from, not clinical details."}}, {"@type": "Question", "name": "Can we upload admissions back to the ad platform as conversions?", "acceptedAnswer": {"@type": "Answer", "text": "Not in this workflow. Keeping admission records away from ad platforms is the point of it. If you consider it anyway, that is a decision for your privacy lead and counsel."}}, {"@type": "Question", "name": "What if many inquiries have no recorded source?", "acceptedAnswer": {"@type": "Answer", "text": "Then the channel figures mean little. Above 15% unknown is a review signal: fix how the source is recorded at the first call before reading the costs."}}]}
+</script>
+<style>
+/* Cost per admission guide. Layout from svc.css. Red = never crosses,
+   green = counts and totals, navy = your records. */
+:root{--hand:#B23A2E;--hand-bg:#FBEDEA;--hand-line:#F0CFC8}
+.byline{display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.8rem;color:var(--text-faint);margin:0 0 1.6rem}
+.byline b{color:var(--navy)}
+.bd{display:grid;grid-template-columns:minmax(0,1fr) 2.6rem minmax(0,1fr);gap:0;align-items:stretch}
+.bd>div{border-radius:12px;padding:.85rem .9rem}
+.bd small{display:block;font-size:.58rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.4rem}
+.bd ul{list-style:none;margin:0;padding:0;display:grid;gap:.3rem}
+.bd li{font-size:.76rem;font-weight:700;border-radius:7px;padding:.35rem .5rem;line-height:1.3}
+.bd .ad{background:var(--bg);border:1px solid var(--border)}.bd .ad small{color:var(--text-faint)}.bd .ad li{background:#fff;border:1px solid var(--border);color:var(--navy)}
+.bd .you{background:var(--navy)}.bd .you small{color:var(--green)}.bd .you li{background:rgba(255,255,255,.08);color:#fff}
+.bd .mid{position:relative;display:flex;flex-direction:column;justify-content:center;gap:.6rem;padding:0}
+.bd .mid::before{content:"";position:absolute;top:0;bottom:0;left:50%;border-left:3px dashed var(--hand)}
+.bd .mid span{position:relative;z-index:1;display:block;margin:0 auto;width:1.9rem;height:1.9rem;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:800}
+.bd .mid .in{background:var(--green-dark);color:#fff}
+.bd .mid .no{background:var(--hand);color:#fff}
+.bd-out{margin-top:.6rem;background:#EEF6F0;border:2px solid var(--green-dark);border-radius:10px;padding:.6rem .8rem;font-size:.84rem;color:var(--navy);font-weight:700;text-align:center}
+.bd-out small{display:block;font-weight:600;color:var(--text-muted);font-size:.74rem;margin-top:.1rem}
+.bd-key{display:flex;gap:1rem;flex-wrap:wrap;margin-top:.7rem;font-size:.72rem;color:var(--text-muted)}
+.bd-key span{display:inline-flex;align-items:center;gap:.35rem}
+.bd-key i{font-style:normal;width:1.1rem;height:1.1rem;border-radius:50%;display:inline-grid;place-items:center;font-size:.6rem;font-weight:800;color:#fff}
+.stg{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.4rem}
+.stg li{position:relative;background:var(--card-bg);border:1px solid var(--border);border-top:3px solid var(--navy);border-radius:10px;padding:.75rem .7rem;font-size:.8rem;line-height:1.45;color:var(--text-muted)}
+.stg li b{display:block;font-size:.92rem;color:var(--navy);margin-bottom:.2rem}
+.stg li:first-child{border-top-color:var(--green-dark)}
+.stg li:last-child{border-top-color:var(--green-dark);background:#EEF6F0}
+.costs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin-top:1.6rem}
+.costs>div{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:1rem 1.05rem}
+.costs small{display:block;font-size:.6rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--green-dark)}
+.costs b{display:block;font-size:1rem;color:var(--navy);margin:.2rem 0 .55rem}
+.costs .fx{font-size:.84rem;line-height:1.45;color:var(--text);background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.5rem .6rem;font-weight:600}
+.costs .fx em{font-style:normal;color:var(--text-muted);font-weight:700}
+.never{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.6rem}
+.never>div{border-radius:14px;padding:1.05rem 1.15rem}
+.never h3{font-size:.62rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin:0 0 .65rem}
+.never ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.never li{position:relative;padding-left:1.2rem;font-size:.92rem;line-height:1.45;color:var(--text)}
+.never .ok{background:#EEF6F0;border:1px solid #CFE6D4}.never .ok h3{color:var(--green-dark)}
+.never .ok li::before{content:"";position:absolute;left:0;top:.5rem;width:.5rem;height:.5rem;border-radius:50%;background:var(--green-dark)}
+.never .no{background:var(--hand-bg);border:1px solid var(--hand-line)}.never .no h3{color:var(--hand)}
+.never .no li::before{content:"";position:absolute;left:0;top:.68rem;width:.6rem;height:2px;background:var(--hand)}
+.readl{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}
+.readl li{position:relative;padding:.8rem 0 .8rem 1.6rem;border-top:1px solid var(--border);font-size:.92rem;line-height:1.5;color:var(--text-muted)}
+.readl li::before{content:"";position:absolute;left:0;top:1.2rem;width:.6rem;height:.6rem;border-radius:50%;border:2px solid var(--navy)}
+.readl li b{color:var(--navy)}
+@media(max-width:860px){.stg{grid-template-columns:1fr 1fr}.costs,.never,.readl{grid-template-columns:1fr}}
+@media(max-width:560px){.bd{grid-template-columns:1fr;gap:.5rem}.bd .mid{flex-direction:row;justify-content:center;padding:.2rem 0}.bd .mid::before{display:none}.bd .mid span{margin:0}.stg{grid-template-columns:1fr}}
+@media print{.nav,.footer,.cta-band,.hero-buttons{display:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="/" class="nav-logo">
+      <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
+    </a>
+    <div class="nav-links">
+      <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
+        <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <a href="/operations"><b>Operations audit and automation</b><span>Any business: workflows, integrations, reporting</span></a>
+          <a href="/ai-receptionist"><b>AI receptionist</b><span>Answers, books and routes inbound calls</span></a>
+          <small class="nav-dd-group">Behavioral health</small>
+          <a href="/behavioral-health"><b>Ops Engine</b><span>Census drafting, billing checks, dashboards</span></a>
+          <a href="/websites"><b>Website design</b><span>Sites a family can act on from a phone</span></a>
+          <a href="/search"><b>SEO</b><span>Google, Maps and AI assistants</span></a>
+          <a href="/admissions"><b>Admissions strategy</b><span>Research, launch planning, measurement</span></a>
+        </div>
+      </div>
+      <a href="/#method" class="nav-text">How we work</a>
+      <a href="/the-ten-second-run" class="nav-text">Case study</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=cost-per-admission-guide&utm_content=nav" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+      <details class="nav-mob">
+        <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+        <div class="nav-mob-panel">
+          <small>Services</small>
+          <a href="/operations" class="sub">Operations audit and automation</a>
+          <a href="/ai-receptionist" class="sub">AI receptionist</a>
+          <small>Behavioral health</small>
+          <a href="/behavioral-health" class="sub">Ops Engine</a>
+          <a href="/websites" class="sub">Website design</a>
+          <a href="/search" class="sub">SEO</a>
+          <a href="/admissions" class="sub">Admissions strategy</a>
+          <a href="/#method">How we work</a>
+          <a href="/the-ten-second-run">Case study</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<header class="sv-hero">
+  <div class="sv-wrap">
+    <div>
+      <p class="sv-eyebrow">Guide · Cost per admission</p>
+      <h1>How to calculate cost per admission without sending patient data to ad platforms.</h1>
+      <p class="sv-lede">Ad platforms report clicks and form fills. Admissions live in your own records. Cost per admission joins the two, and the join should happen on your side: spend comes in as totals, and nothing about a patient goes back out.</p>
+      <p class="byline"><span>By <b>Sunny Binjola</b></span><span>October 3, 2026</span><span>From our own measurement design</span></p>
+      <p class="sv-body">The method here is the one our measurement engine is built on. It has been tested on invented data only; no measured cost per admission is claimed.</p>
+      <div class="hero-buttons">
+        <a href="#costs" class="hero-cta">The three costs</a>
+        <a href="/admissions" class="hero-cta-secondary">Admissions strategy and measurement</a>
+      </div>
+    </div>
+    <figure class="sv-fig">
+      <div class="fig-head"><b>Where the join happens</b><span class="tag ill">Design</span></div>
+      <div class="bd" role="img" aria-label="From the ad platform, only spend, clicks and campaign names come in. Your records hold each inquiry with its recorded source, the stage it reached and whether it became an admission. Patient identifiers and admission records never go to the ad platform. The output is cost per admission by channel, as totals.">
+        <div class="ad"><small>Ad platform</small><ul><li>Spend by campaign</li><li>Clicks and calls</li><li>Campaign names</li></ul></div>
+        <div class="mid" aria-hidden="true"><span class="in">&rarr;</span><span class="no">&times;</span></div>
+        <div class="you"><small>Your records</small><ul><li>Inquiry, with its source</li><li>Stage it reached</li><li>Admitted or not, and why</li></ul></div>
+      </div>
+      <div class="bd-out">Cost per admission, by channel<small>Totals only, joined on your side</small></div>
+      <div class="bd-key"><span><i style="background:var(--green-dark)">&rarr;</i>Totals come in</span><span><i style="background:var(--hand)">&times;</i>Patient data never goes out</span></div>
+      <figcaption><span class="fig-n">Fig. 1</span> Where the join runs and who can see it is approved by your privacy lead. This is not legal advice.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>01</span><small>The stages</small></div>
+    <div>
+      <h2>Follow the inquiry far enough to learn something.</h2>
+      <p class="sv-p">A click is not an inquiry, and a qualified inquiry is not an admission. Each stage needs its own record.</p>
+      <ol class="stg">
+        <li><b>Source</b>Recorded at the first call, as a field, not a guess.</li>
+        <li><b>Inquiry</b>A person reached out, by call or form.</li>
+        <li><b>Qualified</b>A genuine request that fits the service criteria you agreed.</li>
+        <li><b>Assessment</b>The clinical or admissions assessment happened.</li>
+        <li><b>Admission</b>The person started care.</li>
+      </ol>
+      <p class="sv-p sv-gap"><b>Unknown stays unknown.</b> Inquiries with no recorded source are counted and shown, never assigned to a channel. The latest month is provisional, because later admissions update it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec" id="costs" style="scroll-margin-top:80px">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>02</span><small>Three costs</small></div>
+    <div>
+      <h2>Three costs, always reported apart.</h2>
+      <p class="sv-p">Never blended into one flattering number. Referrals and word of mouth cost little, so a blended figure can hide one paid channel losing money.</p>
+      <div class="costs">
+        <div><small>Channel</small><b>Media cost per admission</b><p class="fx">channel media spend <em>÷</em> attributed admissions</p></div>
+        <div><small>Channel, with fees</small><b>Media plus management</b><p class="fx">(channel media spend <em>+</em> its management fee) <em>÷</em> attributed admissions</p></div>
+        <div><small>Whole growth budget</small><b>Blended growth cost</b><p class="fx">agreed growth costs <em>÷</em> all admissions in the defined scope</p></div>
+      </div>
+      <p class="sv-p sv-gap">Try the arithmetic with your own figures on <a href="/admissions">the admissions page</a>. It runs in your browser and sends nothing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>03</span><small>The boundary</small></div>
+    <div>
+      <h2>What can come in, and what never goes out.</h2>
+      <div class="never">
+        <div class="ok"><h3>Comes in from ad platforms</h3><ul><li>Spend, by campaign and channel</li><li>Clicks, calls and form fills, as counts</li><li>Campaign and keyword names</li></ul></div>
+        <div class="no"><h3>Never sent to ad platforms by this workflow</h3><ul><li>Patient identifiers</li><li>Admission records</li><li>Audiences built from patient data</li></ul></div>
+      </div>
+      <dl class="sv-dl">
+        <div><dt>Forms and tracking</dt><dd>Your privacy lead reviews the forms, tracking vendors and data flows before anything goes live. What a family types into a form goes to admissions, not to analytics or advertising platforms.</dd></div>
+        <div><dt>Call tracking</dt><dd>If a vendor records, transcribes or stores anything about a caller, it is handling patient information: a BAA, plus a qualified service organization agreement where 42 CFR Part 2 applies, before it goes live.</dd></div>
+        <div><dt>Certification</dt><dd>Addiction treatment advertisers need certification before ads run, in the US through LegitScript. The decision and its fees belong to the certifier and to you.</dd></div>
+      </dl>
+      <p class="sv-p sv-gap">This is not legal advice. Your privacy lead decides.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>04</span><small>Signals</small></div>
+    <div>
+      <h2>Check these before reading the costs.</h2>
+      <p class="sv-p">A cost per admission is only as good as the records under it. These signals flag when the numbers should not be trusted yet.</p>
+      <figure class="sv-fig flat sv-gap">
+        <table class="sv-table cards">
+          <thead><tr><th>Signal</th><th>Default</th><th>Why it matters</th></tr></thead>
+          <tbody>
+            <tr><td class="lead"><b>Source not recorded</b></td><td data-label="Default">Above 15% of inquiries</td><td data-label="Why">The channel figures stop meaning much</td></tr>
+            <tr><td class="lead"><b>Live answer rate</b></td><td data-label="Default">Below 90%</td><td data-label="Why">Spend is buying calls nobody picks up</td></tr>
+            <tr><td class="lead"><b>Spend with no inquiries</b></td><td data-label="Default">Any paid channel</td><td data-label="Why">Tracking may be broken, or the targeting is wrong</td></tr>
+            <tr><td class="lead"><b>Media plus management cost</b></td><td data-label="Default">Above finance's ceiling</td><td data-label="Why">Admissions cost more than the center can afford</td></tr>
+          </tbody>
+        </table>
+        <figcaption><span class="fig-n">Fig. 2</span> Defaults, configurable. The report flags the condition; an authorized person decides what happens next.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>05</span><small>Reading it</small></div>
+    <div>
+      <h2>Read the result honestly.</h2>
+      <ul class="readl">
+        <li><b>A few admissions is not a trend.</b> Enough to report, not enough to rank keywords or set a long-term cost.</li>
+        <li><b>Keep the three costs apart.</b> A good blended number can hide one channel losing money.</li>
+        <li><b>Collected revenue is not profit.</b> Where collections are matched, label them as collections.</li>
+        <li><b>Cost is not care quality.</b> A cheaper admission is not a better one, and a longer stay is not a measure of better care.</li>
+        <li><b>Different breaks, different owners.</b> An unanswered call, a service mismatch and an unavailable bed need different people.</li>
+        <li><b>The latest month is provisional.</b> Admissions arrive after inquiries; recent figures will move.</li>
+      </ul>
+      <ul class="sv-status" style="margin-top:2rem">
+        <li><b class="pm-chip pm-design">Built</b><span>A measurement engine on this method: four stages to admission, three costs kept apart, eight drop reasons and four review signals, with automated tests. Tested on invented data only.</span></li>
+      </ul>
+      <p class="sv-notclaimed"><b>Not claimed:</b> a live campaign result, a measured cost per admission, or a benchmark. <a href="/admissions">Where the admissions work stands</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>06</span><small>Questions</small></div>
+    <div>
+      <h2>What operators ask about cost per admission.</h2>
+      <div class="faq">
+        <details><summary>What is a good cost per admission?</summary><p>We do not publish a benchmark. It depends on the level of care, payer mix, market and what the center can afford. Finance sets the ceiling, and the report compares against it.</p></details>
+        <details><summary>Is Google Ads HIPAA compliant?</summary><p>Treat an ad platform as a place patient information never goes: no patient identifiers, no admission records, no audiences built from patient data. Addiction treatment advertisers also need certification before ads can run, in the US through LegitScript. Your privacy lead decides which tracking is used. This is not legal advice.</p></details>
+        <details><summary>Do we need HIPAA-compliant call tracking?</summary><p>If a call tracking vendor records, transcribes or stores anything about a caller, treat it as handling patient information: a BAA, plus a qualified service organization agreement where 42 CFR Part 2 applies, before it goes live. Record where the call came from, not clinical details.</p></details>
+        <details><summary>Can we upload admissions back to the ad platform as conversions?</summary><p>Not in this workflow. Keeping admission records away from ad platforms is the point of it. If you consider it anyway, that is a decision for your privacy lead and counsel.</p></details>
+        <details><summary>What if many inquiries have no recorded source?</summary><p>Then the channel figures mean little. Above 15% unknown is a review signal: fix how the source is recorded at the first call before reading the costs.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="section-inner">
+    <h2 class="section-title">Can you see which channel brought last month's admissions?</h2>
+    <p class="section-subtitle">Bring the question your click report cannot answer to a free 20-minute call. We will show you which stages your records already support.</p>
+    <div class="hero-buttons">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=cost-per-admission&utm_content=final" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
+      <a href="/admissions" class="hero-cta-secondary">Admissions strategy and measurement</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-cols">
+      <div><h3>Operations</h3><a href="/operations">Operations audit</a><a href="/ai-receptionist">AI receptionist</a><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a><a href="/guides/automation-audit">Automation audit checklist</a><a href="/guides/managing-multiple-locations">Managing multiple locations</a><a href="/guides/automate-weekly-reports">Automate weekly reports</a><a href="/guides/when-to-automate-a-process">When to automate a process</a><a href="/guides/multi-location-dashboards">Multi-location dashboards</a><a href="/guides/cost-per-admission">Cost per admission</a></div>
+      <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=cost-per-admission-guide&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
+      <span>Client identity anonymized. No patient data on this site.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/reveal.js" defer></script>
+<script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
+</body>
+</html>
