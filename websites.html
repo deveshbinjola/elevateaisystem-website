@@ -177,16 +177,28 @@
   </div>
 </header>
 
+<nav class="bh-path" aria-label="Behavioral health services on a family's path to care">
+  <div class="sv-wrap">
+    <h2>Where this fits<small>On a family's path to care. Each service stands on its own.</small></h2>
+    <div class="bp-grid">
+      <span class="bp-stage">Discovery</span><span class="bp-stage">Inquiry</span><span class="bp-stage">Admission</span><span class="bp-stage">Care</span><span class="bp-stage">Billing and reporting</span>
+      <a class="bp-svc" href="/search" style="grid-column:1/2;grid-row:2"><small>Discovery</small>Search</a><a class="bp-svc" href="/websites" aria-current="page" style="grid-column:1/3;grid-row:3"><small>Discovery to inquiry</small>Websites</a><a class="bp-svc" href="/admissions" style="grid-column:2/4;grid-row:2"><small>Inquiry to admission</small>Admissions</a><a class="bp-svc" href="/behavioral-health" style="grid-column:4/6;grid-row:2"><small>Care, billing and reporting</small>Operations and dashboards</a>
+    </div>
+  </div>
+</nav>
+
+
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
     <div class="sv-k"><span>01</span><small>Three questions</small></div>
     <div>
       <h2>Three questions the site should answer.</h2>
-      <dl class="sv-dl">
-        <div><dt>Is this the care we need?</dt><dd>Explain the services and levels of care you actually provide, who they serve, and what happens next.</dd></div>
-        <div><dt>Can we talk to someone?</dt><dd>Make the phone number usable on mobile and publish the hours admissions actually answers. Explain how callback requests are handled.</dd></div>
-        <div><dt>Can we trust what we are seeing?</dt><dd>Show current, verified credentials, the people responsible for care, and photographs of the actual center.</dd></div>
-      </dl>
+      <p class="sv-p">A family arrives with three questions. Each one should have a clear answer on the page.</p>
+      <div class="qa3">
+        <div><q>Is this the care we need?</q><span class="ans">What answers it</span><ul><li>The services and levels of care you actually provide</li><li>Who they serve</li><li>What happens next</li></ul></div>
+        <div><q>Can we talk to someone?</q><span class="ans">What answers it</span><ul><li>A phone number that works on mobile</li><li>The hours admissions actually answers</li><li>How callback requests are handled</li></ul></div>
+        <div><q>Can we trust what we are seeing?</q><span class="ans">What answers it</span><ul><li>Current, verified credentials</li><li>The people responsible for care</li><li>Photographs of the actual center</li></ul></div>
+      </div>
     </div>
   </div>
 </section>
@@ -196,10 +208,16 @@
     <div class="sv-k"><span>02</span><small>What is included</small></div>
     <div>
       <h2>A complete path to admissions.</h2>
-      <p class="sv-p">The agreed build can include:</p>
-      <div class="pages">
-        <span>Service and level-of-care pages</span><span>Location pages</span><span>Admissions</span><span>Insurance and benefits checks</span><span>Center and team</span><span>Family guidance</span><span>Professional referrals</span><span>Directions</span><span>Policy pages</span>
-      </div>
+      <p class="sv-p">The agreed build can include these pages. Every one of them leads toward admissions.</p>
+      <figure class="sv-fig flat sv-gap">
+        <div class="fig-head"><b>A typical page structure</b><span class="tag ill">Illustrative</span></div>
+        <div class="smap" role="img" aria-label="Home leads to admissions, service and level-of-care pages, location pages, insurance and benefits checks, center and team, family guidance, and professional referrals. Directions and policy pages sit underneath.">
+          <div class="sm-root">Home</div>
+          <div class="sm-kids"><span class="key">Admissions</span><span>Services and levels of care</span><span>Locations</span><span>Insurance and benefits checks</span><span>Center and team</span><span>Family guidance</span><span>Professional referrals</span></div>
+          <div class="sm-foot"><span>Directions</span><span>Policy pages</span></div>
+        </div>
+        <figcaption><span class="fig-n">Fig. 2</span> The final page list is agreed before the build, with who writes and who approves each page.</figcaption>
+      </figure>
       <div class="wdo">
         <div><b>We draft</b>From the facts you confirm. No outcome statistics you cannot support, nothing said about other providers.</div>
         <div><b>Your clinicians approve</b>Every page that describes care, before it goes live.</div>
@@ -227,7 +245,7 @@
             <tr><td class="lead"><b>Call outside answered hours</b></td><td data-label="Expected">Reaches a staffed line, or the stated hours and a callback promise</td><td data-label="Result"><span class="res fix">Fix before launch</span></td></tr>
           </tbody>
         </table>
-        <figcaption><span class="fig-n">Fig. 2</span> Invented test results, shaped like the real sheet. Every row is rerun after a fix.</figcaption>
+        <figcaption><span class="fig-n">Fig. 3</span> Invented test results, shaped like the real sheet. Every row is rerun after a fix.</figcaption>
       </figure>
       <p class="sv-p sv-gap">We also review mobile layouts, keyboard access, readable text, performance and the approved tracking setup.</p>
     </div>
@@ -240,7 +258,15 @@
     <div>
       <h2>One center, one clear identity.</h2>
       <p class="sv-p">An acquisition or opening can leave a center with several domains, phone numbers and outdated listings. We map the transition so visitors can still reach you and useful existing pages have appropriate destinations.</p>
-      <p class="sv-p">Your domain, hosting and accounts stay in your name. A migration includes tested redirects, inquiry routing and a recovery plan.</p>
+      <figure class="sv-fig flat sv-gap">
+        <div class="fig-head"><b>From scattered to one identity</b><span class="tag ill">Illustrative</span></div>
+        <div class="merge" role="img" aria-label="Before: a previous domain, a second domain, two phone numbers and outdated directory listings. Through tested redirects, inquiry routing and updated listings, they become one domain, one admissions number and current listings.">
+          <div class="mg-col"><small>Before</small><span>previous-name.example</span><span>second-site.example</span><span>Two phone numbers</span><span>Outdated directory listings</span></div>
+          <div class="mg-mid"><span>Tested redirects</span><span>Inquiry routing</span><span>Listings updated</span></div>
+          <div class="mg-col after"><small>After</small><span>One domain</span><span>One admissions number</span><span>Current listings</span></div>
+        </div>
+        <figcaption><span class="fig-n">Fig. 4</span> Your domain, hosting and accounts stay in your name. A migration includes a recovery plan.</figcaption>
+      </figure>
     </div>
   </div>
 </section>

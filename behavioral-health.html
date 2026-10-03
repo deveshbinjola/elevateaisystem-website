@@ -167,16 +167,32 @@
   </div>
 </header>
 
+<nav class="bh-path" aria-label="Behavioral health services on a family's path to care">
+  <div class="sv-wrap">
+    <h2>Where this fits<small>On a family's path to care. Each service stands on its own.</small></h2>
+    <div class="bp-grid">
+      <span class="bp-stage">Discovery</span><span class="bp-stage">Inquiry</span><span class="bp-stage">Admission</span><span class="bp-stage">Care</span><span class="bp-stage">Billing and reporting</span>
+      <a class="bp-svc" href="/search" style="grid-column:1/2;grid-row:2"><small>Discovery</small>Search</a><a class="bp-svc" href="/websites" style="grid-column:1/3;grid-row:3"><small>Discovery to inquiry</small>Websites</a><a class="bp-svc" href="/admissions" style="grid-column:2/4;grid-row:2"><small>Inquiry to admission</small>Admissions</a><a class="bp-svc" href="/behavioral-health" aria-current="page" style="grid-column:4/6;grid-row:2"><small>Care, billing and reporting</small>Operations and dashboards</a>
+    </div>
+  </div>
+</nav>
+
+
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
     <div class="sv-k"><span>01</span><small>Two jobs</small></div>
     <div>
       <h2>Two jobs, one connected foundation.</h2>
-      <dl class="sv-dl">
-        <div><dt>Prepare the census<small>For the operations lead</small></dt><dd>Read the attendance your sites record, apply the agreed rules, draft entries in the required format, and surface disagreements for review before claims are built.</dd></div>
-        <div><dt>Make operations visible<small>For leadership</small></dt><dd>Bring available API and spreadsheet data into reporting that shows enrollment, program targets, trends and source freshness. Include break-even comparisons where finance has confirmed the assumptions.</dd></div>
-      </dl>
-      <p class="sv-p sv-gap">APIs are used where suitable access exists, read-only. Exports and spreadsheets remain valid inputs. Nothing is written back to your EMR. Running on Kipu? See <a href="/kipu">custom Kipu reporting</a>.</p>
+      <figure class="sv-fig flat" style="margin-top:1.6rem">
+        <div class="fig-head"><b>One foundation, two jobs</b><span class="tag ill">Illustrative</span></div>
+        <div class="fnd" role="img" aria-label="Two jobs rest on one set of connected records. Prepare the census, for the operations lead. Make operations visible, for leadership. The records come from the EMR by API, read-only, from exports, and from site spreadsheets.">
+          <div class="fj"><small>For the operations lead</small><b>Prepare the census</b><p>Read the attendance your sites record, apply the agreed rules, draft entries in the required format, and surface disagreements before claims are built.</p></div>
+          <div class="fj"><small>For leadership</small><b>Make operations visible</b><p>Enrollment, program targets, trends and source freshness. Break-even comparisons only where finance has confirmed the assumptions.</p></div>
+          <div class="fbase"><b>Connected records</b><span>EMR by API, read-only</span><span>Exports</span><span>Site spreadsheets</span></div>
+        </div>
+        <figcaption><span class="fig-n">Fig. 2</span> APIs are used where suitable access exists. Nothing is written back to your EMR.</figcaption>
+      </figure>
+      <p class="sv-p sv-gap">Running on Kipu? See <a href="/kipu">custom Kipu reporting</a>.</p>
     </div>
   </div>
 </section>
@@ -209,7 +225,7 @@
               <tr><td>3/10</td><td>R-5093</td><td class="hide-sm">5.0h PHP</td><td class="hide-sm">PHP</td><td><span class="xflag ok">Matches</span></td></tr>
             </tbody>
           </table>
-          <figcaption><span class="fig-n">Fig. 2</span> Patient-level, so it stays inside your environment and never reaches a leadership board. <b>Invented record codes.</b> <a class="sv-link" href="/weekly-census-check-demo">See a full worked example</a></figcaption>
+          <figcaption><span class="fig-n">Fig. 3</span> Patient-level, so it stays inside your environment and never reaches a leadership board. <b>Invented record codes.</b> <a class="sv-link" href="/weekly-census-check-demo">See a full worked example</a></figcaption>
         </figure>
       </div>
     </div>
@@ -238,7 +254,7 @@
           <div><b>Break-even</b>Shown only where finance confirmed the cost assumptions. Otherwise it says not available.</div>
           <div><b>Freshness</b>When the source was last read. A new report can still carry old data.</div>
         </div>
-        <figcaption><span class="fig-n">Fig. 3</span> Invented centers and numbers. Aggregates only: no names, no record codes.</figcaption>
+        <figcaption><span class="fig-n">Fig. 4</span> Invented centers and numbers. Aggregates only: no names, no record codes.</figcaption>
       </figure>
       <p class="sv-p sv-gap">Where confirmed cost assumptions are available, the dashboard can also show position against break-even. Estimated care value, submitted claims, collected cash and profit are different measures. Missing inputs are shown as missing.</p>
     </div>
@@ -286,13 +302,20 @@
     <div class="sv-k"><span>06</span><small>Engagement</small></div>
     <div>
       <h2>How an engagement works.</h2>
-      <div class="sv-three">
-        <div><h3><small>Usually 2 to 3 weeks</small>Audit</h3><p>Inspect sources, map the workflow, identify exceptions and produce a scoped recommendation and a billing SOP your team can run. Quoted flat and credited toward the build.</p></div>
-        <div><h3><small>Usually 4 to 6 weeks</small>Build</h3><p>Implement the agreed census and reporting workflows, document their rules, and validate them with your team against a period you trust.</p></div>
-        <div><h3><small>Agreed at handoff</small>Support</h3><p>Refresh schedules, failure handling, rule changes and who is responsible for review.</p></div>
+      <p class="sv-p">Start with a free call about one problem. Timing and price follow the scope, and if the existing workflow already meets your needs, the audit says so.</p>
+      <div class="road" role="img" aria-label="An engagement in order: a free 20-minute call, an audit of usually two to three weeks, a build of usually four to six weeks, then support agreed at handoff.">
+        <div class="bar"><span class="s1">Call<small>20 min, free</small></span><span class="s2">Audit<small>usually 2 to 3 weeks</small></span><span class="s3">Build and verify<small>usually 4 to 6 weeks</small></span><span class="s4">Support<small>agreed at handoff</small></span></div>
+        <div class="lab">
+          <div><b>20 min</b>Free. One problem.</div>
+          <div><b>Usually 2 to 3 weeks</b>Sources, workflow and exceptions mapped. A scoped recommendation and a billing SOP your team can run. Quoted flat, credited toward the build.</div>
+          <div><b>Usually 4 to 6 weeks</b>The agreed census and reporting workflows, rules documented, validated with your team against a period you trust.</div>
+          <div><b>Agreed at handoff</b>Refresh schedules, failure handling, rule changes and who reviews.</div>
+        </div>
       </div>
-      <p class="sv-p sv-gap">Timing and price follow the scope. If the existing workflow already meets your needs, the audit should say so.</p>
-      <p class="sv-p"><b>A fit:</b> two to twelve locations, founder-led, one operations person and a spreadsheet between the work and the money. <b>Not a fit:</b> fifty-site groups, hospital systems, or anyone already live end to end on a modern revenue-cycle platform.</p>
+      <div class="fitnf">
+        <div class="y"><h3>A fit</h3><ul><li>Two to twelve locations</li><li>Founder-led</li><li>One operations person and a spreadsheet between the work and the money</li></ul></div>
+        <div class="n"><h3>Not a fit</h3><ul><li>Fifty-site groups</li><li>Hospital systems</li><li>Anyone already live end to end on a modern revenue-cycle platform</li></ul></div>
+      </div>
     </div>
   </div>
 </section>
