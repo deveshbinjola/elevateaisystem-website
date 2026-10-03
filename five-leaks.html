@@ -105,6 +105,41 @@
   .lvis .srcs{grid-template-columns:1fr}
   .xrows .hide-sm{display:none}
 }
+
+/* ===== Story pass 2026-10-02: each leak as a proof chain, and the proof ladder ===== */
+.lkd{margin-top:-.9rem}
+.lkd>div,.lkd>div:first-child{position:relative;border-top:0;padding:.9rem 0 .9rem 2.1rem}
+.lkd>div::before{content:"";position:absolute;left:.1rem;top:1.05rem;width:1rem;height:1rem;border-radius:50%;box-sizing:border-box;background:#B23A2E}
+.lkd>div::after{content:"";position:absolute;left:.57rem;top:2.2rem;bottom:-1.05rem;width:2px;background:var(--border)}
+.lkd>div:last-child::after{display:none}
+.lkd>div:nth-child(1) dt{color:#9A2A20}
+.lkd>div:nth-child(2)::before{background:var(--navy)}
+.lkd>div:nth-child(2) dt{color:var(--navy)}
+.lkd>div:nth-child(3)::before{background:var(--green-dark)}
+.lkd>div:nth-child(3).wip::before{background:var(--card-bg);border:3px solid var(--green-dark)}
+.lkd>div:nth-child(4)::before{background:transparent;border:2px dashed var(--navy)}
+.lkd>div:nth-child(4) dt{color:var(--navy)}
+.lgrid>.case-status{min-width:0}
+.ladder th .sm{display:none}
+@media(max-width:480px){.ladder th .lg{display:none}.ladder th .sm{display:inline}}
+.ladder{width:100%;border-collapse:collapse;font-size:.88rem;margin:0 0 1rem;table-layout:fixed}
+.ladder th:first-child,.ladder td:first-child{width:34%}
+.ladder th{white-space:normal;background:none;font-size:.56rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase;color:var(--text-faint);text-align:center;padding:0 .3rem .6rem;border-bottom:2px solid var(--navy);line-height:1.3}
+.ladder th:first-child{text-align:left}
+.ladder td{padding:.6rem .3rem;border-bottom:1px solid var(--border);text-align:center;vertical-align:middle}
+.ladder td:first-child{text-align:left;color:var(--text);line-height:1.35}
+.ladder td:first-child b{color:var(--navy)}
+.ladder td:first-child small{display:block;font-size:.74rem;color:var(--text-muted)}
+.ladder i{display:inline-block;width:1rem;height:1rem;border-radius:50%;box-sizing:border-box;background:var(--green-dark);vertical-align:middle}
+.ladder i.half{background:linear-gradient(90deg,var(--green-dark) 50%,var(--card-bg) 50%);border:2px solid var(--green-dark)}
+.ladder i.no{background:transparent;border:2px dashed #C9C9C0}
+.ladder td.meas{background:rgba(178,58,46,.04)}
+.ladder-key{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.74rem;color:var(--text-muted);margin-bottom:1rem}
+.ladder-key span{display:inline-flex;align-items:center;gap:.35rem}
+.ladder-key i{display:inline-block;width:.8rem;height:.8rem;border-radius:50%;box-sizing:border-box;background:var(--green-dark)}
+.ladder-key i.half{background:linear-gradient(90deg,var(--green-dark) 50%,var(--card-bg) 50%);border:2px solid var(--green-dark)}
+.ladder-key i.no{background:transparent;border:2px dashed #C9C9C0}
+@media(max-width:480px){.ladder th{font-size:.5rem;letter-spacing:0;padding:0 .15rem .6rem}.ladder th:first-child,.ladder td:first-child{width:30%}.ladder td{padding:.6rem .15rem}.ladder td:first-child small{display:none}.ladder td:first-child{font-size:.8rem}.ladder td:first-child b{white-space:nowrap}}
 </style>
 </head>
 <body>
@@ -245,7 +280,7 @@
               <div class="src"><b>Billing workbook</b><span class="tag exp">Export</span><small>The biller's format</small></div>
             </div>
             <div class="sarrow" aria-hidden="true"></div>
-            <div class="sengine"><b>Morning run</b><span>in the client's environment</span></div>
+            <div class="sengine"><b>Morning run</b><span>reads · drafts · checks</span></div>
             <div class="sarrow" aria-hidden="true"></div>
             <div class="srcs-col">
               <div class="sout">Daily census</div>
@@ -254,7 +289,7 @@
               <div class="sout">Census draft</div>
             </div>
           </div>
-          <p class="fvis-cap">Nothing is written back to the EMR. <b>Patient data stays in the client's environment.</b></p>
+          <p class="fvis-cap">Nothing is written back to the EMR. <b>The boards show aggregates, not patient names.</b></p>
         </div>
       </div>
     </div>
@@ -301,7 +336,7 @@
       <dl class="lkd">
         <div><dt>The problem</dt><dd>Families search Google, Maps and AI assistants before they call. A center can pay for good pages that search engines barely reach, and never know.</dd></div>
         <div><dt>What we found</dt><dd>An audit of the four existing center sites: 51 location pages with no links pointing to them, 7 near-duplicate landing pages, 11 thank-you pages open to search engines, and 8 AI training crawlers blocked by a single setting. The sites themselves were fast and well built. These are technical findings, not measured traffic loss.</dd></div>
-        <div><dt>What we built <b class="pm-chip pm-run">Audit done</b> <b class="pm-chip pm-build">In build</b></dt><dd>The audit is complete, every finding checked live. The website and SEO for the network's next center are in build, with search built in from the start.</dd></div>
+        <div class="wip"><dt>What we built <b class="pm-chip pm-run">Audit done</b> <b class="pm-chip pm-build">In build</b></dt><dd>The audit is complete, every finding checked live. The website and SEO for the network's next center are in build, with search built in from the start.</dd></div>
         <div><dt>What would prove it worked</dt><dd>Search Console impressions and clicks on the linked pages, before and after, and Business Profile actions per location. No ranking promised. <a href="/search">How we measure search</a>.</dd></div>
       </dl>
       <div class="lvis">
@@ -337,7 +372,7 @@
       <dl class="lkd">
         <div><dt>The problem</dt><dd>Ad platforms count clicks and form fills. Nobody can say what an admission costs by channel, so budget follows the cheapest form fill, not the families who actually start care.</dd></div>
         <div><dt>What we found</dt><dd>Ad reporting stopped at clicks and form fills. Nothing connected an inquiry's source to whether that family was admitted.</dd></div>
-        <div><dt>What we built <b class="pm-chip pm-design">Built</b> <b class="pm-chip pm-build">In build</b></dt><dd>A measurement engine that reports three costs per admission and the reasons inquiries drop, tested on invented data. Being set up for the network's next center, so every inquiry carries its source from the first day. Patient data never goes to an ad platform.</dd></div>
+        <div class="wip"><dt>What we built <b class="pm-chip pm-design">Built</b> <b class="pm-chip pm-build">In build</b></dt><dd>A measurement engine that reports three costs per admission and the reasons inquiries drop, tested on invented data. Being set up for the network's next center, so every inquiry carries its source from the first day. Patient data never goes to an ad platform.</dd></div>
         <div><dt>What would prove it worked</dt><dd>Cost per admission by channel, with inquiries of unknown source counted rather than guessed, and at least one budget decision made on admissions instead of form fills. <a href="/admissions">How we count admissions</a>.</dd></div>
       </dl>
       <div class="lvis">
@@ -364,17 +399,21 @@
     <div class="lgrid reveal">
       <div class="case-status status5">
         <h3>At a five-center network, October 1, 2026</h3>
-        <ul>
-          <li><b class="pm-chip pm-run">Running</b><span><b>1 · Census.</b> Drafting and five billing checks at 3 of 4 outpatient sites</span></li>
-          <li><b class="pm-chip pm-run">Running</b><span><b>2 · Reporting.</b> Daily boards for all five centers, read from Kipu each morning</span></li>
-          <li><b class="pm-chip pm-run">Running</b><span><b>3 · Targets.</b> Each center against its break-even census, daily</span></li>
-          <li><b class="pm-chip pm-build">In build</b><span><b>4 · Discovery.</b> Audit done; website and SEO for the next center underway</span></li>
-          <li><b class="pm-chip pm-design">Built</b><span><b>5 · Admissions.</b> Engine tested on invented data; set up for the next center</span></li>
-        </ul>
+        <div class="ladder-key"><span><i></i>Done</span><span><i class="half"></i>Under way</span><span><i class="no"></i>Not yet</span></div>
+<table class="ladder">
+  <thead><tr><th>Leak</th><th>Found</th><th>Built</th><th><span class="lg">Running on real data</span><span class="sm">Live</span></th><th><span class="lg">Result measured</span><span class="sm">Result</span></th></tr></thead>
+  <tbody>
+    <tr><td><b>1 · Census</b><small>3 of 4 outpatient sites</small></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td class="meas"><i class="no" title="Not yet"></i></td></tr>
+    <tr><td><b>2 · Reporting</b><small>Daily boards, all five centers</small></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td class="meas"><i class="no" title="Not yet"></i></td></tr>
+    <tr><td><b>3 · Targets</b><small>Break-even census, daily</small></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td class="meas"><i class="no" title="Not yet"></i></td></tr>
+    <tr><td><b>4 · Discovery</b><small>Audit done, next center in build</small></td><td><i title="Done"></i></td><td><i class="half" title="Under way"></i></td><td><i class="no" title="Not yet"></i></td><td class="meas"><i class="no" title="Not yet"></i></td></tr>
+    <tr><td><b>5 · Admissions</b><small>Tested on invented data</small></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td><i class="no" title="Not yet"></i></td><td class="meas"><i class="no" title="Not yet"></i></td></tr>
+  </tbody>
+</table>
         <p class="case-note"><b>Not claimed:</b> a recovered-dollar figure, traffic gains or admission gains. Those need a full cycle of real data after go-live. When there is a real number, it will appear here.</p>
       </div>
       <div>
-        <p class="section-subtitle" style="margin-top:0">Running means it works on real data every day. In build means contracted and underway. Built means finished and tested, but only on invented data so far.</p>
+        <p class="section-subtitle" style="margin-top:0"><b>Found</b> means we saw it in the client's own files or sites. <b>Built</b> means finished and tested. <b>Running</b> means it works on real data every day. <b>Result measured</b> is empty on purpose: no leak has a measured financial, traffic or admissions result yet.</p>
         <p class="section-subtitle">The whole story, from billing spreadsheets to a connected view of five centers, is in <a href="/the-ten-second-run" style="color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-underline-offset:3px">the case study</a>.</p>
       </div>
     </div>
