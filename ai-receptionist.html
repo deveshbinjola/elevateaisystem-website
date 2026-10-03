@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Receptionist for Small Business | Elevate AI Systems</title>
+<meta name="description" content="An AI receptionist for small business: it answers inbound calls, takes messages, books and transfers to a person by your rules. Scoped and built per business.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Sunny Binjola">
+<link rel="canonical" href="https://elevateaisystem.com/ai-receptionist">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI receptionist for small business">
+<meta property="og:description" content="An AI receptionist for small business: it answers inbound calls, takes messages, books and transfers to a person by your rules. Scoped and built per business.">
+<meta property="og:url" content="https://elevateaisystem.com/ai-receptionist">
+<meta property="og:site_name" content="Elevate AI Systems">
+<meta property="og:image" content="https://elevateaisystem.com/ai-receptionist-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calls answered when your team can't. AI receptionist by Elevate AI Systems.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI receptionist for small business">
+<meta name="twitter:description" content="An AI receptionist for small business: it answers inbound calls, takes messages, books and transfers to a person by your rules. Scoped and built per business.">
+<meta name="twitter:image" content="https://elevateaisystem.com/ai-receptionist-og.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/svc.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://elevateaisystem.com/"}, {"@type": "ListItem", "position": 2, "name": "AI receptionist", "item": "https://elevateaisystem.com/ai-receptionist"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Service", "name": "AI receptionist", "serviceType": "AI receptionist and AI answering service for inbound calls", "provider": {"@type": "Organization", "name": "Elevate AI Systems", "url": "https://elevateaisystem.com/"}, "areaServed": "US", "audience": {"@type": "Audience", "audienceType": "Small and growing businesses"}, "url": "https://elevateaisystem.com/ai-receptionist"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Will callers know it is not a person?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It says it is an automated assistant at the start of every call, and if a caller asks, it says so again and offers to take a message or transfer them."}}, {"@type": "Question", "name": "What happens when it does not know the answer?", "acceptedAnswer": {"@type": "Answer", "text": "It does not guess. It takes the caller's name, number and reason and sends your team a summary, or transfers the call if your rules say a person should take it."}}, {"@type": "Question", "name": "Does it work with my phone system?", "acceptedAnswer": {"@type": "Answer", "text": "Usually by forwarding calls to a number the voice platform provides, either after hours or when your line is busy. The platform is chosen per business, and the setup is confirmed during scoping."}}, {"@type": "Question", "name": "Can it book into my calendar?", "acceptedAnswer": {"@type": "Answer", "text": "Where your calendar or booking tool allows it, yes. Which questions it asks before booking, and what it never books, are agreed before it answers a real call."}}, {"@type": "Question", "name": "Can healthcare practices use it?", "acceptedAnswer": {"@type": "Answer", "text": "Only with a BAA in place with us and with the voice platform, and only after your privacy lead approves the scripts and what is collected. Crisis or emergency language goes to a person or the instructions you set. It does not replace live admissions answering during the hours your ads run. This is not legal advice."}}, {"@type": "Question", "name": "Has it been deployed for a client?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. This page shows how it is designed and how a build runs. When a client deployment is live, its results will appear here with the date."}}]}
+</script>
+<style>
+/* AI receptionist. Layout from svc.css. Red = calls that go unanswered,
+   green = the assistant, navy = a person on your team. */
+:root{--hand:#B23A2E;--hand-bg:#FBEDEA;--hand-line:#F0CFC8}
+.cf{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.cf>li{position:relative;display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.75rem;align-items:center}
+.cf>li>i{font-style:normal;width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;font-size:.75rem;font-weight:800;background:var(--green-dark);color:#fff;position:relative;z-index:1}
+.cf>li:not(:last-child)>i::after{content:"";position:absolute;left:50%;top:100%;height:.9rem;border-left:2px solid var(--green-dark)}
+.cf>li>div{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.55rem .75rem}
+.cf b{display:block;font-size:.88rem;color:var(--navy)}
+.cf small{display:block;font-size:.76rem;color:var(--text-muted);margin-top:.05rem;line-height:1.4}
+.cf-br{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem;margin-top:.45rem}
+.cf-br span{font-size:.7rem;font-weight:800;text-align:center;border-radius:7px;padding:.4rem .3rem;line-height:1.25}
+.cf-br .bk{background:#EEF6F0;border:1px solid #CFE6D4;color:var(--green-dark)}
+.cf-br .ms{background:#fff;border:1px solid var(--border);color:var(--navy)}
+.cf-br .tp{background:var(--navy);color:#fff}
+.cf .start>i{background:var(--navy)}
+.band{margin-top:.3rem}
+.band-row{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:.9rem;align-items:center;margin-top:.7rem}
+.band-row>b{font-size:.8rem;color:var(--navy);line-height:1.3}
+.band-row>b small{display:block;font-weight:600;color:var(--text-muted);font-size:.72rem}
+.bar{display:grid;grid-template-columns:8fr 10fr 6fr;height:2.3rem;border-radius:8px;overflow:hidden;border:1px solid var(--border)}
+.bar span{display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:800;text-align:center;line-height:1.2;padding:0 .3rem}
+.bar .off{background:repeating-linear-gradient(135deg,var(--hand-bg) 0 7px,#fff 7px 14px);color:var(--hand)}
+.bar .team{background:var(--navy);color:#fff}
+.bar .ai{background:var(--green-dark);color:#fff}
+.bar .ov{background:linear-gradient(90deg,var(--navy) 0 70%,var(--green-dark) 70%);color:#fff}
+.band-ax{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:.9rem;margin-top:.4rem}
+.band-ax div{display:grid;grid-template-columns:8fr 10fr 6fr;font-size:.62rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--text-faint)}
+.band-ax div span{text-align:center}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.6rem}
+.modes>div{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:1rem 1.1rem}
+.modes h3{font-size:1rem;font-weight:800;color:var(--navy);margin:0 0 .3rem}
+.modes p{margin:0;font-size:.9rem;line-height:1.55;color:var(--text-muted)}
+.rules2{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:1.6rem}
+.rules2>div{background:var(--card-bg);border:1px solid var(--border);border-left:4px solid var(--navy);border-radius:10px;padding:.9rem 1rem}
+.rules2 small{display:block;font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint)}
+.rules2 b{display:block;font-size:.98rem;color:var(--navy);margin:.15rem 0 .3rem}
+.rules2 p{margin:0;font-size:.88rem;line-height:1.5;color:var(--text-muted)}
+.rules2 .urg{border-left-color:var(--hand)}
+.sv-sec.dark .sv-dl dd a{color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.modes,.rules2{grid-template-columns:1fr}.band-row,.band-ax{grid-template-columns:1fr;gap:.35rem}.band-ax>span{display:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="/" class="nav-logo">
+      <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
+    </a>
+    <div class="nav-links">
+      <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
+        <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn is-current">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <a href="/operations"><b>Operations audit and automation</b><span>Any business: workflows, integrations, reporting</span></a>
+          <a href="/ai-receptionist" class="is-current"><b>AI receptionist</b><span>Answers, books and routes inbound calls</span></a>
+          <small class="nav-dd-group">Behavioral health</small>
+          <a href="/behavioral-health"><b>Ops Engine</b><span>Census drafting, billing checks, dashboards</span></a>
+          <a href="/websites"><b>Website design</b><span>Sites a family can act on from a phone</span></a>
+          <a href="/search"><b>SEO</b><span>Google, Maps and AI assistants</span></a>
+          <a href="/admissions"><b>Admissions strategy</b><span>Research, launch planning, measurement</span></a>
+        </div>
+      </div>
+      <a href="/#method" class="nav-text">How we work</a>
+      <a href="/the-ten-second-run" class="nav-text">Case study</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=ai-receptionist&utm_content=nav" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+      <details class="nav-mob">
+        <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+        <div class="nav-mob-panel">
+          <small>Services</small>
+          <a href="/operations" class="sub">Operations audit and automation</a>
+          <a href="/ai-receptionist" class="sub">AI receptionist</a>
+          <small>Behavioral health</small>
+          <a href="/behavioral-health" class="sub">Ops Engine</a>
+          <a href="/websites" class="sub">Website design</a>
+          <a href="/search" class="sub">SEO</a>
+          <a href="/admissions" class="sub">Admissions strategy</a>
+          <a href="/#method">How we work</a>
+          <a href="/the-ten-second-run">Case study</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<header class="sv-hero">
+  <div class="sv-wrap">
+    <div>
+      <p class="sv-eyebrow">AI receptionist · Inbound calls</p>
+      <h1>Calls answered when your team can't. The right ones reach a person.</h1>
+      <p class="sv-lede">An AI receptionist for small and growing businesses. It answers inbound calls, takes messages, qualifies and books, and transfers the calls your rules say a person should take.</p>
+      <p class="sv-body">Built on the voice platform that fits your phone system and calendar, with handoff and failure rules agreed before it answers a single call.</p>
+      <div class="hero-buttons">
+        <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=ai-receptionist&utm_content=hero" target="_blank" rel="noopener" class="hero-cta">Talk through your calls</a>
+        <a href="#flow" class="hero-cta-secondary">How it handles a call</a>
+      </div>
+      <p class="sv-fine">A scoped build for your business. No client deployment yet: this page shows how it is designed.</p>
+    </div>
+    <figure class="sv-fig">
+      <div class="fig-head"><b>One call, start to finish</b><span class="tag ill">Illustrative</span></div>
+      <ol class="cf" aria-label="A call comes in. The assistant answers and says it is automated, understands why the person is calling, then books an appointment, takes a message or transfers to a person. A summary goes to your team.">
+        <li class="start"><i>1</i><div><b>A call comes in</b><small>After hours, or when your line is busy</small></div></li>
+        <li><i>2</i><div><b>It answers and says it is automated</b><small>In your business name, with your greeting</small></div></li>
+        <li><i>3</i><div><b>It finds out why they are calling</b><small>Using the questions you agreed</small>
+          <div class="cf-br"><span class="bk">Books</span><span class="ms">Takes a message</span><span class="tp">Transfers to a person</span></div></div></li>
+        <li><i>4</i><div><b>Your team gets a summary</b><small>Who called, why, and what happened</small></div></li>
+      </ol>
+      <figcaption><span class="fig-n">Fig. 1</span> Green is the assistant; navy is a person on your team.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>01</span><small>The problem</small></div>
+    <div>
+      <h2>The phone rings when nobody can pick up.</h2>
+      <p class="sv-p">After hours, on weekends, in the middle of a job or an appointment, calls go to voicemail. Some people leave a message. Others try someone else, and you never hear from them.</p>
+      <figure class="sv-fig flat sv-gap">
+        <div class="fig-head"><b>Who answers, across a day</b><span class="tag ill">Illustrative</span></div>
+        <div class="band" role="img" aria-label="Today: your team answers during business hours; overnight and early morning calls go to voicemail. With an AI receptionist: the assistant answers overnight and early morning, and can take overflow while your team is busy.">
+          <div class="band-ax"><span></span><div><span>Overnight</span><span>Business hours</span><span>Evening</span></div></div>
+          <div class="band-row"><b>Today<small>Voicemail out of hours</small></b><div class="bar"><span class="off">Voicemail</span><span class="team">Your team</span><span class="off">Voicemail</span></div></div>
+          <div class="band-row"><b>With it<small>Out of hours, plus overflow</small></b><div class="bar"><span class="ai">Assistant</span><span class="ov">Your team · overflow</span><span class="ai">Assistant</span></div></div>
+        </div>
+        <figcaption><span class="fig-n">Fig. 2</span> Red is calls nobody answers live. You choose the hours it covers.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt" id="flow">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>02</span><small>On a call</small></div>
+    <div>
+      <h2>What it does with each kind of call.</h2>
+      <p class="sv-p">You decide the call reasons, the questions it asks, and when a person takes over. These are examples of rules a business might agree.</p>
+      <figure class="sv-fig flat sv-gap">
+        <div class="fig-head"><b>Caller says, it does</b><span class="tag ill">Illustrative</span></div>
+        <table class="sv-table cards">
+          <thead><tr><th>The caller says</th><th>What it does</th><th>What your team sees</th></tr></thead>
+          <tbody>
+            <tr><td class="lead"><b>"I'd like to book a visit."</b></td><td data-label="It does">Asks the fit questions you agreed, offers open times, books</td><td data-label="Team sees">The booking and the answers</td></tr>
+            <tr><td class="lead"><b>"Can someone call me back?"</b></td><td data-label="It does">Takes name, number, reason and a good time to call</td><td data-label="Team sees">A message with the reason</td></tr>
+            <tr><td class="lead"><b>"This is urgent."</b></td><td data-label="It does">Transfers to the on-call number you set</td><td data-label="Team sees">The transfer and a summary</td></tr>
+            <tr><td class="lead"><b>"Am I talking to a real person?"</b></td><td data-label="It does">Says no, and offers to take a message or transfer</td><td data-label="Team sees">What the caller chose</td></tr>
+          </tbody>
+        </table>
+        <figcaption><span class="fig-n">Fig. 3</span> Example rules, not a client's script.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>03</span><small>Coverage</small></div>
+    <div>
+      <h2>Cover the hours you choose.</h2>
+      <div class="modes">
+        <div><h3>After hours only</h3><p>Your team answers during business hours as now. Nights and weekends go to the assistant instead of voicemail.</p></div>
+        <div><h3>After hours, plus overflow</h3><p>The same, and when every line is busy during the day, the call reaches the assistant rather than ringing out.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>04</span><small>Failure rules</small></div>
+    <div>
+      <h2>When it cannot answer.</h2>
+      <p class="sv-p">Agreed in writing before it takes a real call.</p>
+      <div class="rules2">
+        <div><small>It does not know</small><b>It takes a message</b><p>No guessing about prices, policies or availability it was not given. Your team gets the question.</p></div>
+        <div><small>The caller wants a person</small><b>The caller chooses</b><p>A transfer when someone is on call, or a message with a callback time.</p></div>
+        <div class="urg"><small>Urgent or emergency language</small><b>A person, or your instructions</b><p>Routed to the on-call number, or to the emergency instructions you approve.</p></div>
+        <div><small>The platform or line fails</small><b>Back to voicemail</b><p>Calls fall back to your existing voicemail, and the failure is reported to the owner you name.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>05</span><small>Disclosure</small></div>
+    <div>
+      <h2>Honest with callers. Clear about records.</h2>
+      <dl class="sv-dl">
+        <div><dt>It says what it is</dt><dd>Every call starts with a statement that the caller is speaking with an automated assistant.</dd></div>
+        <div><dt>Recording and transcripts</dt><dd>Consent and retention rules differ by state. We set up the disclosure and retention your counsel approves. This is not legal advice.</dd></div>
+        <div><dt>Inbound only</dt><dd>It answers calls to your business. It does not make outbound sales calls.</dd></div>
+        <div><dt>Where the records go</dt><dd>Summaries and bookings go to the calendar, CRM or inbox you choose, and accounts stay in your name.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec dark">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>06</span><small>Healthcare</small></div>
+    <div>
+      <h2>In healthcare, only with a BAA.</h2>
+      <p class="sv-p">Healthcare and behavioral health practices can use it only under these conditions.</p>
+      <dl class="sv-dl">
+        <div><dt>Agreements first</dt><dd>A BAA with us and with the voice platform before any call is answered, plus a qualified service organization agreement where 42 CFR Part 2 applies.</dd></div>
+        <div><dt>Your privacy lead approves</dt><dd>The scripts, what the assistant collects, and where summaries go. It collects the minimum needed to call someone back.</dd></div>
+        <div><dt>Crisis language goes to a person</dt><dd>Or to the crisis instructions you set. It is never the only answer to someone in crisis.</dd></div>
+        <div><dt>Admissions stays live</dt><dd>It does not replace live admissions answering during the hours your ads run. <a href="/admissions">How we approach admissions</a>.</dd></div>
+      </dl>
+      <p class="sv-p sv-gap">This is not legal advice.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>07</span><small>A build</small></div>
+    <div>
+      <h2>How a build runs.</h2>
+      <ol class="sv-steps" style="--n:5">
+        <li><b>Scope the calls</b>The top reasons people call, and what each one needs.</li>
+        <li><b>Agree the rules</b>Greeting, questions, bookings, handoffs and failure rules, in writing.</li>
+        <li><b>Build and test</b>On sample calls, before any real caller hears it.</li>
+        <li><b>Pilot after hours</b>Start with nights and weekends, where a mistake costs the least.</li>
+        <li><b>Review and adjust</b>Read the summaries during the pilot. Support is agreed at handoff.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>08</span><small>Status</small></div>
+    <div>
+      <h2>Where it stands.</h2>
+      <ul class="sv-status">
+        <li><b class="pm-chip pm-design">Designed</b><span>The call flow, coverage modes, failure rules and disclosure on this page.</span></li>
+        <li><b class="pm-chip pm-build">Not yet</b><span>Deployed for a client. When one is live, its results will appear here with the date.</span></li>
+      </ul>
+      <p class="sv-notclaimed"><b>Not claimed:</b> answer rates, bookings, revenue or time saved. Our deployed work is in <a href="/the-ten-second-run">the case study</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec" id="faq">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>09</span><small>Questions</small></div>
+    <div>
+      <h2>What owners ask first.</h2>
+      <div class="faq">
+        <details><summary>Will callers know it is not a person?</summary><p>Yes. It says it is an automated assistant at the start of every call, and if a caller asks, it says so again and offers to take a message or transfer them.</p></details>
+        <details><summary>What happens when it does not know the answer?</summary><p>It does not guess. It takes the caller's name, number and reason and sends your team a summary, or transfers the call if your rules say a person should take it.</p></details>
+        <details><summary>Does it work with my phone system?</summary><p>Usually by forwarding calls to a number the voice platform provides, either after hours or when your line is busy. The platform is chosen per business, and the setup is confirmed during scoping.</p></details>
+        <details><summary>Can it book into my calendar?</summary><p>Where your calendar or booking tool allows it, yes. Which questions it asks before booking, and what it never books, are agreed before it answers a real call.</p></details>
+        <details><summary>Can healthcare practices use it?</summary><p>Only with a BAA in place with us and with the voice platform, and only after your privacy lead approves the scripts and what is collected. Crisis or emergency language goes to a person or the instructions you set. It does not replace live admissions answering during the hours your ads run. This is not legal advice.</p></details>
+        <details><summary>Has it been deployed for a client?</summary><p>Not yet. This page shows how it is designed and how a build runs. When a client deployment is live, its results will appear here with the date.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="section-inner">
+    <h2 class="section-title">Which calls go to voicemail today?</h2>
+    <p class="section-subtitle">Bring your top three call reasons to a free 20-minute call. We will tell you whether an AI receptionist fits, or whether a better voicemail and a callback rule would do.</p>
+    <div class="hero-buttons">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=ai-receptionist&utm_content=final" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
+      <a href="/operations" class="hero-cta-secondary">Operations automation</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-cols">
+      <div><h3>Operations</h3><a href="/operations">Operations audit</a><a href="/ai-receptionist">AI receptionist</a><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a></div>
+      <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=ai-receptionist&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
+      <span>Client identity anonymized. No patient data on this site.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/reveal.js" defer></script>
+<script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
+</body>
+</html>

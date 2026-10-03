@@ -23,6 +23,7 @@
   // 2026-10-02: general operations first, then the behavioral health group.
   const services = [
     { href: '/operations',        label: 'Operations audit and automation', desc: 'Any business: workflows, integrations, reporting' },
+    { href: '/ai-receptionist',   label: 'AI receptionist',         desc: 'Answers, books and routes inbound calls' },
     { group: 'Behavioral health' },
     { href: '/behavioral-health', label: 'Ops Engine',              desc: 'Census drafting, billing checks, dashboards' },
     { href: '/websites',          label: 'Website design',          desc: 'Sites a family can act on from a phone' },
