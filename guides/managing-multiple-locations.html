@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Managing Multiple Locations: What Breaks | Elevate AI Systems</title>
+<meta name="description" content="Managing multiple locations: seven manual workflows that break as a business adds sites, how to spot each one, and what fixing it looks like.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Sunny Binjola">
+<link rel="canonical" href="https://elevateaisystem.com/guides/managing-multiple-locations">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Seven workflows that break at the third location">
+<meta property="og:description" content="Managing multiple locations: seven manual workflows that break as a business adds sites, how to spot each one, and what fixing it looks like.">
+<meta property="og:url" content="https://elevateaisystem.com/guides/managing-multiple-locations">
+<meta property="og:site_name" content="Elevate AI Systems">
+<meta property="og:image" content="https://elevateaisystem.com/managing-multiple-locations-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Seven workflows that break at the third location. A guide by Elevate AI Systems.">
+<meta property="article:published_time" content="2026-10-02">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Seven workflows that break at the third location">
+<meta name="twitter:description" content="Managing multiple locations: seven manual workflows that break as a business adds sites, how to spot each one, and what fixing it looks like.">
+<meta name="twitter:image" content="https://elevateaisystem.com/managing-multiple-locations-og.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/svc.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://elevateaisystem.com/"}, {"@type": "ListItem", "position": 2, "name": "Operations audit and automation", "item": "https://elevateaisystem.com/operations"}, {"@type": "ListItem", "position": 3, "name": "Managing multiple locations", "item": "https://elevateaisystem.com/guides/managing-multiple-locations"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "Seven workflows that break at the third location", "description": "Managing multiple locations: seven manual workflows that break as a business adds sites, how to spot each one, and what fixing it looks like.", "author": {"@type": "Person", "name": "Sunny Binjola", "url": "https://elevateaisystem.com/about"}, "publisher": {"@type": "Organization", "name": "Elevate AI Systems", "url": "https://elevateaisystem.com/"}, "datePublished": "2026-10-02", "dateModified": "2026-10-02", "image": "https://elevateaisystem.com/managing-multiple-locations-og.png", "mainEntityOfPage": "https://elevateaisystem.com/guides/managing-multiple-locations", "about": ["managing multiple locations", "multi-location reporting", "workflow automation"]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the third location really the tipping point?", "acceptedAnswer": {"@type": "Answer", "text": "It is not a law. It is where the arithmetic starts to bite, and where one person usually can no longer hold every site in their head. Some businesses feel it at two locations, others at five."}}, {"@type": "Question", "name": "Do we need new software to manage multiple locations?", "acceptedAnswer": {"@type": "Answer", "text": "Not usually first. Most of these fixes connect the systems you already have, add a shared identifier or a shared template, or change a process. Software comes after the audit, if the evidence supports it."}}, {"@type": "Question", "name": "What should we fix first?", "acceptedAnswer": {"@type": "Answer", "text": "Usually the shared identifier and the shared template, because the roll-up, the checks and the reporting all depend on them. An audit confirms the order for your business."}}, {"@type": "Question", "name": "Does this apply outside healthcare?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The patterns show up wherever several locations feed one set of numbers. Our published examples come from a five-center behavioral health network; results in other industries are not yet published."}}]}
+</script>
+<style>
+/* Multi-location guide. Layout from svc.css. Red = work by hand, green = the fix,
+   dashed = observed at the flagship network. */
+:root{--hand:#B23A2E;--hand-bg:#FBEDEA;--hand-line:#F0CFC8}
+.byline{display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.8rem;color:var(--text-faint);margin:0 0 1.6rem}
+.byline b{color:var(--navy)}
+.pairs{display:grid;gap:.6rem}
+.pr{display:grid;grid-template-columns:5.2rem minmax(0,1fr) 3.4rem;gap:.7rem;align-items:center}
+.pr>b{font-size:.82rem;color:var(--navy)}
+.pr>em{font-style:normal;font-size:.95rem;font-weight:800;color:var(--hand);text-align:right}
+.pr .dots{display:flex;flex-wrap:wrap;gap:.25rem}
+.pr .dots i{width:1.05rem;height:1.05rem;border-radius:4px;background:var(--hand-bg);border:1px solid var(--hand-line)}
+.pr.now .dots i{background:var(--hand);border-color:var(--hand)}
+.pr.now>b{color:var(--hand)}
+.pairs-cap{margin-top:.2rem;font-size:.74rem;color:var(--text-muted)}
+.wf7{list-style:none;margin:1.8rem 0 0;padding:0;display:grid;gap:.8rem;counter-reset:w7}
+.wf7>li{counter-increment:w7;position:relative;background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.05rem 1.2rem 1.05rem 3.6rem}
+.wf7>li::before{content:counter(w7);position:absolute;left:1.1rem;top:1.05rem;width:1.8rem;height:1.8rem;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-size:.78rem;font-weight:800}
+.wf7 h3{font-size:1.05rem;font-weight:800;color:var(--navy);margin:.15rem 0 .7rem;letter-spacing:-.01em}
+.w3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+.w3>div{border-radius:9px;padding:.6rem .7rem;font-size:.85rem;line-height:1.5}
+.w3 small{display:block;font-size:.58rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.2rem}
+.w3 .sy{background:var(--bg);border:1px solid var(--border);color:var(--text)}
+.w3 .sy small{color:var(--text-faint)}
+.w3 .br{background:var(--hand-bg);border:1px solid var(--hand-line);color:#7A2A20}
+.w3 .br small{color:var(--hand)}
+.w3 .fx{background:#EEF6F0;border:1px solid #CFE6D4;color:var(--text)}
+.w3 .fx small{color:var(--green-dark)}
+.wf7 .ob{margin-top:.6rem;font-size:.82rem;line-height:1.5;color:var(--text-muted);border:1px dashed #C9C9C0;border-radius:8px;padding:.5rem .65rem}
+.wf7 .ob b{font-size:.58rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);margin-right:.4rem}
+.selfck{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}
+.selfck li{position:relative;padding:.75rem 0 .75rem 1.9rem;border-top:1px solid var(--border);font-size:.92rem;line-height:1.5;color:var(--text)}
+.selfck li::before{content:"";position:absolute;left:0;top:1rem;width:1rem;height:1rem;border:1.5px solid var(--navy);border-radius:4px}
+.selfck-note{margin-top:1rem;font-size:.92rem;color:var(--text-muted)}
+.grow2{display:grid;gap:.7rem}
+.g2{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:1rem;align-items:center}
+.g2>b{font-size:.84rem;color:var(--navy);line-height:1.3}
+.g2>b small{display:block;font-size:.72rem;font-weight:600;color:var(--text-muted)}
+.g2 .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.45rem}
+.g2 .man{background:var(--hand-bg);border:1px solid var(--hand-line);color:#9A2A20;border-radius:8px;font-size:.72rem;font-weight:700;text-align:center;padding:.55rem .3rem}
+.g2 .rules{grid-column:1/-1;background:var(--green-dark);color:#fff;border-radius:8px;font-size:.78rem;font-weight:800;text-align:center;padding:.5rem}
+.g2 .cfg{background:var(--card-bg);border:1px solid var(--navy);color:var(--navy);border-radius:6px;font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:.3rem}
+@media(max-width:860px){.w3{grid-template-columns:1fr}.selfck{grid-template-columns:1fr}}
+@media(max-width:560px){.wf7>li{padding:1rem 1rem 1rem 1rem}.wf7>li::before{position:static;margin-bottom:.4rem}.g2{grid-template-columns:1fr;gap:.4rem}.g2 .row{grid-template-columns:1fr 1fr}.pr{grid-template-columns:4.6rem minmax(0,1fr) 2.6rem}}
+@media print{.nav,.footer,.cta-band,.hero-buttons{display:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="/" class="nav-logo">
+      <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
+    </a>
+    <div class="nav-links">
+      <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
+        <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <a href="/operations"><b>Operations audit and automation</b><span>Any business: workflows, integrations, reporting</span></a>
+          <a href="/ai-receptionist"><b>AI receptionist</b><span>Answers, books and routes inbound calls</span></a>
+          <small class="nav-dd-group">Behavioral health</small>
+          <a href="/behavioral-health"><b>Ops Engine</b><span>Census drafting, billing checks, dashboards</span></a>
+          <a href="/websites"><b>Website design</b><span>Sites a family can act on from a phone</span></a>
+          <a href="/search"><b>SEO</b><span>Google, Maps and AI assistants</span></a>
+          <a href="/admissions"><b>Admissions strategy</b><span>Research, launch planning, measurement</span></a>
+        </div>
+      </div>
+      <a href="/#method" class="nav-text">How we work</a>
+      <a href="/the-ten-second-run" class="nav-text">Case study</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=managing-multiple-locations-guide&utm_content=nav" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+      <details class="nav-mob">
+        <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+        <div class="nav-mob-panel">
+          <small>Services</small>
+          <a href="/operations" class="sub">Operations audit and automation</a>
+          <a href="/ai-receptionist" class="sub">AI receptionist</a>
+          <small>Behavioral health</small>
+          <a href="/behavioral-health" class="sub">Ops Engine</a>
+          <a href="/websites" class="sub">Website design</a>
+          <a href="/search" class="sub">SEO</a>
+          <a href="/admissions" class="sub">Admissions strategy</a>
+          <a href="/#method">How we work</a>
+          <a href="/the-ten-second-run">Case study</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<header class="sv-hero">
+  <div class="sv-wrap">
+    <div>
+      <p class="sv-eyebrow">Guide · Managing multiple locations</p>
+      <h1>Seven workflows that break at the third location.</h1>
+      <p class="sv-lede">Two locations can run on one person who knows how everything fits together. By the third, the same manual work starts failing in predictable places. Here are seven, how to spot each one, and what fixing it looks like.</p>
+      <p class="byline"><span>By <b>Sunny Binjola</b></span><span>October 2, 2026</span><span>From our own work</span></p>
+      <p class="sv-body">Every example labelled observed comes from our flagship engagement, a five-center behavioral health network. The rest is the pattern, not a measured result.</p>
+      <div class="hero-buttons">
+        <a href="#seven" class="hero-cta">See the seven</a>
+        <a href="#selfcheck" class="hero-cta-secondary">Check your business</a>
+      </div>
+    </div>
+    <figure class="sv-fig">
+      <div class="fig-head"><b>Pairs of sites whose numbers must agree</b><span class="tag ill">Arithmetic</span></div>
+      <div class="pairs" role="img" aria-label="Two sites make one pair to keep consistent, three sites make three, four make six, and five make ten."><div class="pr"><b>2 sites</b><span class="dots"><i></i></span><em>1</em></div><div class="pr now"><b>3 sites</b><span class="dots"><i></i><i></i><i></i></span><em>3</em></div><div class="pr"><b>4 sites</b><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i></span><em>6</em></div><div class="pr"><b>5 sites</b><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><em>10</em></div></div>
+      <figcaption><span class="fig-n">Fig. 1</span> Arithmetic, not a measurement: every pair of sites that should match is one more comparison someone makes by hand. The third site triples it.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="sv-sec alt" id="seven" style="scroll-margin-top:80px">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>01</span><small>The seven</small></div>
+    <div>
+      <h2>Where the work breaks, and what fixes it.</h2>
+      <p class="sv-p">Each one is a normal way to run one or two sites. It stops working as sites are added.</p>
+      <ol class="wf7"><li><h3>Numbers retyped between systems</h3><div class="w3"><div class="sy"><small>You notice</small>Someone copies the same figures from one system into another every week.</div><div class="br"><small>Why it breaks with more sites</small>Each site adds another set of figures to copy, and the work grows with every opening.</div><div class="fx"><small>What fixing it looks like</small>Connect the sources and draft the output automatically; a person reviews what disagrees.</div></div><p class="ob"><b>Observed at the network</b>Attendance was retyped into the billing census, more than a day a week (as described by the client).</p></li><li><h3>Every site keeps its own spreadsheet</h3><div class="w3"><div class="sy"><small>You notice</small>Each location tracks the same thing in its own format, with its own columns and habits.</div><div class="br"><small>Why it breaks with more sites</small>Rolling up three formats means translating three times, and any change at one site breaks the roll-up.</div><div class="fx"><small>What fixing it looks like</small>One shared template, with each site&#x27;s differences held as settings rather than separate files.</div></div><p class="ob"><b>Observed at the network</b>Each site kept its own attendance log. Three outpatient sites now run on one shared census template; the fourth is moving onto it.</p></li><li><h3>No shared ID across systems</h3><div class="w3"><div class="sy"><small>You notice</small>Matching the same customer, patient or order across systems depends on names or memory.</div><div class="br"><small>Why it breaks with more sites</small>More sites means more people with similar names, and more records nobody can match with confidence.</div><div class="fx"><small>What fixing it looks like</small>Add a shared record number at the source, so every system can match on it.</div></div><p class="ob"><b>Observed at the network</b>The attendance logs carried names but no record number. One added column closed that class of error.</p></li><li><h3>The roll-up rebuilt by hand</h3><div class="w3"><div class="sy"><small>You notice</small>Leadership numbers come from someone assembling every site&#x27;s data into one report.</div><div class="br"><small>Why it breaks with more sites</small>The report waits on the slowest site, and nobody sees all sites side by side on the same day.</div><div class="fx"><small>What fixing it looks like</small>A scheduled roll-up that shows each site together and how fresh each number is.</div></div><p class="ob"><b>Observed at the network</b>Nobody had looked at all the centers in one file on the same day.</p></li><li><h3>Exceptions found in a meeting</h3><div class="w3"><div class="sy"><small>You notice</small>Discrepancies surface when people sit together and compare notes.</div><div class="br"><small>Why it breaks with more sites</small>The meeting grows with every site, and problems are found days after they happen.</div><div class="fx"><small>What fixing it looks like</small>Checks that flag exceptions as the data arrives; a person reviews only what was flagged.</div></div><p class="ob"><b>Observed at the network</b>Seven people met on Monday and Tuesday to find discrepancies out loud (as described by the client).</p></li><li><h3>Logins and access per location</h3><div class="w3"><div class="sy"><small>You notice</small>Each site has its own system account, export and password.</div><div class="br"><small>Why it breaks with more sites</small>Access sprawls, credentials live with individuals, and nobody knows who can see what.</div><div class="fx"><small>What fixing it looks like</small>A list of every source with its owner, read-only access where possible, and a plan for when someone leaves.</div></div><p class="ob"><b>Observed at the network</b>Four separate EMR instances, each needing its own credentials for a read-only connection.</p></li><li><h3>Each location&#x27;s pages and listings</h3><div class="w3"><div class="sy"><small>You notice</small>Every site has web pages, a map listing and a phone number to keep current.</div><div class="br"><small>Why it breaks with more sites</small>Pages and listings drift out of date, and new location pages get published without anything linking to them.</div><div class="fx"><small>What fixing it looks like</small>One identity per location, linked from the main site and checked on a schedule.</div></div><p class="ob"><b>Observed at the network</b>51 location pages that nothing linked to, found in a technical audit. A technical finding, not a measured traffic loss.</p></li></ol>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec" id="selfcheck" style="scroll-margin-top:80px">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>02</span><small>Self-check</small></div>
+    <div>
+      <h2>Which of these does your business have?</h2>
+      <p class="sv-p">Print it, or go through it with whoever runs operations.</p>
+      <ul class="selfck">
+        <li>Someone copies figures between two systems every week</li>
+        <li>Each location tracks the same thing in its own format</li>
+        <li>Records are matched by name rather than a shared number</li>
+        <li>Leadership numbers are assembled by hand from every site</li>
+        <li>Discrepancies come up in a standing meeting</li>
+        <li>Nobody has a full list of logins and who holds them</li>
+        <li>Location pages or listings are out of date or unlinked</li>
+      </ul>
+      <p class="selfck-note">If you ticked two or more, look at those before the next location opens.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>03</span><small>The fix</small></div>
+    <div>
+      <h2>Each new location should add a setting, not a copy.</h2>
+      <p class="sv-p">The common thread in all seven fixes: shared rules, a shared identifier, and a roll-up that runs on its own, so a new site is configured rather than rebuilt.</p>
+      <figure class="sv-fig flat sv-gap">
+        <div class="fig-head"><b>Four sites, two ways to grow</b><span class="tag ill">Illustrative</span></div>
+        <div class="grow2" role="img" aria-label="By hand, each of four sites carries its own copy of the weekly work. Connected, one set of rules runs for every site and each site adds a configuration.">
+          <div class="g2"><b>By hand<small>Each site adds a copy</small></b><div class="row"><span class="man">Copy, retype, reconcile</span><span class="man">Copy, retype, reconcile</span><span class="man">Copy, retype, reconcile</span><span class="man">Copy, retype, reconcile</span></div></div>
+          <div class="g2"><b>Connected<small>Each site adds a setting</small></b><div class="row"><span class="rules">One set of rules and checks</span><span class="cfg">Config</span><span class="cfg">Config</span><span class="cfg">Config</span><span class="cfg">Config</span></div></div>
+        </div>
+        <figcaption><span class="fig-n">Fig. 2</span> At our flagship client, three outpatient sites run on one shared census template, and the fourth is moving onto it.</figcaption>
+      </figure>
+      <p class="sv-p sv-gap">Where to start, and in what order, is what an audit decides. <a href="/guides/automation-audit">The automation audit checklist</a> · <a href="/operations">Operations audit and automation</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>04</span><small>Questions</small></div>
+    <div>
+      <h2>What owners ask about multiple locations.</h2>
+      <div class="faq">
+        <details><summary>Is the third location really the tipping point?</summary><p>It is not a law. It is where the arithmetic starts to bite, and where one person usually can no longer hold every site in their head. Some businesses feel it at two locations, others at five.</p></details>
+        <details><summary>Do we need new software to manage multiple locations?</summary><p>Not usually first. Most of these fixes connect the systems you already have, add a shared identifier or a shared template, or change a process. Software comes after the audit, if the evidence supports it.</p></details>
+        <details><summary>What should we fix first?</summary><p>Usually the shared identifier and the shared template, because the roll-up, the checks and the reporting all depend on them. An audit confirms the order for your business.</p></details>
+        <details><summary>Does this apply outside healthcare?</summary><p>Yes. The patterns show up wherever several locations feed one set of numbers. Our published examples come from a five-center behavioral health network; results in other industries are not yet published.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="section-inner">
+    <h2 class="section-title">Opening another location soon?</h2>
+    <p class="section-subtitle">Bring the one workflow you dread copying to the next site to a free 20-minute call. We will tell you what we would look at first.</p>
+    <div class="hero-buttons">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=managing-multiple-locations&utm_content=final" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
+      <a href="/the-ten-second-run" class="hero-cta-secondary">Read the case study</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-cols">
+      <div><h3>Operations</h3><a href="/operations">Operations audit</a><a href="/ai-receptionist">AI receptionist</a><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a><a href="/guides/automation-audit">Automation audit checklist</a><a href="/guides/managing-multiple-locations">Managing multiple locations</a></div>
+      <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=managing-multiple-locations-guide&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
+      <span>Client identity anonymized. No patient data on this site.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/reveal.js" defer></script>
+<script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
+</body>
+</html>
