@@ -44,7 +44,7 @@
 }
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who is this work best suited for?", "acceptedAnswer": {"@type": "Answer", "text": "Owners and operators of growing businesses whose people, systems and reporting have stopped keeping up, especially companies with several locations or business units. Behavioral health is our deepest vertical: there we also build websites, search and admissions measurement."}}, {"@type": "Question", "name": "Is this only for behavioral health?", "acceptedAnswer": {"@type": "Answer", "text": "No. The method is the same in any business: audit how the work runs and find the leaks, prioritize what is worth fixing, build and verify the fix, and keep it working. Our flagship and most detailed proof comes from a five-center behavioral health network; results in other industries are not yet published."}}, {"@type": "Question", "name": "Do we need to replace our existing systems?", "acceptedAnswer": {"@type": "Answer", "text": "No. The work runs around the systems you already have, such as your EMR or ERP, accounting, CRM and spreadsheets. Where a system has an API we read it; where it does not, we work from exports. We read rather than write wherever we can, and approval requirements are agreed for each workflow. In healthcare, a person approves every billing line."}}, {"@type": "Question", "name": "What is already running, and what is still being developed?", "acceptedAnswer": {"@type": "Answer", "text": "At a five-center behavioral health network: billing census automation on three of four outpatient sites, and every center's census read from the EMR each morning, read-only, with the daily census and clinical outcome boards rebuilt each morning and an executive view published to leadership. A website for the network's next center is in build. Search and admissions work is prepared, and the admissions measurement has been tested on invented data only. No recovered-revenue figure is claimed."}}, {"@type": "Question", "name": "How does an engagement start?", "acceptedAnswer": {"@type": "Answer", "text": "With a free 20-minute call about one problem. If there is a fit, the first paid step is usually an operations audit of two to three weeks, quoted flat and credited toward any build. Deliverables, price and responsibilities are agreed before paid work begins."}}, {"@type": "Question", "name": "Where does sensitive data go?", "acceptedAnswer": {"@type": "Answer", "text": "Where sensitive data is processed, who can access it and what leaves your systems are agreed in writing before any of it is touched. In healthcare, a BAA is signed first, plus a qualified service organization agreement where 42 CFR Part 2 applies. Nothing goes to an ad platform, and no outside AI service works on records without a written agreement with you."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this only for behavioral health?", "acceptedAnswer": {"@type": "Answer", "text": "No. The method is the same in any business: audit how the work runs and find the leaks, prioritize what is worth fixing, build and verify the fix, and keep it working. Our flagship and most detailed proof comes from a five-center behavioral health network; results in other industries are not yet published."}}, {"@type": "Question", "name": "Do we need to replace our existing systems?", "acceptedAnswer": {"@type": "Answer", "text": "No. The work runs around the systems you already have, such as your EMR or ERP, accounting, CRM and spreadsheets. Where a system has an API we read it; where it does not, we work from exports. We read rather than write wherever we can, and approval requirements are agreed for each workflow. In healthcare, a person approves every billing line."}}, {"@type": "Question", "name": "How does an engagement start?", "acceptedAnswer": {"@type": "Answer", "text": "With a free 20-minute call about one problem. If there is a fit, the first paid step is usually an operations audit of two to three weeks, quoted flat and credited toward any build. Deliverables, price and responsibilities are agreed before paid work begins."}}]}
 </script>
 <!-- Organization + Service Schema -->
 <script type="application/ld+json">
@@ -350,22 +350,6 @@ html{scroll-behavior:smooth}
 
 /* 1. The problem: information in three places, one person carrying it */
 .hm-scatter{margin:2.6rem 0 0}
-.sc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,.9fr);column-gap:3.2rem;row-gap:.7rem}
-.sc-h{font-size:.62rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--text-faint)}
-.sc-src{display:grid;gap:.6rem}
-.sc-s,.sc-o{position:relative;background:var(--card-bg);border:1px solid var(--border);border-radius:10px;padding:.75rem 1rem}
-.sc-s b,.sc-o b{display:block;font-size:.95rem;color:var(--navy)}
-.sc-s small,.sc-o small{display:block;font-size:.8rem;color:var(--text-muted);margin-top:.1rem;line-height:1.4}
-.sc-s::after{content:"";position:absolute;left:100%;top:50%;width:3.2rem;border-top:2px dashed var(--hand)}
-.sc-who{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:.75rem;background:var(--hand-bg);border:1px solid var(--hand-line);border-radius:14px;padding:1.2rem 1rem}
-.sc-who b{font-size:1rem;color:var(--hand)}
-.sc-loop{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem}
-.sc-loop li{font-size:.72rem;font-weight:800;letter-spacing:.04em;color:#fff;background:var(--hand);border-radius:99px;padding:.3rem .7rem}
-.sc-who small{font-size:.78rem;color:#7A2A20}
-.sc-out{align-self:center;position:relative}
-.sc-o{border-style:dashed;border-color:#C9C9C0}
-.sc-o::before{content:"";position:absolute;right:100%;top:50%;width:3.2rem;border-top:2px dashed var(--hand)}
-.sc-o::after{content:"";position:absolute;left:-8px;top:50%;margin-top:-5px;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--hand)}
 .hm-scatter figcaption{margin-top:1rem;font-size:.78rem;color:var(--text-muted)}
 .hm-sits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 2rem;margin-top:2.8rem}
 .hm-sits>div{border-top:2px solid var(--navy);padding-top:1rem}
@@ -375,16 +359,6 @@ html{scroll-behavior:smooth}
 .hm-jump:hover{color:var(--navy)}
 
 /* 2. How we work: one connected flow, then three examples */
-.hm-flow{margin-top:2.6rem}
-.hm-flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.2rem;position:relative}
-.hm-flow ol::before{content:"";position:absolute;left:10%;right:10%;top:1.35rem;height:3px;background:var(--green-dark);border-radius:2px}
-.hm-flow li{position:relative;text-align:center}
-.hm-flow li i{position:relative;z-index:1;display:grid;place-items:center;width:2.7rem;height:2.7rem;margin:0 auto .7rem;border-radius:50%;background:var(--card-bg);border:3px solid var(--green-dark);font-style:normal;font-weight:800;font-size:.8rem;color:var(--green-dark)}
-.hm-flow li.you i{background:var(--navy);border-color:var(--navy);color:#fff}
-.hm-flow li b{display:block;font-size:.95rem;color:var(--navy)}
-.hm-flow li small{display:block;font-size:.8rem;line-height:1.4;color:var(--text-muted);margin-top:.2rem}
-.hm-flow .back{margin:1.1rem 10% 0;height:1.1rem;border:2px dashed var(--green-dark);border-top:0;border-radius:0 0 14px 14px;position:relative}
-.hm-flow .back span{position:absolute;left:50%;bottom:-.72rem;transform:translateX(-50%);background:var(--bg-alt);padding:0 .7rem;font-size:.78rem;font-weight:700;color:var(--green-dark);white-space:nowrap}
 .hm-ex{margin-top:3.6rem;scroll-margin-top:90px}
 .hm-ex h3{font-size:1.25rem;font-weight:800;letter-spacing:-.02em;color:var(--navy);margin:0 0 .8rem}
 .hm-tablist{display:flex;gap:1.8rem;border-bottom:1px solid var(--border);overflow-x:auto;scrollbar-width:none}
@@ -398,7 +372,7 @@ html{scroll-behavior:smooth}
 .hm-what{margin:0}
 .hm-what dt{font-size:.62rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--text-faint);margin:0 0 .3rem}
 .hm-what dd{margin:0 0 1.3rem;font-size:.98rem;line-height:1.6;color:var(--text)}
-.hm-st{display:block;font-size:.84rem;line-height:1.5;color:var(--text-muted);padding:.6rem .85rem;border-radius:9px;border:1px solid var(--border);background:var(--card-bg)}
+.hm-st{display:block;text-align:left;font-size:.84rem;line-height:1.5;color:var(--text-muted);padding:.6rem .85rem;border-radius:9px;border:1px solid var(--border);background:var(--card-bg)}
 .hm-st b{display:block;font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
 .hm-st.run b{color:var(--green-dark)}
 .hm-st.scope b{color:var(--navy)}
@@ -460,6 +434,114 @@ html{scroll-behavior:smooth}
 .hm-support{margin-top:1.6rem;font-size:.92rem;line-height:1.6;color:var(--text-muted)}
 .hm-support a{margin-left:.2rem;white-space:nowrap}
 
+
+/* ===== Visual pass 2026-10-02 (Astra review 6) ===== */
+/* Before/after workflow: the same sources in the same place; the middle and the output change */
+.wf-fig{margin:2.4rem 0 0;background:var(--card-bg);border:1px solid var(--border);border-radius:16px;padding:1.3rem 1.4rem 1.1rem}
+.wf-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.wf-top b{font-size:.95rem;color:var(--navy)}
+.wf-tog{display:inline-flex;background:var(--bg-alt);border:1px solid var(--border);border-radius:99px;padding:3px}
+.wf-tog button{font:inherit;font-size:.8rem;font-weight:700;color:var(--text-muted);background:none;border:0;border-radius:99px;padding:.4rem 1rem;cursor:pointer}
+.wf-tog button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.wf-tog button:focus-visible{outline:2px solid var(--green-dark);outline-offset:2px}
+.wf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:2.4rem;row-gap:.6rem}
+.wf-h{font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint)}
+.wf-src{display:grid;gap:.55rem}
+.wf-s{position:relative;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.7rem .9rem}
+.wf-s b{display:block;font-size:.92rem;color:var(--navy)}
+.wf-s small{display:block;font-size:.76rem;color:var(--text-muted);margin-top:.1rem;line-height:1.35}
+.wf-s::after{content:"";position:absolute;left:100%;top:50%;width:2.4rem;border-top:2px dashed var(--hand)}
+.wf-st{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.55rem;border-radius:12px;padding:1rem .9rem;text-align:center;transition:background .25s,border-color .25s,color .25s}
+.wf-st b{display:block;font-size:.95rem;line-height:1.3}
+.wf-st small{display:block;font-size:.76rem;line-height:1.4;margin-top:.15rem}
+.wf-st.c3,.wf-st.c4{align-self:center}
+.wf-st.c3::before,.wf-st.c4::before{content:"";position:absolute;right:100%;top:50%;width:2.4rem;border-top:2px dashed var(--hand)}
+.wf-st.c3::after,.wf-st.c4::after{content:"";position:absolute;left:-8px;top:50%;margin-top:-5px;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--hand)}
+.wf-loop{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem}
+.wf-loop li{font-size:.68rem;font-weight:800;color:#fff;background:var(--hand);border-radius:99px;padding:.25rem .6rem}
+.wf-fig figcaption{margin-top:1.1rem;padding-top:.8rem;border-top:1px solid var(--border);font-size:.8rem;line-height:1.5;color:var(--text-muted)}
+.wf-fig figcaption a{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-decoration-thickness:2px;text-underline-offset:3px}
+.wf-fig.is-before .va,.wf-fig.is-after .vb{display:none}
+/* before: work done by hand */
+.is-before .c2{background:var(--hand-bg);border:1px solid var(--hand-line);color:var(--hand)}
+.is-before .c2 small{color:#7A2A20}
+.is-before .c3{background:#fff;border:1px solid var(--hand-line);color:var(--hand)}
+.is-before .c3 small{color:#7A2A20}
+.is-before .c4{background:var(--bg);border:1px dashed #C9C9C0;color:var(--text-muted)}
+.is-before .c4 b{color:var(--navy)}
+/* after: connected flow, a person decides */
+.is-after .wf-s::after,.is-after .c3::before,.is-after .c4::before{border-top-style:solid;border-top-color:var(--green-dark)}
+.is-after .c3::after,.is-after .c4::after{border-left-color:var(--green-dark)}
+.is-after .c2{background:var(--green-dark);border:1px solid var(--green-dark);color:#fff}
+.is-after .c2 small{color:rgba(255,255,255,.75)}
+.is-after .c3{background:var(--navy);border:1px solid var(--navy);color:#fff}
+.is-after .c3 small{color:rgba(255,255,255,.7)}
+.is-after .c4{background:#EEF6F0;border:2px solid var(--green-dark);color:var(--navy)}
+.is-after .c4 small{color:var(--text-muted)}
+
+/* Tabs carry an outcome line */
+.hm-tablist button{text-align:left}
+.hm-tablist button small{display:block;font-size:.74rem;font-weight:600;color:var(--text-faint);margin-top:.1rem}
+.hm-tablist button[aria-selected="true"] small{color:var(--green-dark)}
+.hm-panel{scroll-margin-top:170px}
+.hm-lead{font-size:1rem;line-height:1.65;color:var(--text);margin:0 0 1.2rem}
+
+/* Change card (research) */
+.chg{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-bottom:.8rem}
+.chg>div{border-radius:9px;padding:.6rem .75rem;border:1px solid var(--border);background:var(--bg)}
+.chg small,.chg-row small{display:block;font-size:.58rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-faint);margin-bottom:.15rem}
+.chg b{font-size:.9rem;color:var(--navy)}
+.chg .now{border-color:var(--navy)}
+.chg-det{grid-column:1/-1;background:#EEF6F0!important;border-color:#CFE6D4!important}
+.chg-det b{color:var(--green-dark)}
+.chg-row{padding:.5rem 0;border-top:1px solid var(--border);font-size:.86rem;line-height:1.45;color:var(--text)}
+.chg-row.interp small{color:var(--navy)}
+.chg-row.interp{background:repeating-linear-gradient(135deg,transparent 0 8px,rgba(10,15,28,.025) 8px 16px)}
+
+/* Inspectable exception (automation) */
+.xl li.open{display:block}
+.xl-q{display:flex;flex-wrap:wrap;gap:.3rem .9rem;align-items:center}
+.xl-q span b{color:var(--navy)}
+.xl-diff{font-weight:800;color:var(--hand)}
+.xl-btn{font:inherit;font-size:.74rem;font-weight:800;color:#fff;background:var(--navy);border:0;border-radius:7px;padding:.35rem .7rem;cursor:pointer;margin-left:auto}
+.xl-btn:focus-visible,.xl-dec button:focus-visible{outline:2px solid var(--green-dark);outline-offset:2px}
+.xl-detail{margin-top:.7rem;display:grid;grid-template-columns:1fr 1fr;gap:.45rem}
+.xl-detail[hidden]{display:none}
+.xl-rec{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.5rem .6rem;font-size:.8rem;line-height:1.45;color:var(--text-muted)}
+.xl-rec small{display:block;font-size:.58rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-faint)}
+.xl-rec b{color:var(--navy)}
+.xl-dec{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.xl-dec button{font:inherit;font-size:.76rem;font-weight:700;color:var(--navy);background:#fff;border:1px solid var(--border);border-radius:7px;padding:.35rem .65rem;cursor:pointer}
+.xl-dec button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.xl-out{grid-column:1/-1;font-size:.78rem;line-height:1.45;color:var(--green-dark);font-weight:700;min-height:1.1rem}
+.xl-out i{font-style:normal;font-weight:600;color:var(--text-muted)}
+
+/* Analytics: performance, direction and freshness */
+.wk td.up{color:var(--green-dark);font-weight:700}
+.wk td.dn{color:var(--hand);font-weight:700}
+.wk td.na{color:var(--text-faint)}
+.wk-def{margin:.7rem 0 0;font-size:.74rem;line-height:1.45;color:var(--text-muted)}
+
+/* What we agree to measure */
+.hm-meas{margin-top:2.6rem;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:1.6rem;align-items:center;background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem}
+.hm-meas p{margin:0;font-size:.98rem;line-height:1.6;color:var(--text)}
+.hm-meas p b{color:var(--navy)}
+.hm-meas ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.45rem}
+.hm-meas li{font-size:.84rem;font-weight:700;color:var(--navy);border:1px solid var(--border);border-left:3px solid var(--green-dark);border-radius:8px;padding:.5rem .7rem;background:var(--bg)}
+
+@media(max-width:860px){.hm-meas{grid-template-columns:1fr}}
+@media(max-width:760px){
+  .wf{grid-template-columns:1fr;row-gap:0}
+  .wf-h{display:none}
+  .wf-s::after,.wf-st.c3::after,.wf-st.c4::after{display:none}
+  .wf-st{margin-top:1.6rem}
+  .wf-st::before,.wf-st.c3::before,.wf-st.c4::before{content:"";position:absolute;left:50%;right:auto;top:-1.6rem;width:0;height:1.6rem;border-top:0!important;border-left:2px dashed var(--hand)}
+  .is-after .wf-st::before{border-left:2px solid var(--green-dark)}
+  .wf-st.c3,.wf-st.c4{align-self:stretch}
+  .chg{grid-template-columns:1fr}
+  .xl-detail{grid-template-columns:1fr}
+}
+@media(max-width:480px){.hm-meas ul{grid-template-columns:1fr}}
 @media(max-width:960px){.hm-ev{grid-template-columns:1fr;gap:2rem}}
 @media(max-width:900px){
   .hm-sits{grid-template-columns:1fr;gap:1.4rem}
@@ -468,18 +550,6 @@ html{scroll-behavior:smooth}
   .hm-acc .founder-frame{max-width:300px}
 }
 @media(max-width:760px){
-  .sc-grid{grid-template-columns:1fr;row-gap:0}
-  .sc-h{display:none}
-  .sc-s::after,.sc-o::before,.sc-o::after{display:none}
-  .sc-who{margin:1.8rem 0;position:relative}
-  .sc-who::before,.sc-out::before{content:"";position:absolute;left:50%;top:-1.8rem;height:1.8rem;border-left:2px dashed var(--hand)}
-  .hm-flow ol{grid-template-columns:1fr;gap:1rem}
-  .hm-flow ol::before{left:1.3rem;right:auto;top:1.3rem;bottom:1.3rem;width:3px;height:auto}
-  .hm-flow li{display:grid;grid-template-columns:2.7rem minmax(0,1fr);gap:.9rem;text-align:left;align-items:center}
-  .hm-flow li i{margin:0}
-  .hm-flow li small{margin-top:.1rem}
-  .hm-flow .back{margin:1rem 0 0;height:auto;border:0;padding-left:3.6rem}
-  .hm-flow .back span{position:static;transform:none;padding:0;background:none;white-space:normal}
   .hm-tablist{gap:0 1.2rem;flex-wrap:wrap;overflow:visible}
   .hm-tablist button{font-size:.88rem}
 }
@@ -496,7 +566,7 @@ html{scroll-behavior:smooth}
 <link rel="stylesheet" href="/assets/tw-index.css">
 </head>
 <body>
-<script src="navbar.js?v=20260902" defer></script>
+<script src="navbar.js?v=20261002" defer></script>
 
 
 <main id="main-content">
@@ -519,119 +589,127 @@ html{scroll-behavior:smooth}
     <p class="section-label reveal">The problem</p>
     <h2 class="section-title reveal">Your business grew. Your systems did not.</h2>
     <p class="section-subtitle reveal">Customers, competitors and daily operations keep moving. The information sits across software, spreadsheets, websites and people's heads. Your team spends its time collecting it before anyone can act.</p>
-    <figure class="hm-scatter reveal">
-      <div class="sc-grid" role="img" aria-label="Information sits in three places: your software, spreadsheets, and the outside world. One person collects, compares, chases and rebuilds it by hand, every week. Leadership gets an update that is late, partial and not fully trusted.">
-        <span class="sc-h">Where the information sits</span>
-        <span class="sc-h">Who connects it today</span>
-        <span class="sc-h">What leadership gets</span>
-        <div class="sc-src">
-          <div class="sc-s"><b>Your software</b><small>Records, orders, scheduling, accounting</small></div>
-          <div class="sc-s"><b>Spreadsheets</b><small>One per team or location</small></div>
-          <div class="sc-s"><b>The outside world</b><small>Competitors, markets, websites</small></div>
+    <figure class="wf-fig is-before reveal">
+      <div class="wf-top"><b>How the work moves today</b><span class="hm-tg">Illustrative</span></div>
+      <div class="wf" role="img" aria-label="Before: information in your software, spreadsheets and the outside world is collected, compared, chased and rebuilt by one person, then the team assembles the report by hand, and leadership gets an update that is late, partial and not fully trusted." data-before="Before: information in your software, spreadsheets and the outside world is collected, compared, chased and rebuilt by one person, then the team assembles the report by hand, and leadership gets an update that is late, partial and not fully trusted." data-after="After: the same sources are collected on a schedule and checked against agreed rules, your team reviews only the exceptions and findings, and leadership gets a current brief, prepared work or a dashboard.">
+        <span class="wf-h">Sources</span><span class="wf-h">Collect and check</span><span class="wf-h">Prepare and review</span><span class="wf-h">What leadership gets</span>
+        <div class="wf-src">
+          <div class="wf-s"><b>Your software</b><small>Records, orders, scheduling, accounting</small></div>
+          <div class="wf-s"><b>Spreadsheets</b><small>One per team or location</small></div>
+          <div class="wf-s"><b>The outside world</b><small>Competitors, markets, websites</small></div>
         </div>
-        <div class="sc-who">
-          <b>One person, by hand</b>
-          <ol class="sc-loop"><li>Collect</li><li>Compare</li><li>Chase</li><li>Rebuild</li></ol>
-          <small>Every week, again</small>
-        </div>
-        <div class="sc-out"><div class="sc-o"><b>An update</b><small>Late, partial, and not fully trusted</small></div></div>
+        <div class="wf-st c2"><span class="vb"><b>One person, by hand</b><ul class="wf-loop"><li>Collect</li><li>Compare</li><li>Chase</li><li>Rebuild</li></ul><small>Every week, again</small></span><span class="va"><b>Scheduled collection and agreed checks</b><small>On a schedule, against your rules</small></span></div>
+        <div class="wf-st c3"><span class="vb"><b>The team assembles the report</b><small>From whatever arrived in time</small></span><span class="va"><b>Your team reviews exceptions and findings</b><small>A person decides</small></span></div>
+        <div class="wf-st c4"><span class="vb"><b>An update</b><small>Late, partial, and not fully trusted</small></span><span class="va"><b>A current brief, prepared work or dashboard</b><small>Showing how fresh each number is</small></span></div>
       </div>
-      <figcaption>Illustrative. Red is work your team does by hand.</figcaption>
+      <figcaption>Illustrative. Red is work your team does by hand. <a href="#method">See the same sources, connected</a></figcaption>
     </figure>
     <div class="hm-sits reveal">
-      <div><b>You keep looking up the same things.</b><p>Competitors, market changes, opportunities and industry activity.</p><a class="hm-jump" href="#examples" data-tab="0">How we handle this</a></div>
-      <div><b>You keep moving the same information.</b><p>Between teams, spreadsheets and systems, every week.</p><a class="hm-jump" href="#examples" data-tab="1">How we handle this</a></div>
-      <div><b>You still cannot see what is working.</b><p>Reports arrive late, disagree, or leave the important question unanswered.</p><a class="hm-jump" href="#examples" data-tab="2">How we handle this</a></div>
+      <div><b>You keep looking up the same things.</b><p>Competitors, market changes, opportunities and industry activity.</p><a class="hm-jump" href="#ex-research" data-tab="0">How we handle this</a></div>
+      <div><b>You keep moving the same information.</b><p>Between teams, spreadsheets and systems, every week.</p><a class="hm-jump" href="#ex-automation" data-tab="1">How we handle this</a></div>
+      <div><b>You still cannot see what is working.</b><p>Reports arrive late, disagree, or leave the important question unanswered.</p><a class="hm-jump" href="#ex-analytics" data-tab="2">How we handle this</a></div>
     </div>
   </div>
 </section>
 
-<!-- 2 HOW WE WORK: one connected flow, then three examples (manual tabs) -->
+<!-- 2 HOW WE WORK: the same sources, connected; then three examples (manual tabs) -->
 <section class="section alt" id="method" style="scroll-margin-top:80px">
   <div class="section-inner">
     <p class="section-label reveal">How we work</p>
-    <h2 class="section-title reveal">Turn scattered information into work you can use.</h2>
-    <p class="section-subtitle reveal">We start with a question your business needs answered, or a process that takes too much effort. Then we build a reliable way to collect the information, check it, use it and track the result.</p>
-    <div class="hm-flow reveal" role="img" aria-label="The flow we build: sources, collected and checked on a schedule, a person on your team reviews what matters, your team acts with the work prepared, and the result is measured. What you learn sets the next question.">
-      <ol>
-        <li><i>1</i><div><b>Sources</b><small>Your systems, files and the web</small></div></li>
-        <li><i>2</i><div><b>Collect and check</b><small>On a schedule, against your rules</small></div></li>
-        <li class="you"><i>You</i><div><b>Review what matters</b><small>A person on your team decides</small></div></li>
-        <li><i>4</i><div><b>Act</b><small>With the work already prepared</small></div></li>
-        <li><i>5</i><div><b>Measure</b><small>Did it change anything?</small></div></li>
-      </ol>
-      <div class="back"><span>What you learn sets the next question</span></div>
-    </div>
+    <h2 class="section-title reveal">Connect the information. Move the work forward.</h2>
+    <p class="section-subtitle reveal">We build systems that collect, check and prepare information, so your team can review what matters, act and track the result.</p>
+    <figure class="wf-fig is-after reveal" id="wf-live">
+      <div class="wf-top"><b>The same sources, connected</b><div class="wf-tog" role="group" aria-label="Compare"><button type="button" data-s="before" aria-pressed="false">Before</button><button type="button" data-s="after" aria-pressed="true">After</button></div></div>
+      <div class="wf" role="img" aria-label="After: the same sources are collected on a schedule and checked against agreed rules, your team reviews only the exceptions and findings, and leadership gets a current brief, prepared work or a dashboard." data-before="Before: information in your software, spreadsheets and the outside world is collected, compared, chased and rebuilt by one person, then the team assembles the report by hand, and leadership gets an update that is late, partial and not fully trusted." data-after="After: the same sources are collected on a schedule and checked against agreed rules, your team reviews only the exceptions and findings, and leadership gets a current brief, prepared work or a dashboard.">
+        <span class="wf-h">Sources</span><span class="wf-h">Collect and check</span><span class="wf-h">Prepare and review</span><span class="wf-h">What leadership gets</span>
+        <div class="wf-src">
+          <div class="wf-s"><b>Your software</b><small>Records, orders, scheduling, accounting</small></div>
+          <div class="wf-s"><b>Spreadsheets</b><small>One per team or location</small></div>
+          <div class="wf-s"><b>The outside world</b><small>Competitors, markets, websites</small></div>
+        </div>
+        <div class="wf-st c2"><span class="vb"><b>One person, by hand</b><ul class="wf-loop"><li>Collect</li><li>Compare</li><li>Chase</li><li>Rebuild</li></ul><small>Every week, again</small></span><span class="va"><b>Scheduled collection and agreed checks</b><small>On a schedule, against your rules</small></span></div>
+        <div class="wf-st c3"><span class="vb"><b>The team assembles the report</b><small>From whatever arrived in time</small></span><span class="va"><b>Your team reviews exceptions and findings</b><small>A person decides</small></span></div>
+        <div class="wf-st c4"><span class="vb"><b>An update</b><small>Late, partial, and not fully trusted</small></span><span class="va"><b>A current brief, prepared work or dashboard</b><small>Showing how fresh each number is</small></span></div>
+      </div>
+      <figcaption>Illustrative. Switch to Before to compare. Green is the connected flow; navy is where a person on your team decides.</figcaption>
+    </figure>
 
     <div class="hm-ex reveal" id="examples">
       <h3>Three examples of that flow</h3>
       <div class="hm-tablist" role="tablist" aria-label="Examples">
-        <button type="button" role="tab" id="ht-0" aria-controls="hp-0" aria-selected="true">Keep up with your market</button>
-        <button type="button" role="tab" id="ht-1" aria-controls="hp-1" aria-selected="false" tabindex="-1">Connect the daily work</button>
-        <button type="button" role="tab" id="ht-2" aria-controls="hp-2" aria-selected="false" tabindex="-1">See what is working</button>
+        <button type="button" role="tab" id="ht-0" aria-controls="ex-research" aria-selected="true">Research and monitoring<small>Know what changed</small></button>
+        <button type="button" role="tab" id="ht-1" aria-controls="ex-automation" aria-selected="false" tabindex="-1">Workflow automation<small>Review what needs attention</small></button>
+        <button type="button" role="tab" id="ht-2" aria-controls="ex-analytics" aria-selected="false" tabindex="-1">Dashboards and analytics<small>See what is working</small></button>
       </div>
 
-      <div class="hm-panel" role="tabpanel" id="hp-0" aria-labelledby="ht-0">
+      <div class="hm-panel" role="tabpanel" id="ex-research" aria-labelledby="ht-0">
         <div>
-          <dl class="hm-what">
-            <dt>What the system does</dt><dd>Choose the questions and sources once. The system checks for updates on an agreed schedule, removes repetition and prepares a brief with links back to the evidence.</dd>
-            <dt>What your team receives</dt><dd>A short brief or alert showing what changed and why it may matter. Your team reviews the findings and decides what to do.</dd>
-          </dl>
-          <p class="hm-st scope"><b>A workflow we can scope</b>Not yet run as an ongoing service for a client.</p>
+          <p class="hm-lead">Agree the questions, sources and checking schedule. The system checks for changes, removes repetition and prepares a brief your team reviews.</p>
+          <p class="hm-st scope"><b>A workflow we can scope</b>Ongoing delivery of this service for a client has not yet been demonstrated.</p>
         </div>
         <figure class="hm-art">
           <div class="art-h"><b>Weekly market brief</b><span class="hm-tg">Illustrative</span></div>
-          <dl class="brief">
-            <div><dt>What changed</dt><dd>A competitor opened a second location four miles from your busiest site.</dd></div>
-            <div><dt>Source and date</dt><dd><u>Their locations page</u>, checked this Monday</dd></div>
-            <div><dt>Why it may matter</dt><dd>Inquiries at that site could shift. Too early to say.</dd></div>
-            <div><dt>Check next</dt><dd>Inquiries at that site over the next four weeks.</dd></div>
-          </dl>
-          <figcaption>Invented example. Every line links back to its source.</figcaption>
+          <div class="chg">
+            <div><small>Previously</small><b>One location listed</b></div>
+            <div class="now"><small>Now</small><b>Two locations listed</b></div>
+            <div class="chg-det"><small>Detected change</small><b>New branch announced</b></div>
+          </div>
+          <div class="chg-row"><small>Source</small><u>Illustrative company location page</u>, checked this Monday</div>
+          <div class="chg-row interp"><small>Possible implication · interpretation</small>Check whether your service areas overlap.</div>
+          <div class="chg-row"><small>Next step</small>Review local inquiries and ask the team what they are hearing.</div>
+          <figcaption>Findings keep their source links; interpretation is labelled separately.</figcaption>
         </figure>
       </div>
 
-      <div class="hm-panel" role="tabpanel" id="hp-1" aria-labelledby="ht-1" hidden>
+      <div class="hm-panel" role="tabpanel" id="ex-automation" aria-labelledby="ht-1" hidden>
         <div>
-          <dl class="hm-what">
-            <dt>What the system does</dt><dd>Moves and reconciles information between the systems you already use, and checks it against your rules.</dd>
-            <dt>What your team receives</dt><dd>Prepared work, and a short list of exceptions for a person to review.</dd>
-          </dl>
-          <p class="hm-st run"><b>Running today</b>The billing census at our flagship client.</p>
+          <p class="hm-lead">Moves and reconciles information between the systems you already use, checks it against your rules, and hands a person a short list of exceptions.</p>
+          <p class="hm-st scope"><b>Illustrative order workflow</b>The reconciliation approach is implemented in our behavioral health census work.</p>
         </div>
         <figure class="hm-art">
-          <div class="art-h"><b>This morning's run</b><span class="hm-tg">Invented numbers</span></div>
+          <div class="art-h"><b>This morning's run</b><span class="hm-tg">Demonstration</span></div>
           <p class="xl-top"><b>412</b>records matched across two systems</p>
           <ul class="xl">
             <li><span><b>Order 1042</b> is in the warehouse system, missing from billing</span><em>Review</em></li>
-            <li><span><b>Order 1078</b> shipped 60 units, billed 80</span><em>Review</em></li>
+            <li class="open" id="xl-1078">
+              <div class="xl-q"><span><b>Order 1078</b> Shipped <b>60</b> · Billing record <b>80</b> · <span class="xl-diff">Difference 20 units</span></span><button type="button" class="xl-btn" aria-expanded="false" aria-controls="xl-d">Review discrepancy</button></div>
+              <div class="xl-detail" id="xl-d" hidden>
+                <div class="xl-rec"><small>Warehouse system</small><b>Order 1078</b><br>Shipped 60 units</div>
+                <div class="xl-rec"><small>Billing system</small><b>Invoice for order 1078</b><br>Billed 80 units</div>
+                <div class="xl-dec" role="group" aria-label="Sample decision"><button type="button" data-d="fix" aria-pressed="false">Correct the invoice to 60</button><button type="button" data-d="hold" aria-pressed="false">Hold and ask the warehouse</button></div>
+                <p class="xl-out" aria-live="polite"><i>Choose a sample decision. Demonstration only: no real records change.</i></p>
+              </div>
+            </li>
             <li class="ok"><span><b>Order 1093</b> was corrected yesterday and now matches</span><em>Done</em></li>
           </ul>
           <figcaption>A person decides each exception. Reviewed corrections become documented rules where they apply.</figcaption>
         </figure>
       </div>
 
-      <div class="hm-panel" role="tabpanel" id="hp-2" aria-labelledby="ht-2" hidden>
+      <div class="hm-panel" role="tabpanel" id="ex-analytics" aria-labelledby="ht-2" hidden>
         <div>
-          <dl class="hm-what">
-            <dt>What the system does</dt><dd>Brings operational and commercial data into one consistent report, and shows how fresh each number is.</dd>
-            <dt>What your team receives</dt><dd>A dashboard showing performance, gaps and the next question to investigate.</dd>
-          </dl>
+          <p class="hm-lead">Brings operational data into one consistent report that shows performance, direction and how fresh each number is.</p>
           <p class="hm-st run"><b>Running today</b>Daily census, executive and clinical views at our flagship client.</p>
         </div>
         <figure class="hm-art">
           <div class="art-h"><b>Weekly performance</b><span class="hm-tg">Invented numbers</span></div>
           <table class="wk">
-            <thead><tr><th>Location</th><th>Against plan</th><th>Data</th></tr></thead>
+            <thead><tr><th>Location</th><th>Completed vs plan</th><th>vs last week</th><th>Data</th></tr></thead>
             <tbody>
-              <tr><td>North</td><td><span class="b"><i class="lo" style="width:80%"></i></span>88%</td><td>Today</td></tr>
-              <tr><td>Central</td><td><span class="b"><i style="width:95%"></i></span>104%</td><td>Today</td></tr>
-              <tr><td>South</td><td><span class="b"><i style="width:88%"></i></span>97%</td><td class="stale">3 days old</td></tr>
+              <tr><td>North</td><td><span class="b"><i class="lo" style="width:80%"></i></span>88%</td><td class="dn">down 6 pts</td><td>Today</td></tr>
+              <tr><td>Central</td><td><span class="b"><i style="width:95%"></i></span>104%</td><td class="up">up 3 pts</td><td>Today</td></tr>
+              <tr><td>South</td><td><span class="b"><i style="width:88%"></i></span>97%</td><td class="na">Not comparable</td><td class="stale">3 days old</td></tr>
             </tbody>
           </table>
-          <p class="nextq"><b>Next question</b>Why is North under plan while inquiries held steady?</p>
+          <p class="wk-def"><b>Completed vs plan:</b> jobs, visits or orders completed against this period's plan. South is not compared because its data is three days old.</p>
+          <p class="nextq"><b>Takeaway</b>North is at 88% of plan, down 6 points. Check inquiry volume, conversion and available capacity.</p>
         </figure>
       </div>
+    </div>
+
+    <div class="hm-meas reveal">
+      <p><b>Before building, we agree what improvement to measure.</b> Then we check it against the work your team already trusts.</p>
+      <ul><li>Preparation time</li><li>Unresolved exceptions</li><li>Information freshness</li><li>A result your team can verify</li></ul>
     </div>
     <p class="hm-principle reveal"><b>Sometimes the fix is AI. Sometimes it is a better process, a missing field, or two systems finally talking to each other.</b></p>
   </div>
@@ -647,8 +725,8 @@ html{scroll-behavior:smooth}
       <div>
         <ul class="hm-facts">
           <li><b>3 of 4</b><span>outpatient sites running census automation.<small>The fourth is moving onto the shared template.</small></span></li>
-          <li><b>5</b><span>centers read from the EMR every morning, read-only.<small>Into daily census, executive and clinical boards.</small></span></li>
-          <li><b>1 week</b><span>run beside the manual census, then signed off by the operations lead.<small>The first real run matched it on all 637 entries.</small></span></li>
+          <li><b>5</b><span>centers whose daily census data is read each morning, read-only.<small>Daily census and clinical boards refresh each morning; an executive view is also published.</small></span></li>
+          <li><b>1 week</b><span>run beside the manual census, then signed off by the operations lead.</span></li>
         </ul>
         <!-- slot:client-endorsement (owner's approved quote, attributed "Owner, five-center behavioral health network"; never named; publish only once he approves the wording) -->
         <p class="hm-limit"><b>Financial impact has not yet been established.</b> The case study covers scope, validation and rollout status.</p>
@@ -716,12 +794,10 @@ html{scroll-behavior:smooth}
   <div class="section-inner">
     <h2 class="section-title reveal" style="font-size:clamp(1.6rem,3vw,2.1rem)">Questions owners ask first</h2>
     <div class="faq reveal" style="margin-top:1.6rem">
-      <details><summary>Who is this work best suited for?</summary><p>Owners and operators of growing businesses whose people, systems and reporting have stopped keeping up, especially companies with several locations or business units. Behavioral health is our deepest vertical: there we also build websites, search and admissions measurement.</p></details>
       <details><summary>Is this only for behavioral health?</summary><p>No. The method is the same in any business: audit how the work runs and find the leaks, prioritize what is worth fixing, build and verify the fix, and keep it working. Our flagship and most detailed proof comes from a five-center behavioral health network; results in other industries are not yet published.</p></details>
       <details><summary>Do we need to replace our existing systems?</summary><p>No. The work runs around the systems you already have, such as your EMR or ERP, accounting, CRM and spreadsheets. Where a system has an API we read it; where it does not, we work from exports. We read rather than write wherever we can, and approval requirements are agreed for each workflow. In healthcare, a person approves every billing line.</p></details>
-      <details><summary>What is already running, and what is still being developed?</summary><p>At a five-center behavioral health network: billing census automation on three of four outpatient sites, and every center's census read from the EMR each morning, read-only, with the daily census and clinical outcome boards rebuilt each morning and an executive view published to leadership. A website for the network's next center is in build. Search and admissions work is prepared, and the admissions measurement has been tested on invented data only. No recovered-revenue figure is claimed.</p></details>
       <details><summary>How does an engagement start?</summary><p>With a free 20-minute call about one problem. If there is a fit, the first paid step is usually an operations audit of two to three weeks, quoted flat and credited toward any build. Deliverables, price and responsibilities are agreed before paid work begins.</p></details>
-      <details><summary>Where does sensitive data go?</summary><p>Where sensitive data is processed, who can access it and what leaves your systems are agreed in writing before any of it is touched. In healthcare, a BAA is signed first, plus a qualified service organization agreement where 42 CFR Part 2 applies. Nothing goes to an ad platform, and no outside AI service works on records without a written agreement with you.</p></details>
+      <p style="margin-top:1rem;font-size:.92rem;color:var(--text-muted)">Data handling, what is running today and how support works: <a class="hm-link" href="/operations#faq">more answers on the operations page</a>.</p>
     </div>
   </div>
 </section>
@@ -797,8 +873,8 @@ rotEl.style.transition = 'opacity .3s ease, transform .3s ease';
 if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(rotateWord, 2500);
 
 
-// Example tabs: manual only, arrow keys move between tabs; the three
-// "How we handle this" links open the matching example.
+// Example tabs: manual only, arrow keys move between tabs. The three problem
+// links and a matching #ex-... hash open the matching example.
 (function(){
   var list=document.querySelector('.hm-tablist'); if(!list) return;
   var tabs=[].slice.call(list.querySelectorAll('[role=tab]'));
@@ -817,6 +893,38 @@ if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(
   });
   document.querySelectorAll('.hm-jump[data-tab]').forEach(function(a){
     a.addEventListener('click',function(){show(+a.getAttribute('data-tab'))});
+  });
+  var at=panels.findIndex(function(p){return '#'+p.id===location.hash});
+  if(at>0){show(at);panels[at].scrollIntoView()}
+})();
+
+// Before/after switch on the connected workflow
+(function(){
+  var fig=document.getElementById('wf-live'); if(!fig) return;
+  var grid=fig.querySelector('.wf');
+  fig.querySelectorAll('.wf-tog button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var s=b.getAttribute('data-s');
+      fig.classList.remove('is-before','is-after'); fig.classList.add('is-'+s);
+      fig.querySelectorAll('.wf-tog button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      grid.setAttribute('aria-label',grid.getAttribute('data-'+s));
+    });
+  });
+})();
+
+// Inspectable exception: demonstration only, nothing is sent or changed
+(function(){
+  var btn=document.querySelector('.xl-btn'); if(!btn) return;
+  var d=document.getElementById('xl-d'), out=d.querySelector('.xl-out');
+  btn.addEventListener('click',function(){var o=d.hidden;d.hidden=!o;btn.setAttribute('aria-expanded',o?'true':'false');btn.textContent=o?'Hide details':'Review discrepancy'});
+  var msg={fix:'Sample decision: invoice corrected to 60 units. The rule "compare shipped with billed before invoicing" is documented.',
+           hold:'Sample decision: held while the warehouse confirms whether 20 units are still to ship.'};
+  d.querySelectorAll('.xl-dec button').forEach(function(b){
+    b.addEventListener('click',function(){
+      d.querySelectorAll('.xl-dec button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      var note=document.createElement('i');note.textContent=' Demonstration only: no real records change.';
+      out.textContent=msg[b.getAttribute('data-d')];out.appendChild(note);
+    });
   });
 })();
 

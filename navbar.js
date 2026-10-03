@@ -128,7 +128,7 @@ img, svg, video, canvas, iframe { max-width: 100%; height: auto; }
     </a>
     <div class="nav-links">
       <div class="nav-dropdown">
-        <a href="/behavioral-health" aria-haspopup="true">Services ${chevronSVG}</a>
+        <a href="/operations" aria-haspopup="true">Services ${chevronSVG}</a>
         <div class="dropdown-menu">${svcHTML}</div>
       </div>
       ${linkHTML}
