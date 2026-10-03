@@ -145,6 +145,64 @@
   .dstat td{border-bottom:0;padding:.35rem 1rem}
   .evlist li{grid-template-columns:1fr;gap:.4rem}
 }
+
+/* ===== Story pass 2026-10-02: the weekly loop, findings, timeline, open questions ===== */
+.kx-fig{margin:2rem 0 0;background:var(--card-bg);border:1px solid var(--border);border-radius:16px;padding:1.3rem 1.4rem 1rem}
+.kx-fh{display:flex;justify-content:space-between;align-items:center;gap:.8rem;margin-bottom:1.1rem}
+.kx-fh b{font-size:.92rem;color:var(--navy)}
+.kx-fh span{font-size:.58rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:.22rem .5rem;border-radius:5px;border:1px dashed var(--border);color:var(--text-muted)}
+.kx-fig figcaption{margin-top:1rem;padding-top:.75rem;border-top:1px solid var(--border);font-size:.8rem;line-height:1.5;color:var(--text-muted)}
+.kx-loop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem;position:relative}
+.kx-n{position:relative;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.75rem .85rem;font-size:.8rem;line-height:1.4;color:var(--text-muted)}
+.kx-n b{display:block;font-size:.92rem;color:var(--navy);margin-bottom:.15rem}
+.kx-n.hand{background:#FBEDEA;border-color:#F0CFC8}
+.kx-n.hand b{color:#9A2A20}
+.kx-n+.kx-n::before{content:"";position:absolute;right:100%;top:50%;width:2rem;border-top:2px solid var(--navy)}
+.kx-n+.kx-n::after{content:"";position:absolute;left:-8px;top:50%;margin-top:-5px;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--navy)}
+.kx-back{grid-column:2/5;position:relative;height:1.5rem;margin:-1.2rem 0 0;border:2px dashed #B23A2E;border-top:0;border-radius:0 0 14px 14px;margin-left:12%;margin-right:12%}
+.kx-back span{position:absolute;left:50%;bottom:-.7rem;transform:translateX(-50%);background:var(--card-bg);padding:0 .6rem;font-size:.74rem;font-weight:700;color:#9A2A20;white-space:nowrap}
+.kx-meet{grid-column:1/-1;justify-self:center;margin-top:.6rem;font-size:.82rem;color:#9A2A20;background:#FBEDEA;border:1px solid #F0CFC8;border-radius:99px;padding:.4rem 1rem;text-align:center}
+.kx-meet b{color:#9A2A20}
+.kx-found{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;gap:.45rem}
+.kx-found li{display:grid;grid-template-columns:1.7rem minmax(0,1fr) auto minmax(0,.8fr);gap:.8rem;align-items:center;padding:.65rem .8rem;background:var(--card-bg);border:1px solid var(--border);border-radius:10px;font-size:.9rem;line-height:1.4;color:var(--text)}
+.kx-found i{font-style:normal;width:1.6rem;height:1.6rem;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-size:.72rem;font-weight:800}
+.kx-found .ar{width:1.6rem;border-top:2px solid var(--border);position:relative}
+.kx-found .ar::after{content:"";position:absolute;right:-1px;top:-6px;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--border)}
+.kx-found em{font-style:normal;font-size:.82rem;font-weight:700;color:var(--green-dark)}
+.kx-found em.wip{color:var(--navy)}
+.kx-found em small{display:block;font-size:.58rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-faint)}
+.kx-tl{list-style:none;padding:0;margin:2rem 0 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative}
+.kx-tl::before{content:"";position:absolute;left:calc(100%/14);right:calc(100%/14);top:.62rem;height:3px;background:linear-gradient(90deg,var(--green-dark) 0%,var(--green-dark) 85.7%,var(--border) 85.7%)}
+.kx-tl li{position:relative;padding:2rem .35rem 0;text-align:center;font-size:.8rem;line-height:1.4;color:var(--text-muted)}
+.kx-tl li::before{content:"";position:absolute;left:50%;top:0;width:1.25rem;height:1.25rem;margin-left:-.625rem;box-sizing:border-box;border-radius:50%;background:var(--green-dark);box-shadow:0 0 0 4px var(--bg)}
+.kx-tl li.next::before{background:var(--bg);border:2px dashed var(--navy)}
+.kx-tl li b{display:block;color:var(--navy);font-size:.85rem;margin-bottom:.15rem}
+.kx-key{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:1rem;font-size:.76rem;color:var(--text-muted)}
+.kx-key span{display:inline-flex;align-items:center;gap:.4rem}
+.kx-key i{width:.8rem;height:.8rem;box-sizing:border-box;border-radius:50%;background:var(--green-dark);display:inline-block}
+.kx-key i.n{background:transparent;border:2px dashed var(--navy)}
+.kx-oq{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:1.8rem}
+.kx-oq>div{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:.95rem 1.05rem}
+.kx-oq b{display:block;font-size:.95rem;color:var(--navy);line-height:1.35}
+.kx-oq small{display:block;margin-top:.6rem;padding-top:.55rem;border-top:1px dashed var(--border);font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--green-dark)}
+.kx-oq span{display:block;margin-top:.2rem;font-size:.86rem;line-height:1.5;color:var(--text-muted)}
+@media(max-width:960px){
+  .kx-tl{grid-template-columns:1fr;gap:0}
+  .kx-tl::before{left:.6rem;right:auto;top:.6rem;bottom:.6rem;width:3px;height:auto;background:linear-gradient(180deg,var(--green-dark) 0%,var(--green-dark) 85%,var(--border) 85%)}
+  .kx-tl li{text-align:left;padding:0 0 1rem 2.2rem}
+  .kx-tl li::before{left:0;margin-left:0;top:.05rem}
+}
+@media(max-width:760px){
+  .kx-loop{grid-template-columns:1fr;gap:1.4rem}
+  .kx-n+.kx-n::before{right:auto;left:50%;top:auto;bottom:100%;width:0;height:1.4rem;border-top:0;border-left:2px solid var(--navy)}
+  .kx-n+.kx-n::after{left:50%;top:-8px;margin:0 0 0 -5px;border-width:7px 5px 0 5px;border-color:var(--navy) transparent transparent transparent}
+  .kx-back{grid-column:1;height:auto;margin:0;border:0;text-align:center}
+  .kx-back span{position:static;transform:none;padding:0;white-space:normal}
+  .kx-found li{grid-template-columns:1.7rem minmax(0,1fr)}
+  .kx-found .ar{display:none}
+  .kx-found em{grid-column:2}
+  .kx-oq{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -210,30 +268,51 @@
   <div class="section-inner">
     <p class="section-label reveal">The starting point</p>
     <h2 class="section-title reveal wide">We were asked about the census. The census was not the only thing.</h2>
-    <div class="two reveal">
-      <div>
-        <h3>At the outset</h3>
-        <p>Attendance was marked daily at each center. An outside company billed from a census workbook. Between them sat one operations lead who, once a week, transposed every center's logs into the census, checked each line against the clinical record and cleared the billing company's flags. Then seven people met on Monday and Tuesday to find discrepancies out loud. Management put the denial rate at about 15%, with no view of rework.</p>
+    <figure class="kx-fig reveal">
+      <div class="kx-fh"><b>The weekly loop, before</b><span>As described by the client</span></div>
+      <div class="kx-loop" role="img" aria-label="Attendance was marked daily at each center. Once a week one operations lead transposed every center's logs into a census workbook, checking each line against the clinical record. An outside company billed from the workbook, and its flags came back to be cleared by hand. Then seven people met on Monday and Tuesday to find discrepancies out loud.">
+        <div class="kx-n"><b>Attendance</b>Marked daily at each center, by name</div>
+        <div class="kx-n hand"><b>One operations lead</b>Transposed every center's logs weekly, checking each line</div>
+        <div class="kx-n"><b>Census workbook</b>In the biller's format</div>
+        <div class="kx-n"><b>Outside biller</b>Billed from the workbook</div>
+        <div class="kx-back"><span>Flags came back to be cleared by hand</span></div>
+        <div class="kx-meet"><b>Monday and Tuesday:</b> seven people met to find discrepancies out loud</div>
       </div>
-      <div>
-        <h3>Found along the way</h3>
-        <ul>
-          <li>The attendance logs had no medical record number, only names</li>
-          <li>Nobody had looked at all the centers in one file on the same day</li>
-          <li>Leadership's questions waited on the census being rebuilt by hand</li>
-          <li>The center websites had 51 location pages that nothing linked to</li>
-          <li>Ad reporting stopped at clicks and form fills, not admissions</li>
-        </ul>
-      </div>
-    </div>
+      <figcaption>Red is work done by hand. Management put the denial rate at about 15%, with no view of rework. That figure is management-reported, not measured by us.</figcaption>
+    </figure>
+    <h3 class="reveal" style="font-size:1.1rem;font-weight:800;color:var(--navy);margin:2.4rem 0 0">Found along the way, and what each became</h3>
+    <ul class="kx-found reveal">
+      <li><i>1</i><span>The attendance logs had no medical record number, only names</span><span class="ar" aria-hidden="true"></span><em><small>Done</small>One added column</em></li>
+      <li><i>2</i><span>Nobody had looked at all the centers in one file on the same day</span><span class="ar" aria-hidden="true"></span><em><small>Running</small>A daily board for all five</em></li>
+      <li><i>3</i><span>Leadership's questions waited on the census being rebuilt by hand</span><span class="ar" aria-hidden="true"></span><em><small>Running</small>Boards every morning</em></li>
+      <li><i>4</i><span>The center websites had 51 location pages that nothing linked to</span><span class="ar" aria-hidden="true"></span><em class="wip"><small>Audit done</small>Fixes not yet verified</em></li>
+      <li><i>5</i><span>Ad reporting stopped at clicks and form fills, not admissions</span><span class="ar" aria-hidden="true"></span><em class="wip"><small>In build</small>Source tracked to admission</em></li>
+    </ul>
   </div>
 </section>
 
 <section class="section">
   <div class="section-inner">
+    <p class="section-label reveal">How it unfolded</p>
+    <h2 class="section-title reveal wide">What happened, in order.</h2>
+    <ol class="kx-tl reveal" aria-label="What happened, in order">
+      <li><b>Audit</b>With the operations lead and every center's files</li>
+      <li><b>Root cause</b>Attendance logs had no record number</li>
+      <li><b>Census engine</b>Drafted and checked five ways</li>
+      <li><b>Parallel week</b>Run beside the manual census, signed off</li>
+      <li><b>EMR by API</b>Every center read each morning, read-only</li>
+      <li><b>Daily boards</b>Census, executive and clinical views</li>
+      <li class="next"><b>Next</b>The fourth site and a new center</li>
+    </ol>
+    <div class="kx-key reveal"><span><i></i>Done and running</span><span><i class="n"></i>In progress</span></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="section-inner">
     <p class="section-label reveal">What we connected</p>
     <h2 class="section-title reveal wide">One engine between the systems that never talked.</h2>
-    <p class="section-subtitle reveal">It reads, drafts and checks inside the client's environment. It never writes back to the EMR, and patient data never leaves.</p>
+    <p class="section-subtitle reveal">It reads, drafts and checks. It never writes back to the EMR, and a person approves every line. Where it runs and who can access the data is agreed in writing with the client.</p>
     <div class="arch reveal" role="img" aria-label="Inputs: four Kipu instances by API, attendance logs and the billing workbook are running; website and search data, and inquiry sources with ad spend, are planned. They flow into the engine, which drafts, checks and logs reviewed corrections as rules. Outputs: the census draft and worklist, the daily census board, the executive view and clinical outcomes are running; a search report and cost per admission are planned.">
       <div class="arch-col">
         <h3>Inputs</h3>
@@ -259,7 +338,7 @@
   </div>
 </section>
 
-<section class="section alt">
+<section class="section">
   <div class="section-inner">
     <p class="section-label reveal">What changed</p>
     <h2 class="section-title reveal wide">What changed, for each person who uses it.</h2>
@@ -338,7 +417,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section alt">
   <div class="section-inner">
     <p class="section-label reveal">The boards</p>
     <h2 class="section-title reveal wide">What leadership opens every morning.</h2>
@@ -380,7 +459,7 @@
   </div>
 </section>
 
-<section class="section alt">
+<section class="section">
   <div class="section-inner">
     <p class="section-label reveal">The evidence</p>
     <h2 class="section-title reveal wide">Every number, with where it comes from.</h2>
@@ -396,7 +475,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section alt">
   <div class="section-inner">
     <p class="section-label reveal">Delivery status</p>
     <h2 class="section-title reveal wide">Where each piece stands.</h2>
@@ -415,18 +494,18 @@
   </div>
 </section>
 
-<section class="section alt">
+<section class="section">
   <div class="section-inner">
     <p class="section-label reveal">Still open</p>
     <h2 class="section-title reveal wide">What remains unresolved.</h2>
-    <ul class="open reveal">
-      <li>The fourth outpatient site, which joins once it is on the shared template</li>
-      <li>Rework and denial tracking, which any honest dollar figure depends on</li>
-      <li>Whether linking the 51 location pages moves search traffic</li>
-      <li>Whether the new center's website brings inquiries that become admissions</li>
-      <li>The admissions engine running on real inquiries instead of invented data</li>
-      <li>Connecting the boards to collected revenue, not just estimated value of care</li>
-    </ul>
+    <div class="kx-oq reveal">
+      <div><b>The fourth outpatient site</b><small>What would answer it</small><span>The site running on the shared census template.</span></div>
+      <div><b>Rework and denial tracking</b><small>What would answer it</small><span>A full billing cycle after go-live, with rework tracked. Any honest dollar figure depends on this.</span></div>
+      <div><b>Does linking the 51 location pages move search traffic?</b><small>What would answer it</small><span>Search data before and after the fixes are verified as live.</span></div>
+      <div><b>Does the new center's website bring inquiries that become admissions?</b><small>What would answer it</small><span>Launch, then each inquiry's source carried through to admission.</span></div>
+      <div><b>The admissions engine on real inquiries</b><small>What would answer it</small><span>Real inquiry and admission records, instead of invented data.</span></div>
+      <div><b>Boards connected to collected revenue</b><small>What would answer it</small><span>Collected revenue matched to the census, not just estimated value of care.</span></div>
+    </div>
     <p class="section-subtitle reveal" style="margin-top:1.8rem">When any of these has a real answer, this page will say so, with the date. Want to try the billing side yourself? <a href="/leak-checklist" style="color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-underline-offset:3px">The one-page checklist</a> runs the five billing checks on one facility and one month. No email, no gate.</p>
   </div>
 </section>
@@ -437,7 +516,7 @@
     <p class="section-subtitle">Start with a free 20-minute call. Nothing to prepare, no data to send.</p>
     <div class="hero-buttons">
       <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=case-study&utm_content=final" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
-      <a href="/five-leaks" class="hero-cta-secondary">See the five leaks</a>
+      <a href="/operations" class="hero-cta-secondary">How this transfers to other businesses</a>
     </div>
   </div>
 </section>
