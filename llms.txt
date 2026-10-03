@@ -189,6 +189,7 @@ Sunny Binjola personally. Clients are not handed to an account manager.
 **Case study:** https://elevateaisystem.com/the-ten-second-run
 **The five leaks:** https://elevateaisystem.com/five-leaks
 **Billing census checks guide:** https://elevateaisystem.com/guides/billing-census-checks
+**Automation audit checklist:** https://elevateaisystem.com/guides/automation-audit (what gets audited before anything is built: eight areas, the evidence each finding needs, red flags, and questions to ask an auditor; examples from the flagship engagement are labelled observed)
 **Kipu API guide for operators:** https://elevateaisystem.com/guides/kipu-api (how Kipu API access works, what data it covers, field notes from a read-only connection to four Kipu instances; independent, not affiliated with Kipu Health)
 **Behavioral health vertical:** https://elevateaisystem.com/behavioral-health
 **For Kipu operators:** https://elevateaisystem.com/kipu

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Automation Audit Checklist | Elevate AI Systems</title>
+<meta name="description" content="An automation audit checklist: what to look at before anything is built, the evidence each finding needs, red flags, and questions to ask an auditor.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Sunny Binjola">
+<link rel="canonical" href="https://elevateaisystem.com/guides/automation-audit">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What gets audited before anything is built">
+<meta property="og:description" content="An automation audit checklist: what to look at before anything is built, the evidence each finding needs, red flags, and questions to ask an auditor.">
+<meta property="og:url" content="https://elevateaisystem.com/guides/automation-audit">
+<meta property="og:site_name" content="Elevate AI Systems">
+<meta property="og:image" content="https://elevateaisystem.com/automation-audit-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What gets audited before anything is built. An automation audit checklist by Elevate AI Systems.">
+<meta property="article:published_time" content="2026-10-02">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What gets audited before anything is built">
+<meta name="twitter:description" content="An automation audit checklist: what to look at before anything is built, the evidence each finding needs, red flags, and questions to ask an auditor.">
+<meta name="twitter:image" content="https://elevateaisystem.com/automation-audit-og.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/svc.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://elevateaisystem.com/"}, {"@type": "ListItem", "position": 2, "name": "Operations audit and automation", "item": "https://elevateaisystem.com/operations"}, {"@type": "ListItem", "position": 3, "name": "Automation audit checklist", "item": "https://elevateaisystem.com/guides/automation-audit"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "What gets audited before anything is built: an automation audit checklist", "description": "An automation audit checklist: what to look at before anything is built, the evidence each finding needs, red flags, and questions to ask an auditor.", "author": {"@type": "Person", "name": "Sunny Binjola", "url": "https://elevateaisystem.com/about"}, "publisher": {"@type": "Organization", "name": "Elevate AI Systems", "url": "https://elevateaisystem.com/"}, "datePublished": "2026-10-02", "dateModified": "2026-10-02", "image": "https://elevateaisystem.com/automation-audit-og.png", "mainEntityOfPage": "https://elevateaisystem.com/guides/automation-audit", "about": ["automation audit", "workflow audit", "business process automation"]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does an automation audit take?", "acceptedAnswer": {"@type": "Answer", "text": "Ours usually take two to three weeks, working on your real files rather than a demo. The length depends on how many systems, sites and processes are in scope."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "We quote it flat after a free 20-minute call, and the audit is credited toward any build that follows. We do not publish prices, because scope varies by business."}}, {"@type": "Question", "name": "Do we have to share sensitive data?", "acceptedAnswer": {"@type": "Answer", "text": "Not before agreements are signed. In healthcare that means a BAA, plus a qualified service organization agreement where 42 CFR Part 2 applies. Much of an audit can start from walkthroughs and samples your team chooses."}}, {"@type": "Question", "name": "Will the audit always recommend automation?", "acceptedAnswer": {"@type": "Answer", "text": "No. Sometimes the fix is a better process, a missing field, or two systems finally talking to each other. If nothing is worth building, the audit should say so."}}, {"@type": "Question", "name": "Is this the same as an internal or financial audit?", "acceptedAnswer": {"@type": "Answer", "text": "No. An automation audit looks at how operational work moves between people and systems. It is not a financial, compliance or controls audit, and it does not replace your accountant or compliance reviewer."}}]}
+</script>
+<style>
+/* Automation audit guide. Layout from svc.css. Navy = what we look at,
+   green = evidence, dashed = observed at the flagship network. */
+:root{--hand:#B23A2E;--hand-bg:#FBEDEA;--hand-line:#F0CFC8}
+.byline{display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.8rem;color:var(--text-faint);margin:0 0 1.6rem}
+.byline b{color:var(--navy)}
+.amap{display:grid;grid-template-columns:1fr 1fr;gap:.45rem}
+.amap div{display:grid;grid-template-columns:1.6rem minmax(0,1fr);gap:.55rem;align-items:center;background:var(--bg);border:1px solid var(--border);border-radius:9px;padding:.5rem .6rem}
+.amap i{font-style:normal;width:1.6rem;height:1.6rem;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-size:.7rem;font-weight:800}
+.amap b{font-size:.8rem;color:var(--navy);line-height:1.25}
+.amap small{display:block;font-size:.64rem;font-weight:700;color:var(--green-dark);margin-top:.05rem}
+.vs2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.6rem}
+.vs2>div{border-radius:12px;padding:1rem 1.1rem}
+.vs2 h3{font-size:.62rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin:0 0 .6rem}
+.vs2 ol{margin:0;padding-left:1.1rem;display:grid;gap:.35rem}
+.vs2 li{font-size:.9rem;line-height:1.5}
+.vs2 .bf{background:var(--hand-bg);border:1px solid var(--hand-line)}
+.vs2 .bf h3,.vs2 .bf li{color:#7A2A20}
+.vs2 .af{background:#EEF6F0;border:2px solid var(--green-dark)}
+.vs2 .af h3{color:var(--green-dark)}.vs2 .af li{color:var(--text)}
+.ck{list-style:none;margin:1.8rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.8rem;counter-reset:ck}
+.ck>li{counter-increment:ck;position:relative;background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1rem 1.1rem 1rem 3.4rem}
+.ck>li::before{content:counter(ck);position:absolute;left:1rem;top:1rem;width:1.7rem;height:1.7rem;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-size:.75rem;font-weight:800}
+.ck h3{font-size:1rem;font-weight:800;color:var(--navy);margin:.1rem 0 .45rem;letter-spacing:-.01em}
+.ck p{margin:0 0 .55rem;font-size:.88rem;line-height:1.55;color:var(--text)}
+.ck .ev{font-size:.84rem;color:var(--text-muted);padding-left:.75rem;border-left:3px solid var(--green-dark)}
+.ck .ev b{display:block;font-size:.58rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--green-dark)}
+.ck .ob{margin-top:.6rem;font-size:.82rem;line-height:1.5;color:var(--text-muted);background:var(--bg);border:1px dashed #C9C9C0;border-radius:8px;padding:.5rem .65rem}
+.ck .ob b{display:block;font-size:.58rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
+.evt td:nth-child(3){color:var(--hand)}
+.pr4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem;margin-top:1.4rem}
+.pr4 span{font-size:.8rem;font-weight:800;color:var(--navy);text-align:center;background:var(--card-bg);border:1px solid var(--border);border-top:3px solid var(--navy);border-radius:8px;padding:.7rem .4rem}
+.dlv{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.6rem}
+.dlv li{position:relative;background:var(--card-bg);border:1px solid var(--border);border-radius:4px 16px 4px 4px;padding:2.1rem .85rem .85rem;font-size:.8rem;line-height:1.4;color:var(--text-muted)}
+.dlv li::before{content:"";position:absolute;top:.9rem;left:.85rem;width:1.7rem;height:3px;border-radius:2px;background:var(--green-dark);box-shadow:0 6px 0 var(--border),0 12px 0 var(--border)}
+.dlv li b{display:block;color:var(--navy);font-size:.88rem;margin-bottom:.15rem}
+.flags{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}
+.flags li{position:relative;padding:.8rem 0 .8rem 1.6rem;border-top:1px solid var(--border);font-size:.92rem;line-height:1.5;color:var(--text-muted)}
+.flags li::before{content:"";position:absolute;left:0;top:1.35rem;width:.9rem;height:2px;background:var(--hand)}
+.flags li b{color:var(--navy)}
+.askl{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}
+.askl li{position:relative;padding:.8rem 0 .8rem 1.9rem;border-top:1px solid var(--border);font-size:.92rem;line-height:1.5;color:var(--text)}
+.askl li::before{content:"";position:absolute;left:0;top:1.05rem;width:1rem;height:1rem;border:1.5px solid var(--navy);border-radius:4px}
+@media(max-width:860px){.ck,.flags,.askl{grid-template-columns:1fr}.dlv{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.amap,.vs2{grid-template-columns:1fr}.pr4{grid-template-columns:1fr 1fr}.dlv{grid-template-columns:1fr}}
+@media print{.nav,.footer,.cta-band,.hero-buttons{display:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="/" class="nav-logo">
+      <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
+    </a>
+    <div class="nav-links">
+      <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
+        <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <a href="/operations"><b>Operations audit and automation</b><span>Any business: workflows, integrations, reporting</span></a>
+          <a href="/ai-receptionist"><b>AI receptionist</b><span>Answers, books and routes inbound calls</span></a>
+          <small class="nav-dd-group">Behavioral health</small>
+          <a href="/behavioral-health"><b>Ops Engine</b><span>Census drafting, billing checks, dashboards</span></a>
+          <a href="/websites"><b>Website design</b><span>Sites a family can act on from a phone</span></a>
+          <a href="/search"><b>SEO</b><span>Google, Maps and AI assistants</span></a>
+          <a href="/admissions"><b>Admissions strategy</b><span>Research, launch planning, measurement</span></a>
+        </div>
+      </div>
+      <a href="/#method" class="nav-text">How we work</a>
+      <a href="/the-ten-second-run" class="nav-text">Case study</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=automation-audit-guide&utm_content=nav" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+      <details class="nav-mob">
+        <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+        <div class="nav-mob-panel">
+          <small>Services</small>
+          <a href="/operations" class="sub">Operations audit and automation</a>
+          <a href="/ai-receptionist" class="sub">AI receptionist</a>
+          <small>Behavioral health</small>
+          <a href="/behavioral-health" class="sub">Ops Engine</a>
+          <a href="/websites" class="sub">Website design</a>
+          <a href="/search" class="sub">SEO</a>
+          <a href="/admissions" class="sub">Admissions strategy</a>
+          <a href="/#method">How we work</a>
+          <a href="/the-ten-second-run">Case study</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<header class="sv-hero">
+  <div class="sv-wrap">
+    <div>
+      <p class="sv-eyebrow">Guide · Automation audit</p>
+      <h1>What gets audited before anything is built.</h1>
+      <p class="sv-lede">A checklist for owners and operations leaders: what a good automation audit looks at, the evidence each finding needs, and what you should have in hand before anyone builds anything.</p>
+      <p class="byline"><span>By <b>Sunny Binjola</b></span><span>October 2, 2026</span><span>From our own audit work</span></p>
+      <p class="sv-body">Where an example comes from our flagship engagement, a five-center behavioral health network, it is labelled observed. Everything else is our method, not a measured result.</p>
+      <div class="hero-buttons">
+        <a href="#checklist" class="hero-cta">Jump to the checklist</a>
+        <a href="/operations" class="hero-cta-secondary">Operations audit and automation</a>
+      </div>
+    </div>
+    <figure class="sv-fig">
+      <div class="fig-head"><b>Eight things an audit looks at</b><span class="tag ill">The checklist</span></div>
+      <div class="amap" role="img" aria-label="The eight areas: how the work really runs, every system and source, the handoffs, identity and matching, reporting and trust, exceptions and corrections, data handling and agreements, and ownership. Each with how it is checked."><div><i>1</i><b>How the work really runs<small>Interview</small></b></div><div><i>2</i><b>Every system and source<small>Files</small></b></div><div><i>3</i><b>The handoffs<small>Walkthrough</small></b></div><div><i>4</i><b>Identity and matching<small>Sample</small></b></div><div><i>5</i><b>Reporting and trust<small>Timestamps</small></b></div><div><i>6</i><b>Exceptions and corrections<small>Records</small></b></div><div><i>7</i><b>Data handling and agreements<small>Agreements</small></b></div><div><i>8</i><b>Ownership<small>Named owners</small></b></div></div>
+      <figcaption><span class="fig-n">Fig. 1</span> The green word is how each one is checked.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>01</span><small>Why first</small></div>
+    <div>
+      <h2>Why audit before you build.</h2>
+      <p class="sv-p">Automation copies whatever process it is given. If the process has a gap, the gap now runs faster and nobody is looking at it.</p>
+      <div class="vs2">
+        <div class="bf"><h3>Build first</h3><ol><li>Automates the process as described, including the broken parts</li><li>Finds the real problem after the money is spent</li><li>Adds a tool the team works around</li></ol></div>
+        <div class="af"><h3>Audit first</h3><ol><li>Maps the process as it actually runs</li><li>Fixes the cause, sometimes without building anything</li><li>Builds only what the evidence supports</li></ol></div>
+      </div>
+      <p class="sv-ev">Observed at the network: the most important fix was a column nobody had added, a record number on the attendance log.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt" id="checklist" style="scroll-margin-top:80px">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>02</span><small>The checklist</small></div>
+    <div>
+      <h2>The eight areas, and what to ask in each.</h2>
+      <p class="sv-p">Use it to plan an audit, or to check one someone else is proposing.</p>
+      <ol class="ck"><li><h3>How the work really runs</h3><p>Who does each step, how often, and from which source? What does a real week look like, not the documented one?</p><div class="ev"><b>Evidence</b>Sit with the person doing it and walk one completed week.</div><div class="ob"><b>Observed at the network</b>One operations lead carried attendance into the billing census by hand, more than a day a week (as described by the client).</div></li><li><h3>Every system and source</h3><p>Which systems hold the data, and how can each be read: an API, exports, spreadsheets or paper?</p><div class="ev"><b>Evidence</b>A list of sources, each with an owner and how it is accessed.</div><div class="ob"><b>Observed at the network</b>Four separate EMR instances, each site&#x27;s own attendance spreadsheet, and a billing workbook.</div></li><li><h3>The handoffs</h3><p>Where is information retyped, exported or emailed from one system to another, and by whom?</p><div class="ev"><b>Evidence</b>Each handoff, with who does it and when.</div><div class="ob"><b>Observed at the network</b>Attendance copied into the billing workbook by hand every week.</div></li><li><h3>Identity and matching</h3><p>Can the same customer, patient or order be matched across systems by a shared number, not a name?</p><div class="ev"><b>Evidence</b>A sample reconciliation across two systems.</div><div class="ob"><b>Observed at the network</b>The attendance logs carried no record number, only names.</div></li><li><h3>Reporting and trust</h3><p>Which numbers does leadership use, how old are they when they arrive, and do teams agree on them?</p><div class="ev"><b>Evidence</b>Source timestamps, and who rebuilds which report.</div><div class="ob"><b>Observed at the network</b>Leadership questions waited on the census being rebuilt by hand.</div></li><li><h3>Exceptions and corrections</h3><p>What goes wrong, who notices, how is it fixed, and does the fix stick next week?</p><div class="ev"><b>Evidence</b>Recent corrections and where each one came from.</div><div class="ob"><b>Observed at the network</b>Seven people met on Monday and Tuesday to find discrepancies out loud (as described by the client).</div></li><li><h3>Data handling and agreements</h3><p>What sensitive data is involved, which agreements are in place, and who can access what?</p><div class="ev"><b>Evidence</b>The data types, the signed agreements and the access list. In healthcare, a BAA and, where 42 CFR Part 2 applies, a QSOA.</div></li><li><h3>Ownership</h3><p>Who owns each process, who approves a rule change, and who covers when that person is out?</p><div class="ev"><b>Evidence</b>A named owner for every process the audit touches.</div></li></ol>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>03</span><small>Evidence</small></div>
+    <div>
+      <h2>What counts as evidence.</h2>
+      <p class="sv-p">A finding without evidence is an opinion. These are the kinds of evidence each common finding needs, and what does not count.</p>
+      <figure class="sv-fig flat sv-gap">
+        <table class="sv-table cards evt">
+          <thead><tr><th>The finding</th><th>Evidence that supports it</th><th>Not evidence</th></tr></thead>
+          <tbody>
+            <tr><td class="lead"><b>It takes too long</b></td><td data-label="Evidence">A time log, or a walkthrough of one real week</td><td data-label="Not evidence">A guess in a meeting</td></tr>
+            <tr><td class="lead"><b>Records do not match</b></td><td data-label="Evidence">A sample reconciliation across two systems</td><td data-label="Not evidence">"It feels off"</td></tr>
+            <tr><td class="lead"><b>Reports are stale</b></td><td data-label="Evidence">Source timestamps on the report people use</td><td data-label="Not evidence">One complaint</td></tr>
+            <tr><td class="lead"><b>It will save money</b></td><td data-label="Evidence">A measurement over a full cycle after go-live</td><td data-label="Not evidence">A vendor's estimate</td></tr>
+          </tbody>
+        </table>
+        <figcaption><span class="fig-n">Fig. 2</span> Label what the client reported separately from what you measured. Both are useful; they are not the same.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>04</span><small>Prioritize</small></div>
+    <div>
+      <h2>Then decide what is worth building.</h2>
+      <p class="sv-p">An audit finds plenty. Each finding is ranked on four things, and some are left alone on purpose.</p>
+      <div class="pr4"><span>Impact</span><span>Evidence</span><span>Effort</span><span>Dependencies</span></div>
+      <p class="sv-p sv-gap">The first build is the one with the strongest case and nothing it is waiting on. <a href="/operations#method">See the priority matrix</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>05</span><small>Deliverables</small></div>
+    <div>
+      <h2>What you should have at the end.</h2>
+      <ul class="dlv">
+        <li><b>The findings</b>Each with its evidence and business effect</li>
+        <li><b>A build scope</b>Prioritized, with what it depends on</li>
+        <li><b>The assumptions</b>What the scope rests on, written down</li>
+        <li><b>An operating procedure</b>Your team can run it without the auditor</li>
+        <li><b>Named owners</b>One for every recommended action</li>
+      </ul>
+      <p class="sv-p sv-gap">If nothing is worth building, the audit should say so.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>06</span><small>Red flags</small></div>
+    <div>
+      <h2>What an audit should not do.</h2>
+      <ul class="flags">
+        <li><b>Recommend software first.</b> A tool chosen before the process is mapped.</li>
+        <li><b>Promise savings up front.</b> Savings are measured after go-live, not before.</li>
+        <li><b>Skip the people doing the work.</b> The documented process is rarely the real one.</li>
+        <li><b>Hand over slides with no evidence.</b> Every finding should point to what supports it.</li>
+        <li><b>Start building during the audit.</b> Building comes after the scope is agreed.</li>
+        <li><b>Ask for sensitive data before agreements.</b> In healthcare, the BAA comes first.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>07</span><small>Before you hire</small></div>
+    <div>
+      <h2>Questions to ask an auditor.</h2>
+      <ul class="askl">
+        <li>Will you sit with the people who do the work, not just the managers?</li>
+        <li>What evidence will each finding come with?</li>
+        <li>Is the price fixed before you start, and credited toward any build?</li>
+        <li>What will we have if you recommend building nothing?</li>
+        <li>Who owns the procedure and the documentation afterwards?</li>
+        <li>What data do you need, and what agreements come first?</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>08</span><small>Questions</small></div>
+    <div>
+      <h2>What owners ask about audits.</h2>
+      <div class="faq">
+        <details><summary>How long does an automation audit take?</summary><p>Ours usually take two to three weeks, working on your real files rather than a demo. The length depends on how many systems, sites and processes are in scope.</p></details>
+        <details><summary>What does it cost?</summary><p>We quote it flat after a free 20-minute call, and the audit is credited toward any build that follows. We do not publish prices, because scope varies by business.</p></details>
+        <details><summary>Do we have to share sensitive data?</summary><p>Not before agreements are signed. In healthcare that means a BAA, plus a qualified service organization agreement where 42 CFR Part 2 applies. Much of an audit can start from walkthroughs and samples your team chooses.</p></details>
+        <details><summary>Will the audit always recommend automation?</summary><p>No. Sometimes the fix is a better process, a missing field, or two systems finally talking to each other. If nothing is worth building, the audit should say so.</p></details>
+        <details><summary>Is this the same as an internal or financial audit?</summary><p>No. An automation audit looks at how operational work moves between people and systems. It is not a financial, compliance or controls audit, and it does not replace your accountant or compliance reviewer.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="section-inner">
+    <h2 class="section-title">Want this run on your business?</h2>
+    <p class="section-subtitle">Bring one process to a free 20-minute call. We will tell you which of the eight areas we would look at first.</p>
+    <div class="hero-buttons">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=automation-audit&utm_content=final" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
+      <a href="/operations" class="hero-cta-secondary">Operations audit and automation</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-cols">
+      <div><h3>Operations</h3><a href="/operations">Operations audit</a><a href="/ai-receptionist">AI receptionist</a><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a><a href="/guides/automation-audit">Automation audit checklist</a></div>
+      <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=automation-audit-guide&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
+      <span>Client identity anonymized. No patient data on this site.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/reveal.js" defer></script>
+<script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
+</body>
+</html>
