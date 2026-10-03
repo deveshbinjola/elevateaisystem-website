@@ -78,7 +78,7 @@ Full write-up: https://elevateaisystem.com/the-ten-second-run (the URL keeps its
 - A denial rate of about 15%, as reported by management, with no visibility into rework
 - Census lived in four separate Kipu instances, site spreadsheets and the billing company's workbook
 
-**What was connected:** an engine, running in the client's environment, that reads every center's census from Kipu's API each morning (read-only), drafts the billing census from the raw attendance logs, runs five billing checks on every line, and rebuilds daily census, executive and clinical outcomes boards for leadership. A person approves every line; reviewed corrections become documented rules where they apply.
+**What was connected:** an engine that reads every center's census from Kipu's API each morning (read-only), drafts the billing census from the raw attendance logs, runs five billing checks on every line, and rebuilds daily census, executive and clinical outcomes boards for leadership. A person approves every line; reviewed corrections become documented rules where they apply.
 
 **Chapter, the ten-second run:** reading and checking one facility-month (27 day tabs, 943 client-days) takes about ten seconds once exports are in place, excluding pulling exports and reviewing flags. First real run: 637 entries, zero conflicts. The operations lead ran a parallel week against the manual census and signed off with three notes, shipped the same day.
 
@@ -138,8 +138,8 @@ Market research, launch planning and inquiry-to-admission measurement for treatm
 ## Data handling and compliance posture
 
 - A Business Associate Agreement is signed before any engagement begins
-- Audit tooling runs locally in the client environment and reads files where they already live
-- Only aggregate summaries leave the client environment: counts and patterns, with no names, no medical record numbers, and no dates of service
+- Where tooling runs and who can access patient data is agreed in writing before any of it is touched
+- Leadership boards carry aggregates only: counts and patterns, with no names, no medical record numbers, and no dates of service
 - In the current setup, no patient data is sent to any third-party AI service. The checks are deterministic code against the client's own rules, not a model reading a census. Any different arrangement requires a written agreement with the client first, as the terms of service state
 - The system drafts and flags. A human reviews and approves every line before anything is billed. Reading, checking and reporting (the morning EMR pull and the dashboards) run on a schedule without a person
 - Flags are candidates for review, not confirmed errors, because a short session can be clinically legitimate
@@ -163,8 +163,8 @@ A separate framework authored by Sunny Binjola covering visibility across modern
 **Does the system bill claims automatically?**
 No, deliberately. It drafts the census and flags exceptions. A person reviews and approves every line before anything reaches the billing company.
 
-**Does patient data leave the client environment?**
-No. Tooling runs locally. Only aggregate counts and patterns travel, containing no identifiers.
+**Where is patient data processed?**
+Where it is agreed in writing with the client, after a BAA (plus a QSOA where 42 CFR Part 2 applies). Leadership boards carry aggregates only, and patient data never goes to advertising platforms.
 
 **Does the client need to replace their EMR?**
 No. The engine is built on what the client already runs and is designed to survive a later platform migration rather than be discarded in one.
