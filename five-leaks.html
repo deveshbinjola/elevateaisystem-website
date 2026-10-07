@@ -238,7 +238,7 @@
       <dl class="lkd">
         <div><dt>The problem</dt><dd>A service happens in the room, gets documented in the EMR, and then has to be carried by hand into the billing census. Every handoff is a chance for a delivered day to go unbilled, or for a billed day to outrun its documentation.</dd></div>
         <div><dt>What we found</dt><dd>One operations lead spent more than a day a week retyping attendance logs into the census. The logs carried no medical record number, only a name, so matching a service to its billing episode depended on memory.</dd></div>
-        <div><dt>What we built <b class="pm-chip pm-run">Running</b></dt><dd>The engine drafts the census from the raw logs and runs five billing checks on every line, holding anything it cannot confirm for a person. First real run: 637 entries, zero conflicts. The operations lead ran a parallel week against the manual census and signed off. Running today at 3 of 4 outpatient sites; the fourth is moving onto the shared template first.</dd></div>
+        <div><dt>What we built <b class="pm-chip pm-run">Running</b></dt><dd>The engine drafts the census from the raw logs and runs <a href="/guides/billing-census-checks">five billing checks</a> on every line, holding anything it cannot confirm for a person. First real run: 637 entries, zero conflicts. The operations lead ran a parallel week against the manual census and signed off. Running today at 3 of 4 outpatient sites; the fourth is moving onto the shared template first.</dd></div>
         <div><dt>What would prove it worked</dt><dd>Errors caught the same week, before claims are built. After a full billing cycle with rework tracked, fewer corrections and denials traced back to the census.</dd><dd>The five checks, the 3-hour IOP rule and an estimator are in <a href="/guides/billing-census-checks">the billing census checks guide</a>.</dd></div>
       </dl>
       <div class="lvis">
@@ -268,9 +268,9 @@
     <div class="lgrid reveal">
       <dl class="lkd">
         <div><dt>The problem</dt><dd>Census sits in the EMR, attendance in spreadsheets, billing in someone else's workbook. Every question from leadership becomes a request, and every answer is a week old by the time it arrives.</dd></div>
-        <div><dt>What we found</dt><dd>Five centers on four separate Kipu instances, plus site spreadsheets and the billing company's census. Seven people met on Monday and Tuesday to find discrepancies out loud, in a meeting.</dd></div>
-        <div><dt>What we built <b class="pm-chip pm-run">Running</b></dt><dd>A morning run reads every center's census from Kipu's API, read-only, and rebuilds the daily census, executive and clinical outcomes boards before leadership starts the day. Aggregates only, no patient names.</dd></div>
-        <div><dt>What would prove it worked</dt><dd>Leadership reads the same numbers on the same morning. Nobody rebuilds the weekly report by hand, and the Monday hunt gets shorter.</dd></div>
+        <div><dt>What we found</dt><dd>Five centers on four separate <a href="/kipu">Kipu instances</a>, plus site spreadsheets and the billing company's census. Seven people met on Monday and Tuesday to find discrepancies out loud, in a meeting.</dd></div>
+        <div><dt>What we built <b class="pm-chip pm-run">Running</b></dt><dd>A morning run reads every center's census from <a href="/guides/kipu-api">Kipu's API</a>, read-only, and rebuilds the daily census, executive and clinical outcomes boards before leadership starts the day. Aggregates only, no patient names.</dd></div>
+        <div><dt>What would prove it worked</dt><dd>Leadership reads the same numbers on the same morning. Nobody <a href="/guides/automate-weekly-reports">rebuilds the weekly report by hand</a>, and the Monday hunt gets shorter.</dd></div>
       </dl>
       <div class="lvis">
         <div class="fvis">
@@ -338,7 +338,7 @@
       <dl class="lkd">
         <div><dt>The problem</dt><dd>Families search Google, Maps and AI assistants before they call. A center can pay for good pages that search engines barely reach, and never know.</dd></div>
         <div><dt>What we found</dt><dd>An audit of the four existing center sites: 51 location pages with no links pointing to them, 7 near-duplicate landing pages, 11 thank-you pages open to search engines, and 8 AI training crawlers blocked by a single setting. The sites themselves were fast and well built. These are technical findings, not measured traffic loss.</dd></div>
-        <div class="wip"><dt>What we built <b class="pm-chip pm-run">Audit done</b> <b class="pm-chip pm-build">In build</b></dt><dd>The audit is complete, every finding checked live. The website and SEO for the network's next center are in build, with search built in from the start.</dd></div>
+        <div class="wip"><dt>What we built <b class="pm-chip pm-run">Audit done</b> <b class="pm-chip pm-build">In build</b></dt><dd>The audit is complete, every finding checked live. The <a href="/websites">website</a> and SEO for the network's next center are in build, with search built in from the start.</dd></div>
         <div><dt>What would prove it worked</dt><dd>Search Console impressions and clicks on the linked pages, before and after, and Business Profile actions per location. No ranking promised. <a href="/search">How we measure search</a>.</dd></div>
       </dl>
       <div class="lvis">
@@ -375,7 +375,7 @@
         <div><dt>The problem</dt><dd>Ad platforms count clicks and form fills. Nobody can say what an admission costs by channel, so budget follows the cheapest form fill, not the families who actually start care.</dd></div>
         <div><dt>What we found</dt><dd>Ad reporting stopped at clicks and form fills. Nothing connected an inquiry's source to whether that family was admitted.</dd></div>
         <div class="wip"><dt>What we built <b class="pm-chip pm-design">Built</b> <b class="pm-chip pm-build">In build</b></dt><dd>A measurement engine that reports three costs per admission and the reasons inquiries drop, tested on invented data. Being set up for the network's next center, so every inquiry carries its source from the first day. Patient data never goes to an ad platform.</dd></div>
-        <div><dt>What would prove it worked</dt><dd>Cost per admission by channel, with inquiries of unknown source counted rather than guessed, and at least one budget decision made on admissions instead of form fills. <a href="/admissions">How we count admissions</a>.</dd></div>
+        <div><dt>What would prove it worked</dt><dd><a href="/guides/cost-per-admission">Cost per admission by channel</a>, with inquiries of unknown source counted rather than guessed, and at least one budget decision made on admissions instead of form fills. <a href="/admissions">How we count admissions</a>.</dd></div>
       </dl>
       <div class="lvis">
         <div class="fvis">
