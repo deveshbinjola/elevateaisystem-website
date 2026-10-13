@@ -99,6 +99,9 @@ An audit run against the client's real data, not a demo. Deliverables: a written
 ### Ops Engine — four to six weeks
 The client's rules go into config: rates, thresholds and each site's spreadsheet conventions. The engine drafts the census in the client's format, runs five checks on every line (attendance without a census entry, entries needing documentation review, short sessions under the agreed rules, level-of-care disagreements, identity and episode mismatches) and holds each disagreement for a person. A flag is a question, not a verdict. Leadership dashboards carry aggregates only (daily census, executive view, clinical outcomes) and show each source's freshness; break-even appears only where finance confirmed the cost assumptions. Where the client's Kipu account has its API switched on, data is read directly, read-only; otherwise from exports. Before anyone relies on the output it is compared against a period the team already trusts. It never submits claims. Timing and price follow the scope; the audit and build are sequential phases.
 
+### Expected revenue view (in build, October 2026)
+Sets the billing company's weekly expected-value report beside attendance: report coverage by center, share of billed days against share of expected value by plan group, and the differences a person needs to review. A first draft exists for one five-center network and is not yet in weekly use; a work queue for the differences is designed, not running. Expected value is an estimate, not a payment. No underpayment or recovered-revenue figure is claimed. https://elevateaisystem.com/behavioral-health#expected-revenue
+
 ### Ongoing support — arranged at handoff, never sold up front
 Refresh schedules, failure handling, rule changes as payer policies change, new facilities onto the same engine, and an audit trail of every flag and its resolution.
 

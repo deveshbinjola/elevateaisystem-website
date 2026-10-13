@@ -263,9 +263,67 @@
   </div>
 </section>
 
+<section class="sv-sec alt" id="expected-revenue">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>04</span><small>Expected revenue</small></div>
+    <div>
+      <h2>Which plans are expected to pay, and which days still need a decision.</h2>
+      <p class="sv-p">A census shows who attended. Charges show what was billed. Neither shows which plans are expected to pay, or which attended days never became a charge. This view sets the billing company's weekly expected-value report beside attendance, center by center.</p>
+      <figure class="sv-fig sv-gap">
+        <div class="fig-head"><b>Expected revenue view, last four weeks</b><span class="tag">Sample data</span></div>
+        <div class="rv-grid" role="group" aria-label="Sample expected revenue view with three panels: weekly report coverage by center, share of days against share of expected value by plan group, and differences to review this week.">
+          <div class="rv-p">
+            <p class="rv-h">Report coverage</p>
+            <div class="rv-big">13 of 16<small>weekly reports on file</small></div>
+            <div class="rv-cov" aria-label="Fairmont and Northgate have all four weekly reports. Lakeview is missing week 3. Cedar Park is missing weeks 2 and 4.">
+            <span></span><small>W1</small><small>W2</small><small>W3</small><small>W4</small>
+            <span>Fairmont</span><i></i><i></i><i></i><i></i>
+            <span>Northgate</span><i></i><i></i><i></i><i></i>
+            <span>Lakeview</span><i></i><i></i><i class="no"></i><i></i>
+            <span>Cedar Park</span><i></i><i class="no"></i><i></i><i class="no"></i>
+            </div>
+          </div>
+          <div class="rv-p">
+            <p class="rv-h">Days against expected value</p>
+            <div class="rv-pay" aria-label="Plan group A: 34 percent of days, 19 percent of expected value. Plan group B: 27 and 35. Plan group C: 22 and 31. All other: 17 and 15.">
+            <div class="r"><b>Plan group A</b><div class="t"><span><i style="width:34%"></i></span><em>34%</em></div><div class="t v"><span><i style="width:19%"></i></span><em>19%</em></div></div>
+            <div class="r"><b>Plan group B</b><div class="t"><span><i style="width:27%"></i></span><em>27%</em></div><div class="t v"><span><i style="width:35%"></i></span><em>35%</em></div></div>
+            <div class="r"><b>Plan group C</b><div class="t"><span><i style="width:22%"></i></span><em>22%</em></div><div class="t v"><span><i style="width:31%"></i></span><em>31%</em></div></div>
+            <div class="r"><b>All other</b><div class="t"><span><i style="width:17%"></i></span><em>17%</em></div><div class="t v"><span><i style="width:15%"></i></span><em>15%</em></div></div>
+            </div>
+            <div class="rv-key"><span>Share of billed days</span><span class="v">Share of expected value</span></div>
+          </div>
+          <div class="rv-p">
+            <p class="rv-h">To review this week</p>
+            <div class="rv-big">34<small>21 open · 13 decided</small></div>
+            <ul class="rv-q">
+              <li>Attended, no matching charge<b>14</b></li>
+              <li>Late charge<b>9</b></li>
+              <li>Charge, no matching attendance<b>6</b></li>
+              <li>Amount not as expected<b>4</b></li>
+              <li>Repeated charge<b>1</b></li>
+            </ul>
+          </div>
+        </div>
+        <div class="legend">
+          <div><b>Coverage</b>A week with no report shows as not covered, never as zero. Centers are only compared over the same weeks.</div>
+          <div><b>Expected value</b>The billing company's estimate of what a charge will pay. It is not a payment.</div>
+          <div><b>To review</b>Each difference is a question for a person, not a verdict. Client-level rows stay with the operations team.</div>
+        </div>
+        <figcaption><span class="fig-n">Fig. 5</span> Invented centers, plan groups and numbers. Totals only: no names, no record codes.</figcaption>
+      </figure>
+      <ul class="sv-status">
+        <li><b class="pm-chip pm-build">In build</b><span>A first draft of this view exists for one five-center network, built from the weekly reports received so far. It is not yet in weekly use.</span></li>
+        <li><b class="pm-chip pm-design">Designed</b><span>A work queue for the differences: each one gets an owner, a due date and a decision recorded by a person.</span></li>
+      </ul>
+      <p class="sv-notclaimed"><b>Not claimed:</b> underpayment, recovered revenue or a ranking of plans by what they paid. Those need claim-level payment and denial files. Expected value, submitted claims, collected cash and profit are different measures.</p>
+    </div>
+  </div>
+</section>
+
 <section class="sv-sec dark">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>04</span><small>Evidence</small></div>
+    <div class="sv-k"><span>05</span><small>Evidence</small></div>
     <div>
       <h2>Evidence from a five-center network.</h2>
       <div class="evrow">
@@ -285,7 +343,7 @@
 
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>05</span><small>Prove it</small></div>
+    <div class="sv-k"><span>06</span><small>Prove it</small></div>
     <div>
       <h2>Prove it against your existing work.</h2>
       <p class="sv-p">Before anyone relies on the output, it has to match the work your team already trusts.</p>
@@ -301,7 +359,7 @@
 
 <section class="sv-sec alt" id="how">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>06</span><small>Engagement</small></div>
+    <div class="sv-k"><span>07</span><small>Engagement</small></div>
     <div>
       <h2>How an engagement works.</h2>
       <p class="sv-p">Start with a free call about one problem. Timing and price follow the scope, and if the existing workflow already meets your needs, the audit says so.</p>
@@ -324,7 +382,7 @@
 
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>07</span><small>Questions</small></div>
+    <div class="sv-k"><span>08</span><small>Questions</small></div>
     <div>
       <h2>What operators ask first.</h2>
       <div class="faq">
