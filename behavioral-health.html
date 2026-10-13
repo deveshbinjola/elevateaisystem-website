@@ -263,15 +263,43 @@
   </div>
 </section>
 
-<section class="sv-sec alt" id="expected-revenue">
+<section class="sv-sec alt" id="revenue-intelligence">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>04</span><small>Expected revenue</small></div>
+    <div class="sv-k"><span>04</span><small>Revenue intelligence</small></div>
     <div>
-      <h2>Which plans are expected to pay, and which days still need a decision.</h2>
-      <p class="sv-p">A census shows who attended. Charges show what was billed. Neither shows which plans are expected to pay, or which attended days never became a charge. This view sets the billing company's weekly expected-value report beside attendance, center by center.</p>
+      <h2>Revenue intelligence: which plans pay, which push back, and where your mix is lopsided.</h2>
+      <p class="sv-p">A census shows who attended. Charges show what was billed. Neither tells leadership which insurance plans pay well, which deny or delay, or which fill the most days for the least money. Revenue intelligence sets attendance, charges, your billing company's reports and payment files side by side, by plan and by center.</p>
+      <ul class="rv-ask">
+        <li class="later"><b>Which plans pay the most?</b><span>Paid per program day and per level of care, by plan. Billed, allowed and paid stay three separate numbers.</span><small><i>Needs</i>Claim-level payment files</small></li>
+        <li class="later"><b>Which plans push back the most?</b><span>Denials on first submission, days to payment and resubmissions, by plan.</span><small><i>Needs</i>Denial and payment dates</small></li>
+        <li><b>Where is the payer mix lopsided?</b><span>Each plan's share of days beside its share of money, for every center over the same weeks.</span><small><i>Needs</i>Charges and expected-value reports</small></li>
+        <li><b>Which attended days never became a charge?</b><span>Attendance against charges, line by line. Each difference is held for a person to decide.</span><small><i>Needs</i>Attendance logs and charges</small></li>
+        <li><b>How late are charges going out?</b><span>Charge lag: days from the service to the charge, by center, and charges that repeat.</span><small><i>Needs</i>Charges with service dates</small></li>
+        <li><b>How much rides on one plan or a few clients?</b><span>Concentration: how much expected money depends on a single payer or a small number of episodes.</span><small><i>Needs</i>Charges and expected-value reports</small></li>
+      </ul>
       <figure class="sv-fig sv-gap">
-        <div class="fig-head"><b>Expected revenue view, last four weeks</b><span class="tag">Sample data</span></div>
-        <div class="rv-grid" role="group" aria-label="Sample expected revenue view with three panels: weekly report coverage by center, share of days against share of expected value by plan group, and differences to review this week.">
+        <div class="fig-head"><b>Payer scorecard</b><span class="tag">Sample data</span></div>
+        <div class="rv-scroll"><table class="sv-table cards rv-sc" aria-label="Sample payer scorecard. Plan group A has 34 percent of days and 22 percent of paid dollars, the most denials and the slowest payment. Plan group B has 27 percent of days and 38 percent of paid dollars and pays the most per program day.">
+          <thead><tr><th>Plan</th><th>Share of days against share of paid</th><th class="num">Paid per program day</th><th class="num">Denied first time</th><th class="num">Days to payment</th><th>Reading</th></tr></thead>
+          <tbody>
+            <tr><td class="lead"><b>Plan group A</b></td><td data-label="Days against paid"><div class="rv-pay rv-two"><div class="t"><span><i style="width:34%"></i></span><em>34%</em></div><div class="t v"><span><i style="width:22%"></i></span><em>22%</em></div></div></td><td class="num" data-label="Paid per program day">65</td><td class="num" data-label="Denied first time">22%</td><td class="num" data-label="Days to payment">61</td><td data-label="Reading"><span class="xflag bad">Most days, least per day</span></td></tr>
+            <tr><td class="lead"><b>Plan group B</b></td><td data-label="Days against paid"><div class="rv-pay rv-two"><div class="t"><span><i style="width:27%"></i></span><em>27%</em></div><div class="t v"><span><i style="width:38%"></i></span><em>38%</em></div></div></td><td class="num" data-label="Paid per program day">140</td><td class="num" data-label="Denied first time">6%</td><td class="num" data-label="Days to payment">24</td><td data-label="Reading"><span class="xflag ok">Highest paid per day</span></td></tr>
+            <tr><td class="lead"><b>Plan group C</b></td><td data-label="Days against paid"><div class="rv-pay rv-two"><div class="t"><span><i style="width:22%"></i></span><em>22%</em></div><div class="t v"><span><i style="width:26%"></i></span><em>26%</em></div></div></td><td class="num" data-label="Paid per program day">120</td><td class="num" data-label="Denied first time">9%</td><td class="num" data-label="Days to payment">31</td><td data-label="Reading"><span class="xflag miss">In line</span></td></tr>
+            <tr><td class="lead"><b>All other</b></td><td data-label="Days against paid"><div class="rv-pay rv-two"><div class="t"><span><i style="width:17%"></i></span><em>17%</em></div><div class="t v"><span><i style="width:14%"></i></span><em>14%</em></div></div></td><td class="num" data-label="Paid per program day">82</td><td class="num" data-label="Denied first time">14%</td><td class="num" data-label="Days to payment">45</td><td data-label="Reading"><span class="xflag warn">Slow to pay</span></td></tr>
+          </tbody>
+        </table></div>
+        <div class="rv-key"><span>Share of billed days</span><span class="v">Share of paid dollars</span></div>
+        <div class="legend">
+          <div><b>Paid per program day</b>An index. 100 is the average across all plans.</div>
+          <div><b>Denied first time</b>The share of claims denied the first time they were sent.</div>
+          <div><b>Days to payment</b>The middle value, from submission to payment.</div>
+        </div>
+        <figcaption><span class="fig-n">Fig. 5</span> Invented plan groups and numbers. It reads your own claims. It is not a ranking of insurers in general.</figcaption>
+      </figure>
+      <p class="sv-p sv-gap">It starts with what your billing company already sends. The first month reads attendance, charges and expected-value reports. The payer scorecard is added when claim-level payment and denial files are available.</p>
+      <figure class="sv-fig sv-gap">
+        <div class="fig-head"><b>The first month, before payment files arrive</b><span class="tag">Sample data</span></div>
+        <div class="rv-grid" role="group" aria-label="Sample first-month view with three panels: weekly report coverage by center, share of days against share of expected value by plan group, and differences to review this week.">
           <div class="rv-p">
             <p class="rv-h">Report coverage</p>
             <div class="rv-big">13 of 16<small>weekly reports on file</small></div>
@@ -310,13 +338,14 @@
           <div><b>Expected value</b>The billing company's estimate of what a charge will pay. It is not a payment.</div>
           <div><b>To review</b>Each difference is a question for a person, not a verdict. Client-level rows stay with the operations team.</div>
         </div>
-        <figcaption><span class="fig-n">Fig. 5</span> Invented centers, plan groups and numbers. Totals only: no names, no record codes.</figcaption>
+        <figcaption><span class="fig-n">Fig. 6</span> Invented centers, plan groups and numbers. Totals only: no names, no record codes.</figcaption>
       </figure>
+      <p class="sv-p sv-gap">Leadership sees totals by plan and center. Client-level rows stay with the operations team. The system never submits, changes or holds a claim, and it is scoped separately from the Ops Engine.</p>
       <ul class="sv-status">
-        <li><b class="pm-chip pm-build">In build</b><span>A first draft of this view exists for one five-center network, built from the weekly reports received so far. It is not yet in weekly use.</span></li>
-        <li><b class="pm-chip pm-design">Designed</b><span>A work queue for the differences: each one gets an owner, a due date and a decision recorded by a person.</span></li>
+        <li><b class="pm-chip pm-build">In build</b><span>The first-month view. A first draft exists for one five-center network and is not yet in weekly use.</span></li>
+        <li><b class="pm-chip pm-design">Designed</b><span>The payer scorecard and the work queue for differences. Built when a client's payment and denial files are available.</span></li>
       </ul>
-      <p class="sv-notclaimed"><b>Not claimed:</b> underpayment, recovered revenue or a ranking of plans by what they paid. Those need claim-level payment and denial files. Expected value, submitted claims, collected cash and profit are different measures.</p>
+      <p class="sv-notclaimed"><b>Not claimed:</b> an underpayment finding, recovered revenue or a measured result for any client. Expected value, submitted claims, collected cash and profit are different measures. A denial rate is a count, not a judgment about a plan.</p>
     </div>
   </div>
 </section>
