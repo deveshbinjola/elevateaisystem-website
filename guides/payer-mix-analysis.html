@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payer Mix Analysis: How to Calculate It | Elevate AI Systems</title>
+<meta name="description" content="How to calculate payer mix two ways, by days and by dollars, and read the gap between them. Formula, a worked example and a calculator for treatment centers.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Sunny Binjola">
+<link rel="canonical" href="https://elevateaisystem.com/guides/payer-mix-analysis">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to calculate payer mix, by days and by dollars">
+<meta property="og:description" content="How to calculate payer mix two ways, by days and by dollars, and read the gap between them. Formula, a worked example and a calculator for treatment centers.">
+<meta property="og:url" content="https://elevateaisystem.com/guides/payer-mix-analysis">
+<meta property="og:site_name" content="Elevate AI Systems">
+<meta property="og:image" content="https://elevateaisystem.com/payer-mix-analysis-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to calculate payer mix, by days and by dollars. A guide by Elevate AI Systems.">
+<meta property="article:published_time" content="2026-10-13">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to calculate payer mix, by days and by dollars">
+<meta name="twitter:description" content="How to calculate payer mix two ways, by days and by dollars, and read the gap between them. Formula, a worked example and a calculator for treatment centers.">
+<meta name="twitter:image" content="https://elevateaisystem.com/payer-mix-analysis-og.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/svc.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://elevateaisystem.com/"}, {"@type": "ListItem", "position": 2, "name": "Behavioral health operations", "item": "https://elevateaisystem.com/behavioral-health"}, {"@type": "ListItem", "position": 3, "name": "Payer mix analysis", "item": "https://elevateaisystem.com/guides/payer-mix-analysis"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "How to calculate payer mix for a treatment center, by days and by dollars", "description": "How to calculate payer mix two ways, by days and by dollars, and read the gap between them. Formula, a worked example and a calculator for treatment centers.", "author": {"@type": "Person", "name": "Sunny Binjola", "url": "https://elevateaisystem.com/about"}, "publisher": {"@type": "Organization", "name": "Elevate AI Systems", "url": "https://elevateaisystem.com/"}, "datePublished": "2026-10-13", "dateModified": "2026-10-13", "image": "https://elevateaisystem.com/payer-mix-analysis-og.png", "mainEntityOfPage": "https://elevateaisystem.com/guides/payer-mix-analysis", "about": ["payer mix analysis", "payer mix calculation", "behavioral health revenue reporting"]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is payer mix in healthcare?", "acceptedAnswer": {"@type": "Answer", "text": "Payer mix is each payer's share of a provider's work or revenue: commercial plans, Medicaid, Medicare and self-pay. It can be counted by volume (days, visits or clients) or by dollars. The two answers are usually different."}}, {"@type": "Question", "name": "How do you calculate payer mix?", "acceptedAnswer": {"@type": "Answer", "text": "Divide one payer's amount by the total for all payers and multiply by 100. Do it once with days of service and once with payments, over the same period. The difference between the two shares is the gap."}}, {"@type": "Question", "name": "Is it payer mix or payor mix?", "acceptedAnswer": {"@type": "Answer", "text": "Both spellings mean the same thing. \"Payer\" is more common in general use; \"payor\" appears in contracts and some finance teams. Use the one your billing company uses."}}, {"@type": "Question", "name": "What is a good payer mix?", "acceptedAnswer": {"@type": "Answer", "text": "We do not publish a benchmark. It depends on your contracts, levels of care, market and costs. The useful comparison is your own mix over time, and one center against another over the same weeks."}}, {"@type": "Question", "name": "Should payer mix use charges, allowed amounts or payments?", "acceptedAnswer": {"@type": "Answer", "text": "Payments, when you have them. Charges are your own price list, so a mix built on charges mostly repeats the day count. If you only have the billing company's expected amounts, use those and label the result as expected, not paid."}}, {"@type": "Question", "name": "Can we do a payer mix analysis in Excel?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. One row per plan, one column for days and one for payments, each divided by its column total. The calculator on this page does the same arithmetic in your browser."}}]}
+</script>
+<style>
+/* Payer mix guide. Layout from svc.css; paired bars are the rv- classes there.
+   Grey bar = share of days, navy = share of dollars. Flags are neutral readings,
+   never a judgment about a plan. */
+.byline{display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.8rem;color:var(--text-faint);margin:0 0 1.6rem}
+.byline b{color:var(--navy)}
+.fxs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin-top:1.6rem}
+.fxs>div{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:1rem 1.05rem}
+.fxs small{display:block;font-size:.69rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--green-dark)}
+.fxs b{display:block;font-size:1rem;color:var(--navy);margin:.2rem 0 .55rem}
+.fxs .fx{font-size:.86rem;line-height:1.45;color:var(--text);background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.5rem .6rem;font-weight:600;margin:0}
+.fxs .fx em{font-style:normal;color:var(--text-muted);font-weight:700}
+.dl1>div{display:block;padding:.85rem 0}
+.dl1 dt{margin-bottom:.25rem}
+.exm tr.tot td{border-bottom:0;border-top:2px solid var(--navy);font-weight:700}
+.exm td{vertical-align:middle}
+.exm .xflag{white-space:nowrap}
+.bap{display:grid;gap:.6rem}
+.bap div{display:grid;grid-template-columns:5.2rem minmax(0,1fr);gap:.8rem;align-items:center;font-size:.86rem}
+.bap b{color:var(--navy)}
+.bap span{display:block;height:1.9rem;border-radius:7px;background:var(--navy);color:#fff;font-size:.78rem;font-weight:700;line-height:1.9rem;padding:0 .65rem;white-space:nowrap;min-width:3.2rem}
+.bap .al span{background:#5B6680}
+.bap .pd span{background:var(--green-dark)}
+.readl{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}
+.readl li{position:relative;padding:.8rem 0 .8rem 1.6rem;border-top:1px solid var(--border);font-size:.92rem;line-height:1.5;color:var(--text-muted)}
+.readl li::before{content:"";position:absolute;left:0;top:1.2rem;width:.6rem;height:.6rem;border-radius:50%;border:2px solid var(--navy)}
+.readl li b{color:var(--navy)}
+.pmc-h,.pmc-r{display:grid;grid-template-columns:minmax(0,1.25fr) 5.6rem 7rem minmax(0,1.5fr) 5.2rem;gap:.5rem .6rem;align-items:center}
+.pmc-h{font-size:.69rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);padding-bottom:.5rem;border-bottom:2px solid var(--navy);margin-bottom:.5rem}
+.pmc-r{padding:.35rem 0;border-bottom:1px solid var(--border)}
+.pmc input{width:100%;min-width:0;font:inherit;font-size:.9rem;color:var(--navy);background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.5rem .6rem}
+.pmc input[type=number]{text-align:right;font-variant-numeric:tabular-nums}
+.pmc input:focus-visible{outline:2px solid var(--green-dark);outline-offset:1px}
+.pmc-o{display:grid;gap:.25rem}
+.pmc-o .t{display:grid;grid-template-columns:minmax(0,1fr) 2.6rem;gap:.5rem;align-items:center}
+.pmc-o .t span{height:8px;border-radius:99px;background:var(--bg-alt);overflow:hidden}
+.pmc-o .t span i{display:block;height:100%;width:0;border-radius:99px;background:#9AA3B2;transition:width .2s}
+.pmc-o .t.v span i{background:var(--navy)}
+.pmc-o .t em{font-style:normal;font-weight:700;text-align:right;color:var(--text-muted);font-size:.78rem}
+.pmc-o .t.v em{color:var(--navy)}
+.pmc-g{font-size:.84rem;font-weight:800;color:var(--navy);text-align:right;font-variant-numeric:tabular-nums}
+.pmc-say{margin:1rem 0 0;padding:.75rem .9rem;border-radius:10px;background:var(--bg);border:1px solid var(--border);font-size:.92rem;line-height:1.5;color:var(--navy);font-weight:600}
+.pmc-say small{display:block;font-weight:500;color:var(--text-muted);font-size:.8rem;margin-top:.2rem}
+.pmc-btn{margin-top:.8rem;font:inherit;font-size:.82rem;font-weight:700;color:var(--navy);background:transparent;border:1px solid var(--navy);border-radius:8px;padding:.45rem .8rem;cursor:pointer}
+.pmc-btn:hover{background:var(--navy);color:#fff}
+@media(prefers-reduced-motion:reduce){.pmc-o .t span i{transition:none}}
+@media(max-width:860px){.fxs,.readl{grid-template-columns:1fr}}
+@media(max-width:720px){.pmc-h{display:none}.pmc-r{grid-template-columns:1fr 1fr;padding:.7rem 0}.pmc-r input[type=text]{grid-column:1/-1}.pmc-o{grid-column:1/-1}.pmc-g{grid-column:1/-1;text-align:left}}
+@media print{.nav,.footer,.cta-band,.hero-buttons,.pmc-btn{display:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="/" class="nav-logo">
+      <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
+    </a>
+    <div class="nav-links">
+      <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
+        <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <a href="/operations"><b>Operations audit and automation</b><span>Any business: workflows, integrations, reporting</span></a>
+          <a href="/ai-receptionist"><b>AI receptionist</b><span>Answers, books and routes inbound calls</span></a>
+          <small class="nav-dd-group">Behavioral health</small>
+          <a href="/behavioral-health"><b>Ops Engine</b><span>Census drafting, billing checks, dashboards</span></a>
+          <a href="/websites"><b>Website design</b><span>Sites a family can act on from a phone</span></a>
+          <a href="/search"><b>SEO</b><span>Google, Maps and AI assistants</span></a>
+          <a href="/admissions"><b>Admissions strategy</b><span>Research, launch planning, measurement</span></a>
+        </div>
+      </div>
+      <a href="/#method" class="nav-text">How we work</a>
+      <a href="/the-ten-second-run" class="nav-text">Case study</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=payer-mix-analysis-guide&utm_content=nav" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+      <details class="nav-mob">
+        <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+        <div class="nav-mob-panel">
+          <small>Services</small>
+          <a href="/operations" class="sub">Operations audit and automation</a>
+          <a href="/ai-receptionist" class="sub">AI receptionist</a>
+          <small>Behavioral health</small>
+          <a href="/behavioral-health" class="sub">Ops Engine</a>
+          <a href="/websites" class="sub">Website design</a>
+          <a href="/search" class="sub">SEO</a>
+          <a href="/admissions" class="sub">Admissions strategy</a>
+          <a href="/#method">How we work</a>
+          <a href="/the-ten-second-run">Case study</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<header class="sv-hero">
+  <div class="sv-wrap">
+    <div>
+      <p class="sv-eyebrow">Guide · Payer mix analysis</p>
+      <h1>How to calculate payer mix for a treatment center, by days and by dollars.</h1>
+      <p class="sv-lede">Payer mix is each plan's share of your work, or of your money. Most guides calculate it once. Calculate it twice, by days and by dollars, and the gap shows which plans fill the program and which ones pay for it.</p>
+      <p class="byline"><span>By <b>Sunny Binjola</b></span><span>October 13, 2026</span><span>From our own reporting design</span></p>
+      <p class="sv-body">This is the method behind our revenue intelligence work. Every number on this page is invented, and no client result is claimed.</p>
+      <div class="hero-buttons">
+        <a href="#calculator" class="hero-cta">Try the calculator</a>
+        <a href="/behavioral-health#revenue-intelligence" class="hero-cta-secondary">Revenue intelligence</a>
+      </div>
+    </div>
+    <figure class="sv-fig">
+      <div class="fig-head"><b>One center, two mixes</b><span class="tag">Sample data</span></div>
+      <div class="rv-pay" role="img" aria-label="Sample: plan group A has 34 percent of days and 22 percent of dollars. Plan group B has 27 percent of days and 38 percent of dollars. Plan group C has 22 and 26. All other plans have 17 and 14.">
+<div class="r"><b>Plan group A</b><div class="t"><span><i style="width:34%"></i></span><em>34%</em></div><div class="t v"><span><i style="width:22%"></i></span><em>22%</em></div></div>
+<div class="r"><b>Plan group B</b><div class="t"><span><i style="width:27%"></i></span><em>27%</em></div><div class="t v"><span><i style="width:38%"></i></span><em>38%</em></div></div>
+<div class="r"><b>Plan group C</b><div class="t"><span><i style="width:22%"></i></span><em>22%</em></div><div class="t v"><span><i style="width:26%"></i></span><em>26%</em></div></div>
+<div class="r"><b>All other</b><div class="t"><span><i style="width:17%"></i></span><em>17%</em></div><div class="t v"><span><i style="width:14%"></i></span><em>14%</em></div></div>
+      </div>
+      <div class="rv-key"><span>Share of program days</span><span class="v">Share of dollars paid</span></div>
+      <figcaption><span class="fig-n">Fig. 1</span> Invented plan groups and numbers. The same four plans, counted two ways.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>01</span><small>The formula</small></div>
+    <div>
+      <h2>The payer mix formula, used twice.</h2>
+      <p class="sv-p">The payer mix calculation is one division. What changes the answer is the thing you count.</p>
+      <div class="fxs">
+        <div><small>By volume</small><b>Share of days</b><p class="fx">one plan's program days <em>÷</em> all program days <em>×</em> 100</p></div>
+        <div><small>By dollars</small><b>Share of dollars</b><p class="fx">one plan's payments <em>÷</em> all payments <em>×</em> 100</p></div>
+        <div><small>The reading</small><b>The gap</b><p class="fx">share of dollars <em>−</em> share of days, in points</p></div>
+      </div>
+      <dl class="sv-dl">
+        <div><dt>Count days, not clients</dt><dd>A client who attends five days a week and one who attends twice are not the same amount of work. Program days, by level of care, are the unit that matches how treatment centers bill.</dd></div>
+        <div><dt>One period for both</dt><dd>Days and dollars must cover the same weeks. Payments arrive later than services, so the most recent weeks are provisional.</dd></div>
+        <div><dt>Plans, not payer types</dt><dd>"Commercial" hides plans that pay very differently. Group plan names under one spelling first, then calculate per plan.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>02</span><small>Worked example</small></div>
+    <div>
+      <h2>A payer mix analysis example.</h2>
+      <p class="sv-p">One center, one month, four plan groups. One hundred program days and $100,000 paid, so the arithmetic is easy to follow.</p>
+      <figure class="sv-fig flat sv-gap">
+        <div class="fig-head"><b>Days, dollars and the gap</b><span class="tag">Sample data</span></div>
+        <div class="rv-scroll"><table class="sv-table cards exm">
+          <thead><tr><th>Plan</th><th class="num">Program days</th><th class="num">Share of days</th><th class="num">Paid</th><th class="num">Share of dollars</th><th class="num">Gap</th><th>Reading</th></tr></thead>
+          <tbody>
+            <tr><td class="lead"><b>Plan group A</b></td><td class="num" data-label="Program days">34</td><td class="num" data-label="Share of days">34%</td><td class="num" data-label="Paid">$22,000</td><td class="num" data-label="Share of dollars">22%</td><td class="num" data-label="Gap"><b>−12 pts</b></td><td data-label="Reading"><span class="xflag warn">More days than dollars</span></td></tr>
+            <tr><td class="lead"><b>Plan group B</b></td><td class="num" data-label="Program days">27</td><td class="num" data-label="Share of days">27%</td><td class="num" data-label="Paid">$38,000</td><td class="num" data-label="Share of dollars">38%</td><td class="num" data-label="Gap"><b>+11 pts</b></td><td data-label="Reading"><span class="xflag ok">More dollars than days</span></td></tr>
+            <tr><td class="lead"><b>Plan group C</b></td><td class="num" data-label="Program days">22</td><td class="num" data-label="Share of days">22%</td><td class="num" data-label="Paid">$26,000</td><td class="num" data-label="Share of dollars">26%</td><td class="num" data-label="Gap"><b>+4 pts</b></td><td data-label="Reading"><span class="xflag ok">More dollars than days</span></td></tr>
+            <tr><td class="lead"><b>All other</b></td><td class="num" data-label="Program days">17</td><td class="num" data-label="Share of days">17%</td><td class="num" data-label="Paid">$14,000</td><td class="num" data-label="Share of dollars">14%</td><td class="num" data-label="Gap"><b>−3 pts</b></td><td data-label="Reading"><span class="xflag warn">More days than dollars</span></td></tr>
+            <tr class="tot"><td class="lead"><b>Total</b></td><td class="num" data-label="Program days">100</td><td class="num" data-label="Share of days">100%</td><td class="num" data-label="Paid">$100,000</td><td class="num" data-label="Share of dollars">100%</td><td class="num" data-label="Gap"></td><td data-label="Reading"></td></tr>
+          </tbody>
+        </table></div>
+        <figcaption><span class="fig-n">Fig. 2</span> Invented numbers, chosen to be round. They are not rates or benchmarks.</figcaption>
+      </figure>
+      <p class="sv-p sv-gap">By days alone, plan group A looks like the center's main payer. By dollars alone, it looks minor. Neither view is wrong. The gap is the finding: it fills a third of the days and brings about a fifth of the money.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>03</span><small>Which dollars</small></div>
+    <div>
+      <h2>Billed, allowed and paid are three different numbers.</h2>
+      <p class="sv-p">The dollar side of a payer mix depends on which dollars you use. Keep the three apart.</p>
+      <div class="sv-two">
+        <figure class="sv-fig flat">
+          <div class="fig-head"><b>One claim, three amounts</b><span class="tag ill">Illustrative</span></div>
+          <div class="bap" role="img" aria-label="Illustration: the billed amount is the largest, the allowed amount is smaller, and the paid amount is smaller again.">
+            <div><b>Billed</b><span style="width:100%">Your charge</span></div>
+            <div class="al"><b>Allowed</b><span style="width:46%">The plan's rate</span></div>
+            <div class="pd"><b>Paid</b><span style="width:36%">What arrived</span></div>
+          </div>
+          <figcaption><span class="fig-n">Fig. 3</span> Proportions are illustrative. Yours depend on each contract.</figcaption>
+        </figure>
+        <dl class="sv-dl dl1" style="margin-top:0">
+          <div><dt>Billed</dt><dd>Your own price list. A mix built on charges mostly repeats the day count, so it hides the gap.</dd></div>
+          <div><dt>Allowed</dt><dd>What the plan's contract or policy recognizes. The difference from billed is not a loss; it was never owed.</dd></div>
+          <div><dt>Paid</dt><dd>What the plan sent. Use this for the dollar share. The patient's portion is tracked separately.</dd></div>
+        </dl>
+      </div>
+      <p class="sv-p sv-gap">If you only have the billing company's expected amounts, you can still calculate a mix. Label it as expected, and replace it with paid when payment files arrive.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec" id="calculator" style="scroll-margin-top:80px">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>04</span><small>Calculator</small></div>
+    <div>
+      <h2>Payer mix calculator.</h2>
+      <p class="sv-p">Type your own totals over the sample. It runs in your browser and sends nothing. Enter totals by plan only, never anything about a client.</p>
+      <figure class="sv-fig sv-gap">
+        <div class="fig-head"><b>Days against dollars</b><span class="tag">Starts with sample data</span></div>
+        <form class="pmc" id="pmc" onsubmit="return false">
+          <div class="pmc-h"><span>Plan</span><span style="text-align:right">Days</span><span style="text-align:right">Paid ($)</span><span>Share of days / dollars</span><span style="text-align:right">Gap</span></div>
+          <div class="pmc-r"><input type="text" value="Plan group A" placeholder="Plan name" aria-label="Plan name, row 1"><input type="number" inputmode="decimal" min="0" value="34" placeholder="0" aria-label="Program days, row 1"><input type="number" inputmode="decimal" min="0" value="22000" placeholder="0" aria-label="Dollars paid, row 1"><div class="pmc-o" aria-hidden="true"><div class="t"><span><i></i></span><em></em></div><div class="t v"><span><i></i></span><em></em></div></div><output class="pmc-g"></output></div>
+          <div class="pmc-r"><input type="text" value="Plan group B" placeholder="Plan name" aria-label="Plan name, row 2"><input type="number" inputmode="decimal" min="0" value="27" placeholder="0" aria-label="Program days, row 2"><input type="number" inputmode="decimal" min="0" value="38000" placeholder="0" aria-label="Dollars paid, row 2"><div class="pmc-o" aria-hidden="true"><div class="t"><span><i></i></span><em></em></div><div class="t v"><span><i></i></span><em></em></div></div><output class="pmc-g"></output></div>
+          <div class="pmc-r"><input type="text" value="Plan group C" placeholder="Plan name" aria-label="Plan name, row 3"><input type="number" inputmode="decimal" min="0" value="22" placeholder="0" aria-label="Program days, row 3"><input type="number" inputmode="decimal" min="0" value="26000" placeholder="0" aria-label="Dollars paid, row 3"><div class="pmc-o" aria-hidden="true"><div class="t"><span><i></i></span><em></em></div><div class="t v"><span><i></i></span><em></em></div></div><output class="pmc-g"></output></div>
+          <div class="pmc-r"><input type="text" value="All other" placeholder="Plan name" aria-label="Plan name, row 4"><input type="number" inputmode="decimal" min="0" value="17" placeholder="0" aria-label="Program days, row 4"><input type="number" inputmode="decimal" min="0" value="14000" placeholder="0" aria-label="Dollars paid, row 4"><div class="pmc-o" aria-hidden="true"><div class="t"><span><i></i></span><em></em></div><div class="t v"><span><i></i></span><em></em></div></div><output class="pmc-g"></output></div>
+          <div class="pmc-r"><input type="text" value="" placeholder="Plan name" aria-label="Plan name, row 5"><input type="number" inputmode="decimal" min="0" value="" placeholder="0" aria-label="Program days, row 5"><input type="number" inputmode="decimal" min="0" value="" placeholder="0" aria-label="Dollars paid, row 5"><div class="pmc-o" aria-hidden="true"><div class="t"><span><i></i></span><em></em></div><div class="t v"><span><i></i></span><em></em></div></div><output class="pmc-g"></output></div>
+          <p class="pmc-say" id="pmc-say" aria-live="polite"></p>
+          <button type="button" class="pmc-btn" id="pmc-clear">Clear the sample</button>
+        </form>
+        <div class="rv-key"><span>Share of program days</span><span class="v">Share of dollars paid</span></div>
+        <figcaption><span class="fig-n">Fig. 4</span> Arithmetic only. It makes no judgment about a plan and stores nothing.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>05</span><small>Reading it</small></div>
+    <div>
+      <h2>Read the gap carefully.</h2>
+      <ul class="readl">
+        <li><b>Compare centers over the same weeks.</b> A center with a missing week looks smaller than it is. Show missing weeks as missing.</li>
+        <li><b>Split by level of care.</b> A day of one program is not paid like a day of another. A mix shift can be a program shift.</li>
+        <li><b>The plan in the EMR is not always the plan billed.</b> Some plans are correctly billed through a different plan name. Confirm the crosswalk with your billing company before calling it an error.</li>
+        <li><b>Hide small groups.</b> A plan with a handful of clients is noise, and a privacy risk on a leadership view.</li>
+        <li><b>Paid is not profit.</b> Collected revenue says nothing about what the care cost to provide.</li>
+        <li><b>It describes contracts, not people.</b> Payer mix is for contracting, planning and follow-up with payers. Admission and clinical decisions belong to clinicians, and decisions based on a person's plan carry legal limits. This is not legal advice.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>06</span><small>What comes next</small></div>
+    <div>
+      <h2>What payer mix does not tell you.</h2>
+      <p class="sv-p">A mix shows who fills the program and who pays for it. It does not show which plans deny, which pay late, or which attended days never became a charge. Those need a payer scorecard and a line-by-line comparison of attendance and charges.</p>
+      <p class="sv-p">Both are part of <a href="/behavioral-health#revenue-intelligence">revenue intelligence</a>, with a sample scorecard. The line-by-line checks are in <a href="/guides/billing-census-checks">the five billing census checks</a>, and the leadership view follows <a href="/guides/multi-location-dashboards">the rules for multi-location dashboards</a>.</p>
+      <ul class="sv-status" style="margin-top:2rem">
+        <li><b class="pm-chip pm-build">In build</b><span>A first-month view on this method, using days and the billing company's expected amounts. A first draft exists for one five-center network and is not yet in weekly use.</span></li>
+        <li><b class="pm-chip pm-design">Designed</b><span>The payer scorecard on paid amounts. It needs claim-level payment and denial files.</span></li>
+      </ul>
+      <p class="sv-notclaimed"><b>Not claimed:</b> a benchmark, an underpayment finding or a measured result for any client.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>07</span><small>Questions</small></div>
+    <div>
+      <h2>What operators ask about payer mix.</h2>
+      <div class="faq">
+        <details><summary>What is payer mix in healthcare?</summary><p>Payer mix is each payer's share of a provider's work or revenue: commercial plans, Medicaid, Medicare and self-pay. It can be counted by volume (days, visits or clients) or by dollars. The two answers are usually different.</p></details>
+        <details><summary>How do you calculate payer mix?</summary><p>Divide one payer's amount by the total for all payers and multiply by 100. Do it once with days of service and once with payments, over the same period. The difference between the two shares is the gap.</p></details>
+        <details><summary>Is it payer mix or payor mix?</summary><p>Both spellings mean the same thing. "Payer" is more common in general use; "payor" appears in contracts and some finance teams. Use the one your billing company uses.</p></details>
+        <details><summary>What is a good payer mix?</summary><p>We do not publish a benchmark. It depends on your contracts, levels of care, market and costs. The useful comparison is your own mix over time, and one center against another over the same weeks.</p></details>
+        <details><summary>Should payer mix use charges, allowed amounts or payments?</summary><p>Payments, when you have them. Charges are your own price list, so a mix built on charges mostly repeats the day count. If you only have the billing company's expected amounts, use those and label the result as expected, not paid.</p></details>
+        <details><summary>Can we do a payer mix analysis in Excel?</summary><p>Yes. One row per plan, one column for days and one for payments, each divided by its column total. The calculator on this page does the same arithmetic in your browser.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="section-inner">
+    <h2 class="section-title">Do you know which plans fill your program, and which ones pay for it?</h2>
+    <p class="section-subtitle">Bring last month's totals to a free 20-minute call. We will show you what your current reports can and cannot answer.</p>
+    <div class="hero-buttons">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=payer-mix-analysis&utm_content=final" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
+      <a href="/behavioral-health#revenue-intelligence" class="hero-cta-secondary">Revenue intelligence</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-cols">
+      <div><h3>Operations</h3><a href="/operations">Operations audit</a><a href="/ai-receptionist">AI receptionist</a><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a><a href="/guides/automation-audit">Automation audit checklist</a><a href="/guides/managing-multiple-locations">Managing multiple locations</a><a href="/guides/automate-weekly-reports">Automate weekly reports</a><a href="/guides/when-to-automate-a-process">When to automate a process</a><a href="/guides/multi-location-dashboards">Multi-location dashboards</a><a href="/guides/cost-per-admission">Cost per admission</a><a href="/guides/payer-mix-analysis">Payer mix analysis</a></div>
+      <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=payer-mix-analysis-guide&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
+      <span>Client identity anonymized. No patient data on this site.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/reveal.js" defer></script>
+<script>
+/* Payer mix calculator: share of days, share of dollars, and the gap. Browser only. */
+(function(){
+  var f=document.getElementById('pmc'); if(!f) return;
+  var rows=[].slice.call(f.querySelectorAll('.pmc-r')), say=document.getElementById('pmc-say');
+  function num(el){var v=parseFloat(el.value); return isFinite(v)&&v>0?v:0}
+  function run(){
+    var d=[],p=[],n=[],sd=0,sp=0;
+    rows.forEach(function(r,i){var x=r.querySelectorAll('input'); n[i]=x[0].value.trim()||('Row '+(i+1)); d[i]=num(x[1]); p[i]=num(x[2]); sd+=d[i]; sp+=p[i]});
+    var best=null;
+    rows.forEach(function(r,i){
+      var b=r.querySelectorAll('.pmc-o i'), e=r.querySelectorAll('.pmc-o em'), g=r.querySelector('.pmc-g');
+      var used=d[i]>0||p[i]>0, a=sd?d[i]*100/sd:0, c=sp?p[i]*100/sp:0;
+      b[0].style.width=(used&&sd?a:0)+'%'; b[1].style.width=(used&&sp?c:0)+'%';
+      e[0].textContent=used&&sd?Math.round(a)+'%':''; e[1].textContent=used&&sp?Math.round(c)+'%':'';
+      if(used&&sd&&sp){var gp=Math.round(c)-Math.round(a); g.textContent=(gp>0?'+':gp<0?'−':'')+Math.abs(gp)+' pts'; if(!best||Math.abs(gp)>Math.abs(best.g)) best={g:gp,n:n[i],a:Math.round(a),c:Math.round(c)}} else g.textContent='';
+    });
+    if(!sd||!sp) say.innerHTML='Enter days and dollars for at least one plan.<small>Both columns need a total above zero.</small>';
+    else if(!best||best.g===0) say.innerHTML='Days and dollars are in line for every plan entered.<small>Total: '+sd.toLocaleString()+' days, $'+sp.toLocaleString()+' paid.</small>';
+    else {var s=document.createElement('span'); s.textContent=best.n; say.innerHTML='Largest gap: '+s.innerHTML+' has '+best.a+'% of days and '+best.c+'% of dollars.<small>Total: '+sd.toLocaleString()+' days, $'+sp.toLocaleString()+' paid. A gap is a question to look into, not a verdict.</small>'}
+  }
+  f.addEventListener('input',run);
+  document.getElementById('pmc-clear').addEventListener('click',function(){rows.forEach(function(r){[].forEach.call(r.querySelectorAll('input'),function(x){x.value=''})}); run(); rows[0].querySelector('input').focus()});
+  run();
+})();
+</script>
+<script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
+</body>
+</html>
