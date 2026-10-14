@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Level of Care Denials: IOP and PHP | Elevate AI Systems</title>
+<meta name="description" content="Why IOP and PHP claims get denied for level of care, and how to catch it first: four records that must agree, review dates, step-down days and a weekly check.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Sunny Binjola">
+<link rel="canonical" href="https://elevateaisystem.com/guides/level-of-care-denials">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to prevent level-of-care denials in IOP and PHP">
+<meta property="og:description" content="Why IOP and PHP claims get denied for level of care, and how to catch it first: four records that must agree, review dates, step-down days and a weekly check.">
+<meta property="og:url" content="https://elevateaisystem.com/guides/level-of-care-denials">
+<meta property="og:site_name" content="Elevate AI Systems">
+<meta property="og:image" content="https://elevateaisystem.com/level-of-care-denials-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to prevent level-of-care denials in IOP and PHP. A guide by Elevate AI Systems.">
+<meta property="article:published_time" content="2026-10-13">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to prevent level-of-care denials in IOP and PHP">
+<meta name="twitter:description" content="Why IOP and PHP claims get denied for level of care, and how to catch it first: four records that must agree, review dates, step-down days and a weekly check.">
+<meta name="twitter:image" content="https://elevateaisystem.com/level-of-care-denials-og.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/svc.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://elevateaisystem.com/"}, {"@type": "ListItem", "position": 2, "name": "Behavioral health operations", "item": "https://elevateaisystem.com/behavioral-health"}, {"@type": "ListItem", "position": 3, "name": "Level of care denials", "item": "https://elevateaisystem.com/guides/level-of-care-denials"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "How to prevent level-of-care denials in IOP and PHP", "description": "Why IOP and PHP claims get denied for level of care, and how to catch it first: four records that must agree, review dates, step-down days and a weekly check.", "author": {"@type": "Person", "name": "Sunny Binjola", "url": "https://elevateaisystem.com/about"}, "publisher": {"@type": "Organization", "name": "Elevate AI Systems", "url": "https://elevateaisystem.com/"}, "datePublished": "2026-10-13", "dateModified": "2026-10-13", "image": "https://elevateaisystem.com/level-of-care-denials-og.png", "mainEntityOfPage": "https://elevateaisystem.com/guides/level-of-care-denials", "about": ["level of care denial", "utilization review behavioral health", "concurrent review", "IOP and PHP billing"]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a level of care denial?", "acceptedAnswer": {"@type": "Answer", "text": "A claim the payer refuses because the level of care billed does not match what it approved or what the record supports. In practice it often means two records disagree: the authorization covers one level and the claim bills another, or the authorization ran out before the next review."}}, {"@type": "Question", "name": "What is utilization review in behavioral health?", "acceptedAnswer": {"@type": "Answer", "text": "The payer's review of whether care is medically necessary at the level being provided: before treatment starts, during treatment (concurrent review) and sometimes after discharge. Most treatment centers have staff who prepare and present these reviews."}}, {"@type": "Question", "name": "What is concurrent review?", "acceptedAnswer": {"@type": "Answer", "text": "A review during treatment to approve more days or units at the current level. The schedule depends on the payer, the plan and the level of care, so track the next review date for every open authorization instead of relying on a general rule."}}, {"@type": "Question", "name": "Can IOP and PHP be billed on the same day?", "acceptedAnswer": {"@type": "Answer", "text": "Treat it as a flag. Many payers pay one level of care per client per day, so two levels on one date usually means one record is wrong. Your payer's policy and contract decide."}}, {"@type": "Question", "name": "Who decides the level of care?", "acceptedAnswer": {"@type": "Answer", "text": "Clinicians, using the criteria the payer applies, such as the ASAM Criteria for substance use treatment. Operations and billing make sure every record reflects that decision on the same date. This page is not clinical, legal or coding advice."}}, {"@type": "Question", "name": "What has to change on a step-down day?", "acceptedAnswer": {"@type": "Answer", "text": "Four things, with the same effective date: the level in the chart, the program on the site log, the authorization for the new level, and the code on the claim from that date onward."}}]}
+</script>
+<style>
+/* Level of care guide. Layout from svc.css. Navy = a person or team decides,
+   green = records agree, red = a mismatch, amber = waiting on a review. */
+.byline{display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.8rem;color:var(--text-faint);margin:0 0 1.6rem}
+.byline b{color:var(--navy)}
+.four{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}
+.four>div{background:var(--card-bg);border:1px solid var(--border);border-radius:10px;padding:.65rem .75rem}
+.four small{display:block;font-size:.69rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted)}
+.four b{display:block;font-size:.95rem;color:var(--navy);margin:.1rem 0 .15rem}
+.four span{display:block;font-size:.8rem;color:var(--text-muted);line-height:1.35}
+.four em{font-style:normal;display:inline-block;margin-top:.35rem;font-size:.72rem;font-weight:800;color:var(--navy);background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:.1rem .45rem}
+.four-out{margin-top:.6rem;display:grid;grid-template-columns:1fr 1fr;gap:.55rem}
+.four-out div{border-radius:10px;padding:.55rem .7rem;font-size:.84rem;font-weight:700;text-align:center}
+.four-out .ok{background:#EEF6F0;border:2px solid var(--green-dark);color:var(--green-dark)}
+.four-out .no{background:#FBEDEA;border:2px solid #B23A2E;color:#9A2A20}
+.four-out small{display:block;font-weight:600;font-size:.76rem;color:var(--text-muted);margin-top:.1rem}
+.own4{width:100%}
+.own4 td small{display:block;font-size:.78rem;color:var(--text-muted);margin-top:.15rem}
+.wk td{vertical-align:middle}
+.wk td.lead small{display:block;font-weight:500;color:var(--text-muted);font-size:.8rem}
+.wk .xflag{white-space:nowrap}
+.cal{display:grid;gap:.5rem;margin-top:.2rem}
+.cal-bar{position:relative;height:2.2rem;border-radius:8px;background:var(--bg-alt);overflow:hidden}
+.cal-bar i{position:absolute;left:0;top:0;bottom:0;width:64%;background:var(--navy);border-radius:8px 0 0 8px}
+.cal-bar b{position:absolute;top:0;bottom:0;left:78%;border-left:3px dashed #C98A12}
+.cal-bar span{position:absolute;left:.7rem;top:0;line-height:2.2rem;font-size:.8rem;font-weight:700;color:#fff}
+.cal-k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;font-size:.8rem;color:var(--text-muted)}
+.cal-k b{display:block;color:var(--navy);font-size:.92rem}
+.sd{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem;counter-reset:sd}
+.sd li{counter-increment:sd;background:var(--card-bg);border:1px solid var(--border);border-top:3px solid var(--navy);border-radius:10px;padding:.8rem .8rem;font-size:.86rem;line-height:1.45;color:var(--text-muted)}
+.sd li::before{content:counter(sd);display:inline-grid;place-items:center;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--navy);color:#fff;font-size:.72rem;font-weight:800;margin-bottom:.4rem}
+.sd li b{display:block;color:var(--navy);font-size:.95rem;margin-bottom:.15rem}
+.sd-same{margin-top:.6rem;background:#EEF6F0;border:2px solid var(--green-dark);border-radius:10px;padding:.55rem .8rem;font-size:.88rem;font-weight:700;color:var(--navy);text-align:center}
+.sc{list-style:none;margin:0;padding:0;display:grid;gap:.1rem}
+.sc li label{display:grid;grid-template-columns:1.4rem minmax(0,1fr);gap:.6rem;align-items:start;padding:.6rem .2rem;border-top:1px solid var(--border);font-size:.94rem;line-height:1.45;color:var(--text);cursor:pointer}
+.sc input{width:1.1rem;height:1.1rem;margin-top:.15rem;accent-color:var(--green-dark)}
+.sc-out{margin-top:.9rem;padding:.75rem .9rem;border-radius:10px;background:var(--bg);border:1px solid var(--border);font-size:.95rem;font-weight:700;color:var(--navy)}
+.sc-out small{display:block;font-weight:500;color:var(--text-muted);font-size:.84rem;margin-top:.15rem}
+@media(max-width:860px){.sd{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.four,.four-out,.sd,.cal-k{grid-template-columns:1fr}}
+@media print{.nav,.footer,.cta-band,.hero-buttons{display:none}.sc-out{display:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="/" class="nav-logo">
+      <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
+    </a>
+    <div class="nav-links">
+      <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
+        <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <a href="/operations"><b>Operations audit and automation</b><span>Any business: workflows, integrations, reporting</span></a>
+          <a href="/ai-receptionist"><b>AI receptionist</b><span>Answers, books and routes inbound calls</span></a>
+          <small class="nav-dd-group">Behavioral health</small>
+          <a href="/behavioral-health"><b>Ops Engine</b><span>Census drafting, billing checks, dashboards</span></a>
+          <a href="/websites"><b>Website design</b><span>Sites a family can act on from a phone</span></a>
+          <a href="/search"><b>SEO</b><span>Google, Maps and AI assistants</span></a>
+          <a href="/admissions"><b>Admissions strategy</b><span>Research, launch planning, measurement</span></a>
+        </div>
+      </div>
+      <a href="/#method" class="nav-text">How we work</a>
+      <a href="/the-ten-second-run" class="nav-text">Case study</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=level-of-care-denials-guide&utm_content=nav" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+      <details class="nav-mob">
+        <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+        <div class="nav-mob-panel">
+          <small>Services</small>
+          <a href="/operations" class="sub">Operations audit and automation</a>
+          <a href="/ai-receptionist" class="sub">AI receptionist</a>
+          <small>Behavioral health</small>
+          <a href="/behavioral-health" class="sub">Ops Engine</a>
+          <a href="/websites" class="sub">Website design</a>
+          <a href="/search" class="sub">SEO</a>
+          <a href="/admissions" class="sub">Admissions strategy</a>
+          <a href="/#method">How we work</a>
+          <a href="/the-ten-second-run">Case study</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<header class="sv-hero">
+  <div class="sv-wrap">
+    <div>
+      <p class="sv-eyebrow">Guide · Level of care denials</p>
+      <h1>How to prevent level-of-care denials in IOP and PHP.</h1>
+      <p class="sv-lede">A level-of-care denial usually starts weeks before the claim. The chart says one level, the site log another, the authorization covers a third, or it ran out before anyone asked for more days. Catch the disagreement in the week it happens and most of these never reach the payer.</p>
+      <p class="byline"><span>By <b>Sunny Binjola</b></span><span>October 13, 2026</span><span>From our own census checks</span></p>
+      <p class="sv-body">This is the operations side. Clinicians decide the level of care; this page is about every record showing that decision on the same date.</p>
+      <div class="hero-buttons">
+        <a href="#weekly-check" class="hero-cta">The weekly check</a>
+        <a href="/guides/billing-census-checks" class="hero-cta-secondary">The five billing census checks</a>
+      </div>
+    </div>
+    <figure class="sv-fig">
+      <div class="fig-head"><b>Four records, one level</b><span class="tag ill">Illustrative</span></div>
+      <div class="four" role="img" aria-label="Four records each hold the level of care: the authorization from the payer, the chart in the EMR, the site's attendance log and the claim. When all four agree on the level and the dates, the claim is consistent. When one differs, it is a mismatch to fix before billing.">
+        <div><small>Payer</small><b>Authorization</b><span>The approved level, dates and units</span><em>PHP to 3/14</em></div>
+        <div><small>EMR</small><b>Chart</b><span>The level the clinicians set, and since when</span><em>PHP since 3/2</em></div>
+        <div><small>Site</small><b>Attendance log</b><span>The program each client attended that day</span><em>IOP on 3/10</em></div>
+        <div><small>Billing</small><b>Claim</b><span>The code for the level billed that day</span><em>PHP on 3/10</em></div>
+      </div>
+      <div class="four-out"><div class="ok">All four agree<small>Bill it</small></div><div class="no">One disagrees<small>Fix the record first</small></div></div>
+      <figcaption><span class="fig-n">Fig. 1</span> Invented example: the log says IOP on a day the other three say PHP.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>01</span><small>Where it starts</small></div>
+    <div>
+      <h2>Five ways the records drift apart.</h2>
+      <p class="sv-p">None of these is a clinical mistake. Each is a record that did not catch up with a decision someone already made.</p>
+      <dl class="sv-dl">
+        <div><dt>The level changed, the authorization did not</dt><dd>A step-up or step-down is recorded in the chart, but the authorization still covers the old level. Days billed at the new level have nothing behind them.</dd></div>
+        <div><dt>The log and the chart disagree</dt><dd>The site log records a different program than the EMR, often because the log is kept by hand and the change reached one before the other.</dd></div>
+        <div><dt>The authorization ran out</dt><dd>The approved dates or units ended before the next review was submitted. Care continued; the approval did not.</dd></div>
+        <div><dt>Two levels on one date</dt><dd>A client appears in two programs on the same day. Many payers pay one level of care per client per day, so one of the two records is usually wrong.</dd></div>
+        <div><dt>The claim and the approval name different services</dt><dd>The code on the claim belongs to one level and the approved service to another. Check your payer's policy for which codes and service types go together.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>02</span><small>Who owns what</small></div>
+    <div>
+      <h2>Four records, four owners.</h2>
+      <p class="sv-p">Each record has a different keeper, which is why nobody sees the disagreement until a denial arrives. Name the owner of each one, and one person who compares them.</p>
+      <figure class="sv-fig flat sv-gap">
+        <table class="sv-table cards own4">
+          <thead><tr><th>Record</th><th>Holds</th><th>Usually kept by</th></tr></thead>
+          <tbody>
+            <tr><td class="lead"><b>Chart (EMR)</b></td><td data-label="Holds">The level of care and its effective date</td><td data-label="Kept by">The clinical team</td></tr>
+            <tr><td class="lead"><b>Authorization</b></td><td data-label="Holds">Approved level, start and end dates, units, next review<small>Payer, plan and reference number</small></td><td data-label="Kept by">Utilization review or admissions</td></tr>
+            <tr><td class="lead"><b>Site log</b></td><td data-label="Holds">Who attended which program, each day</td><td data-label="Kept by">Site staff</td></tr>
+            <tr><td class="lead"><b>Claim</b></td><td data-label="Holds">The level billed for each date</td><td data-label="Kept by">Billing, in house or a billing company</td></tr>
+          </tbody>
+        </table>
+        <figcaption><span class="fig-n">Fig. 2</span> Typical roles. Who keeps each record differs by organization; write yours down.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt" id="weekly-check" style="scroll-margin-top:80px">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>03</span><small>The weekly check</small></div>
+    <div>
+      <h2>A weekly level-of-care check, before the claims go out.</h2>
+      <p class="sv-p">Once a week, line up the four records for every client day and list only the days where they disagree. Run it before your billing company works the week, so a fix is a correction, not an appeal.</p>
+      <figure class="sv-fig sv-gap">
+        <div class="fig-head"><b>Level-of-care check, one week</b><span class="tag">Sample data</span></div>
+        <div class="rv-scroll"><table class="sv-table cards wk">
+          <thead><tr><th>Record and date</th><th>Chart</th><th>Site log</th><th>Authorization</th><th>Claim</th><th>Flag</th></tr></thead>
+          <tbody>
+            <tr><td class="lead"><b>R-3108</b><small>Tue 3/10</small></td><td data-label="Chart">PHP</td><td data-label="Site log">IOP</td><td data-label="Authorization">PHP to 3/14</td><td data-label="Claim">PHP</td><td data-label="Flag"><span class="xflag warn">Log and chart differ</span></td></tr>
+            <tr><td class="lead"><b>R-2276</b><small>Wed 3/11</small></td><td data-label="Chart">IOP</td><td data-label="Site log">IOP</td><td data-label="Authorization">PHP to 3/9</td><td data-label="Claim">IOP</td><td data-label="Flag"><span class="xflag bad">Billed level not authorized</span></td></tr>
+            <tr><td class="lead"><b>R-5521</b><small>Thu 3/12</small></td><td data-label="Chart">PHP</td><td data-label="Site log">PHP</td><td data-label="Authorization">PHP to 3/14</td><td data-label="Claim">PHP</td><td data-label="Flag"><span class="xflag warn">Review due in 2 days, none logged</span></td></tr>
+            <tr><td class="lead"><b>R-4410</b><small>Thu 3/12</small></td><td data-label="Chart">IOP</td><td data-label="Site log">IOP + PHP</td><td data-label="Authorization">IOP to 3/28</td><td data-label="Claim">IOP + PHP</td><td data-label="Flag"><span class="xflag bad">Two levels on one day</span></td></tr>
+            <tr><td class="lead"><b>R-1987</b><small>Fri 3/13</small></td><td data-label="Chart">IOP</td><td data-label="Site log">IOP</td><td data-label="Authorization">IOP to 3/28</td><td data-label="Claim">IOP</td><td data-label="Flag"><span class="xflag ok">All four agree</span></td></tr>
+          </tbody>
+        </table></div>
+        <figcaption><span class="fig-n">Fig. 3</span> Invented record codes and dates. Patient-level, so it stays with the operations team and never reaches a leadership board.</figcaption>
+      </figure>
+      <p class="sv-p sv-gap">A flag is a question for a person, not a verdict. Sometimes the log is right and the chart is late; sometimes the reverse. The person who owns the record decides and corrects it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>04</span><small>Review dates</small></div>
+    <div>
+      <h2>Track three dates for every open authorization.</h2>
+      <p class="sv-p">Concurrent review schedules depend on the payer, the plan and the level of care. Rather than relying on a rule of thumb, keep the dates the payer actually gave you.</p>
+      <figure class="sv-fig flat sv-gap">
+        <div class="fig-head"><b>One authorization</b><span class="tag ill">Illustrative</span></div>
+        <div class="cal" role="img" aria-label="An authorization with most of its approved units used and a review due before the end date.">
+          <div class="cal-bar"><i></i><b></b><span>Units used: 16 of 25</span></div>
+          <div class="cal-k"><div><b>Start and end</b>The approved dates</div><div><b>Next review due</b>The dashed line: ask before it, not after</div><div><b>Units used</b>Against units approved</div></div>
+        </div>
+        <figcaption><span class="fig-n">Fig. 4</span> Invented numbers. A review submitted after the end date is a gap no claim can cover.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>05</span><small>Step-down day</small></div>
+    <div>
+      <h2>What has to change on a step-down day.</h2>
+      <p class="sv-p">When a client moves from PHP to IOP, or up the other way, four things change. The date is what matters.</p>
+      <ol class="sd">
+        <li><b>Chart</b>The new level, with its effective date.</li>
+        <li><b>Site log</b>The client's program from that day.</li>
+        <li><b>Authorization</b>Approval for the new level, requested before the first day at it.</li>
+        <li><b>Claim</b>The new level's code from that date onward.</li>
+      </ol>
+      <div class="sd-same">Same effective date in all four</div>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>06</span><small>Self-check</small></div>
+    <div>
+      <h2>Could you answer yes to these for last week?</h2>
+      <p class="sv-p">Tick what is true today. Nothing is saved or sent.</p>
+      <figure class="sv-fig flat sv-gap">
+        <ul class="sc" id="sc">
+          <li><label><input type="checkbox"><span>Every client whose level changed this week has the same effective date in the chart, the log, the authorization and the claim.</span></label></li>
+          <li><label><input type="checkbox"><span>Nobody was billed at a level the current authorization does not cover.</span></label></li>
+          <li><label><input type="checkbox"><span>Every open authorization has an end date and a next review date written down.</span></label></li>
+          <li><label><input type="checkbox"><span>Every review due in the next three days has someone assigned to it.</span></label></li>
+          <li><label><input type="checkbox"><span>Units used are tracked against units approved, by client.</span></label></li>
+          <li><label><input type="checkbox"><span>No client has two levels of care on the same date.</span></label></li>
+          <li><label><input type="checkbox"><span>Each site uses the same program names and row colors on its log.</span></label></li>
+          <li><label><input type="checkbox"><span>A difference found this week is fixed this week, before the claim goes out.</span></label></li>
+        </ul>
+        <p class="sc-out" id="sc-out" aria-live="polite"></p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>07</span><small>Where we stand</small></div>
+    <div>
+      <h2>What we run, and what we do not.</h2>
+      <p class="sv-p">Level-of-care disagreement is one of <a href="/guides/billing-census-checks">the five billing census checks</a>. Our version compares each site's log with the EMR; a person decides each flag.</p>
+      <ul class="sv-status" style="margin-top:1.6rem">
+        <li><b class="pm-chip pm-design">Built</b><span>A comparison of a site's log with the EMR, client by client and day by day, that flags program differences. Used at a five-center network in October 2026.</span></li>
+        <li><b class="pm-chip pm-build">Not built</b><span>Authorization dates and units in the same check. That needs authorization data the engine does not read today.</span></li>
+      </ul>
+      <p class="sv-notclaimed"><b>Not claimed:</b> a reduction in denials or recovered revenue. Neither has been measured. Length of stay and level of care are clinical decisions, not measures of better care.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>08</span><small>Questions</small></div>
+    <div>
+      <h2>What operators ask about level-of-care denials.</h2>
+      <div class="faq">
+        <details><summary>What is a level of care denial?</summary><p>A claim the payer refuses because the level of care billed does not match what it approved or what the record supports. In practice it often means two records disagree: the authorization covers one level and the claim bills another, or the authorization ran out before the next review.</p></details>
+        <details><summary>What is utilization review in behavioral health?</summary><p>The payer's review of whether care is medically necessary at the level being provided: before treatment starts, during treatment (concurrent review) and sometimes after discharge. Most treatment centers have staff who prepare and present these reviews.</p></details>
+        <details><summary>What is concurrent review?</summary><p>A review during treatment to approve more days or units at the current level. The schedule depends on the payer, the plan and the level of care, so track the next review date for every open authorization instead of relying on a general rule.</p></details>
+        <details><summary>Can IOP and PHP be billed on the same day?</summary><p>Treat it as a flag. Many payers pay one level of care per client per day, so two levels on one date usually means one record is wrong. Your payer's policy and contract decide.</p></details>
+        <details><summary>Who decides the level of care?</summary><p>Clinicians, using the criteria the payer applies, such as the ASAM Criteria for substance use treatment. Operations and billing make sure every record reflects that decision on the same date. This page is not clinical, legal or coding advice.</p></details>
+        <details><summary>What has to change on a step-down day?</summary><p>Four things, with the same effective date: the level in the chart, the program on the site log, the authorization for the new level, and the code on the claim from that date onward.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="section-inner">
+    <h2 class="section-title">Do your chart, log, authorization and claim agree for last week?</h2>
+    <p class="section-subtitle">Bring one week to a free 20-minute call. We will show you where the four records come from in your systems, and which checks your data supports.</p>
+    <div class="hero-buttons">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=level-of-care-denials&utm_content=final" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
+      <a href="/behavioral-health" class="hero-cta-secondary">Behavioral health operations</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-cols">
+      <div><h3>Operations</h3><a href="/operations">Operations audit</a><a href="/ai-receptionist">AI receptionist</a><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a><a href="/guides/automation-audit">Automation audit checklist</a><a href="/guides/managing-multiple-locations">Managing multiple locations</a><a href="/guides/automate-weekly-reports">Automate weekly reports</a><a href="/guides/when-to-automate-a-process">When to automate a process</a><a href="/guides/multi-location-dashboards">Multi-location dashboards</a><a href="/guides/cost-per-admission">Cost per admission</a><a href="/guides/payer-mix-analysis">Payer mix analysis</a><a href="/guides/level-of-care-denials">Level of care denials</a></div>
+      <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=level-of-care-denials-guide&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
+      <span>Client identity anonymized. No patient data on this site.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/reveal.js" defer></script>
+<script>
+/* Level-of-care self-check: counts ticks, stores nothing. */
+(function(){
+  var box=document.getElementById('sc'), out=document.getElementById('sc-out'); if(!box) return;
+  var ins=[].slice.call(box.querySelectorAll('input'));
+  var touched=false;
+  function run(){
+    var n=ins.filter(function(i){return i.checked}).length, t=ins.length;
+    if(!touched){out.innerHTML='Tick each line that is true for your centers.<small>The count appears here.</small>';return}
+    var msg=n===t?'All '+t+' in place.':n+' of '+t+' in place.';
+    var sub=n===t?'Keep running it weekly; records drift again when staff or payers change.':(n>=t-2?'The unticked ones are where the next denial is most likely to come from.':'The records are probably drifting apart between weekly reviews. Start with the first unticked line.');
+    out.innerHTML=msg+'<small>'+sub+'</small>';
+  }
+  ins.forEach(function(i){i.addEventListener('change',function(){touched=true;run()})}); run();
+})();
+</script>
+<script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
+</body>
+</html>

@@ -65,6 +65,7 @@
 .readl li{position:relative;padding:.8rem 0 .8rem 1.6rem;border-top:1px solid var(--border);font-size:.92rem;line-height:1.5;color:var(--text-muted)}
 .readl li::before{content:"";position:absolute;left:0;top:1.2rem;width:.6rem;height:.6rem;border-radius:50%;border:2px solid var(--navy)}
 .readl li b{color:var(--navy)}
+.readl li a{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-decoration-thickness:2px;text-underline-offset:3px}
 .pmc-h,.pmc-r{display:grid;grid-template-columns:minmax(0,1.25fr) 5.6rem 7rem minmax(0,1.5fr) 5.2rem;gap:.5rem .6rem;align-items:center}
 .pmc-h{font-size:.69rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);padding-bottom:.5rem;border-bottom:2px solid var(--navy);margin-bottom:.5rem}
 .pmc-r{padding:.35rem 0;border-bottom:1px solid var(--border)}
@@ -139,7 +140,7 @@
     <div>
       <p class="sv-eyebrow">Guide · Payer mix analysis</p>
       <h1>How to calculate payer mix for a treatment center, by days and by dollars.</h1>
-      <p class="sv-lede">Payer mix is each plan's share of your work, or of your money. Most guides calculate it once. Calculate it twice, by days and by dollars, and the gap shows which plans fill the program and which ones pay for it.</p>
+      <p class="sv-lede">Payer mix (also spelled payor mix) is each plan's share of your work, or of your money. Most guides calculate it once. Calculate it twice, by days and by dollars, and the gap shows which plans fill the program and which ones pay for it.</p>
       <p class="byline"><span>By <b>Sunny Binjola</b></span><span>October 13, 2026</span><span>From our own reporting design</span></p>
       <p class="sv-body">This is the method behind our revenue intelligence work. Every number on this page is invented, and no client result is claimed.</p>
       <div class="hero-buttons">
@@ -210,7 +211,7 @@
   <div class="sv-wrap sv-grid">
     <div class="sv-k"><span>03</span><small>Which dollars</small></div>
     <div>
-      <h2>Billed, allowed and paid are three different numbers.</h2>
+      <h2>Billed amount vs allowed amount vs paid amount.</h2>
       <p class="sv-p">The dollar side of a payer mix depends on which dollars you use. Keep the three apart.</p>
       <div class="sv-two">
         <figure class="sv-fig flat">
@@ -265,8 +266,8 @@
       <h2>Read the gap carefully.</h2>
       <ul class="readl">
         <li><b>Compare centers over the same weeks.</b> A center with a missing week looks smaller than it is. Show missing weeks as missing.</li>
-        <li><b>Split by level of care.</b> A day of one program is not paid like a day of another. A mix shift can be a program shift.</li>
-        <li><b>The plan in the EMR is not always the plan billed.</b> Some plans are correctly billed through a different plan name. Confirm the crosswalk with your billing company before calling it an error.</li>
+        <li><b>Split by level of care.</b> A day of one program is not paid like a day of another. A mix shift can be a program shift. <a href="/guides/level-of-care-denials">Keeping the level consistent across records</a>.</li>
+        <li><b>The plan in the EMR is not always the plan billed.</b> Some plans are correctly billed through a different plan name: an out-of-state Blue plan, for example, is usually billed through the local Blue plan (BlueCard). Confirm the crosswalk with your billing company before calling it an error.</li>
         <li><b>Hide small groups.</b> A plan with a handful of clients is noise, and a privacy risk on a leadership view.</li>
         <li><b>Paid is not profit.</b> Collected revenue says nothing about what the care cost to provide.</li>
         <li><b>It describes contracts, not people.</b> Payer mix is for contracting, planning and follow-up with payers. Admission and clinical decisions belong to clinicians, and decisions based on a person's plan carry legal limits. This is not legal advice.</li>
@@ -324,7 +325,7 @@
 <footer class="footer">
   <div class="footer-in">
     <div class="footer-cols">
-      <div><h3>Operations</h3><a href="/operations">Operations audit</a><a href="/ai-receptionist">AI receptionist</a><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a><a href="/guides/automation-audit">Automation audit checklist</a><a href="/guides/managing-multiple-locations">Managing multiple locations</a><a href="/guides/automate-weekly-reports">Automate weekly reports</a><a href="/guides/when-to-automate-a-process">When to automate a process</a><a href="/guides/multi-location-dashboards">Multi-location dashboards</a><a href="/guides/cost-per-admission">Cost per admission</a><a href="/guides/payer-mix-analysis">Payer mix analysis</a></div>
+      <div><h3>Operations</h3><a href="/operations">Operations audit</a><a href="/ai-receptionist">AI receptionist</a><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a><a href="/guides/automation-audit">Automation audit checklist</a><a href="/guides/managing-multiple-locations">Managing multiple locations</a><a href="/guides/automate-weekly-reports">Automate weekly reports</a><a href="/guides/when-to-automate-a-process">When to automate a process</a><a href="/guides/multi-location-dashboards">Multi-location dashboards</a><a href="/guides/cost-per-admission">Cost per admission</a><a href="/guides/payer-mix-analysis">Payer mix analysis</a><a href="/guides/level-of-care-denials">Level of care denials</a></div>
       <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
       <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=payer-mix-analysis-guide&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny.binjola@gmail.com">sunny.binjola@gmail.com</a></div>
     </div>
