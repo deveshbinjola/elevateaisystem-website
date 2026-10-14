@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Behavioral Health Billing Automation | Elevate AI Systems</title>
-<meta name="description" content="Billing census automation and dashboards for multi-site behavioral health networks. Drafted from your EMR, checked five ways, approved by your team.">
+<meta name="description" content="Billing census automation for multi-site IOP and PHP networks: drafted from your EMR, checked five ways, approved by your team. Dashboards and payer mix too.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Sunny Binjola">
 <link rel="canonical" href="https://elevateaisystem.com/behavioral-health">
@@ -41,7 +41,10 @@
 {"@type":"Question","name":"Does this replace our EMR or billing company?","acceptedAnswer":{"@type":"Answer","text":"No. It works with agreed inputs and outputs around the systems you keep. We first check whether your existing tools already solve the problem."}},
 {"@type":"Question","name":"Does it submit claims?","acceptedAnswer":{"@type":"Answer","text":"No. Census preparation and discrepancy review are separate from claims submission."}},
 {"@type":"Question","name":"Are all dashboards real time?","acceptedAnswer":{"@type":"Answer","text":"No. Each view should show the source observation date and refresh status. A newly generated report can still contain older source data."}},
-{"@type":"Question","name":"Can it tell us our profit?","acceptedAnswer":{"@type":"Answer","text":"Only with suitable, reconciled financial inputs. Census targets and estimated billed-rate value do not establish profit."}}
+{"@type":"Question","name":"Can it tell us our profit?","acceptedAnswer":{"@type":"Answer","text":"Only with suitable, reconciled financial inputs. Census targets and estimated billed-rate value do not establish profit."}},
+{"@type":"Question","name":"Do you do IOP and PHP billing?","acceptedAnswer":{"@type":"Answer","text":"No. Your billing company or billing team bills and codes. We prepare and check the census they bill from, so differences are found before a claim goes out."}},
+{"@type":"Question","name":"Does this help with level-of-care denials and utilization review?","acceptedAnswer":{"@type":"Answer","text":"It covers the record side: the level of care on each site's log against the EMR, checked before billing. Utilization review stays with your team; we make no clinical decisions and do not speak to payers. Authorization dates are not in the check yet, because that needs authorization data. More in the level-of-care guide."}},
+{"@type":"Question","name":"Can you show payer mix and denials by insurance plan?","acceptedAnswer":{"@type":"Answer","text":"Payer mix by days and by expected value comes from the reports your billing company already sends; a first version is in build at one network. Denials and days to payment by plan need claim-level payment and denial files. See revenue intelligence and how to calculate payer mix."}}
 ]}
 </script>
 <style>
@@ -213,7 +216,8 @@
             <li><a href="/guides/level-of-care-denials" style="color:inherit">Level-of-care disagreements</a></li>
             <li>Identity and episode mismatches</li>
           </ol>
-          <p class="sv-p" style="margin-top:1.2rem">A flag is a question to investigate, not a verdict. Thresholds and payment rules depend on your contracts and operation; they are not universal reimbursement rules.</p>
+          <p class="sv-p" style="margin-top:1.2rem">In intensive outpatient (IOP) and partial hospitalization (PHP) programs, these are gaps a payer can deny a claim over: a level of care the authorization does not cover, a session under the program's hours, a charge with no signed note. See <a href="/guides/level-of-care-denials">how level-of-care denials start</a>.</p>
+          <p class="sv-p">A flag is a question to investigate, not a verdict. Thresholds and payment rules depend on your contracts and operation; they are not universal reimbursement rules.</p>
           <p class="sv-p">The detail, with the arithmetic: <a href="/guides/billing-census-checks">the five billing census checks</a>. Or print <a href="/leak-checklist">the one-page checklist</a> and run it on last month.</p>
         </div>
         <figure class="sv-fig flat">
@@ -271,7 +275,7 @@
       <p class="sv-p">A census shows who attended. Charges show what was billed. Neither tells leadership which insurance plans pay well, which deny or delay, or which fill the most days for the least money. Revenue intelligence sets attendance, charges, your billing company's reports and payment files side by side, by plan and by center.</p>
       <ul class="rv-ask">
         <li class="later"><b>Which plans pay the most?</b><span>Paid per program day and per level of care, by plan. Billed, allowed and paid stay three separate numbers.</span><small><i>Needs</i>Claim-level payment files</small></li>
-        <li class="later"><b>Which plans push back the most?</b><span>Denials on first submission, days to payment and resubmissions, by plan.</span><small><i>Needs</i>Denial and payment dates</small></li>
+        <li class="later"><b>Which plans push back the most?</b><span>Denial rates on first submission, days to payment and resubmissions, by plan.</span><small><i>Needs</i>Denial and payment dates</small></li>
         <li><b>Where is the payer mix lopsided?</b><span>Each plan's share of days beside its share of money, for every center over the same weeks. <a class="sv-link" href="/guides/payer-mix-analysis">How to calculate payer mix</a></span><small><i>Needs</i>Charges and expected-value reports</small></li>
         <li><b>Which attended days never became a charge?</b><span>Attendance against charges, line by line. Each difference is held for a person to decide.</span><small><i>Needs</i>Attendance logs and charges</small></li>
         <li><b>How late are charges going out?</b><span>Charge lag: days from the service to the charge, by center, and charges that repeat.</span><small><i>Needs</i>Charges with service dates</small></li>
@@ -420,6 +424,9 @@
         <details><summary>Does it submit claims?</summary><p>No. Census preparation and discrepancy review are separate from claims submission.</p></details>
         <details><summary>Are all dashboards real time?</summary><p>No. Each view should show the source observation date and refresh status. A newly generated report can still contain older source data.</p></details>
         <details><summary>Can it tell us our profit?</summary><p>Only with suitable, reconciled financial inputs. Census targets and estimated billed-rate value do not establish profit.</p></details>
+        <details><summary>Do you do IOP and PHP billing?</summary><p>No. Your billing company or billing team bills and codes. We prepare and check the census they bill from, so differences are found before a claim goes out.</p></details>
+        <details><summary>Does this help with level-of-care denials and utilization review?</summary><p>It covers the record side: the level of care on each site's log against the EMR, checked before billing. Utilization review stays with your team; we make no clinical decisions and do not speak to payers. Authorization dates are not in the check yet, because that needs authorization data. More in <a href="/guides/level-of-care-denials">the level-of-care guide</a>.</p></details>
+        <details><summary>Can you show payer mix and denials by insurance plan?</summary><p>Payer mix by days and by expected value comes from the reports your billing company already sends; a first version is in build at one network. Denials and days to payment by plan need claim-level payment and denial files. See <a href="/behavioral-health#revenue-intelligence">revenue intelligence</a> and <a href="/guides/payer-mix-analysis">how to calculate payer mix</a>.</p></details>
       </div>
     </div>
   </div>
