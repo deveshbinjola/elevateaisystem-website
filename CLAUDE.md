@@ -50,7 +50,7 @@ Every new page MUST include:
    ```
 3. **All 80 SEO signals from `memory/seo/seo-sop.md`** — title, meta description (150-160 chars), canonical, og:image (1200x630 PNG), Twitter card, JSON-LD schema (right type — Service for product pages, BlogPosting for blogs), exactly one H1 with primary keyword.
 4. **Apollo tracker** appId 69af333ec98ca400116945f0
-5. **sunny.binjola@gmail.com** in footer
+5. **sunny@elevateaisystem.com** in footer
 6. **Cluster membership** — every page belongs to one of the 5 clusters (see `memory/seo/keyword-clusters.md`). No standalone pages.
 7. **Lighthouse 100/100** target across SEO, Accessibility, Best Practices, Performance before deploy.
 
@@ -120,4 +120,4 @@ When updating blog.html:
 - Cal.com (SEO chat): https://cal.com/sunny-binjola/quick-seo-chat
 - Site colors: --green:#00FF41, --navy:#0A0F1C, --bg:#FAFAF8
 - Font: Plus Jakarta Sans
-- Email (footer + support): sunny.binjola@gmail.com
+- Email (footer + support): sunny@elevateaisystem.com

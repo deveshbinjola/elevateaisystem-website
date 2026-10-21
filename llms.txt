@@ -24,7 +24,7 @@ The recurring problem shape, across industries: somewhere in the business a pers
 **How systems are built, in every vertical:** approval-gated (anything that changes what is billed waits for a person; scheduled reads, checks and reports run on their own), audit-logged (every flag and its resolution on the record), running where the client's data already lives, and built on the tools the client already has rather than a rip-and-replace platform. In the behavioral health vertical specifically, that means a system which drafts the billing census from facility attendance logs, checks every line against the network's own rules, and surfaces exceptions for human review before claims are built. A person approves every line. The system never bills anything on its own.
 
 **Website:** https://elevateaisystem.com
-**Email:** sunny.binjola@gmail.com
+**Email:** sunny@elevateaisystem.com
 **Founder:** Sunny Binjola (systems builder, operations consultant)
 **Location:** Remote, United States clients
 
@@ -188,7 +188,7 @@ Sunny Binjola personally. Clients are not handed to an account manager.
 ## Booking and contact
 
 **Book a call:** https://cal.com/sunny-binjola/discovery-call
-**Email:** sunny.binjola@gmail.com
+**Email:** sunny@elevateaisystem.com
 **Case study:** https://elevateaisystem.com/the-ten-second-run
 **The five leaks:** https://elevateaisystem.com/five-leaks
 **Billing census checks guide:** https://elevateaisystem.com/guides/billing-census-checks
