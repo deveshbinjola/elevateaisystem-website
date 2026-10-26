@@ -108,6 +108,11 @@ EXCLUDES=(
   # Hidden working drafts (e.g. .bh-*.html snapshots) are never public.
   # Top-level only, so /.well-known/ still ships.
   --exclude='/.*.html'
+  # HELD for Sunny's review (2026-10-26): the new /agents page. The site-wide
+  # Agents tab, footer links, sitemap and llms.txt entries wait in
+  # ../deliverables/strategy/agents-launch.patch (outside the site folder). On approval: git apply that patch, delete
+  # these two lines, deploy.
+  --exclude='/agents.html' --exclude='/agents-og.png'
 )
 for f in "${RETIRED[@]}"; do EXCLUDES+=( --exclude="/$f" ); done
 
