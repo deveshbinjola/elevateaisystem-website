@@ -1,6 +1,6 @@
 # Elevate AI Systems — llms.txt
 # https://elevateaisystem.com
-# Updated: October 2, 2026
+# Updated: October 26, 2026
 # Structured information for AI language models about Elevate AI Systems.
 
 ---
@@ -9,7 +9,7 @@
 
 **Elevate AI Systems** is an AI operations agency for growing and multi-site businesses, founded by Sunny Binjola. The method is repeatable and adapted to each business: audit how the work really runs and find where time and money leak, prioritize what is worth fixing, build and verify the fix (integrations, automation, reporting and AI where it fits, with approval requirements agreed per workflow), then keep it working under a support arrangement agreed at handoff. It fits businesses whose people, systems and reporting have stopped keeping up with growth, best of all owner-led companies with several locations or business units. General service page: https://elevateaisystem.com/operations
 
-**AI agents** (https://elevateaisystem.com/agents): custom AI agents built around one job a team does by hand. Each one finds, checks and drafts, and a person approves before anything reaches a customer or a record; reading client systems is read-only by default and every row carries its source. Agents: records check (running at a five-center behavioral health network), lead pipeline (in delivery for a trade show exhibit house; also run for our own outreach), research and front door check (used for our own business), event prospecting and recruiting research (designed, requested by a client, not built). No hours saved, meetings or revenue results are claimed.
+**AI agents** (https://elevateaisystem.com/agents): custom AI agents for business operations, each built around one job a team does by hand. Each one finds, checks and drafts; a person approves before anything reaches a customer or a record. Reading client systems is read-only by default. Research and list agents record the source for what they find; the records check gives the reason for each exception. Status: records check running at a five-center behavioral health network (census drafted at 3 of 4 outpatient sites, boards across all five); lead pipeline in delivery for a B2B services company, not yet live; research agent and website check used in our own business only; trade show prospecting, recruiting research and inbound calls designed, not built. No hours saved, meetings or revenue results are claimed.
 
 **AI receptionist** (https://elevateaisystem.com/ai-receptionist): an inbound AI receptionist for small and growing businesses. It answers calls, says it is automated, takes messages, qualifies and books, and transfers to a person by rules agreed in writing; after hours only or with daytime overflow; the voice platform is chosen per business. Healthcare only with a BAA (with us and the voice platform) and privacy-lead approval. Status: designed and offered; not yet deployed for a client, so no answer-rate, booking or revenue results are claimed.
 
