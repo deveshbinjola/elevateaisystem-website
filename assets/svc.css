@@ -373,8 +373,21 @@
    navy = a person deciding, red = work done by hand today, dashed = designed, not built. */
 .ag-svg{display:block;width:100%;height:auto}
 .ag-mob{display:none}
-.ag-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .ag-howfig{padding:1.6rem 1.6rem 1.1rem}
+.ag-cards.ag-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ag-other{margin-top:1.4rem;background:var(--card-bg);border:1px dashed #C9C9C0;border-radius:12px;padding:1rem 1.2rem}
+.ag-other>small{display:block;font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint);margin-bottom:.5rem}
+.ag-other ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.ag-other li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.8rem;align-items:start;font-size:.9rem;line-height:1.5;color:var(--text-muted)}
+.ag-other li b{color:var(--navy)}
+.ag-other li .pm-chip{margin:0}
+.ag-other p{margin:.8rem 0 0;padding-top:.7rem;border-top:1px solid var(--border);font-size:.86rem;color:var(--text-muted)}
+.ag-rows{margin-top:1.1rem}
+.ag-res{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.04em;border-radius:99px;padding:.2rem .6rem;border:1px solid}
+.ag-res.ok{background:#EEF6F0;color:var(--green-dark);border-color:#CFE6D4}
+.ag-res.chk{background:#FFF5E2;color:#8A5300;border-color:#F0D7A6}
+.ag-res.miss{background:#FBEDEA;color:var(--danger);border-color:#F0CFC8}
+.ag-rows td small{display:block;margin-top:.25rem;font-size:.76rem;color:var(--text-muted)}
 .ag-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;margin-top:1.8rem}
 .ag-card{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem}
 .ag-card.designed{border-style:dashed}
@@ -395,19 +408,6 @@
 .ag-rules small{display:block;font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint)}
 .ag-rules h3{margin:.2rem 0 .6rem;font-size:1.02rem;font-weight:800;color:var(--navy)}
 .ag-rules ul{margin:0;padding-left:1.05rem;display:grid;gap:.4rem;font-size:.88rem;line-height:1.45;color:var(--text-muted)}
-.ag-mxwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
-.ag-mx{width:100%;border-collapse:collapse;font-size:.84rem}
-.ag-mx th{font-size:.6rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-faint);text-align:center;padding:.5rem .4rem;border-bottom:2px solid var(--border);vertical-align:bottom;line-height:1.3}
-.ag-mx th:first-child{text-align:left}
-.ag-mx td{padding:.7rem .4rem;border-bottom:1px solid var(--border);text-align:center;vertical-align:middle}
-.ag-mx td:first-child{text-align:left;color:var(--navy);font-weight:700;line-height:1.3}
-.ag-mx td:first-child small{display:block;font-weight:600;color:var(--text-muted);font-size:.74rem}
-.ag-mx tr.fit td:first-child{color:var(--text)}
-.ag-dot{display:inline-block;width:.9rem;height:.9rem;border-radius:50%;vertical-align:middle}
-.ag-dot.on{background:var(--green-dark)}
-.ag-dot.fit{border:2px solid var(--green-dark);background:transparent}
-.ag-key{display:flex;flex-wrap:wrap;gap:1rem;margin-top:.9rem;font-size:.76rem;color:var(--text-muted)}
-.ag-key span{display:inline-flex;align-items:center;gap:.4rem}
 .ag-hero .hero-tagline{margin-bottom:1.4rem}
 .ag-rot{white-space:nowrap}
 .ag-prob{max-width:640px;margin:0 auto 1.8rem;background:var(--card-bg);border:1px solid var(--border);border-left:4px solid var(--danger);border-radius:12px;padding:.9rem 1.2rem;text-align:left;animation:fadeUp .8s ease .5s both}
@@ -415,5 +415,6 @@
 .ag-prob p{margin:0;font-size:clamp(1rem,1.7vw,1.15rem);font-weight:600;line-height:1.45;color:var(--navy);min-height:3.2em}
 .ag-us{background:var(--bg-alt);color:var(--navy);border:1px solid var(--border)}
 @media(max-width:560px){.ag-rot{white-space:normal}.ag-prob p{min-height:4.4em}}
-@media(max-width:760px){.ag-cards,.ag-rules{grid-template-columns:1fr}.ag-mx th,.ag-mx td{padding:.55rem .2rem}.ag-mx{font-size:.78rem}.ag-scroll svg{min-width:720px}}
-@media(max-width:560px){.ag-mx{min-width:540px}.ag-desk{display:none}.ag-mob{display:block;max-width:420px;margin:0 auto}}
+@media(max-width:960px){.ag-cards.ag-three{grid-template-columns:1fr}}
+@media(max-width:760px){.ag-cards,.ag-rules{grid-template-columns:1fr}.ag-desk{display:none}.ag-mob{display:block;max-width:440px;margin:0 auto}.ag-other li{grid-template-columns:1fr}}
+
