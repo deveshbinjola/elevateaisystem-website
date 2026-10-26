@@ -31,6 +31,7 @@
     { href: '/admissions',        label: 'Admissions strategy',     desc: 'Research, launch planning, measurement' }
   ];
   const links = [
+    { href: '/agents',             label: 'Agents' },
     { href: '/#method',            label: 'How we work' },
     { href: '/the-ten-second-run', label: 'Case study' }
   ];
