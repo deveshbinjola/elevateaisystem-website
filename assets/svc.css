@@ -457,3 +457,4 @@
 #agents .sv-notclaimed{margin-top:1rem}
 @media(max-width:960px){.ag-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.ag-steps,.ag-terms{grid-template-columns:1fr}.ag-h1{max-width:none}}
+.ag-terms .ag-own{margin:0 0 .7rem;color:var(--green-dark);font-weight:800}
