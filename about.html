@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About Sunny Binjola | Elevate AI Systems</title>
+<title>About | Elevate AI Systems</title>
 <meta name="description" content="Sunny Binjola, co-founder of Elevate AI Systems: a decade as a software engineer. He leads the audit and is the man behind strategy and design.">
 <meta name="keywords" content="Sunny Binjola, Elevate AI Systems co-founder, Miranda Scarola, AI operations systems, revenue leakage, multi-site operations, software engineer founder, AI systems builder, treatment center operations">
 <meta name="author" content="Sunny Binjola">
@@ -13,7 +13,7 @@
 <link rel="alternate" hreflang="x-default" href="https://elevateaisystem.com/about">
 <!-- Open Graph -->
 <meta property="og:type" content="profile">
-<meta property="og:title" content="About Sunny Binjola | Elevate AI Systems">
+<meta property="og:title" content="About | Elevate AI Systems">
 <meta property="og:description" content="Sunny Binjola, co-founder of Elevate AI Systems: a decade as a software engineer. He leads the audit and is the man behind strategy and design.">
 <meta property="og:url" content="https://elevateaisystem.com/about">
 <meta property="og:site_name" content="Elevate AI Systems">
@@ -25,7 +25,7 @@
 <meta property="profile:last_name" content="Binjola">
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="About Sunny Binjola | Elevate AI Systems">
+<meta name="twitter:title" content="About | Elevate AI Systems">
 <meta name="twitter:description" content="A decade as a software engineer, now building the systems underneath growing businesses. He leads the audit and is the man behind strategy and design.">
 <meta name="twitter:image" content="https://elevateaisystem.com/og-image.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
@@ -76,8 +76,8 @@ document.head.appendChild(o)}initApollo();</script>
 .hero{ padding: 10rem 2rem 5rem; max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
 .hero-text{ animation: fadeUp .8s ease; }
 .hero-badge{ display: inline-block; font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--green-dark); background: rgba(0,204,52,.08); padding: .5rem 1.2rem; border-radius: 50px; margin-bottom: 1.5rem; }
-.hero-text h1{ font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 800; line-height: 1.15; letter-spacing: -.03em; color: var(--navy); margin-bottom: 1.5rem; }
-.hero-text h1 .hl{ color: var(--green-dark); }
+.hero-text h1,.hero-text .hero-h{ font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 800; line-height: 1.15; letter-spacing: -.03em; color: var(--navy); margin-bottom: 1.5rem; }
+.hero-text h1 .hl,.hero-text .hero-h .hl{ color: var(--green-dark); }
 .hero-text .intro{ font-size: 1.15rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 2rem; }
 .hero-cta{ display: inline-flex; align-items: center; gap: .5rem; background: var(--green); color: var(--navy); padding: .9rem 2rem; border-radius: 50px; font-weight: 800; font-size: .95rem; transition: all .3s; }
 .hero-cta:hover{ background: var(--green-dark); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,255,65,.25); }
@@ -163,7 +163,9 @@ footer p{ font-size: .82rem; color: var(--text-muted); font-weight: 500; }
 .abp a{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--green-dark);text-decoration-thickness:2px;text-underline-offset:3px}
 @media(max-width:700px){.uw-row{grid-template-columns:1fr}.meth{grid-template-columns:1fr 1fr;row-gap:1.4rem}.meth::before{display:none}.abp ul{grid-template-columns:1fr}}
 /* Team (2026-10-27): two co-founders */
-.team{max-width:1100px;margin:0 auto;padding:4rem 1.5rem}
+.team{max-width:1100px;margin:0 auto;padding:9rem 1.5rem 3rem}
+.team h1{font-size:clamp(2.2rem,5vw,3.2rem);font-weight:800;line-height:1.15;letter-spacing:-.03em;color:var(--navy);margin:.9rem 0 1.8rem}
+.hero{padding-top:4rem}
 .team h2{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800;letter-spacing:-.03em;color:var(--navy);margin:0 0 1.6rem}
 .team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
 .tm{display:grid;grid-template-columns:120px 1fr;gap:1.2rem;align-items:start;background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.3rem}
@@ -191,12 +193,33 @@ footer p{ font-size: .82rem; color: var(--text-muted); font-weight: 500; }
 <body>
 <script src="navbar.js?v=20261026"></script>
 
+<!-- Team (Sunny, 2026-10-27): Miranda approved her name, photo and wording. -->
+<section class="team" id="team">
+  <div class="hero-badge">About</div>
+  <h1>Who you will work with.</h1>
+  <div class="team-grid">
+    <article class="tm reveal">
+      <img src="assets/sunny-team.jpg" alt="Sunny Binjola, co-founder of Elevate AI Systems" loading="lazy" width="120" height="120">
+      <div><h3>Sunny Binjola</h3><p class="tm-role">Co-founder</p><p>A decade as a software engineer. Leads the audit, and is the man behind strategy and design.</p></div>
+    </article>
+    <article class="tm reveal">
+      <img src="assets/miranda.jpg" alt="Miranda Scarola, co-founder of Elevate AI Systems" loading="lazy" width="120" height="120">
+      <div><h3>Miranda Scarola</h3><p class="tm-role">Co-founder</p><p>More than five years working with therapists. She brings a working understanding of HIPAA and what a BAA requires, so privacy questions are answered before a build begins.</p></div>
+    </article>
+    <div class="tm-net reveal">
+      <h3>Specialists, when a project needs them</h3>
+      <p>We work with a network of specialists in different areas and bring them in when a project calls for it. They work to the same standard, and anyone who would touch patient data signs a BAA first.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT ME -->
 <!-- HERO -->
 <section class="hero">
   <div class="hero-text">
-    <div class="hero-badge">The person behind the systems</div>
-    <h1>I'm <span class="hl">Sunny.</span> <br>I build what your business is missing.</h1>
-    <p class="intro">Ten years as a software engineer, and an AI practitioner. I started Elevate AI Systems because I kept walking into growing businesses doing real, valuable work and finding the same thing: numbers carried by hand between systems, reports nobody fully trusted, and one person holding a critical process together. Software solved most of it years ago. Almost nobody knew which part applied to them.</p>
+    <div class="hero-badge">About me</div>
+    <h2 class="hero-h">I'm <span class="hl">Sunny.</span> <br>I build what your business is missing.</h2>
+    <p class="intro">A decade as a software engineer, and an AI practitioner. I started Elevate AI Systems because I kept walking into growing businesses doing real, valuable work and finding the same thing: numbers carried by hand between systems, reports nobody fully trusted, and one person holding a critical process together. Software solved most of it years ago. Almost nobody knew which part applied to them.</p>
         <div class="founder-values">
   <span class="founder-value">A decade as a software engineer</span>
   <span class="founder-value">Leads the audit</span>
@@ -283,26 +306,6 @@ footer p{ font-size: .82rem; color: var(--text-muted); font-weight: 500; }
   </div>
 </section>
 
-<!-- Team (Sunny, 2026-10-27): Miranda approved her name, photo and wording. -->
-<section class="team" id="team">
-  <div class="section-label reveal" style="font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green-dark);margin-bottom:.75rem">The team</div>
-  <h2 class="reveal">Who you will work with.</h2>
-  <div class="team-grid">
-    <article class="tm reveal">
-      <img src="assets/sunny-team.jpg" alt="Sunny Binjola, co-founder of Elevate AI Systems" loading="lazy" width="120" height="120">
-      <div><h3>Sunny Binjola</h3><p class="tm-role">Co-founder</p><p>A decade as a software engineer. Leads the audit, and is the man behind strategy and design.</p></div>
-    </article>
-    <article class="tm reveal">
-      <img src="assets/miranda.jpg" alt="Miranda Scarola, co-founder of Elevate AI Systems" loading="lazy" width="120" height="120">
-      <div><h3>Miranda Scarola</h3><p class="tm-role">Co-founder</p><p>More than five years working with therapists. She brings a working understanding of HIPAA and what a BAA requires, so privacy questions are answered before a build begins.</p></div>
-    </article>
-    <div class="tm-net reveal">
-      <h3>Specialists, when a project needs them</h3>
-      <p>We work with a network of specialists in different areas and bring them in when a project calls for it. They work to the same standard, and anyone who would touch patient data signs a BAA first.</p>
-    </div>
-  </div>
-</section>
-
 <!-- CTA -->
 <section class="about-cta">
   <h2>Walk me through your business. <br>I'll tell you where I'd look first.</h2>
@@ -333,7 +336,7 @@ footer p{ font-size: .82rem; color: var(--text-muted); font-weight: 500; }
 
     <div style="text-align:right;">
       <p style="font-size:.5rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#0A0F1C;margin:0 0 .2rem">Company</p>
-      <p style="margin:0"><a href="/about" style="font-size:.58rem;color:#5A5A6E;text-decoration:none">About Sunny</a></p>
+      <p style="margin:0"><a href="/about" style="font-size:.58rem;color:#5A5A6E;text-decoration:none">About</a></p>
       <p style="margin:0"><a href="/kipu" style="font-size:.58rem;color:#5A5A6E;text-decoration:none">For Kipu operators</a></p>
       <p style="margin:0"><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=about&utm_content=footer" style="font-size:.58rem;color:#5A5A6E;text-decoration:none">Book a call</a></p>
     </div>
