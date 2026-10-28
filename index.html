@@ -49,7 +49,7 @@
 <!-- Organization + Service Schema -->
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Organization","name":"Elevate AI Systems","url":"https://elevateaisystem.com/","email":"sunny@elevateaisystem.com","founder":{"@type":"Person","name":"Sunny Binjola","jobTitle":"Founder","url":"https://elevateaisystem.com/about","sameAs":["https://www.linkedin.com/in/sunnybinjola/"]},"description":"An AI operations agency for multi-site businesses: operations audits, workflow automation, integrations, dashboards and ongoing support. Flagship vertical: behavioral health, with billing census and operations systems for multi-site treatment networks, plus websites, search and admissions measurement."},
+{"@type":"Organization","name":"Elevate AI Systems","url":"https://elevateaisystem.com/","email":"sunny@elevateaisystem.com","founder":[{"@type":"Person","name":"Sunny Binjola","jobTitle":"Co-founder","url":"https://elevateaisystem.com/about","sameAs":["https://www.linkedin.com/in/sunnybinjola/"]},{"@type":"Person","name":"Miranda Scarola","jobTitle":"Co-founder","url":"https://elevateaisystem.com/about#team"}],"description":"An AI operations agency for multi-site businesses: operations audits, workflow automation, integrations, dashboards and ongoing support. Flagship vertical: behavioral health, with billing census and operations systems for multi-site treatment networks, plus websites, search and admissions measurement."},
 {"@type":"Service","name":"Ops Audit and Billing Engine","serviceType":"Billing census automation and operations audit for multi-site treatment networks","provider":{"@type":"Organization","name":"Elevate AI Systems"},"areaServed":"United States","audience":{"@type":"Audience","audienceType":"Multi-site behavioral health, addiction treatment and outpatient networks with 2 to 12 locations"},"url":"https://elevateaisystem.com/behavioral-health"}]}
 </script>
 <script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
@@ -433,6 +433,8 @@ html{scroll-behavior:smooth}
 .hm-seq b{display:block;color:var(--navy);font-size:.92rem;margin-bottom:.2rem;line-height:1.3}
 .hm-support{margin-top:1.6rem;font-size:.92rem;line-height:1.6;color:var(--text-muted)}
 .hm-support a{margin-left:.2rem;white-space:nowrap}
+.hm-team{display:flex;gap:.75rem;align-items:center;margin-top:1rem;font-size:.92rem;line-height:1.55;color:var(--text-muted)}
+.hm-team img{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:0 0 40px}
 /* Client words, beside the founder (Steve Ware, 2026-10-05). Quote stays on the page only: no review markup. */
 .hm-quote{margin:1.8rem 0 0;display:grid;grid-template-columns:3.6rem minmax(0,1fr);gap:1rem;align-items:start;background:var(--card-bg);border:1px solid var(--border);border-left:4px solid var(--green-dark);border-radius:0 14px 14px 0;padding:1.1rem 1.2rem}
 .hm-quote img{width:3.6rem;height:3.6rem;border-radius:50%;object-fit:cover}
@@ -779,7 +781,7 @@ html{scroll-behavior:smooth}
 <section class="section alt" id="founder" style="scroll-margin-top:80px">
   <div class="section-inner">
     <div class="hm-acc">
-      <div class="founder-frame shadow-2xl reveal"><img src="sunny.jpg" alt="Sunny Binjola, founder of Elevate AI Systems"></div>
+      <div class="founder-frame shadow-2xl reveal"><img src="sunny.jpg" alt="Sunny Binjola, co-founder of Elevate AI Systems"></div>
       <div class="reveal">
         <p class="section-label">Who builds it</p>
         <h2 class="section-title">Built with your team. Verified against real work.</h2>
@@ -791,6 +793,7 @@ html{scroll-behavior:smooth}
           <li><small>Run and improve</small><b>Agree ongoing support</b>Monitoring and changes, in writing.</li>
         </ol>
         <p class="hm-support">Monitoring, maintenance and responsibility for changes are agreed before handoff. <a class="hm-link" href="/operations#running">How support works</a> · <a class="hm-link" href="/about" id="founder-more">Read the full story</a></p>
+        <p class="hm-team"><img src="/assets/miranda.jpg" alt="" width="40" height="40" loading="lazy"><span>Co-founder <b>Miranda Scarola</b> brings more than five years working with therapists, and a working understanding of HIPAA and what a BAA requires. <a class="hm-link" href="/about#team">Meet the team</a></span></p>
         <!-- slot:steve-ware-testimonial. Steve agreed to name, photo and quote (Sunny, 2026-10-05); cleaned wording
              ("me" and "my" added) published 2026-10-05 on Sunny's go. No link to his site; no review markup. -->
         <figure class="hm-quote">

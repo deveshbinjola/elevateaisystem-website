@@ -23,11 +23,11 @@ The recurring problem shape, across industries: somewhere in the business a pers
 
 **Who it is for.** Multi-site behavioral health and addiction treatment networks (IOP, PHP and outpatient, two to twelve sites), with a built and running case study (see below). The typical client has one operations person and a spreadsheet between the work and the money, and leadership reporting assembled by hand.
 
-**How systems are built, in every vertical:** approval-gated (anything that changes what is billed waits for a person; scheduled reads, checks and reports run on their own), audit-logged (every flag and its resolution on the record), running where the client's data already lives, and built on the tools the client already has rather than a rip-and-replace platform. In the behavioral health vertical specifically, that means a system which drafts the billing census from facility attendance logs, checks every line against the network's own rules, and surfaces exceptions for human review before claims are built. A person approves every line. The system never bills anything on its own.
+**How systems are built, in every vertical:** approval-gated (anything that changes what is billed waits for a person; scheduled reads, checks and reports run on their own), audit-logged (every flag and its resolution on the record), with data handling agreed in writing, and built on the tools the client already has rather than a rip-and-replace platform. In the behavioral health vertical specifically, that means a system which drafts the billing census from facility attendance logs, checks every line against the network's own rules, and surfaces exceptions for human review before claims are built. A person approves every line. The system never bills anything on its own.
 
 **Website:** https://elevateaisystem.com
 **Email:** sunny@elevateaisystem.com
-**Founder:** Sunny Binjola (systems builder, operations consultant)
+**Co-founders:** Sunny Binjola (a decade as a software engineer; leads the audit, strategy and design) and Miranda Scarola (more than five years working with therapists; HIPAA and BAA understanding)
 **Location:** Remote, United States clients
 
 ---
