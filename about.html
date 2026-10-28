@@ -172,6 +172,9 @@ footer p{ font-size: .82rem; color: var(--text-muted); font-weight: 500; }
 .tm-role{margin:.15rem 0 .6rem;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--green-dark)}
 .tm p{margin:0;font-size:.95rem;line-height:1.6;color:var(--text-muted,#525A6C)}
 .tm .tm-role{color:var(--green-dark)}
+.tm-net{grid-column:1/-1;border:1px dashed var(--border);border-radius:16px;padding:1.1rem 1.3rem;background:transparent}
+.tm-net h3{margin:0 0 .35rem;font-size:1rem;font-weight:800;color:var(--navy)}
+.tm-net p{margin:0;font-size:.95rem;line-height:1.6;color:var(--text-muted,#525A6C)}
 @media(max-width:760px){.team-grid{grid-template-columns:1fr}.tm{grid-template-columns:88px 1fr}.tm img{width:88px;height:88px}}
 </style>
 <script type="application/ld+json">
@@ -287,12 +290,16 @@ footer p{ font-size: .82rem; color: var(--text-muted); font-weight: 500; }
   <div class="team-grid">
     <article class="tm reveal">
       <img src="assets/sunny-team.jpg" alt="Sunny Binjola, co-founder of Elevate AI Systems" loading="lazy" width="120" height="120">
-      <div><h3>Sunny Binjola</h3><p class="tm-role">Co-founder</p><p>Ten years as a software engineer. Leads the audit, writes and runs every system, and is on every client call.</p></div>
+      <div><h3>Sunny Binjola</h3><p class="tm-role">Co-founder</p><p>Leads the audit, writes and runs every system, and is on every client call. The man behind strategy and design.</p></div>
     </article>
     <article class="tm reveal">
       <img src="assets/miranda.jpg" alt="Miranda Scarola, co-founder of Elevate AI Systems" loading="lazy">
       <div><h3>Miranda Scarola</h3><p class="tm-role">Co-founder</p><p>More than five years working with therapists. She brings a working understanding of HIPAA and what a BAA requires, so privacy questions are answered before a build begins.</p></div>
     </article>
+    <div class="tm-net reveal">
+      <h3>Specialists, when a project needs them</h3>
+      <p>We work with a network of specialists in different areas and bring them in when a project calls for it. They work to the same standard, and anyone who would touch patient data signs a BAA first.</p>
+    </div>
   </div>
 </section>
 end slot:team -->
