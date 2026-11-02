@@ -458,3 +458,172 @@
 @media(max-width:960px){.ag-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.ag-steps,.ag-terms{grid-template-columns:1fr}.ag-h1{max-width:none}}
 .ag-terms .ag-own{margin:0 0 .7rem;color:var(--green-dark);font-weight:800}
+
+/* ===== Company AI page (/operations), 2026-11-01. Variables prefixed cai- so they never touch other pages. ===== */
+/* Company AI page.
+   Colour rules: red = by hand or broken, green = connected or ours,
+   navy = people, amber = held or waiting, dashed = not built yet. */
+:root{--cai-hand:#B23A2E;--cai-hand-bg:#FBEDEA;--cai-hand-line:#F0CFC8;--cai-amb:#B8860B;--cai-amb-bg:#FBF3E2;--cai-amb-line:#EBD9AE;--cai-gr-bg:#EEF6F0;--cai-gr-line:#CFE6D4}
+
+/* Hero: the Monday board */
+.cai-board{display:grid;gap:12px}
+.cai-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.cai-bar b{font-size:14px;color:var(--navy)}
+.cai-fresh{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--green-dark)}
+.cai-fresh i{width:8px;height:8px;border-radius:50%;background:var(--green-dark)}
+.cai-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.cai-tile{background:var(--card-bg);border:1px solid var(--border);border-radius:10px;padding:10px 12px}
+.cai-tile small{display:block;font-size:12px;font-weight:700;color:var(--text-muted)}
+.cai-tile strong{display:block;font-size:26px;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1.15}
+.cai-tile em{display:block;font-style:normal;font-size:12px;color:var(--text-muted)}
+.cai-tile.ok strong{color:var(--green-dark)}
+.cai-tile.held{background:var(--cai-amb-bg);border-color:var(--cai-amb-line)}
+.cai-tile.held strong{color:var(--cai-amb);font-size:17px;padding:5px 0 2px}
+.cai-range{position:relative;height:8px;border-radius:99px;background:var(--bg-alt);margin:6px 0 2px}
+.cai-range span{position:absolute;top:0;bottom:0;border-radius:99px;background:rgba(11,110,35,.25)}
+.cai-range b{position:absolute;top:-3px;width:3px;height:14px;background:var(--green-dark);border-radius:2px}
+.cai-src{display:flex;flex-wrap:wrap;gap:6px}
+.cai-src span{font-size:12px;font-weight:600;color:var(--navy);background:var(--bg);border:1px solid var(--border);border-radius:99px;padding:3px 9px}
+.cai-src span.late{background:var(--cai-amb-bg);border-color:var(--cai-amb-line);color:#7A5A08}
+
+/* 01 The mess: five systems, one person, a late report */
+.cai-mess{display:grid;grid-template-columns:minmax(0,1.1fr) 40px minmax(0,.9fr) 40px minmax(0,1fr);align-items:center;gap:6px}
+.cai-sys{display:grid;gap:6px}
+.cai-sys span{font-size:13px;font-weight:700;color:var(--navy);background:var(--card-bg);border:1px dashed var(--border);border-radius:8px;padding:8px 10px;display:flex;justify-content:space-between;gap:8px}
+.cai-sys span em{font-style:normal;font-weight:800;color:var(--cai-hand)}
+.cai-arrow{height:2px;background:var(--text-faint);position:relative}
+.cai-arrow::after{content:"";position:absolute;right:-1px;top:-4px;border:5px solid transparent;border-left-color:var(--text-faint)}
+.cai-person{background:var(--cai-hand-bg);border:1px solid var(--cai-hand-line);border-radius:12px;padding:14px 12px;text-align:center;color:#9A2A20;font-size:13px;font-weight:700;line-height:1.35}
+.cai-person svg{display:block;margin:0 auto 6px}
+.cai-late{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:12px}
+.cai-late b{display:block;font-size:13px;color:var(--navy)}
+.cai-late small{display:block;font-size:12px;color:var(--cai-hand);font-weight:700;margin-top:2px}
+.cai-q{margin-top:10px;display:grid;gap:4px}
+.cai-q span{font-size:12px;color:var(--text-muted);display:flex;justify-content:space-between;border-top:1px solid var(--border);padding-top:4px}
+.cai-q span b{font-size:13px;color:var(--cai-hand)}
+@media(max-width:760px){.cai-mess{grid-template-columns:1fr}.cai-arrow{width:2px;height:22px;margin:0 auto}.cai-arrow::after{right:-4px;top:auto;bottom:-1px;border-left-color:transparent;border-top-color:var(--text-faint)}}
+
+/* 01b Problem cards */
+.cai-probs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cai-pc{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.cai-pc .now{background:var(--cai-hand-bg);border-bottom:1px solid var(--cai-hand-line);padding:12px 14px;font-size:14px;font-weight:700;color:#7E2219;line-height:1.4;flex:1}
+.cai-pc .now small{display:block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--cai-hand);margin-bottom:4px}
+.cai-pc .fix{padding:12px 14px;font-size:14px;line-height:1.45;color:var(--text);flex:1}
+.cai-pc .fix small{display:block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--green-dark);margin-bottom:4px}
+.cai-pc .st{padding:0 14px 12px}
+.cai-pill{display:inline-block;font-size:12px;font-weight:800;border-radius:99px;padding:3px 10px}
+.cai-pill.run{background:var(--cai-gr-bg);border:1px solid var(--cai-gr-line);color:var(--green-dark)}
+.cai-pill.des{background:#fff;border:1.5px dashed #C9C4B8;color:var(--text-muted)}
+@media(max-width:960px){.cai-probs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cai-probs{grid-template-columns:1fr}}
+
+/* 02 The same meeting, before and after */
+.cai-meet{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cai-m{border-radius:12px;padding:14px;border:1px solid var(--border);background:var(--card-bg)}
+.cai-m h4{margin:0 0 10px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.cai-m.before h4{color:var(--cai-hand)} .cai-m.after h4{color:var(--green-dark)}
+.cai-m.after{border-color:var(--cai-gr-line)}
+.cai-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:7px 0;border-top:1px solid var(--border);font-size:14px;color:var(--text)}
+.cai-row:first-of-type{border-top:0}
+.cai-nums{display:flex;gap:4px}
+.cai-nums i{font-style:normal;font-size:13px;font-weight:800;border-radius:6px;padding:2px 7px;background:var(--cai-hand-bg);color:#9A2A20}
+.cai-one{font-size:13px;font-weight:800;border-radius:6px;padding:2px 8px;background:var(--cai-gr-bg);color:var(--green-dark)}
+.cai-one.held{background:var(--cai-amb-bg);color:var(--cai-amb)}
+.cai-one.who{background:var(--navy);color:#fff}
+.cai-row small{display:block;font-size:12px;color:var(--text-muted)}
+@media(max-width:760px){.cai-meet{grid-template-columns:1fr}}
+
+/* 03 Three views */
+.cai-views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cai-v{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:12px}
+.cai-v header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.cai-v header b{font-size:14px;color:var(--navy)}
+.cai-v header small{font-size:12px;color:var(--text-muted)}
+.cai-v p{margin:8px 0 0;font-size:13px;line-height:1.45;color:var(--text-muted)}
+.cai-bars{display:grid;gap:6px}
+.cai-bars div{display:grid;grid-template-columns:62px minmax(0,1fr) 34px;gap:6px;align-items:center;font-size:12px;color:var(--text-muted)}
+.cai-bars em{position:relative;height:10px;border-radius:99px;background:var(--bg-alt)}
+.cai-bars em i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:var(--green-mid)}
+.cai-bars em i.lo{background:var(--cai-amb)}
+.cai-bars em u{position:absolute;top:-3px;width:2px;height:16px;background:var(--navy)}
+.cai-bars b{font-size:12px;color:var(--navy);text-align:right}
+.cai-list{list-style:none;margin:0;padding:0}
+.cai-list li{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:6px 0;border-top:1px solid var(--border);color:var(--text)}
+.cai-list li:first-child{border-top:0}
+.cai-list li span{font-size:12px;font-weight:700;color:var(--text-muted)}
+.cai-list li span.red{color:var(--cai-hand)}
+.cai-list li span.green{color:var(--green-dark)}
+@media(max-width:960px){.cai-views{grid-template-columns:1fr}}
+
+/* 04 The stack */
+.cai-stack{display:grid;grid-template-columns:110px repeat(4,minmax(0,1fr));gap:4px}
+.cai-stack>span{font-size:12px;padding:8px 8px;border-radius:7px;background:var(--bg);border:1px solid var(--border);color:var(--text-muted);line-height:1.3}
+.cai-stack>span.l{background:var(--navy);border-color:var(--navy);color:#fff;font-weight:800}
+.cai-stack>span.l small{display:block;font-weight:500;color:var(--text-on-dark-muted);font-size:12px}
+.cai-stack>span.h{font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;background:transparent;border:0;text-align:center;color:var(--text-faint)}
+.cai-stack>span.h.on{color:var(--green-dark)}
+.cai-stack>span.s{background:var(--cai-gr-bg);border:1.5px solid var(--green-dark);color:var(--navy);font-weight:700}
+.cai-stack>span.loop{grid-column:2/-1;background:var(--cai-amb-bg);border-color:var(--cai-amb-line);color:#7A5A08;font-weight:700;text-align:center}
+.cai-stack>span.blank{background:transparent;border:0}
+@media(max-width:760px){.cai-stack{grid-template-columns:86px repeat(2,minmax(0,1fr))}.cai-stack .x{display:none}}
+
+/* 05 Timeline */
+.cai-time{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;position:relative}
+.cai-step{position:relative;background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:12px;font-size:13px;line-height:1.45;color:var(--text-muted)}
+.cai-step b{display:block;font-size:14px;color:var(--navy);margin-bottom:2px}
+.cai-step small{display:inline-block;font-size:12px;font-weight:800;border-radius:99px;padding:2px 8px;margin-bottom:6px;background:var(--bg-alt);color:var(--navy)}
+.cai-step.you{background:var(--navy);border-color:var(--navy);color:var(--text-on-dark-muted)}
+.cai-step.you b{color:#fff} .cai-step.you small{background:rgba(255,255,255,.12);color:#fff}
+.cai-step.held{background:var(--cai-amb-bg);border-color:var(--cai-amb-line)}
+.cai-step.go{background:var(--cai-gr-bg);border-color:var(--cai-gr-line)}
+@media(max-width:960px){.cai-time{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.cai-time{grid-template-columns:1fr}}
+
+/* 06 Where it stands: evidence ladder */
+.cai-ladder{display:grid;gap:8px}
+.cai-rung{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:start;border-radius:12px;padding:12px 14px;border:1px solid var(--border);background:var(--card-bg)}
+.cai-rung b{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.cai-rung ul{margin:0;padding-left:18px;font-size:14px;line-height:1.5;color:var(--text)}
+.cai-rung.run{background:var(--cai-gr-bg);border-color:var(--cai-gr-line)} .cai-rung.run b{color:var(--green-dark)}
+.cai-rung.est{background:var(--cai-amb-bg);border-color:var(--cai-amb-line)} .cai-rung.est b{color:var(--cai-amb)}
+.cai-rung.des{border:1.5px dashed #C9C4B8} .cai-rung.des b{color:var(--text-muted)}
+.cai-rung.no b{color:var(--cai-hand)}
+@media(max-width:560px){.cai-rung{grid-template-columns:1fr}}
+
+/* 07 Approval sheet + ownership */
+.cai-appr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cai-col{border-radius:12px;padding:12px 14px;border:1px solid var(--border);background:var(--card-bg)}
+.cai-col h4{margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.cai-col ul{margin:0;padding-left:18px;font-size:14px;line-height:1.5;color:var(--text)}
+.cai-col.ok{background:var(--cai-gr-bg);border-color:var(--cai-gr-line)} .cai-col.ok h4{color:var(--green-dark)}
+.cai-col.wait{background:var(--cai-amb-bg);border-color:var(--cai-amb-line)} .cai-col.wait h4{color:var(--cai-amb)}
+.cai-col.never{background:var(--cai-hand-bg);border-color:var(--cai-hand-line)} .cai-col.never h4{color:var(--cai-hand)}
+.cai-own{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}
+.cai-own div{border-top:3px solid var(--navy);padding-top:8px;font-size:14px;line-height:1.45;color:var(--text-muted)}
+.cai-own b{display:block;color:var(--navy)}
+@media(max-width:760px){.cai-appr,.cai-own{grid-template-columns:1fr}}
+
+/* Belief band */
+.cai-tagline{margin-top:18px;font-size:20px;font-weight:800;letter-spacing:-.02em;color:var(--green)}
+
+/* 03 Reconcile check */
+.cai-rec{display:grid;gap:10px}
+.cai-rr{display:grid;grid-template-columns:90px repeat(6,minmax(0,1fr));gap:6px;align-items:center}
+.cai-rr b{font-size:14px;color:var(--navy)}
+.cai-rr span{font-size:12px;font-weight:700;color:var(--text-muted);background:var(--card-bg);border:1px solid var(--border);border-radius:8px;padding:6px 8px;text-align:center;line-height:1.3}
+.cai-rr span i{display:block;font-style:normal;font-size:18px;font-weight:800;color:var(--navy)}
+.cai-rr span.in i{color:var(--green-dark)} .cai-rr span.out i{color:var(--cai-hand)}
+.cai-rr span.bad{background:var(--cai-amb-bg);border-color:var(--cai-amb-line)} .cai-rr span.bad i{color:var(--cai-amb)}
+.cai-rr span.ok{background:var(--green-dark);border-color:var(--green-dark);color:#fff;font-size:13px}
+.cai-rr span.held{background:var(--cai-amb);border-color:var(--cai-amb);color:#fff;font-size:13px}
+@media(max-width:760px){.cai-rr{grid-template-columns:repeat(3,minmax(0,1fr))}.cai-rr b{grid-column:1/-1}}
+
+/* 04 Signal chart */
+.cai-sig{width:100%;height:auto;display:block}
+
+/* Callout (copied from operations.html inline style; move both into svc.css at go-live) */
+.principle{margin-top:2rem;padding:1.1rem 1.3rem;border-left:4px solid var(--green-dark);background:var(--card-bg);border-radius:0 12px 12px 0;font-size:1.02rem;line-height:1.6;color:var(--text)}
+.principle b{color:var(--navy)}
+.cai-sig{max-width:760px;min-width:540px}
+.cai-sigwrap{overflow-x:auto}
+

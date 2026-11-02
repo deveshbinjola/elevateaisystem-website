@@ -22,7 +22,7 @@
   // blog links are gone. "Ops Engine" is the behavioral-health page.
   // 2026-10-02: general operations first, then the behavioral health group.
   const services = [
-    { href: '/operations',        label: 'Operations audit and automation', desc: 'Any business: workflows, integrations, reporting' },
+    { href: '/operations',        label: 'Company AI', desc: 'One true number before every meeting, on your systems' },
     { href: '/ai-receptionist',   label: 'AI receptionist',         desc: 'Answers, books and routes inbound calls' },
     { group: 'Behavioral health' },
     { href: '/behavioral-health', label: 'Ops Engine',              desc: 'Census drafting, billing checks, dashboards' },
