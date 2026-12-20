@@ -35,15 +35,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Service","name":"Treatment center admissions strategy and measurement","serviceType":"Market research, launch planning, inquiry tracking and admissions attribution for behavioral health treatment centers","provider":{"@type":"Organization","name":"Elevate AI Systems","url":"https://elevateaisystem.com/"},"areaServed":"US","url":"https://elevateaisystem.com/admissions"}
 </script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Do you run the campaigns?","acceptedAnswer":{"@type":"Answer","text":"Research, preparation and measurement can be commissioned separately. If you want ongoing campaign management, we agree the specialist, responsibilities, fees and operating controls before launch. We can also work alongside your existing agency."}},
-{"@type":"Question","name":"Do we need a new CRM?","acceptedAnswer":{"@type":"Answer","text":"Not necessarily. A well-maintained inquiry log can be a starting point. The useful level of attribution depends on source capture and reliable matching, not the name of the software."}},
-{"@type":"Question","name":"What is a qualified inquiry?","acceptedAnswer":{"@type":"Answer","text":"A genuine request that meets the service-fit criteria agreed with your team. It is not an admission."}},
-{"@type":"Question","name":"Can you prove our current agency is wasting money?","acceptedAnswer":{"@type":"Answer","text":"We can investigate the available evidence. Poor results can reflect targeting, response, service fit, capacity or incomplete tracking. We do not assign blame before examining those factors."}},
-{"@type":"Question","name":"Can you guarantee admissions or certification?","acceptedAnswer":{"@type":"Answer","text":"No. We can prepare the work and report its status. Certification decisions belong to the relevant bodies, and campaign results depend on the market and your operation."}}
-]}
-</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I measure cost per admission for a treatment center without sending patient data to ad platforms?", "acceptedAnswer": {"@type": "Answer", "text": "Read the spend from your ad accounts, record the source of each inquiry at the first call, and match inquiries to admissions in your own systems. The report shows totals by channel. Patient identifiers and admission records never go to the ad platform. Your privacy lead approves the setup. This is not legal advice."}}, {"@type": "Question", "name": "Do you run the campaigns?", "acceptedAnswer": {"@type": "Answer", "text": "Research, preparation and measurement can be commissioned separately. If you want ongoing campaign management, we agree the specialist, responsibilities, fees and operating controls before launch. We can also work alongside your existing agency."}}, {"@type": "Question", "name": "Do we need a new CRM?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. A well-maintained inquiry log can be a starting point. The useful level of attribution depends on source capture and reliable matching, not the name of the software."}}, {"@type": "Question", "name": "What is a qualified inquiry?", "acceptedAnswer": {"@type": "Answer", "text": "A genuine request that meets the service-fit criteria agreed with your team. It is not an admission."}}, {"@type": "Question", "name": "Can you prove our current agency is wasting money?", "acceptedAnswer": {"@type": "Answer", "text": "We can investigate the available evidence. Poor results can reflect targeting, response, service fit, capacity or incomplete tracking. We do not assign blame before examining those factors."}}, {"@type": "Question", "name": "Can you guarantee admissions or certification?", "acceptedAnswer": {"@type": "Answer", "text": "No. We can prepare the work and report its status. Certification decisions belong to the relevant bodies, and campaign results depend on the market and your operation."}}]}</script>
 <style>
 /* Admissions page. Layout from svc.css. */
 .jny{display:flex;flex-direction:column;gap:.5rem}
@@ -124,6 +116,16 @@
 .sig td.th{white-space:nowrap;font-variant-numeric:tabular-nums}
 @media(max-width:860px){.rules{grid-template-columns:1fr}.q3,.costs{grid-template-columns:1fr}.calc2{grid-template-columns:1fr}}
 @media(max-width:700px){.fork{grid-template-columns:1fr}.scan{grid-template-columns:1fr 1fr}.drop div{grid-template-columns:118px minmax(0,1fr) 24px}.jrow,.junk{grid-template-columns:84px minmax(0,1fr) 30px}.cert{grid-template-columns:1fr;gap:.4rem}}
+</style>
+<style>
+.hx-fig{margin:1.6rem 0 0}
+.hx-svg{display:block;width:100%;height:auto}
+.hx-phone{display:none;max-width:420px;margin:0 auto}
+@media(max-width:760px){.hx-desk{display:none}.hx-phone{display:block}}
+.hx-fig figcaption{margin-top:.7rem;font-size:.8rem;color:var(--text-muted)}
+.hx-fig .flow{stroke-dasharray:6 5;animation:hxflow 1.6s linear infinite}
+@keyframes hxflow{to{stroke-dashoffset:-22}}
+@media(prefers-reduced-motion:reduce){.hx-fig .flow{animation:none;stroke-dasharray:none}}
 </style>
 </head>
 <body>
@@ -221,9 +223,64 @@
 </nav>
 
 
+<section class="sv-sec alt" id="problem">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>01</span><small>The problem</small></div>
+    <div>
+      <h2>Your ad report counts clicks. Your admissions live somewhere else.</h2>
+      <p class="sv-p">The ad platform reports clicks and calls. Inquiries sit in a separate log, often with no source recorded. Admissions sit in the EMR and are never matched back to a channel. So nobody can say which channel brings admissions, and the budget follows clicks. The fix joins the three on your side, and nothing patient-level goes back to the ad platform.</p>
+      <figure class="hx-fig">
+<svg class="hx-svg hx-desk" viewBox="0 0 800 380" role="img" aria-labelledby="adp-t adp-d">
+<title id="adp-t">Admissions reporting today compared with admissions measurement</title><desc id="adp-d">Today: the ad report counts clicks and calls, inquiries sit in a separate log with the source often blank, admissions sit in the EMR and are never matched back to a channel, so nobody can say which channel admits and the budget follows clicks. With admissions measurement: spend is read from the ad account, read-only, the source is recorded at the first call as a field, inquiries are matched to admissions on your side, and you get cost per admission by channel. Patient data never goes to the ad platform.</desc>
+<g font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif">
+<defs><marker id="adp-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0B6E23"/></marker><marker id="adp-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8A8A80"/></marker><marker id="adp-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0A0F1C"/></marker></defs>
+<text x="8" y="22" fill="#8A8A80" font-size="10.5" font-weight="800" letter-spacing="1.3">TODAY</text>
+<rect x="8" y="36" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="24" y="60" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 1</text><text x="24" y="82" fill="#0A0F1C" font-size="15" font-weight="700">The ad report</text><text x="24" y="107" fill="#5A5A6E" font-size="12.5" font-weight="400">clicks and calls</text>
+<path d="M172,106.0 L194,106.0" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#adp-k)"/>
+<rect x="198" y="36" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="214" y="60" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 2</text><text x="214" y="82" fill="#0A0F1C" font-size="15" font-weight="700">Inquiries in</text><text x="214" y="101" fill="#0A0F1C" font-size="15" font-weight="700">a separate log</text><text x="214" y="126" fill="#5A5A6E" font-size="12.5" font-weight="400">source often</text><text x="214" y="142" fill="#5A5A6E" font-size="12.5" font-weight="400">left blank</text>
+<path d="M362,106.0 L384,106.0" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#adp-k)"/>
+<rect x="388" y="36" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="404" y="60" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 3</text><text x="404" y="82" fill="#0A0F1C" font-size="15" font-weight="700">Admissions in</text><text x="404" y="101" fill="#0A0F1C" font-size="15" font-weight="700">the EMR</text><text x="404" y="126" fill="#5A5A6E" font-size="12.5" font-weight="400">never matched</text><text x="404" y="142" fill="#5A5A6E" font-size="12.5" font-weight="400">back to a channel</text>
+<path d="M552,106.0 L574,106.0" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#adp-k)"/>
+<rect x="578" y="36" width="214" height="140" rx="12" fill="#FBEDEC" stroke="#F0C8C4" stroke-width="1.5"/><text x="594" y="60" fill="#B42318" font-size="10" font-weight="800" letter-spacing="1.1">THE RESULT</text><text x="594" y="82" fill="#0A0F1C" font-size="15" font-weight="700">Nobody can say which</text><text x="594" y="101" fill="#0A0F1C" font-size="15" font-weight="700">channel admits</text><text x="594" y="126" fill="#5A5A6E" font-size="12.5" font-weight="400">so the budget</text><text x="594" y="142" fill="#5A5A6E" font-size="12.5" font-weight="400">follows clicks</text>
+<text x="8" y="200" fill="#0B6E23" font-size="10.5" font-weight="800" letter-spacing="1.3">WITH ADMISSIONS MEASUREMENT</text>
+<rect x="8" y="214" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="24" y="238" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 1</text><text x="24" y="260" fill="#0A0F1C" font-size="15" font-weight="700">Spend read</text><text x="24" y="285" fill="#5A5A6E" font-size="12.5" font-weight="400">from the ad account,</text><text x="24" y="301" fill="#5A5A6E" font-size="12.5" font-weight="400">read-only</text>
+<path class="flow" d="M172,284.0 L194,284.0" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#adp-g)"/>
+<rect x="198" y="214" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="214" y="238" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 2</text><text x="214" y="260" fill="#0A0F1C" font-size="15" font-weight="700">Source recorded</text><text x="214" y="285" fill="#5A5A6E" font-size="12.5" font-weight="400">at the first call,</text><text x="214" y="301" fill="#5A5A6E" font-size="12.5" font-weight="400">as a field</text>
+<path class="flow" d="M362,284.0 L384,284.0" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#adp-g)"/>
+<rect x="388" y="214" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="404" y="238" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 3</text><text x="404" y="260" fill="#0A0F1C" font-size="15" font-weight="700">Matched on</text><text x="404" y="279" fill="#0A0F1C" font-size="15" font-weight="700">your side</text><text x="404" y="304" fill="#5A5A6E" font-size="12.5" font-weight="400">inquiry to</text><text x="404" y="320" fill="#5A5A6E" font-size="12.5" font-weight="400">admission</text>
+<path class="flow" d="M552,284.0 L574,284.0" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#adp-g)"/>
+<rect x="578" y="214" width="214" height="140" rx="12" fill="#EEF6F0" stroke="#0B6E23" stroke-width="2"/><text x="594" y="238" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">THE RESULT</text><text x="594" y="260" fill="#0A0F1C" font-size="15" font-weight="700">Cost per admission,</text><text x="594" y="279" fill="#0A0F1C" font-size="15" font-weight="700">by channel</text><text x="594" y="304" fill="#5A5A6E" font-size="12.5" font-weight="400">patient data never</text><text x="594" y="320" fill="#5A5A6E" font-size="12.5" font-weight="400">goes to the ad platform</text>
+</g></svg>
+<svg class="hx-svg hx-phone" viewBox="0 0 360 1169" role="img" aria-labelledby="adp-tp">
+<title id="adp-tp">Admissions reporting today compared with admissions measurement</title>
+<g font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif">
+<defs><marker id="adpp-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0B6E23"/></marker><marker id="adpp-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8A8A80"/></marker><marker id="adpp-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0A0F1C"/></marker></defs>
+<text x="6" y="18" fill="#8A8A80" font-size="10.5" font-weight="800" letter-spacing="1.3">TODAY</text>
+<rect x="6" y="28" width="348" height="91" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="52" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 1</text><text x="22" y="74" fill="#0A0F1C" font-size="15" font-weight="700">The ad report</text><text x="22" y="99" fill="#5A5A6E" font-size="12.5" font-weight="400">clicks and calls</text>
+<path d="M180.0,121 L180.0,137" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#adpp-k)"/>
+<rect x="6" y="141" width="348" height="126" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="165" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 2</text><text x="22" y="187" fill="#0A0F1C" font-size="15" font-weight="700">Inquiries in</text><text x="22" y="206" fill="#0A0F1C" font-size="15" font-weight="700">a separate log</text><text x="22" y="231" fill="#5A5A6E" font-size="12.5" font-weight="400">source often</text><text x="22" y="247" fill="#5A5A6E" font-size="12.5" font-weight="400">left blank</text>
+<path d="M180.0,269 L180.0,285" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#adpp-k)"/>
+<rect x="6" y="289" width="348" height="126" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="313" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 3</text><text x="22" y="335" fill="#0A0F1C" font-size="15" font-weight="700">Admissions in</text><text x="22" y="354" fill="#0A0F1C" font-size="15" font-weight="700">the EMR</text><text x="22" y="379" fill="#5A5A6E" font-size="12.5" font-weight="400">never matched</text><text x="22" y="395" fill="#5A5A6E" font-size="12.5" font-weight="400">back to a channel</text>
+<path d="M180.0,417 L180.0,433" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#adpp-k)"/>
+<rect x="6" y="437" width="348" height="126" rx="12" fill="#FBEDEC" stroke="#F0C8C4" stroke-width="1.5"/><text x="22" y="461" fill="#B42318" font-size="10" font-weight="800" letter-spacing="1.1">THE RESULT</text><text x="22" y="483" fill="#0A0F1C" font-size="15" font-weight="700">Nobody can say which</text><text x="22" y="502" fill="#0A0F1C" font-size="15" font-weight="700">channel admits</text><text x="22" y="527" fill="#5A5A6E" font-size="12.5" font-weight="400">so the budget</text><text x="22" y="543" fill="#5A5A6E" font-size="12.5" font-weight="400">follows clicks</text>
+<text x="6" y="601" fill="#0B6E23" font-size="10.5" font-weight="800" letter-spacing="1.3">WITH ADMISSIONS MEASUREMENT</text>
+<rect x="6" y="611" width="348" height="107" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="635" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 1</text><text x="22" y="657" fill="#0A0F1C" font-size="15" font-weight="700">Spend read</text><text x="22" y="682" fill="#5A5A6E" font-size="12.5" font-weight="400">from the ad account,</text><text x="22" y="698" fill="#5A5A6E" font-size="12.5" font-weight="400">read-only</text>
+<path d="M180.0,720 L180.0,736" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#adpp-g)"/>
+<rect x="6" y="740" width="348" height="107" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="764" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 2</text><text x="22" y="786" fill="#0A0F1C" font-size="15" font-weight="700">Source recorded</text><text x="22" y="811" fill="#5A5A6E" font-size="12.5" font-weight="400">at the first call,</text><text x="22" y="827" fill="#5A5A6E" font-size="12.5" font-weight="400">as a field</text>
+<path d="M180.0,849 L180.0,865" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#adpp-g)"/>
+<rect x="6" y="869" width="348" height="126" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="893" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 3</text><text x="22" y="915" fill="#0A0F1C" font-size="15" font-weight="700">Matched on</text><text x="22" y="934" fill="#0A0F1C" font-size="15" font-weight="700">your side</text><text x="22" y="959" fill="#5A5A6E" font-size="12.5" font-weight="400">inquiry to</text><text x="22" y="975" fill="#5A5A6E" font-size="12.5" font-weight="400">admission</text>
+<path d="M180.0,997 L180.0,1013" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#adpp-g)"/>
+<rect x="6" y="1017" width="348" height="126" rx="12" fill="#EEF6F0" stroke="#0B6E23" stroke-width="2"/><text x="22" y="1041" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">THE RESULT</text><text x="22" y="1063" fill="#0A0F1C" font-size="15" font-weight="700">Cost per admission,</text><text x="22" y="1082" fill="#0A0F1C" font-size="15" font-weight="700">by channel</text><text x="22" y="1107" fill="#5A5A6E" font-size="12.5" font-weight="400">patient data never</text><text x="22" y="1123" fill="#5A5A6E" font-size="12.5" font-weight="400">goes to the ad platform</text>
+</g></svg>
+<figcaption>Illustrative.</figcaption>
+</figure>
+    </div>
+  </div>
+</section>
+
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>01</span><small>Where to start</small></div>
+    <div class="sv-k"><span>02</span><small>Where to start</small></div>
     <div>
       <h2>Start with the decision, not the campaign.</h2>
       <p class="sv-p">A new center needs a launch plan. An established center needs to know why its current spending is or is not producing appropriate admissions.</p>
@@ -237,7 +294,7 @@
 
 <section class="sv-sec alt" id="prep">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>02</span><small>Preparation</small></div>
+    <div class="sv-k"><span>03</span><small>Preparation</small></div>
     <div>
       <h2>What preparation includes.</h2>
       <dl class="sv-dl">
@@ -266,7 +323,7 @@
 
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>03</span><small>A first test</small></div>
+    <div class="sv-k"><span>04</span><small>A first test</small></div>
     <div>
       <h2>How a first paid-search test is set up.</h2>
       <p class="sv-p">Our starting rules for a pilot. Each center's plan adjusts them to its services, market and budget.</p>
@@ -302,9 +359,9 @@
 
 <section class="sv-sec alt">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>04</span><small>The journey</small></div>
+    <div class="sv-k"><span>05</span><small>The journey</small></div>
     <div>
-      <h2>Follow the inquiry far enough to learn something.</h2>
+      <h2>Where inquiries drop off between the first call and admission.</h2>
       <ol class="sv-steps" style="--n:5">
         <li><b>Source</b>Recorded at the first call, as a field, not a guess.</li>
         <li><b>Inquiry</b>A person reached out, by call or form.</li>
@@ -340,7 +397,7 @@
 
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>05</span><small>The report</small></div>
+    <div class="sv-k"><span>06</span><small>The report</small></div>
     <div>
       <h2>One channel. Three useful questions.</h2>
       <div class="q3">
@@ -368,9 +425,9 @@
 
 <section class="sv-sec alt" id="three-costs">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>06</span><small>Three costs</small></div>
+    <div class="sv-k"><span>07</span><small>Three costs</small></div>
     <div>
-      <h2>Three costs, clearly defined.</h2>
+      <h2>What cost per admission means: three costs, kept apart.</h2>
       <p class="sv-p">Always reported apart, never blended into one flattering number.</p>
       <div class="costs">
         <div><small>Channel</small><h3>Media cost per admission</h3><code>channel media spend ÷ attributed admissions</code></div>
@@ -401,7 +458,7 @@
 
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>07</span><small>Limits</small></div>
+    <div class="sv-k"><span>08</span><small>Limits</small></div>
     <div>
       <h2>Set the limits before spending.</h2>
       <p class="sv-p">Agree the pilot budget, acceptable acquisition costs, evaluation window and loss limit. Name who checks the reports and who can pause or restart campaigns.</p>
@@ -434,7 +491,7 @@
 
 <section class="sv-sec dark">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>08</span><small>So far</small></div>
+    <div class="sv-k"><span>09</span><small>So far</small></div>
     <div>
       <h2>What has been done so far.</h2>
       <ul class="sv-status dkst">
@@ -449,9 +506,89 @@
 
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>09</span><small>Ownership</small></div>
+    <div class="sv-k"><span>10</span><small>Patient data</small></div>
     <div>
-      <h2>Ownership and patient information.</h2>
+      <h2>How to measure cost per admission without sending patient data to ad platforms.</h2>
+      <p class="sv-p">Spend comes in from the ad accounts, read-only. Inquiries and admissions are matched on your side, and the report shows totals by channel. Patient identifiers, admission records and audiences built from patient data are never sent to an ad platform by this workflow.</p>
+      <figure class="hx-fig">
+<svg class="hx-svg hx-desk" viewBox="0 0 820 470" role="img" aria-labelledby="adm-t adm-d">
+<title id="adm-t">How cost per admission is measured without sending patient data to ad platforms</title>
+<desc id="adm-d">Spend by channel is read from the ad accounts, read-only. The inquiry log or CRM records the source at the first call, and admissions come from your EMR or admissions log. They are matched on your side: spend joined to inquiries by channel, each inquiry followed to admission with an unknown source kept as unknown, and three costs kept apart. A person reviews the report. Out come media cost per admission by channel, media plus fees, and blended growth cost. No patient data goes back to the ad platform.</desc>
+<g font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif">
+<defs><marker id="adm-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0B6E23"/></marker><marker id="adm-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8A8A80"/></marker><marker id="adm-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0A0F1C"/></marker></defs>
+<rect x="8" y="70" width="196" height="104" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="24" y="94" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">AD ACCOUNTS</text><text x="24" y="116" fill="#0A0F1C" font-size="15" font-weight="700">Spend by channel,</text><text x="24" y="135" fill="#0A0F1C" font-size="15" font-weight="700">read-only</text>
+<rect x="8" y="196" width="196" height="104" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="24" y="220" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">INQUIRY LOG OR CRM</text><text x="24" y="242" fill="#0A0F1C" font-size="15" font-weight="700">Source recorded</text><text x="24" y="261" fill="#0A0F1C" font-size="15" font-weight="700">at the first call</text>
+<rect x="8" y="322" width="196" height="104" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="24" y="346" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">ADMISSIONS</text><text x="24" y="368" fill="#0A0F1C" font-size="15" font-weight="700">From your EMR or</text><text x="24" y="387" fill="#0A0F1C" font-size="15" font-weight="700">admissions log</text>
+<rect x="262" y="70" width="300" height="356" rx="18" fill="#EEF6F0" stroke="#0B6E23" stroke-width="2"/>
+<text x="412.0" y="100" text-anchor="middle" fill="#0B6E23" font-size="11" font-weight="800" letter-spacing="1.4">MATCHED ON YOUR SIDE</text>
+<rect x="280" y="116" width="264" height="52" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<circle cx="304" cy="142" r="12" fill="#0B6E23"/>
+<text x="304" y="146.5" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="800">1</text>
+<text x="326" y="139" fill="#0A0F1C" font-size="14" font-weight="700">Joins spend to inquiries</text>
+<text x="326" y="156" fill="#5A5A6E" font-size="12" font-weight="400">by channel</text>
+<rect x="280" y="178" width="264" height="52" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<circle cx="304" cy="204" r="12" fill="#0B6E23"/>
+<text x="304" y="208.5" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="800">2</text>
+<text x="326" y="201" fill="#0A0F1C" font-size="14" font-weight="700">Follows each inquiry</text>
+<text x="326" y="218" fill="#5A5A6E" font-size="12" font-weight="400">unknown source stays unknown</text>
+<rect x="280" y="240" width="264" height="52" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<circle cx="304" cy="266" r="12" fill="#0B6E23"/>
+<text x="304" y="270.5" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="800">3</text>
+<text x="326" y="263" fill="#0A0F1C" font-size="14" font-weight="700">Keeps three costs apart</text>
+<text x="326" y="280" fill="#5A5A6E" font-size="12" font-weight="400">never one blended number</text>
+<rect x="280" y="302" width="264" height="44" rx="10" fill="#0A0F1C"/>
+<text x="412.0" y="329" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700">A person reviews the report</text>
+<path class="flow" d="M206,122 C232.0,122 232.0,206.0 258,206.0" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#adm-g)"/>
+<path class="flow" d="M206,248 L258,248.0" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#adm-g)"/>
+<path class="flow" d="M206,374 C232.0,374 232.0,290.0 258,290.0" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#adm-g)"/>
+<rect x="616" y="82" width="196" height="100" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="632" y="106" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">MEDIA COST</text><text x="632" y="128" fill="#0A0F1C" font-size="15" font-weight="700">per admission,</text><text x="632" y="147" fill="#0A0F1C" font-size="15" font-weight="700">by channel</text>
+<path class="flow" d="M566,208.0 C589.0,208.0 589.0,132 612,132" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#adm-g)"/>
+<rect x="616" y="202" width="196" height="100" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="632" y="226" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">MEDIA PLUS FEES</text><text x="632" y="248" fill="#0A0F1C" font-size="15" font-weight="700">with the agency</text><text x="632" y="267" fill="#0A0F1C" font-size="15" font-weight="700">fee included</text>
+<path class="flow" d="M566,248.0 C589.0,248.0 589.0,252 612,252" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#adm-g)"/>
+<rect x="616" y="322" width="196" height="100" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="632" y="346" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">BLENDED GROWTH</text><text x="632" y="368" fill="#0A0F1C" font-size="15" font-weight="700">all growth costs</text><text x="632" y="387" fill="#0A0F1C" font-size="15" font-weight="700">over all admissions</text>
+<path class="flow" d="M566,288.0 C589.0,288.0 589.0,372 612,372" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#adm-g)"/>
+<path d="M332,68 C332,30 150,30 150,66" fill="none" stroke="#B42318" stroke-width="1.8" stroke-dasharray="5 4"/>
+<circle cx="264" cy="37" r="11" fill="#fff" stroke="#B42318" stroke-width="1.8"/><path d="M259.5,32.5 L268.5,41.5 M268.5,32.5 L259.5,41.5" stroke="#B42318" stroke-width="2" stroke-linecap="round"/>
+<text x="284" y="26" fill="#B42318" font-size="12.5" font-weight="700">No patient data goes back to the ad platform</text>
+</g></svg>
+<svg class="hx-svg hx-phone" viewBox="0 0 360 1026" role="img" aria-labelledby="adm-tp">
+<title id="adm-tp">How cost per admission is measured without sending patient data to ad platforms</title>
+<g font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif">
+<defs><marker id="admp-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0B6E23"/></marker><marker id="admp-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8A8A80"/></marker><marker id="admp-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0A0F1C"/></marker></defs>
+<rect x="6" y="6" width="348" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="30" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">AD ACCOUNTS</text><text x="22" y="52" fill="#0A0F1C" font-size="15" font-weight="700">Spend by channel,</text><text x="22" y="71" fill="#0A0F1C" font-size="15" font-weight="700">read-only</text>
+<rect x="6" y="106" width="348" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="130" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">INQUIRY LOG OR CRM</text><text x="22" y="152" fill="#0A0F1C" font-size="15" font-weight="700">Source recorded</text><text x="22" y="171" fill="#0A0F1C" font-size="15" font-weight="700">at the first call</text>
+<rect x="6" y="206" width="348" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="230" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">ADMISSIONS</text><text x="22" y="252" fill="#0A0F1C" font-size="15" font-weight="700">From your EMR or</text><text x="22" y="271" fill="#0A0F1C" font-size="15" font-weight="700">admissions log</text>
+<path d="M180.0,306 L180.0,332" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#admp-g)"/>
+<rect x="6" y="338" width="348" height="292" rx="16" fill="#EEF6F0" stroke="#0B6E23" stroke-width="2"/>
+<text x="180.0" y="366" text-anchor="middle" fill="#0B6E23" font-size="11" font-weight="800" letter-spacing="1.4">MATCHED ON YOUR SIDE</text>
+<rect x="20" y="380" width="320" height="52" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<circle cx="42" cy="406" r="12" fill="#0B6E23"/>
+<text x="42" y="410.5" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="800">1</text>
+<text x="62" y="403" fill="#0A0F1C" font-size="13" font-weight="700">Joins spend to inquiries</text>
+<text x="62" y="420" fill="#5A5A6E" font-size="11" font-weight="400">by channel</text>
+<rect x="20" y="442" width="320" height="52" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<circle cx="42" cy="468" r="12" fill="#0B6E23"/>
+<text x="42" y="472.5" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="800">2</text>
+<text x="62" y="465" fill="#0A0F1C" font-size="13" font-weight="700">Follows each inquiry</text>
+<text x="62" y="482" fill="#5A5A6E" font-size="11" font-weight="400">unknown source stays unknown</text>
+<rect x="20" y="504" width="320" height="52" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<circle cx="42" cy="530" r="12" fill="#0B6E23"/>
+<text x="42" y="534.5" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="800">3</text>
+<text x="62" y="527" fill="#0A0F1C" font-size="13" font-weight="700">Keeps three costs apart</text>
+<text x="62" y="544" fill="#5A5A6E" font-size="11" font-weight="400">never one blended number</text>
+<rect x="20" y="566" width="320" height="44" rx="10" fill="#0A0F1C"/>
+<text x="180.0" y="593" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">A person reviews the report</text>
+<path d="M180.0,634 L180.0,660" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#admp-g)"/>
+<rect x="6" y="666" width="348" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="690" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">MEDIA COST</text><text x="22" y="712" fill="#0A0F1C" font-size="15" font-weight="700">per admission,</text><text x="22" y="731" fill="#0A0F1C" font-size="15" font-weight="700">by channel</text>
+<rect x="6" y="766" width="348" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="790" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">MEDIA PLUS FEES</text><text x="22" y="812" fill="#0A0F1C" font-size="15" font-weight="700">with the agency</text><text x="22" y="831" fill="#0A0F1C" font-size="15" font-weight="700">fee included</text>
+<rect x="6" y="866" width="348" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="890" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">BLENDED GROWTH</text><text x="22" y="912" fill="#0A0F1C" font-size="15" font-weight="700">all growth costs</text><text x="22" y="931" fill="#0A0F1C" font-size="15" font-weight="700">over all admissions</text>
+<rect x="6" y="970" width="348" height="48" rx="12" fill="#FBEDEC" stroke="#F0C8C4"/>
+<circle cx="30" cy="994" r="11" fill="#fff" stroke="#B42318" stroke-width="1.8"/><path d="M25.5,989.5 L34.5,998.5 M34.5,989.5 L25.5,998.5" stroke="#B42318" stroke-width="2" stroke-linecap="round"/>
+<text x="50" y="992" fill="#B42318" font-size="12.5" font-weight="700">No patient data goes back</text>
+<text x="50" y="1008" fill="#B42318" font-size="12.5" font-weight="700">to the ad platform</text>
+</g></svg>
+<figcaption>Illustrative. The matching has been tested on invented data.</figcaption>
+</figure>
       <div class="own">
         <div class="keep"><h3>Stays with you</h3><ul><li>Ad accounts and media budgets</li><li>Your domain, forms and tracking setup</li><li>Approval of forms, tracking vendors and data flows, by your privacy lead, before implementation</li></ul></div>
         <div class="never"><h3>Never sent to ad platforms by this workflow</h3><ul><li>Patient identifiers</li><li>Admission records</li><li>Audiences built from patient data</li></ul></div>
@@ -463,10 +600,11 @@
 
 <section class="sv-sec alt">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>10</span><small>Questions</small></div>
+    <div class="sv-k"><span>11</span><small>Questions</small></div>
     <div>
-      <h2>What operators ask first.</h2>
+      <h2>What treatment center operators ask about admissions.</h2>
       <div class="faq">
+        <details><summary>How do I measure cost per admission for a treatment center without sending patient data to ad platforms?</summary><p>Read the spend from your ad accounts, record the source of each inquiry at the first call, and match inquiries to admissions in your own systems. The report shows totals by channel. Patient identifiers and admission records never go to the ad platform. Your privacy lead approves the setup. This is not legal advice.</p></details>
         <details><summary>Do you run the campaigns?</summary><p>Research, preparation and measurement can be commissioned separately. If you want ongoing campaign management, we agree the specialist, responsibilities, fees and operating controls before launch. We can also work alongside your existing agency.</p></details>
         <details><summary>Do we need a new CRM?</summary><p>Not necessarily. A well-maintained inquiry log can be a starting point. The useful level of attribution depends on source capture and reliable matching, not the name of the software.</p></details>
         <details><summary>What is a qualified inquiry?</summary><p>A genuine request that meets the service-fit criteria agreed with your team. It is not an admission.</p></details>
