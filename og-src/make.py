@@ -82,7 +82,19 @@ CARDS = [
      'From billing spreadsheets to a connected view of five centers.',
      'A census retyped by hand every week, replaced by daily boards read from Kipu. What runs, and what is not claimed.',
      '637', 'entries in the first real run, zero conflicts'),
+    # Dec 19 2026: the two agent pages. Stats are what each page states, not results.
+    ('prospecting-agent-og.png', 'Agents · Prospecting agent',
+     'Know who to call next and why.',
+     'Trade show lists and target territories turned into prospects for each rep, checked against your CRM.',
+     '3 verdicts', 'good fit, wrong contact or not a fit'),
+    ('hiring-agent-og.png', 'Agents · Hiring agent',
+     'Find people who have already done the job.',
+     'A job description turned into a ranked shortlist, with why each person fits and where they fall short.',
+     '0', 'people contacted until your team decides'),
 ]
+# Render only the named images when given (python3 make.py hiring-agent-og.png ...); all otherwise.
+import sys
+ONLY = set(sys.argv[1:])
 
 PAGE = """<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=block" rel="stylesheet">
@@ -116,6 +128,8 @@ p.sub{{margin-top:18px;font-size:25px;line-height:1.4;font-weight:500;color:#5A5
 </body></html>"""
 
 for fn, pill, h1, sub, stat, statl in CARDS:
+    if ONLY and fn not in ONLY:
+        continue
     page = HERE / (fn.replace('.png', '.html'))
     page.write_text(PAGE.format(leaf=LEAF, pill=html.escape(pill), h1=html.escape(h1),
                                 sub=html.escape(sub), stat=html.escape(stat), statl=html.escape(statl)))
