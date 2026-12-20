@@ -81,7 +81,7 @@ CARDS = [
     ('the-ten-second-run-og.png', 'Case study · Company AI · five treatment centers',
      'How a five-center network got its own Company AI.',
      'Kipu, Salesforce, ad spend and billing reports, read every night on one private site. What runs, and what is not claimed.',
-     '9', 'rehearsals before Salesforce went live'),
+     '5', 'treatment centers, read every night'),
     # Dec 19 2026: the two agent pages. Stats are what each page states, not results.
     ('prospecting-agent-og.png', 'Agents · Prospecting agent',
      'Know who to call next and why.',
