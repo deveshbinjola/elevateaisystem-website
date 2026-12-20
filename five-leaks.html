@@ -282,7 +282,7 @@
       <dl class="lkd">
         <div><dt>The problem</dt><dd>Census sits in the EMR, attendance in spreadsheets, billing in someone else's workbook. Every question from leadership becomes a request, and every answer is a week old by the time it arrives.</dd></div>
         <div><dt>What we found</dt><dd>Five centers on four separate <a href="/kipu">Kipu instances</a>, plus site spreadsheets and the billing company's census. Seven people met on Monday and Tuesday to find discrepancies out loud, in a meeting.</dd></div>
-        <div><dt>What we built <b class="pm-chip pm-run">Running</b></dt><dd>A morning run reads every center's census from <a href="/guides/kipu-api">Kipu's API</a>, read-only, and rebuilds the daily census, executive and clinical outcomes boards before leadership starts the day. Aggregates only, no patient names.</dd></div>
+        <div><dt>What we built <b class="pm-chip pm-run">Running</b></dt><dd>A morning run reads every center's census from <a href="/guides/kipu-api">Kipu's API</a>, read-only, and rebuilds the daily census, executive and clinical outcomes boards before leadership starts the day. Aggregates only, no patient names. Since then the boards have grown into one private <a href="/operations">Company AI</a> site, rebuilt every night.</dd></div>
         <div><dt>What would prove it worked</dt><dd>Leadership reads the same numbers on the same morning. Nobody <a href="/guides/automate-weekly-reports">rebuilds the weekly report by hand</a>, and the Monday hunt gets shorter.</dd></div>
       </dl>
       <div class="lvis">
@@ -387,7 +387,7 @@
       <dl class="lkd">
         <div><dt>The problem</dt><dd>Ad platforms count clicks and form fills. Nobody can say what an admission costs by channel, so budget follows the cheapest form fill, not the families who actually start care.</dd></div>
         <div><dt>What we found</dt><dd>Ad reporting stopped at clicks and form fills. Nothing connected an inquiry's source to whether that family was admitted.</dd></div>
-        <div class="wip"><dt>What we built <b class="pm-chip pm-design">Built</b> <b class="pm-chip pm-build">In build</b></dt><dd>A measurement engine that reports three costs per admission and the reasons inquiries drop, tested on invented data. Being set up for the network's next center, so every inquiry carries its source from the first day. Patient data never goes to an ad platform.</dd></div>
+        <div class="wip"><dt>What we built <b class="pm-chip pm-run">Running</b> <b class="pm-chip pm-design">Built</b></dt><dd>At the network, Google Ads spend by channel, read-only, now sits next to admissions every night. The full measurement engine, which reports three costs per admission and the reasons inquiries drop, is tested on invented data. Being set up for the network's next center, so every inquiry carries its source from the first day. Patient data never goes to an ad platform.</dd></div>
         <div><dt>What would prove it worked</dt><dd><a href="/guides/cost-per-admission">Cost per admission by channel</a>, with inquiries of unknown source counted rather than guessed, and at least one budget decision made on admissions instead of form fills. <a href="/admissions">How we count admissions</a>.</dd></div>
       </dl>
       <div class="lvis">
@@ -413,16 +413,16 @@
     <h2 class="section-title reveal wide">Five leaks, five different stages of proof.</h2>
     <div class="lgrid reveal">
       <div class="case-status status5">
-        <h3>At a five-center network, October 1, 2026</h3>
+        <h3>At a five-center network, December 19, 2026</h3>
         <div class="ladder-key"><span><i></i>Done</span><span><i class="half"></i>Under way</span><span><i class="no"></i>Not yet</span></div>
 <table class="ladder">
   <thead><tr><th>Leak</th><th>Found</th><th>Built</th><th><span class="lg">Running on real data</span><span class="sm">Live</span></th><th><span class="lg">Result measured</span><span class="sm">Result</span></th></tr></thead>
   <tbody>
     <tr><td><b>1 · Census</b><small>3 of 4 outpatient sites</small></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td class="meas"><i class="no" title="Not yet"></i></td></tr>
-    <tr><td><b>2 · Reporting</b><small>Daily boards, all five centers</small></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td class="meas"><i class="no" title="Not yet"></i></td></tr>
+    <tr><td><b>2 · Reporting</b><small>Company AI site, all five centers</small></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td class="meas"><i class="no" title="Not yet"></i></td></tr>
     <tr><td><b>3 · Targets</b><small>Break-even census, daily</small></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td class="meas"><i class="no" title="Not yet"></i></td></tr>
     <tr><td><b>4 · Discovery</b><small>Audit done, next center in build</small></td><td><i title="Done"></i></td><td><i class="half" title="Under way"></i></td><td><i class="no" title="Not yet"></i></td><td class="meas"><i class="no" title="Not yet"></i></td></tr>
-    <tr><td><b>5 · Admissions</b><small>Tested on invented data</small></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td><i class="no" title="Not yet"></i></td><td class="meas"><i class="no" title="Not yet"></i></td></tr>
+    <tr><td><b>5 · Admissions</b><small>Ad spend next to admissions, nightly</small></td><td><i title="Done"></i></td><td><i title="Done"></i></td><td><i class="half" title="Under way"></i></td><td class="meas"><i class="no" title="Not yet"></i></td></tr>
   </tbody>
 </table>
         <p class="case-note"><b>Not claimed:</b> a recovered-dollar figure, traffic gains or admission gains. Those need a full cycle of real data after go-live. When there is a real number, it will appear here.</p>

@@ -42,7 +42,7 @@ Five places a behavioral health operator can lose money, time or opportunity, ma
 2. **Data everywhere, answers late.** Census in the EMR, attendance in spreadsheets, billing in someone else's workbook. Status: daily boards for five centers, read from Kipu's API each morning, running.
 3. **Programs below target, pressure hidden.** Centers under their break-even census seen only after the month closes. Status: each center against leadership-supplied break-even targets daily, running. Estimated value of care is not collections or profit.
 4. **Useful pages, poor discovery.** Pages families never find. Status: audit of four center sites done (technical findings, not measured loss); website and SEO for the next center in build.
-5. **Marketing spend, admissions unknown.** Ad reporting that stops at clicks and form fills. Status: admissions measurement engine built and tested on invented data; in build for the next center.
+5. **Marketing spend, admissions unknown.** Ad reporting that stops at clicks and form fills. Status: Google Ads spend by channel sits next to admissions every night at the network (running); the full measurement engine is tested on invented data; in build for the next center.
 
 ## The five billing census checks (leak 1 in detail)
 
