@@ -27,7 +27,8 @@
     { href: '/operations#try',    label: 'Numbers desk',            desc: 'Numbers you can trust, every morning' },
     { group: 'Company AI for behavioral health' },
     { href: '/behavioral-health', label: 'Census and billing checks', desc: 'For treatment centers: census drafting, billing checks, dashboards' },
-    { href: '/admissions',        label: 'Admissions measurement',    desc: 'Which channels bring admissions, and where the process breaks' }
+    { href: '/admissions',        label: 'Admissions measurement',    desc: 'Which channels bring admissions, and where the process breaks' },
+    { href: '/salesforce',        label: 'Salesforce for admissions', desc: 'Built from scratch and connected to Kipu, CTM and Google Ads' }
   ];
   const agents = [
     { href: '/agents',            label: 'Custom agents',     desc: 'Built around any job your team does by hand' },

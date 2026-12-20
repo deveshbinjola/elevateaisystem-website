@@ -82,6 +82,10 @@ CARDS = [
      'How a five-center network got its own Company AI.',
      'Kipu, Salesforce, ad spend and billing reports, read every night on one private site. What runs, and what is not claimed.',
      '5', 'treatment centers, read every night'),
+    ('salesforce-og.png', 'Company AI · Salesforce for behavioral health',
+     'Salesforce for your admissions team, built and connected.',
+     'Kipu or your EHR, CallTrackingMetrics, your call center and Google Ads in one org, with dashboards and morning email reports.',
+     '4', 'systems connected at a five-center network'),
     # Dec 19 2026: the two agent pages. Stats are what each page states, not results.
     ('prospecting-agent-og.png', 'Agents · Prospecting agent',
      'Know who to call next and why.',
