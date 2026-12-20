@@ -199,3 +199,9 @@ fi
 
 echo "Staged $(find "$STAGE" -type f | wc -l | tr -d ' ') files. Deploying to production..."
 npx wrangler pages deploy "$STAGE" --project-name elevateai --branch main --commit-dirty=true
+
+# After the deploy: tell Google (re-send the sitemap) and Bing via IndexNow
+# (pages whose HTML changed since the last announce). A failure here is loud
+# but never undoes the deploy. Added 2026-12-19 (website-weekly/announce_pages.py).
+echo "Telling search engines about changed pages..."
+python3 "$SRC/../website-weekly/announce_pages.py" || echo "!! Search engines were NOT told about this deploy. Run: python3 website-weekly/announce_pages.py" >&2
