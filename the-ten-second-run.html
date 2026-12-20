@@ -36,6 +36,14 @@
 </script>
 <style>
 /* Case study. Components come from site.css. */
+.csm{max-width:1120px;margin:2.6rem auto 0;text-align:left}
+.csm-svg{display:block;width:100%;height:auto}
+.csm-phone{display:none;max-width:420px;margin:0 auto}
+@media(max-width:760px){.csm-desk{display:none}.csm-phone{display:block}}
+.csm figcaption{margin-top:.8rem;font-size:.8rem;color:var(--text-muted);text-align:center}
+.csm .flow{stroke-dasharray:6 5;animation:csmflow 1.6s linear infinite}
+@keyframes csmflow{to{stroke-dashoffset:-22}}
+@media(prefers-reduced-motion:reduce){.csm .flow{animation:none;stroke-dasharray:none}}
 .cnums{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;max-width:960px;margin:2.6rem auto 0;text-align:left}
 .cnums>div{flex:0 1 calc(25% - .75rem);box-sizing:border-box}
 @media(max-width:820px){.cnums>div{flex-basis:calc(50% - .5rem)}}
@@ -271,15 +279,191 @@
   <h1 class="hero-you" style="font-size:clamp(2.2rem,4.8vw,3.7rem);max-width:24ch;margin-inline:auto;margin-bottom:1.4rem">How a five-center treatment network got its own Company AI.</h1>
   <p class="hero-plain">It started with a billing census retyped by hand every week. Today the network's numbers from Kipu, Salesforce, ad spend and billing reports come together every night on one private site, and a person decides what to do with them.</p>
   <p class="hero-subhead">Three chapters: the census, the Company AI site, and the Salesforce build that went live on December 1. <b>What runs, what is still being built, and what we do not claim.</b></p>
-  <div class="cnums">
-    <div><b>5</b><span>Centers, four of them outpatient, across two states</span></div>
-    <div><b>4</b><span>Separate Kipu instances, read by API</span></div>
-    <div><b>1</b><span>Private Company AI site, with new numbers every day</span></div>
-    <div><b>25+</b><span>Google Sheets read into it</span></div>
-    <div><b>10+</b><span>Different software systems connected</span></div>
-    <div><b>2</b><span>Google and Microsoft, both connected</span></div>
-    <div><b>9</b><span>Rehearsals before Salesforce went live on December 1</span></div>
-  </div>
+  <figure class="csm">
+<svg class="csm-svg csm-desk" viewBox="0 0 1120 560" role="img" aria-labelledby="csm-t csm-d">
+<title id="csm-t">Every source flows into one Company AI, and each person sees only their part</title>
+<desc id="csm-d">Five treatment centers, four Kipu instances, Salesforce, more than 25 Google Sheets, Google Ads and Microsoft 365, more than ten software systems in all, are read every night by Company AI. It checks every number and builds one private site with new numbers every day. Each person signs in and sees only what they are allowed to: the owner sees all five centers, a center director their own center, finance the pay and cost pages, the admissions lead the funnel and ad spend.</desc>
+<g font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif">
+<defs><marker id="csm-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0B6E23"/></marker></defs>
+<rect x="8" y="40" width="262" height="64" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/>
+<rect x="22" y="55" width="34" height="34" rx="9" fill="#EEF6F0"/><path d="M3 18V5l7-3 7 3v13M3 18h14M7 8h2M11 8h2M7 12h2M11 12h2M9 18v-3h2v3" transform="translate(29 62)" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="62" fill="#0B6E23" font-size="9.5" font-weight="800" letter-spacing="1.1">CENTERS</text>
+<text x="68" y="80" fill="#0A0F1C" font-size="14.5" font-weight="700">5 treatment centers</text>
+<text x="68" y="96" fill="#5A5A6E" font-size="11.5" font-weight="400">attendance and census</text>
+<rect x="8" y="118" width="262" height="64" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/>
+<rect x="22" y="133" width="34" height="34" rx="9" fill="#EEF6F0"/><path d="M4 5c0-1.7 2.7-3 6-3s6 1.3 6 3-2.7 3-6 3-6-1.3-6-3zM4 5v10c0 1.7 2.7 3 6 3s6-1.3 6-3V5M4 10c0 1.7 2.7 3 6 3s6-1.3 6-3" transform="translate(29 140)" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="140" fill="#0B6E23" font-size="9.5" font-weight="800" letter-spacing="1.1">EMR</text>
+<text x="68" y="158" fill="#0A0F1C" font-size="14.5" font-weight="700">4 Kipu instances</text>
+<text x="68" y="174" fill="#5A5A6E" font-size="11.5" font-weight="400">read by API, read-only</text>
+<rect x="8" y="196" width="262" height="64" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/>
+<rect x="22" y="211" width="34" height="34" rx="9" fill="#EEF6F0"/><path d="M6 15h8.5a3.5 3.5 0 0 0 .4-7A5 5 0 0 0 5.2 9 3 3 0 0 0 6 15z" transform="translate(29 218)" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="218" fill="#0B6E23" font-size="9.5" font-weight="800" letter-spacing="1.1">CRM</text>
+<text x="68" y="236" fill="#0A0F1C" font-size="14.5" font-weight="700">Salesforce</text>
+<text x="68" y="252" fill="#5A5A6E" font-size="11.5" font-weight="400">admissions, since December 1</text>
+<rect x="8" y="274" width="262" height="64" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/>
+<rect x="22" y="289" width="34" height="34" rx="9" fill="#EEF6F0"/><path d="M3 3h14v14H3zM3 8h14M3 13h14M8 3v14" transform="translate(29 296)" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="296" fill="#0B6E23" font-size="9.5" font-weight="800" letter-spacing="1.1">SPREADSHEETS</text>
+<text x="68" y="314" fill="#0A0F1C" font-size="14.5" font-weight="700">25+ Google Sheets</text>
+<text x="68" y="330" fill="#5A5A6E" font-size="11.5" font-weight="400">read as your team keeps them</text>
+<rect x="8" y="352" width="262" height="64" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/>
+<rect x="22" y="367" width="34" height="34" rx="9" fill="#EEF6F0"/><path d="M4 17V10M9 17V5M14 17v-9M2 17h16" transform="translate(29 374)" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="374" fill="#0B6E23" font-size="9.5" font-weight="800" letter-spacing="1.1">ADS</text>
+<text x="68" y="392" fill="#0A0F1C" font-size="14.5" font-weight="700">Google Ads</text>
+<text x="68" y="408" fill="#5A5A6E" font-size="11.5" font-weight="400">spend, read-only</text>
+<rect x="8" y="430" width="262" height="64" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/>
+<rect x="22" y="445" width="34" height="34" rx="9" fill="#EEF6F0"/><path d="M2 6a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" transform="translate(29 452)" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="452" fill="#0B6E23" font-size="9.5" font-weight="800" letter-spacing="1.1">FILES</text>
+<text x="68" y="470" fill="#0A0F1C" font-size="14.5" font-weight="700">Microsoft 365</text>
+<text x="68" y="486" fill="#5A5A6E" font-size="11.5" font-weight="400">SharePoint and billing reports</text>
+<text x="139.0" y="522" text-anchor="middle" fill="#0B6E23" font-size="12.5" font-weight="700">10+ software systems in all</text>
+<rect x="372" y="120" width="268" height="300" rx="18" fill="#EEF6F0" stroke="#0B6E23" stroke-width="2"/>
+<text x="506.0" y="150" text-anchor="middle" fill="#0B6E23" font-size="11" font-weight="800" letter-spacing="1.4">COMPANY AI</text>
+<rect x="390" y="166" width="232" height="50" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<circle cx="414" cy="191" r="12" fill="#0B6E23"/>
+<text x="414" y="195.5" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="800">1</text>
+<text x="436" y="188" fill="#0A0F1C" font-size="13.5" font-weight="700">Reads every source</text>
+<text x="436" y="205" fill="#5A5A6E" font-size="11.5" font-weight="400">every night, read-only</text>
+<rect x="390" y="226" width="232" height="50" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<circle cx="414" cy="251" r="12" fill="#0B6E23"/>
+<text x="414" y="255.5" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="800">2</text>
+<text x="436" y="248" fill="#0A0F1C" font-size="13.5" font-weight="700">Checks every number</text>
+<text x="436" y="265" fill="#5A5A6E" font-size="11.5" font-weight="400">dated, and missing says missing</text>
+<rect x="390" y="286" width="232" height="50" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<circle cx="414" cy="311" r="12" fill="#0B6E23"/>
+<text x="414" y="315.5" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="800">3</text>
+<text x="436" y="308" fill="#0A0F1C" font-size="13.5" font-weight="700">Builds each person&#x27;s pages</text>
+<text x="436" y="325" fill="#5A5A6E" font-size="11.5" font-weight="400">new numbers every day</text>
+<rect x="390" y="346" width="232" height="40" rx="10" fill="#0A0F1C"/>
+<text x="506.0" y="371" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">A person decides what to do with it</text>
+<path class="flow" d="M272,72.0 C321.0,72.0 321.0,190 369,190" fill="none" stroke="#0B6E23" stroke-width="1.8" marker-end="url(#csm-g)"/>
+<path class="flow" d="M272,150.0 C321.0,150.0 321.0,222 369,222" fill="none" stroke="#0B6E23" stroke-width="1.8" marker-end="url(#csm-g)"/>
+<path class="flow" d="M272,228.0 C321.0,228.0 321.0,254 369,254" fill="none" stroke="#0B6E23" stroke-width="1.8" marker-end="url(#csm-g)"/>
+<path class="flow" d="M272,306.0 C321.0,306.0 321.0,286 369,286" fill="none" stroke="#0B6E23" stroke-width="1.8" marker-end="url(#csm-g)"/>
+<path class="flow" d="M272,384.0 C321.0,384.0 321.0,318 369,318" fill="none" stroke="#0B6E23" stroke-width="1.8" marker-end="url(#csm-g)"/>
+<path class="flow" d="M272,462.0 C321.0,462.0 321.0,350 369,350" fill="none" stroke="#0B6E23" stroke-width="1.8" marker-end="url(#csm-g)"/>
+<path class="flow" d="M642,270.0 C679.0,270.0 679.0,270.0 715,270.0" fill="none" stroke="#0B6E23" stroke-width="1.8" marker-end="url(#csm-g)"/>
+<text x="679.0" y="258.0" text-anchor="middle" fill="#0B6E23" font-size="11" font-weight="700">every day</text>
+<rect x="718" y="36" width="394" height="488" rx="16" fill="#fff" stroke="#0A0F1C" stroke-width="1.6"/>
+<path d="M718,52 a16,16 0 0 1 16,-16 h362 a16,16 0 0 1 16,16 v24 h-394 z" fill="#0A0F1C"/>
+<circle cx="738" cy="56" r="4" fill="#ffffff" opacity="0.35"/>
+<circle cx="752" cy="56" r="4" fill="#ffffff" opacity="0.5"/>
+<circle cx="766" cy="56" r="4" fill="#ffffff" opacity="0.6499999999999999"/>
+<text x="790" y="61" fill="#fff" font-size="12.5" font-weight="700">Company AI · private</text>
+<path d="M6 9V6a4 4 0 0 1 8 0v3M4.5 9h11v8h-11z" transform="translate(1008 46) scale(.9)" fill="none" stroke="#7CF29A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1030" y="61" fill="#7CF29A" font-size="12" font-weight="700">Sign in</text>
+<text x="740" y="108" fill="#0A0F1C" font-size="15" font-weight="800">One private site, new numbers every day.</text>
+<text x="740" y="128" fill="#5A5A6E" font-size="12.5" font-weight="400">Each person signs in and sees only their part.</text>
+<rect x="736" y="148" width="358" height="74" rx="12" fill="#FAF8F3" stroke="#E0E0D8"/>
+<circle cx="766" cy="185" r="17" fill="#EEF6F0" stroke="#CFE6D4"/>
+<circle cx="766" cy="180" r="5.5" fill="none" stroke="#0B6E23" stroke-width="1.7"/>
+<path d="M756,195 a10,8 0 0 1 20,0" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round"/>
+<text x="794" y="180" fill="#0A0F1C" font-size="14" font-weight="700">Owner</text>
+<text x="794" y="199" fill="#5A5A6E" font-size="12" font-weight="400">sees: All five centers</text>
+<rect x="996.0" y="173" width="80.0" height="24" rx="12" fill="#EEF6F0" stroke="#CFE6D4"/>
+<text x="1036.0" y="189" text-anchor="middle" fill="#0B6E23" font-size="11" font-weight="700">everything</text>
+<rect x="736" y="236" width="358" height="74" rx="12" fill="#FAF8F3" stroke="#E0E0D8"/>
+<circle cx="766" cy="273" r="17" fill="#EEF6F0" stroke="#CFE6D4"/>
+<circle cx="766" cy="268" r="5.5" fill="none" stroke="#0B6E23" stroke-width="1.7"/>
+<path d="M756,283 a10,8 0 0 1 20,0" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round"/>
+<text x="794" y="268" fill="#0A0F1C" font-size="14" font-weight="700">Center director</text>
+<text x="794" y="287" fill="#5A5A6E" font-size="12" font-weight="400">sees: Their own center</text>
+<rect x="989.4" y="261" width="86.6" height="24" rx="12" fill="#EEF6F0" stroke="#CFE6D4"/>
+<text x="1032.7" y="277" text-anchor="middle" fill="#0B6E23" font-size="11" font-weight="700">only theirs</text>
+<rect x="736" y="324" width="358" height="74" rx="12" fill="#FAF8F3" stroke="#E0E0D8"/>
+<circle cx="766" cy="361" r="17" fill="#EEF6F0" stroke="#CFE6D4"/>
+<circle cx="766" cy="356" r="5.5" fill="none" stroke="#0B6E23" stroke-width="1.7"/>
+<path d="M756,371 a10,8 0 0 1 20,0" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round"/>
+<text x="794" y="356" fill="#0A0F1C" font-size="14" font-weight="700">Finance</text>
+<text x="794" y="375" fill="#5A5A6E" font-size="12" font-weight="400">sees: Pay and cost pages</text>
+<rect x="989.4" y="349" width="86.6" height="24" rx="12" fill="#EEF6F0" stroke="#CFE6D4"/>
+<text x="1032.7" y="365" text-anchor="middle" fill="#0B6E23" font-size="11" font-weight="700">money pages</text>
+<rect x="736" y="412" width="358" height="74" rx="12" fill="#FAF8F3" stroke="#E0E0D8"/>
+<circle cx="766" cy="449" r="17" fill="#EEF6F0" stroke="#CFE6D4"/>
+<circle cx="766" cy="444" r="5.5" fill="none" stroke="#0B6E23" stroke-width="1.7"/>
+<path d="M756,459 a10,8 0 0 1 20,0" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round"/>
+<text x="794" y="444" fill="#0A0F1C" font-size="14" font-weight="700">Admissions lead</text>
+<text x="794" y="463" fill="#5A5A6E" font-size="12" font-weight="400">sees: Funnel and ad spend</text>
+<rect x="996.0" y="437" width="80.0" height="24" rx="12" fill="#EEF6F0" stroke="#CFE6D4"/>
+<text x="1036.0" y="453" text-anchor="middle" fill="#0B6E23" font-size="11" font-weight="700">their team</text>
+</g></svg>
+<svg class="csm-svg csm-phone" viewBox="0 0 360 1144" role="img" aria-labelledby="csm-tp">
+<title id="csm-tp">Every source flows into one Company AI, and each person sees only their part</title>
+<g font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif">
+<defs><marker id="csmp-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0B6E23"/></marker></defs>
+<rect x="6" y="8" width="170" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/>
+<rect x="18" y="20" width="34" height="34" rx="9" fill="#EEF6F0"/><path d="M3 18V5l7-3 7 3v13M3 18h14M7 8h2M11 8h2M7 12h2M11 12h2M9 18v-3h2v3" transform="translate(25 27)" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="41" fill="#0B6E23" font-size="9" font-weight="800" letter-spacing="1">CENTERS</text>
+<text x="18" y="74" fill="#0A0F1C" font-size="13.5" font-weight="700">5 treatment centers</text>
+<text x="18" y="90" fill="#5A5A6E" font-size="10.5" font-weight="400">attendance and census</text>
+<rect x="184" y="8" width="170" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/>
+<rect x="196" y="20" width="34" height="34" rx="9" fill="#EEF6F0"/><path d="M4 5c0-1.7 2.7-3 6-3s6 1.3 6 3-2.7 3-6 3-6-1.3-6-3zM4 5v10c0 1.7 2.7 3 6 3s6-1.3 6-3V5M4 10c0 1.7 2.7 3 6 3s6-1.3 6-3" transform="translate(203 27)" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="238" y="41" fill="#0B6E23" font-size="9" font-weight="800" letter-spacing="1">EMR</text>
+<text x="196" y="74" fill="#0A0F1C" font-size="13.5" font-weight="700">4 Kipu instances</text>
+<text x="196" y="90" fill="#5A5A6E" font-size="10.5" font-weight="400">read by API, read-only</text>
+<rect x="6" y="110" width="170" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/>
+<rect x="18" y="122" width="34" height="34" rx="9" fill="#EEF6F0"/><path d="M6 15h8.5a3.5 3.5 0 0 0 .4-7A5 5 0 0 0 5.2 9 3 3 0 0 0 6 15z" transform="translate(25 129)" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="143" fill="#0B6E23" font-size="9" font-weight="800" letter-spacing="1">CRM</text>
+<text x="18" y="176" fill="#0A0F1C" font-size="13.5" font-weight="700">Salesforce</text>
+<text x="18" y="192" fill="#5A5A6E" font-size="10.5" font-weight="400">admissions</text>
+<rect x="184" y="110" width="170" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/>
+<rect x="196" y="122" width="34" height="34" rx="9" fill="#EEF6F0"/><path d="M3 3h14v14H3zM3 8h14M3 13h14M8 3v14" transform="translate(203 129)" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="238" y="143" fill="#0B6E23" font-size="9" font-weight="800" letter-spacing="1">SPREADSHEETS</text>
+<text x="196" y="176" fill="#0A0F1C" font-size="13.5" font-weight="700">25+ Google Sheets</text>
+<text x="196" y="192" fill="#5A5A6E" font-size="10.5" font-weight="400">read as your team keeps them</text>
+<rect x="6" y="212" width="170" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/>
+<rect x="18" y="224" width="34" height="34" rx="9" fill="#EEF6F0"/><path d="M4 17V10M9 17V5M14 17v-9M2 17h16" transform="translate(25 231)" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="245" fill="#0B6E23" font-size="9" font-weight="800" letter-spacing="1">ADS</text>
+<text x="18" y="278" fill="#0A0F1C" font-size="13.5" font-weight="700">Google Ads</text>
+<text x="18" y="294" fill="#5A5A6E" font-size="10.5" font-weight="400">spend, read-only</text>
+<rect x="184" y="212" width="170" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/>
+<rect x="196" y="224" width="34" height="34" rx="9" fill="#EEF6F0"/><path d="M2 6a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" transform="translate(203 231)" fill="none" stroke="#0B6E23" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="238" y="245" fill="#0B6E23" font-size="9" font-weight="800" letter-spacing="1">FILES</text>
+<text x="196" y="278" fill="#0A0F1C" font-size="13.5" font-weight="700">Microsoft 365</text>
+<text x="196" y="294" fill="#5A5A6E" font-size="10.5" font-weight="400">SharePoint and billing reports</text>
+<text x="180.0" y="328" text-anchor="middle" fill="#0B6E23" font-size="12" font-weight="700">10+ software systems in all</text>
+<path d="M180.0,338 V366" stroke="#0B6E23" stroke-width="1.8" marker-end="url(#csmp-g)"/>
+<rect x="6" y="372" width="348" height="290" rx="16" fill="#EEF6F0" stroke="#0B6E23" stroke-width="2"/>
+<text x="180.0" y="400" text-anchor="middle" fill="#0B6E23" font-size="11" font-weight="800" letter-spacing="1.4">COMPANY AI</text>
+<rect x="22" y="414" width="316" height="50" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<circle cx="46" cy="439" r="12" fill="#0B6E23"/>
+<text x="46" y="443.5" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="800">1</text>
+<text x="68" y="436" fill="#0A0F1C" font-size="13" font-weight="700">Reads every source</text>
+<text x="68" y="453" fill="#5A5A6E" font-size="11" font-weight="400">every night, read-only</text>
+<rect x="22" y="474" width="316" height="50" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<circle cx="46" cy="499" r="12" fill="#0B6E23"/>
+<text x="46" y="503.5" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="800">2</text>
+<text x="68" y="496" fill="#0A0F1C" font-size="13" font-weight="700">Checks every number</text>
+<text x="68" y="513" fill="#5A5A6E" font-size="11" font-weight="400">dated, and missing says missing</text>
+<rect x="22" y="534" width="316" height="50" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<circle cx="46" cy="559" r="12" fill="#0B6E23"/>
+<text x="46" y="563.5" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="800">3</text>
+<text x="68" y="556" fill="#0A0F1C" font-size="13" font-weight="700">Builds each person&#x27;s pages</text>
+<text x="68" y="573" fill="#5A5A6E" font-size="11" font-weight="400">new numbers every day</text>
+<rect x="22" y="594" width="316" height="40" rx="10" fill="#0A0F1C"/>
+<text x="180.0" y="619" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">A person decides what to do with it</text>
+<path d="M180.0,666 V694" stroke="#0B6E23" stroke-width="1.8" marker-end="url(#csmp-g)"/>
+<rect x="6" y="700" width="348" height="430" rx="16" fill="#fff" stroke="#0A0F1C" stroke-width="1.6"/>
+<path d="M6,716 a16,16 0 0 1 16,-16 h316 a16,16 0 0 1 16,16 v24 h-348 z" fill="#0A0F1C"/>
+<text x="24" y="725" fill="#fff" font-size="12.5" font-weight="700">Company AI · private</text>
+<text x="336" y="725" text-anchor="end" fill="#7CF29A" font-size="12" font-weight="700">Sign in</text>
+<text x="24" y="768" fill="#0A0F1C" font-size="15" font-weight="800">One private site,</text>
+<text x="24" y="787" fill="#0A0F1C" font-size="15" font-weight="800">new numbers every day.</text>
+<text x="24" y="807" fill="#5A5A6E" font-size="12" font-weight="400">Each person sees only their part.</text>
+<rect x="20" y="824" width="320" height="64" rx="12" fill="#FAF8F3" stroke="#E0E0D8"/>
+<text x="36" y="851" fill="#0A0F1C" font-size="13.5" font-weight="700">Owner</text>
+<text x="36" y="870" fill="#5A5A6E" font-size="11.5" font-weight="400">sees: All five centers</text>
+<rect x="20" y="898" width="320" height="64" rx="12" fill="#FAF8F3" stroke="#E0E0D8"/>
+<text x="36" y="925" fill="#0A0F1C" font-size="13.5" font-weight="700">Center director</text>
+<text x="36" y="944" fill="#5A5A6E" font-size="11.5" font-weight="400">sees: Their own center</text>
+<rect x="20" y="972" width="320" height="64" rx="12" fill="#FAF8F3" stroke="#E0E0D8"/>
+<text x="36" y="999" fill="#0A0F1C" font-size="13.5" font-weight="700">Finance</text>
+<text x="36" y="1018" fill="#5A5A6E" font-size="11.5" font-weight="400">sees: Pay and cost pages</text>
+<rect x="20" y="1046" width="320" height="64" rx="12" fill="#FAF8F3" stroke="#E0E0D8"/>
+<text x="36" y="1073" fill="#0A0F1C" font-size="13.5" font-weight="700">Admissions lead</text>
+<text x="36" y="1092" fill="#5A5A6E" font-size="11.5" font-weight="400">sees: Funnel and ad spend</text>
+</g></svg>
+  <figcaption>Roles shown as examples. Patient records stay in the client's systems; the site shows totals and rates.</figcaption>
+</figure>
 </header>
 
 <section class="section alt">
