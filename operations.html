@@ -38,6 +38,90 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this only for behavioral health?", "acceptedAnswer": {"@type": "Answer", "text": "No. It was built first for multi-site treatment networks, where our flagship runs. Owner-led companies with several locations or business units have the same shape. Results outside behavioral health are not yet published."}}, {"@type": "Question", "name": "Is the answer always AI?", "acceptedAnswer": {"@type": "Answer", "text": "No. Sometimes the fix is an integration, a matching rule, a missing field or a better process. The audit decides, and it says so if nothing is worth building."}}, {"@type": "Question", "name": "Does an AI read our patient records?", "acceptedAnswer": {"@type": "Answer", "text": "No. Scripts compute every number. No AI tool reads patient records, and patient data never goes to AI or ad platforms. A BAA, plus a qualified service organization agreement where 42 CFR Part 2 applies, is signed before any patient data is touched."}}, {"@type": "Question", "name": "Do we have to replace our EHR or CRM?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your systems stay the record. Company AI reads them, read-only wherever possible, and shows the result in tools your team already signs in to."}}, {"@type": "Question", "name": "How is it priced?", "acceptedAnswer": {"@type": "Answer", "text": "The audit is a flat fee and is credited toward the build. After the audit we quote the build as one flat number, based on the systems and decisions it covers."}}, {"@type": "Question", "name": "When do we see something?", "acceptedAnswer": {"@type": "Answer", "text": "Before any of your data goes in, you click through the real views on invented numbers. Then the first decision runs beside your own count for a month before anyone relies on it."}}, {"@type": "Question", "name": "Will my team trust it?", "acceptedAnswer": {"@type": "Answer", "text": "Nobody relies on it until it has matched their own count for a month, and every number shows where it came from and when. When it is wrong, the fix becomes a written rule they can read."}}, {"@type": "Question", "name": "Who keeps it running, and what if we stop?", "acceptedAnswer": {"@type": "Answer", "text": "Ongoing support is your choice: agree it at handoff, or at the start of the build if you prefer. Either way it is written down: what is watched, who is told when something fails, and who approves rule changes. You own the code, the configuration and everything it produced. Where it runs and the parting terms are agreed in writing before the build."}}, {"@type": "Question", "name": "Who is it not for?", "acceptedAnswer": {"@type": "Answer", "text": "Single sites, hospital systems, groups with more than fifty sites, and anyone fully live on a modern platform that already does this. It is also not for anyone who wants a system to make decisions for them."}}]}
 </script>
+<style>
+/* Product showcase (preview, Dec 19). Scoped to .pd- classes. */
+.pd-intro{max-width:640px;color:var(--text-muted);margin:-.2rem 0 1rem;line-height:1.6}
+.pd-h{font-size:1.45rem;line-height:1.25;font-weight:800;letter-spacing:-.02em;color:var(--navy);margin:0 0 .7rem}
+.hm-st.pilot b{color:#8A5A00}
+.hm-st.early b{color:#2B3A67}
+.pd-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.1rem;margin:1.1rem 0 0}
+.pd-cta{display:inline-flex;align-items:center;min-height:44px;padding:.65rem 1.15rem;border-radius:10px;background:var(--navy);color:#fff;font-weight:700;font-size:.92rem;text-decoration:none}
+.pd-cta:hover{background:#16203A}
+.pd-cta:focus-visible{outline:2px solid var(--green-dark);outline-offset:3px}
+.pd-app{margin:0;background:#fff;border:1px solid var(--border);border-radius:14px;box-shadow:0 18px 44px rgba(10,15,28,.10);overflow:hidden;font-size:.86rem;color:var(--text)}
+.pd-bar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;background:var(--navy);color:#fff;padding:.6rem .95rem}
+.pd-bar b{font-size:.82rem}
+.pd-co{opacity:.72;font-weight:600;font-size:.8rem}
+.pd-tag{font-size:.58rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;border:1px dashed rgba(255,255,255,.45);padding:.2rem .45rem;border-radius:5px;white-space:nowrap}
+.pd-body{padding:.95rem}
+.pd-app figcaption{margin:0;padding:.65rem .95rem .8rem;border-top:1px solid var(--border);font-size:.74rem;line-height:1.5;color:var(--text-muted);background:#FBFBF9}
+.pd-pills{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.85rem}
+.pd-pills button,.pd-btn{font:inherit;font-size:.78rem;font-weight:700;min-height:36px;padding:.4rem .75rem;border-radius:999px;border:1px solid var(--border);background:#fff;color:var(--navy);cursor:pointer}
+.pd-pills button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pd-btn[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pd-pills button:focus-visible,.pd-btn:focus-visible{outline:2px solid var(--green-dark);outline-offset:2px}
+.pd-kpi{display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem .6rem}
+.pd-kpi .n{font-size:2.1rem;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1}
+.pd-kpi .of{color:var(--text-muted);font-weight:600}
+.pd-st{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:.2rem .5rem;border-radius:999px}
+.pd-st.ok{background:#E8F2EA;color:var(--green-dark)}
+.pd-st.warn{background:#FBF1DC;color:#8A5A00}
+.pd-st.old{background:#EFEDE7;color:#5A5A52}
+.pd-chg{margin:.35rem 0 0;color:var(--text-muted);font-size:.82rem}
+.pd-from{margin:.45rem 0 0;font-size:.8rem;font-weight:700;color:#5A5A52}
+.pd-src{margin:.7rem 0 0;padding-top:.55rem;border-top:1px solid var(--border);font-size:.74rem;color:#5E6B78;line-height:1.5}
+.pd-look{margin:.85rem 0 0;padding:0;list-style:none}
+.pd-look>li{border:1px solid var(--border);border-radius:10px;padding:.6rem .7rem;margin-top:.45rem}
+.pd-look .q{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.pd-look .q span{font-weight:600}
+.pd-look .ok{color:var(--green-dark);font-weight:600}
+.pd-trace{margin-top:.6rem}
+.pd-recs{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.pd-rec{background:#F7F6F2;border-radius:8px;padding:.5rem .6rem;font-size:.8rem}
+.pd-rec small,.pd-jd small{display:block;font-size:.62rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.15rem}
+.pd-rule{margin:.5rem 0;font-size:.78rem;color:var(--text-muted)}
+.pd-dec{display:flex;gap:.4rem;flex-wrap:wrap}
+.pd-out{margin:.45rem 0 0;font-size:.78rem;color:var(--green-dark);min-height:1.2em}
+.pd-sum{margin:0 0 .6rem;font-size:.8rem;color:var(--text-muted)}
+.pd-sum b{color:var(--navy)}
+.pd-row{border:1px solid var(--border);border-radius:10px;padding:.65rem .7rem;margin-top:.45rem}
+.pd-row .pd-top{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.pd-row .co{font-weight:800;color:var(--navy)}
+.pd-row .pd-meta{font-size:.78rem;color:var(--text-muted)}
+.pd-why{display:flex;flex-wrap:wrap;gap:.3rem;margin:.4rem 0 .5rem}
+.pd-why span{font-size:.7rem;font-weight:700;background:#E8F2EA;color:var(--green-dark);padding:.15rem .45rem;border-radius:5px}
+.pd-jd{background:#F7F6F2;border:1px dashed var(--border);border-radius:9px;padding:.55rem .7rem;font-size:.8rem;color:var(--text-muted);margin-bottom:.75rem}
+.pd-jd b{display:block;color:var(--navy);font-size:.88rem}
+.pd-fit{margin:.45rem 0 .5rem;padding:0;list-style:none;font-size:.8rem}
+.pd-fit li{padding:.15rem 0}
+.pd-fit .y::before{content:"Fits: ";font-weight:800;color:var(--green-dark)}
+.pd-fit .n::before{content:"Gap: ";font-weight:800;color:#8A5A00}
+@media (max-width:560px){.pd-recs{grid-template-columns:1fr}.pd-h{font-size:1.25rem}}
+@media (prefers-reduced-motion: reduce){.pd-app *{transition:none!important}}
+</style>
+<style>
+/* Numbers desk preview additions (Dec 19) */
+.nd-two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1.2rem;align-items:start}
+@media (max-width:900px){.nd-two{grid-template-columns:1fr}}
+.nd-mail{margin:0;background:#fff;border:1px solid var(--border);border-radius:14px;box-shadow:0 18px 44px rgba(10,15,28,.08);overflow:hidden;font-size:.86rem}
+.nd-mh{padding:.75rem .95rem;border-bottom:1px solid var(--border);background:#FBFBF9;display:grid;gap:.3rem}.nd-mh div{display:grid;grid-template-columns:4.2rem 1fr;align-items:baseline}
+.nd-mh div{color:var(--text)}
+.nd-mh small{font-size:.62rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted)}
+.nd-mb{padding:.9rem .95rem}
+.nd-mb p{margin:0 0 .6rem}
+.nd-mb ul{margin:0 0 .8rem;padding-left:1.1rem}
+.nd-mb li{margin:.35rem 0;line-height:1.5}
+.nd-mb li i{color:var(--text-muted);font-style:normal}
+.nd-mb li.old{color:#5A5A52}
+.nd-btn{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:.8rem;padding:.5rem .9rem;border-radius:8px}
+.nd-foot{margin:.8rem 0 0!important;font-size:.74rem;color:var(--text-muted)}
+.nd-mail figcaption{margin:0;padding:.65rem .95rem .8rem;border-top:1px solid var(--border);font-size:.74rem;line-height:1.5;color:var(--text-muted);background:#FBFBF9}
+.nd-give{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.2rem}
+@media (max-width:700px){.nd-give{grid-template-columns:1fr}}
+.nd-give div{background:#fff;border:1px solid var(--border);border-radius:12px;padding:.9rem 1rem}
+.nd-give h4{margin:0 0 .4rem;font-size:.95rem;color:var(--navy)}
+.nd-give ul{margin:0;padding-left:1.1rem;font-size:.9rem;line-height:1.55}
+</style>
 </head>
 <body>
 
@@ -51,31 +135,40 @@
       <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
         <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn is-current">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
         <div class="nav-dd-menu">
+          <small class="nav-dd-group">Company AI</small>
           <a href="/operations" class="is-current"><b>Company AI</b><span>One true number before every meeting, on your systems</span></a>
-          <a href="/ai-receptionist"><b>AI receptionist</b><span>Answers, books and routes inbound calls</span></a>
-          <small class="nav-dd-group">Behavioral health</small>
-          <a href="/behavioral-health"><b>Ops Engine</b><span>Census drafting, billing checks, dashboards</span></a>
-          <a href="/websites"><b>Website design</b><span>Sites a family can act on from a phone</span></a>
-          <a href="/search"><b>SEO</b><span>Google, Maps and AI assistants</span></a>
-          <a href="/admissions"><b>Admissions strategy</b><span>Research, launch planning, measurement</span></a>
+          <a href="/operations#try"><b>Numbers desk</b><span>Numbers you can trust, every morning</span></a>
+          <small class="nav-dd-group">Company AI for behavioral health</small>
+          <a href="/behavioral-health"><b>Census and billing checks</b><span>For treatment centers: census drafting, billing checks, dashboards</span></a>
+          <a href="/admissions"><b>Admissions measurement</b><span>Which channels bring admissions, and where the process breaks</span></a>
         </div>
       </div>
-      <a href="/agents" class="nav-text">Agents</a>
+      <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
+        <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn">Agents <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <a href="/agents"><b>Custom agents</b><span>Built around any job your team does by hand</span></a>
+          <a href="/prospecting-agent"><b>Prospecting agent</b><span>Who to call next and why</span></a>
+          <a href="/hiring-agent"><b>Hiring agent</b><span>Shortlists from a job description</span></a>
+          <a href="/ai-receptionist"><b>AI receptionist</b><span>Answers, books and routes inbound calls</span></a>
+        </div>
+      </div>
       <a href="/#method" class="nav-text">How we work</a>
       <a href="/the-ten-second-run" class="nav-text">Case study</a>
       <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=operations&utm_content=nav" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
       <details class="nav-mob">
         <summary aria-label="Menu"><i></i><i></i><i></i></summary>
         <div class="nav-mob-panel">
-          <small>Services</small>
+          <small>Company AI</small>
           <a href="/operations" class="sub">Company AI</a>
+          <a href="/operations#try" class="sub">Numbers desk</a>
+          <small>Company AI for behavioral health</small>
+          <a href="/behavioral-health" class="sub">Census and billing checks</a>
+          <a href="/admissions" class="sub">Admissions measurement</a>
+          <small>Agents</small>
+          <a href="/agents" class="sub">Custom agents</a>
+          <a href="/prospecting-agent" class="sub">Prospecting agent</a>
+          <a href="/hiring-agent" class="sub">Hiring agent</a>
           <a href="/ai-receptionist" class="sub">AI receptionist</a>
-          <small>Behavioral health</small>
-          <a href="/behavioral-health" class="sub">Ops Engine</a>
-          <a href="/websites" class="sub">Website design</a>
-          <a href="/search" class="sub">SEO</a>
-          <a href="/admissions" class="sub">Admissions strategy</a>
-          <a href="/agents">Agents</a>
           <a href="/#method">How we work</a>
           <a href="/the-ten-second-run">Case study</a>
         </div>
@@ -100,8 +193,8 @@
       <p class="sv-fine">Built first at a five-center behavioral health network, so the samples below come from treatment centers. Parts run there every night; parts are designed and tested on invented data. Each figure says which. Results in other industries are not yet published.</p>
     </div>
     <figure class="sv-fig">
-      <div class="fig-head"><b>Acme AI · Monday board</b><span class="tag ill">Sample</span></div>
-      <div class="cai-board" role="img" aria-label="Sample Monday board for an invented network called Acme AI. Network census at 87 percent of target. Admissions needed this week: 14, likely 11 to 17. One site's week is held because it does not add up. Each source shows when it was read.">
+      <div class="fig-head"><b>Ridgeway AI · Monday board</b><span class="tag ill">Sample</span></div>
+      <div class="cai-board" role="img" aria-label="Sample Monday board for an invented network called Ridgeway AI. Network census at 87 percent of target. Admissions needed this week: 14, likely 11 to 17. One site's week is held because it does not add up. Each source shows when it was read.">
         <div class="cai-bar"><b>Week of Nov 9 · 5 centers</b><span class="cai-fresh"><i></i>Read 3:02 AM ET</span></div>
         <div class="cai-tiles">
           <div class="cai-tile ok"><small>Network census vs target</small><strong>87%</strong><em>4 of 5 centers reporting</em><span class="cai-pill run">Runs today</span></div>
@@ -116,9 +209,55 @@
   </div>
 </header>
 
+<section class="sv-sec alt" id="try">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>01</span><small>Try it: the Numbers desk</small></div>
+    <div>
+      <h2>Pick a location. Trace a number to where it came from.</h2>
+      <p class="sv-p">On the left is the screen your team opens, on an invented company. On the right is the Monday Numbers report it sends before the meeting.</p>
+      <div class="nd-two sv-gap">
+        <figure class="pd-app" data-pd="numbers">
+          <div class="pd-bar"><span><b>Ridgeway AI</b> <span class="pd-co">· Company AI, Numbers desk</span></span><span class="pd-tag">Invented company</span></div>
+          <div class="pd-body">
+            <div class="pd-pills" role="group" aria-label="Location">
+              <button type="button" data-loc="north" aria-pressed="true">North</button>
+              <button type="button" data-loc="central" aria-pressed="false">Central</button>
+              <button type="button" data-loc="south" aria-pressed="false">South</button>
+              <button type="button" data-loc="all" aria-pressed="false">All locations</button>
+            </div>
+            <div class="pd-view" aria-live="polite"></div>
+          </div>
+          <figcaption>Recreated from the live product with an invented company and invented numbers. Demonstration only: nothing here changes.</figcaption>
+        </figure>
+        <figure class="nd-mail">
+          <div class="nd-mh">
+            <div><small>From</small>Ridgeway AI</div>
+            <div><small>Subject</small><b>Monday Numbers: 1 location needs a look, 1 not read</b></div>
+            <div><small>Sent</small>Monday 6:00 AM</div>
+          </div>
+          <div class="nd-mb">
+            <p>Good morning. Here is where things stand before the 9:00 meeting.</p>
+            <ul>
+              <li><b>North:</b> 42 active of a 45 target, down 3. One client is counted differently by scheduling and billing. <i>Owner: operations lead.</i></li>
+              <li><b>Central:</b> 51 active of a 50 target, up 2. Nothing needs a look.</li>
+              <li class="old"><b>South:</b> not read today. The export did not arrive. Friday's number was 38 of 40. The site manager was asked at 6:00 AM.</li>
+              <li><b>All locations:</b> not added up today, because South was not read.</li>
+            </ul>
+            <span class="nd-btn">Open the board</span>
+            <p class="nd-foot">Every number shows its source and when it was read.</p>
+          </div>
+          <figcaption>Sample: invented company and numbers. A missing source is named, never counted as zero.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
 <section class="sv-sec" id="problem">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>01</span><small>The problem</small></div>
+    <div class="sv-k"><span>02</span><small>The problem</small></div>
     <div>
       <h2>Every center adds another copy of the same weekly work.</h2>
       <p class="sv-p">Take a multi-site treatment network, where we built this first. The census lives in the EHR. Inquiries live in the CRM. Attendance lives in a log. Billing arrives from someone else. One person pulls it together by hand, and the report lands after the week it describes.</p>
@@ -158,7 +297,7 @@
 
 <section class="sv-sec alt">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>02</span><small>What changes</small></div>
+    <div class="sv-k"><span>03</span><small>What changes</small></div>
     <div>
       <h2>The Monday meeting decides on one number everyone trusts.</h2>
       <p class="sv-p">The meeting stops being an argument about whose spreadsheet is right. It starts from one number per question, a named owner, and anything that did not add up set aside with a reason. The board is filled before the meeting, not during it. If you run EOS, it works with your scorecard.</p>
@@ -187,7 +326,7 @@
 
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>03</span><small>It checks first</small></div>
+    <div class="sv-k"><span>04</span><small>It checks first</small></div>
     <div>
       <h2>It would rather show you a gap than a guess.</h2>
       <p class="sv-p">Every week has to add up before anyone plans on it: where you started, plus who came in, minus who left, equals where you ended. When it does not, the number is held for its owner and the rest of the board still shows.</p>
@@ -205,7 +344,7 @@
 
 <section class="sv-sec alt">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>04</span><small>Signal, not noise</small></div>
+    <div class="sv-k"><span>05</span><small>Signal, not noise</small></div>
     <div>
       <h2>It will not make your team chase one bad week.</h2>
       <p class="sv-p">Every number moves from week to week. Three tested rules separate ordinary ups and downs from a real change, so a normal dip stays quiet and a real shift gets a flag.</p>
@@ -235,7 +374,7 @@
 
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>05</span><small>What each person sees</small></div>
+    <div class="sv-k"><span>06</span><small>What each person sees</small></div>
     <div>
       <h2>The owner, the director and the person each get their own question answered.</h2>
       <p class="sv-p">One set of numbers underneath, three views on top. Each view leads with what that person controls this week, with results beside it as context. Each person sees what they are allowed to see, in a tool they already use, and nothing else.</p>
@@ -264,7 +403,7 @@
 
 <section class="sv-sec alt">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>06</span><small>Compared with today</small></div>
+    <div class="sv-k"><span>07</span><small>Compared with today</small></div>
     <div>
       <h2>It sits on top of what you already use. It does not replace it.</h2>
       <p class="sv-p">Most networks already have reports in the EHR, a spreadsheet and the person who maintains it, and sometimes a dashboard. Each answers part of the question. Company AI joins them and checks them.</p>
@@ -289,7 +428,7 @@
 
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>07</span><small>Where it stands</small></div>
+    <div class="sv-k"><span>08</span><small>Where it stands</small></div>
     <div>
       <h2>Part of it runs every night at a five-center network. The rest is labelled designed.</h2>
       <p class="sv-p">We sort every claim before it reaches this page. Nothing moves up a rung without a dated result.</p>
@@ -310,7 +449,7 @@
 
 <section class="sv-sec alt" id="how">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>08</span><small>How we work</small></div>
+    <div class="sv-k"><span>09</span><small>How we work</small></div>
     <div>
       <h2>One decision at a time, checked against your own count first.</h2>
       <p class="sv-p">We never build everything at once. We start with the one decision your team makes every week that hurts most when it is wrong.</p>
@@ -325,6 +464,10 @@
         </div>
         <figcaption><span class="fig-n">Fig. 9</span> Durations are planning estimates. The build is quoted as one flat number after the audit.</figcaption>
       </figure>
+      <div class="nd-give">
+        <div><h4>What you give us</h4><ul><li>Read-only access to the systems involved</li><li>One person who owns the decision</li><li>About an hour a week from that person during the build</li><li>A signed data agreement before any sensitive data (a BAA in healthcare)</li></ul></div>
+        <div><h4>What you get</h4><ul><li>The audit: where numbers are carried by hand, and your starting numbers written down</li><li>The first decision built and checked beside your own count</li><li>The Monday Numbers report and the board</li><li>A signed approval rules sheet</li><li>The code and configuration, yours after handoff</li></ul></div>
+      </div>
       <p class="sv-p sv-gap">Before you call anyone: the <a class="sv-link" href="/guides/automation-audit">automation audit checklist</a>, and <a class="sv-link" href="/guides/when-to-automate-a-process">when to automate a process instead of hiring</a>.</p>
     </div>
   </div>
@@ -332,7 +475,7 @@
 
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>09</span><small>What you own</small></div>
+    <div class="sv-k"><span>10</span><small>What you own</small></div>
     <div>
       <h2>You own it, and you decide what it may do on its own.</h2>
       <p class="sv-p">Every workflow comes with a signed rules sheet: what the system may do alone, what waits for a person, and what it never does.</p>
@@ -357,7 +500,7 @@
 
 <section class="sv-sec alt">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>10</span><small>How it works</small></div>
+    <div class="sv-k"><span>11</span><small>How it works</small></div>
     <div>
       <h2>Six layers underneath, the same in every company. Only the columns change.</h2>
       <p class="sv-p">Every decision rises through the same six layers: read the data, check it, remember what it means, project what is likely, show it, and let a person decide. Each week's result goes back into what the company knows.</p>
@@ -381,7 +524,7 @@
 
 <section class="sv-sec" id="faq">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>11</span><small>Questions</small></div>
+    <div class="sv-k"><span>12</span><small>Questions</small></div>
     <div>
       <h2>What owners ask first.</h2>
       <div class="faq">
@@ -415,7 +558,7 @@
 <footer class="footer">
   <div class="footer-in">
     <div class="footer-cols">
-      <div><h3>Operations</h3><a href="/operations">Company AI</a><a href="/agents">AI agents</a><a href="/ai-receptionist">AI receptionist</a><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a><a href="/guides/automation-audit">Automation audit checklist</a><a href="/guides/managing-multiple-locations">Managing multiple locations</a><a href="/guides/automate-weekly-reports">Automate weekly reports</a><a href="/guides/when-to-automate-a-process">When to automate a process</a><a href="/guides/multi-location-dashboards">Multi-location dashboards</a><a href="/guides/cost-per-admission">Cost per admission</a><a href="/guides/payer-mix-analysis">Payer mix analysis</a><a href="/guides/level-of-care-denials">Level of care denials</a></div>
+      <div><h3>Operations</h3><a href="/operations">Company AI</a><a href="/agents">AI agents</a><a href="/prospecting-agent">Prospecting agent</a><a href="/hiring-agent">Hiring agent</a><a href="/ai-receptionist">AI receptionist</a><a href="/behavioral-health">Census and billing checks</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a><a href="/guides/automation-audit">Automation audit checklist</a><a href="/guides/managing-multiple-locations">Managing multiple locations</a><a href="/guides/automate-weekly-reports">Automate weekly reports</a><a href="/guides/when-to-automate-a-process">When to automate a process</a><a href="/guides/multi-location-dashboards">Multi-location dashboards</a><a href="/guides/cost-per-admission">Cost per admission</a><a href="/guides/payer-mix-analysis">Payer mix analysis</a><a href="/guides/level-of-care-denials">Level of care denials</a></div>
       <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
       <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=operations&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny@elevateaisystem.com">sunny@elevateaisystem.com</a></div>
     </div>
@@ -427,5 +570,96 @@
 </footer>
 
 <script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
+<script>
+// Product showcase demos (preview). Invented data only; nothing is saved or sent.
+(function(){
+  function el(h){var d=document.createElement('div');d.innerHTML=h;return d;}
+  function press(group,btn){group.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b===btn?'true':'false')});}
+
+  // Numbers desk
+  var NUM={
+    north:{n:42,of:45,st:['warn','Below target'],chg:'Down 3 since last Monday.',src:'Scheduling system, read 2:04 AM today · Active = a visit in the last 7 days and no discharge · Owner: operations lead',
+      look:[{q:'Client 1188: scheduling says active, billing says discharged',trace:true}]},
+    central:{n:51,of:50,st:['ok','At target'],chg:'Up 2 since last Monday.',src:'Scheduling system, read 2:04 AM today · Owner: operations lead',look:[]},
+    south:{n:38,of:40,st:['old','Not read today'],from:'This is from Friday. Tonight’s export did not arrive.',chg:'',src:'Last read Friday 2:01 AM · The site manager was asked at 6:00 AM',
+      look:[{q:'Export missing: South not read today'}]},
+    all:null
+  };
+  function numbersView(loc){
+    if(loc==='all'){
+      return '<div class="pd-kpi"><span class="pd-st old">Not added up today</span></div>'+
+        '<p class="pd-from">South was not read today, so there is no all-locations total. We never show a partial total as complete.</p>'+
+        '<p class="pd-chg">At the 2 locations read today: 93 active of a 95 target.</p>'+
+        '<p class="pd-src">North and Central read 2:04 AM today · South last read Friday</p>';
+    }
+    var d=NUM[loc],h='<div class="pd-kpi"><span class="n">'+d.n+'</span><span class="of">active of '+d.of+' target</span><span class="pd-st '+d.st[0]+'">'+d.st[1]+'</span></div>';
+    if(d.from) h+='<p class="pd-from">'+d.from+'</p>';
+    if(d.chg) h+='<p class="pd-chg">'+d.chg+'</p>';
+    h+='<p class="pd-src">'+d.src+'</p><ul class="pd-look">';
+    if(!d.look.length) h+='<li class="ok">Nothing needs a look. All 3 checks passed.</li>';
+    d.look.forEach(function(l){
+      h+='<li><div class="q"><span>'+l.q+'</span>'+(l.trace?'<button type="button" class="pd-btn" data-trace aria-expanded="false">Trace it</button>':'')+'</div>';
+      if(l.trace) h+='<div class="pd-trace" hidden><div class="pd-recs"><div class="pd-rec"><small>Scheduling</small><b>Client 1188</b><br>Active, last visit Friday</div><div class="pd-rec"><small>Billing</small><b>Client 1188</b><br>Discharged Thursday</div></div>'+
+        '<p class="pd-rule">Rule: a discharged client is not active. One of these records is out of date.</p>'+
+        '<div class="pd-dec" role="group" aria-label="Sample decision"><button type="button" class="pd-btn" data-dec="Marked: scheduling is out of date. Counted as discharged.">Billing is right</button><button type="button" class="pd-btn" data-dec="Held. The site lead is asked to check the chart.">Ask the site lead</button></div><p class="pd-out" aria-live="polite"></p></div>';
+      h+='</li>';
+    });
+    return h+'</ul>';
+  }
+
+  // Prospecting agent
+  var SHOWS={
+    expo:{sum:'<b>212</b> exhibitors · <b>61</b> already in your CRM, left out · <b>3</b> for you today',rows:[
+      ['Kestrel Imaging','Booth 20x30','VP Marketing',['3 shows this year','Not in your CRM']],
+      ['Alder Surgical Supply','Booth 20x20','Trade show manager',['Bigger booth than last year','Not in your CRM']],
+      ['Pinecrest Diagnostics','Booth 10x20','Events director',['First time at this show']]]},
+    summit:{sum:'<b>148</b> exhibitors · <b>37</b> already in your CRM, left out · <b>3</b> for you today',rows:[
+      ['Granite Building Systems','Booth 20x40','Marketing director',['4 shows this year','Not in your CRM']],
+      ['Meridian HVAC Controls','Booth 20x20','Events manager',['New product launch announced']],
+      ['Bluewater Facility Services','Booth 10x20','VP Sales',['Expanding to 2 new states']]]}
+  };
+  var SAY={fit:'Marked good fit. It goes into your CRM only when you add it.',contact:'Sent back to find the right person. Nobody was contacted.',no:'Marked not a fit. The next list learns from this.'};
+  function pipelineView(show){
+    var s=SHOWS[show],h='<p class="pd-sum">'+s.sum+'</p>';
+    s.rows.forEach(function(r){
+      h+='<div class="pd-row"><div class="pd-top"><span class="co">'+r[0]+'</span><span class="pd-meta">'+r[1]+' · '+r[2]+'</span></div><div class="pd-why">'+r[3].map(function(w){return '<span>'+w+'</span>'}).join('')+'</div>'+
+        '<div class="pd-dec" role="group" aria-label="Your verdict"><button type="button" class="pd-btn" data-say="fit" aria-pressed="false">Good fit</button><button type="button" class="pd-btn" data-say="contact" aria-pressed="false">Wrong contact</button><button type="button" class="pd-btn" data-say="no" aria-pressed="false">Not a fit</button></div><p class="pd-out" aria-live="polite"></p></div>';
+    });
+    return h;
+  }
+
+  // Hiring agent
+  var CANDS=[
+    ['Candidate A','Account manager at an exhibit house · 4 years',['Managed exhibit programs for 12 clients','In the Midwest','Client-facing sales'],[]],
+    ['Candidate B','Project manager at an event agency · 3 years',['Ran trade show builds end to end','In the Midwest'],['No client-facing sales role yet']],
+    ['Candidate C','Sales coordinator at a display builder · 2 years',['Client-facing sales','Knows exhibit pricing'],['Outside the Midwest']]
+  ];
+  function hiringView(){
+    var h='<p class="pd-sum"><b>3</b> people with this experience, best fit first</p>';
+    CANDS.forEach(function(c,i){
+      h+='<div class="pd-row"><div class="pd-top"><span class="co">'+c[0]+'</span><span class="pd-meta">'+c[1]+'</span></div>'+
+        '<button type="button" class="pd-btn" data-why aria-expanded="'+(i===0)+'" style="margin-top:.45rem">Why they fit</button>'+
+        '<ul class="pd-fit"'+(i===0?'':' hidden')+'>'+c[2].map(function(f){return '<li class="y">'+f+'</li>'}).join('')+c[3].map(function(f){return '<li class="n">'+f+'</li>'}).join('')+'</ul>'+
+        '<div class="pd-dec" role="group" aria-label="Your decision"><button type="button" class="pd-btn" data-say="short" aria-pressed="false">Add to shortlist</button><button type="button" class="pd-btn" data-say="skip" aria-pressed="false">Skip</button></div><p class="pd-out" aria-live="polite"></p></div>';
+    });
+    return h;
+  }
+  SAY.short='On the shortlist. Nobody has been contacted.'; SAY.skip='Skipped.';
+
+  document.querySelectorAll('.pd-app').forEach(function(app){
+    var kind=app.getAttribute('data-pd'),view=app.querySelector('.pd-view'),pills=app.querySelector('.pd-pills');
+    function draw(key){view.innerHTML=kind==='numbers'?numbersView(key):kind==='pipeline'?pipelineView(key):hiringView();}
+    draw(kind==='numbers'?'north':'expo');
+    if(pills) pills.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;press(pills,b);draw(b.getAttribute('data-loc')||b.getAttribute('data-show'));});
+    view.addEventListener('click',function(e){
+      var b=e.target.closest('button');if(!b)return;
+      if(b.hasAttribute('data-trace')){var t=b.closest('li').querySelector('.pd-trace'),open=b.getAttribute('aria-expanded')==='true';t.hidden=open;b.setAttribute('aria-expanded',open?'false':'true');b.textContent=open?'Trace it':'Hide';}
+      else if(b.hasAttribute('data-dec')){var box=b.closest('.pd-trace');box.querySelectorAll('[data-dec]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});box.querySelector('.pd-out').textContent=b.getAttribute('data-dec')+' Demonstration only.';}
+      else if(b.hasAttribute('data-why')){var ul=b.nextElementSibling,o=b.getAttribute('aria-expanded')==='true';ul.hidden=o;b.setAttribute('aria-expanded',o?'false':'true');}
+      else if(b.hasAttribute('data-say')){var row=b.closest('.pd-row');press(b.parentNode,b);row.querySelector('.pd-out').textContent=SAY[b.getAttribute('data-say')];}
+    });
+  });
+})();
+</script>
 </body>
 </html>

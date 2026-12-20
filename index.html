@@ -573,9 +573,121 @@ html{scroll-behavior:smooth}
 </style>
 <!-- Compiled Tailwind (was the Play CDN). Rebuild with ./tailwind/build.sh. Kept last in head so utilities win the cascade as before. -->
 <link rel="stylesheet" href="/assets/tw-index.css">
+<style>
+/* Product showcase (preview, Dec 19). Scoped to .pd- classes. */
+.pd-intro{max-width:640px;color:var(--text-muted);margin:-.2rem 0 1rem;line-height:1.6}
+.pd-h{font-size:1.45rem;line-height:1.25;font-weight:800;letter-spacing:-.02em;color:var(--navy);margin:0 0 .7rem}
+.hm-st.pilot b{color:#8A5A00}
+.hm-st.early b{color:#2B3A67}
+.pd-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.1rem;margin:1.1rem 0 0}
+.pd-cta{display:inline-flex;align-items:center;min-height:44px;padding:.65rem 1.15rem;border-radius:10px;background:var(--navy);color:#fff;font-weight:700;font-size:.92rem;text-decoration:none}
+.pd-cta:hover{background:#16203A}
+.pd-cta:focus-visible{outline:2px solid var(--green-dark);outline-offset:3px}
+.pd-app{margin:0;background:#fff;border:1px solid var(--border);border-radius:14px;box-shadow:0 18px 44px rgba(10,15,28,.10);overflow:hidden;font-size:.86rem;color:var(--text)}
+.pd-bar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;background:var(--navy);color:#fff;padding:.6rem .95rem}
+.pd-bar b{font-size:.82rem}
+.pd-co{opacity:.72;font-weight:600;font-size:.8rem}
+.pd-tag{font-size:.58rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;border:1px dashed rgba(255,255,255,.45);padding:.2rem .45rem;border-radius:5px;white-space:nowrap}
+.pd-body{padding:.95rem}
+.pd-app figcaption{margin:0;padding:.65rem .95rem .8rem;border-top:1px solid var(--border);font-size:.74rem;line-height:1.5;color:var(--text-muted);background:#FBFBF9}
+.pd-pills{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.85rem}
+.pd-pills button,.pd-btn{font:inherit;font-size:.78rem;font-weight:700;min-height:36px;padding:.4rem .75rem;border-radius:999px;border:1px solid var(--border);background:#fff;color:var(--navy);cursor:pointer}
+.pd-pills button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pd-btn[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pd-pills button:focus-visible,.pd-btn:focus-visible{outline:2px solid var(--green-dark);outline-offset:2px}
+.pd-kpi{display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem .6rem}
+.pd-kpi .n{font-size:2.1rem;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1}
+.pd-kpi .of{color:var(--text-muted);font-weight:600}
+.pd-st{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:.2rem .5rem;border-radius:999px}
+.pd-st.ok{background:#E8F2EA;color:var(--green-dark)}
+.pd-st.warn{background:#FBF1DC;color:#8A5A00}
+.pd-st.old{background:#EFEDE7;color:#5A5A52}
+.pd-chg{margin:.35rem 0 0;color:var(--text-muted);font-size:.82rem}
+.pd-from{margin:.45rem 0 0;font-size:.8rem;font-weight:700;color:#5A5A52}
+.pd-src{margin:.7rem 0 0;padding-top:.55rem;border-top:1px solid var(--border);font-size:.74rem;color:#5E6B78;line-height:1.5}
+.pd-look{margin:.85rem 0 0;padding:0;list-style:none}
+.pd-look>li{border:1px solid var(--border);border-radius:10px;padding:.6rem .7rem;margin-top:.45rem}
+.pd-look .q{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.pd-look .q span{font-weight:600}
+.pd-look .ok{color:var(--green-dark);font-weight:600}
+.pd-trace{margin-top:.6rem}
+.pd-recs{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.pd-rec{background:#F7F6F2;border-radius:8px;padding:.5rem .6rem;font-size:.8rem}
+.pd-rec small,.pd-jd small{display:block;font-size:.62rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.15rem}
+.pd-rule{margin:.5rem 0;font-size:.78rem;color:var(--text-muted)}
+.pd-dec{display:flex;gap:.4rem;flex-wrap:wrap}
+.pd-out{margin:.45rem 0 0;font-size:.78rem;color:var(--green-dark);min-height:1.2em}
+.pd-sum{margin:0 0 .6rem;font-size:.8rem;color:var(--text-muted)}
+.pd-sum b{color:var(--navy)}
+.pd-row{border:1px solid var(--border);border-radius:10px;padding:.65rem .7rem;margin-top:.45rem}
+.pd-row .pd-top{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.pd-row .co{font-weight:800;color:var(--navy)}
+.pd-row .pd-meta{font-size:.78rem;color:var(--text-muted)}
+.pd-why{display:flex;flex-wrap:wrap;gap:.3rem;margin:.4rem 0 .5rem}
+.pd-why span{font-size:.7rem;font-weight:700;background:#E8F2EA;color:var(--green-dark);padding:.15rem .45rem;border-radius:5px}
+.pd-jd{background:#F7F6F2;border:1px dashed var(--border);border-radius:9px;padding:.55rem .7rem;font-size:.8rem;color:var(--text-muted);margin-bottom:.75rem}
+.pd-jd b{display:block;color:var(--navy);font-size:.88rem}
+.pd-fit{margin:.45rem 0 .5rem;padding:0;list-style:none;font-size:.8rem}
+.pd-fit li{padding:.15rem 0}
+.pd-fit .y::before{content:"Fits: ";font-weight:800;color:var(--green-dark)}
+.pd-fit .n::before{content:"Gap: ";font-weight:800;color:#8A5A00}
+@media (max-width:560px){.pd-recs{grid-template-columns:1fr}.pd-h{font-size:1.25rem}}
+@media (prefers-reduced-motion: reduce){.pd-app *{transition:none!important}}
+</style>
+<style>
+/* Before and after, side by side (preview Dec 19). Scoped to .ba- classes. */
+.ba-list{margin:.35rem 0 0;padding-left:1rem;list-style:disc;font-size:.82rem;line-height:1.5}
+.ba-cell.b .ba-list{color:#8E2B21}
+.ba-cell.a .ba-list{color:var(--text)}
+.ba-des{display:inline-block;font-size:.58rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#2B3A67;border:1px dashed #9AA6C4;border-radius:4px;padding:.05rem .3rem;margin-left:.2rem;vertical-align:middle}
+.ba-src{align-items:start}
+.ba-src .ba-step{padding-top:.5rem}
+.ba-anchor{display:block;position:relative;top:-80px;visibility:hidden}
+.ba{margin:2rem 0 0;background:var(--card-bg,#fff);border:1px solid var(--border);border-radius:16px;padding:1.3rem 1.3rem 1rem;box-shadow:0 14px 36px rgba(10,15,28,.06)}
+.ba-head,.ba-src,.ba-row{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1fr);gap:1rem;align-items:stretch}
+.ba-head{margin-bottom:.9rem}
+.ba-col{border-radius:10px;padding:.55rem .8rem}
+.ba-col small{display:block;font-size:.62rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.ba-col b{font-size:1rem;color:var(--navy)}
+.ba-col.b{background:#FDF1EF}.ba-col.b small{color:#B23A2E}
+.ba-col.a{background:#EAF4EC}.ba-col.a small{color:var(--green-dark)}
+.ba-step{align-self:center;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted)}
+.ba-src{padding:.8rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin-bottom:.4rem}
+.ba-chips{grid-column:2 / span 2;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.ba-chips span{font-size:.84rem;font-weight:700;color:var(--navy);background:#F6F5F1;border:1px solid var(--border);border-radius:9px;padding:.4rem .65rem}
+.ba-chips i{display:block;font-style:normal;font-weight:500;font-size:.72rem;color:var(--text-muted)}
+.ba-src em{display:none}
+.ba-row{position:relative;padding:.55rem 0}
+.ba-cell{position:relative;border-radius:11px;padding:.75rem .85rem;font-size:.86rem;line-height:1.45}
+.ba-cell b{display:block;color:var(--navy);font-size:.95rem}
+.ba-cell small{display:block;color:var(--text-muted);margin-top:.15rem}
+.ba-cell.b{background:#fff;border:1.5px dashed #D97A6E}
+.ba-cell.b b{color:#8E2B21}
+.ba-cell.a{background:#fff;border:1.5px solid #7FB98C}
+.ba-cell.a.d{border-color:var(--navy);box-shadow:inset 4px 0 0 var(--navy)}
+.ba-row:not(.last) .ba-cell::after{content:"";position:absolute;left:50%;bottom:-.95rem;width:2px;height:.8rem;transform:translateX(-50%)}
+.ba-row:not(.last) .ba-cell.b::after{background:repeating-linear-gradient(#D97A6E 0 3px,transparent 3px 6px)}
+.ba-row:not(.last) .ba-cell.a::after{background:#7FB98C}
+.ba-loop{display:flex;flex-wrap:wrap;gap:.3rem;margin:.4rem 0 .1rem;padding:0;list-style:none}
+.ba-loop li{font-size:.72rem;font-weight:700;color:#8E2B21;background:#FDF1EF;border-radius:999px;padding:.15rem .5rem}
+.ba-loop li:not(:last-child)::after{content:" \2192";color:#D97A6E}
+.ba figcaption{margin-top:.9rem;padding-top:.7rem;border-top:1px solid var(--border);font-size:.76rem;line-height:1.5;color:var(--text-muted)}
+@media (max-width:760px){
+  .ba{padding:1rem .9rem .8rem}
+  .ba-head{display:none}
+  .ba-head,.ba-src,.ba-row{grid-template-columns:1fr;gap:.5rem}
+  .ba-chips{grid-column:auto}
+  .ba-src em{display:block;font-size:.74rem;color:var(--text-muted)}
+  .ba-row{padding:.6rem 0;border-bottom:1px solid var(--border)}
+  .ba-row.last{border-bottom:0}
+  .ba-row .ba-cell::after{display:none}
+  .ba-cell::before{content:attr(data-tag);display:block;font-size:.6rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.2rem}
+  .ba-cell.b::before{color:#B23A2E}.ba-cell.a::before{color:var(--green-dark)}
+}
+</style>
 </head>
 <body>
-<script src="navbar.js?v=20261026" defer></script>
+<script src="navbar.js" defer></script>
 
 
 <main id="main-content">
@@ -592,126 +704,122 @@ html{scroll-behavior:smooth}
   <p class="hm-note">A free 20-minute call. Nothing to prepare.</p>
 </header>
 
-<!-- 1 THE PROBLEM: information in three places, one person carrying it -->
-<section class="section" id="problem" style="padding-top:3rem;scroll-margin-top:80px">
+<!-- 1 PROBLEM AND SOLUTION: the same week, before and after, side by side (preview Dec 19) -->
+<section class="section" id="method" style="padding-top:3rem;scroll-margin-top:80px">
+  <span id="problem" class="ba-anchor"></span>
   <div class="section-inner">
-    <p class="section-label reveal">The problem</p>
+    <p class="section-label reveal">The problem and the fix</p>
     <h2 class="section-title reveal">Your business grew. Your systems did not.</h2>
-    <p class="section-subtitle reveal">Customers, competitors and daily operations keep moving. The information sits across software, spreadsheets, websites and people's heads. Your team spends its time collecting it before anyone can act.</p>
-    <figure class="wf-fig is-before reveal">
-      <div class="wf-top"><b>How the work moves today</b><span class="hm-tg">Illustrative</span></div>
-      <div class="wf" role="img" aria-label="Before: information in your software, spreadsheets and the outside world is collected, compared, chased and rebuilt by one person, then the team assembles the report by hand, and leadership gets an update that is late, partial and not fully trusted." data-before="Before: information in your software, spreadsheets and the outside world is collected, compared, chased and rebuilt by one person, then the team assembles the report by hand, and leadership gets an update that is late, partial and not fully trusted." data-after="After: the same sources are collected on a schedule and checked against agreed rules, your team reviews only the exceptions and findings, and leadership gets a current brief, prepared work or a dashboard.">
-        <span class="wf-h">Sources</span><span class="wf-h">Collect and check</span><span class="wf-h">Prepare and review</span><span class="wf-h">What leadership gets</span>
-        <div class="wf-src">
-          <div class="wf-s"><b>Your software</b><small>Records, orders, scheduling, accounting</small></div>
-          <div class="wf-s"><b>Spreadsheets</b><small>One per team or location</small></div>
-          <div class="wf-s"><b>The outside world</b><small>Competitors, markets, websites</small></div>
-        </div>
-        <div class="wf-st c2"><span class="vb"><b>One person, by hand</b><ul class="wf-loop"><li>Collect</li><li>Compare</li><li>Chase</li><li>Rebuild</li></ul><small>Every week, again</small></span><span class="va"><b>Scheduled collection and agreed checks</b><small>On a schedule, against your rules</small></span></div>
-        <div class="wf-st c3"><span class="vb"><b>The team assembles the report</b><small>From whatever arrived in time</small></span><span class="va"><b>Your team reviews exceptions and findings</b><small>A person decides</small></span></div>
-        <div class="wf-st c4"><span class="vb"><b>An update</b><small>Late, partial, and not fully trusted</small></span><span class="va"><b>A current brief, prepared work or dashboard</b><small>Showing how fresh each number is</small></span></div>
+    <p class="section-subtitle reveal">Information sits across software, spreadsheets, websites and people's heads, so your team spends its time collecting it before anyone can act. Here is the same week, before and after.</p>
+    <figure class="ba reveal" role="img" aria-label="The problem and the fix. Before: information sits in the EMR, Salesforce, Google Ads, billing, ADP, recruiting and HR systems, spreadsheets and outside research; several people collect, compare, chase and rebuild it by hand every week; the team assembles the report; leadership gets an update with unclear numbers and no view of what is coming. After: the same sources are collected automatically on a schedule and checked against agreed rules; your team reviews only the exceptions and every correction becomes a rule; each person logs in to their own view, owners see everything and can narrow to the person responsible, and designed forecasting layers show problems ahead, runway and which channels bring in money.">
+      <div class="ba-head">
+        <span></span>
+        <div class="ba-col b"><small>The problem</small><b>How the work moves today</b></div>
+        <div class="ba-col a"><small>The fix</small><b>The same sources, connected</b></div>
       </div>
-      <figcaption>Illustrative. Red is work your team does by hand. <a href="#method">See the same sources, connected</a></figcaption>
+      <div class="ba-src">
+        <small class="ba-step">Sources</small>
+        <div class="ba-chips">
+          <span>EMR / EHR<i>Records and census</i></span><span>Salesforce<i>Leads and admissions</i></span><span>Google Ads<i>Spend and campaigns</i></span><span>Billing<i>Claims and payments</i></span><span>ADP<i>Payroll</i></span><span>BambooHR<i>People and roles</i></span><span>Recruiting<i>Open roles and candidates</i></span><span>Spreadsheets<i>One per team or location</i></span><span>Research<i>Competitors, markets, the outside world</i></span>
+        </div>
+        <em>The same in both</em>
+      </div>
+      <div class="ba-row">
+        <small class="ba-step">Collect and check</small>
+        <div class="ba-cell b" data-tag="The problem"><b>Several people, by hand</b><ul class="ba-loop"><li>Collect</li><li>Compare</li><li>Chase</li><li>Rebuild</li></ul><small>Every week, in every team</small></div>
+        <div class="ba-cell a" data-tag="The fix"><b>Automatic collection, on a schedule</b><small>Checked against the rules you agree. A source that did not arrive is named, never filled in.</small></div>
+      </div>
+      <div class="ba-row">
+        <small class="ba-step">Prepare and review</small>
+        <div class="ba-cell b" data-tag="The problem"><b>The team assembles the report</b><small>From whatever arrived in time</small></div>
+        <div class="ba-cell a d" data-tag="The fix"><b>Your team reviews only the exceptions</b><small>A person decides each one. Every correction becomes a rule, so the system gets better each time you review.</small></div>
+      </div>
+      <div class="ba-row last">
+        <small class="ba-step">What leadership gets</small>
+        <div class="ba-cell b" data-tag="The problem"><b>An update</b><ul class="ba-list"><li>Numbers that disagree</li><li>Reports nobody fully trusts</li><li>No view of what is coming</li></ul></div>
+        <div class="ba-cell a" data-tag="The fix"><b>A current brief for every person</b><ul class="ba-list"><li>Each person logs in and sees only their part</li><li>Owners see everything, and can narrow to the person responsible</li><li>Problems flagged before they arrive <span class="ba-des">Designed</span></li><li>How long the money lasts, and which channels bring it in: ads, referrals, business development <span class="ba-des">Designed</span></li></ul></div>
+      </div>
+      <figcaption>Illustrative. Red is work your team does by hand. Green is the connected flow. Navy is where a person decides. Source names are examples of where a company's information lives; they belong to their owners and imply no affiliation. "Designed" means built and tested on invented data, not yet running for a client.</figcaption>
     </figure>
     <div class="hm-sits reveal">
-      <div><b>You keep looking up the same things.</b><p>Competitors, market changes, opportunities and industry activity.</p><a class="hm-jump" href="#ex-research" data-tab="0">How we handle this</a></div>
-      <div><b>You keep moving the same information.</b><p>Between teams, spreadsheets and systems, every week.</p><a class="hm-jump" href="#ex-automation" data-tab="1">How we handle this</a></div>
-      <div><b>You still cannot see what is working.</b><p><a class="hm-link" href="/guides/automate-weekly-reports">Reports arrive late</a>, disagree, or leave the important question unanswered.</p><a class="hm-jump" href="#ex-analytics" data-tab="2">How we handle this</a></div>
+      <div><b>You keep looking up the same things.</b><p>Competitors, market changes, opportunities and industry activity.</p><a class="hm-jump" href="#ex-pipeline" data-tab="1">How we handle this</a></div>
+      <div><b>You keep moving the same information.</b><p>Between teams, spreadsheets and systems, every week.</p><a class="hm-jump" href="#ex-numbers" data-tab="0">How we handle this</a></div>
+      <div><b>You still cannot see what is working.</b><p><a class="hm-link" href="/guides/automate-weekly-reports">Reports arrive late</a>, disagree, or leave the important question unanswered.</p><a class="hm-jump" href="#ex-numbers" data-tab="0">How we handle this</a></div>
     </div>
   </div>
 </section>
 
-<!-- 2 HOW WE WORK: the same sources, connected; then three examples (manual tabs) -->
-<section class="section alt" id="method" style="scroll-margin-top:80px">
+<!-- 2 PRODUCTS: the three desks (manual tabs) -->
+<section class="section alt" id="products" style="scroll-margin-top:80px">
   <div class="section-inner">
-    <p class="section-label reveal">How we work</p>
-    <h2 class="section-title reveal">Connect the information. Move the work forward.</h2>
-    <p class="section-subtitle reveal">We build systems that collect, check and prepare information, so your team can review what matters, act and track the result.</p>
-    <figure class="wf-fig is-after reveal" id="wf-live">
-      <div class="wf-top"><b>The same sources, connected</b><div class="wf-tog" role="group" aria-label="Compare"><button type="button" data-s="before" aria-pressed="false">Before</button><button type="button" data-s="after" aria-pressed="true">After</button></div></div>
-      <div class="wf" role="img" aria-label="After: the same sources are collected on a schedule and checked against agreed rules, your team reviews only the exceptions and findings, and leadership gets a current brief, prepared work or a dashboard." data-before="Before: information in your software, spreadsheets and the outside world is collected, compared, chased and rebuilt by one person, then the team assembles the report by hand, and leadership gets an update that is late, partial and not fully trusted." data-after="After: the same sources are collected on a schedule and checked against agreed rules, your team reviews only the exceptions and findings, and leadership gets a current brief, prepared work or a dashboard.">
-        <span class="wf-h">Sources</span><span class="wf-h">Collect and check</span><span class="wf-h">Prepare and review</span><span class="wf-h">What leadership gets</span>
-        <div class="wf-src">
-          <div class="wf-s"><b>Your software</b><small>Records, orders, scheduling, accounting</small></div>
-          <div class="wf-s"><b>Spreadsheets</b><small>One per team or location</small></div>
-          <div class="wf-s"><b>The outside world</b><small>Competitors, markets, websites</small></div>
-        </div>
-        <div class="wf-st c2"><span class="vb"><b>One person, by hand</b><ul class="wf-loop"><li>Collect</li><li>Compare</li><li>Chase</li><li>Rebuild</li></ul><small>Every week, again</small></span><span class="va"><b>Scheduled collection and agreed checks</b><small>On a schedule, against your rules</small></span></div>
-        <div class="wf-st c3"><span class="vb"><b>The team assembles the report</b><small>From whatever arrived in time</small></span><span class="va"><b>Your team reviews exceptions and findings</b><small>A person decides</small></span></div>
-        <div class="wf-st c4"><span class="vb"><b>An update</b><small>Late, partial, and not fully trusted</small></span><span class="va"><b>A current brief, prepared work or dashboard</b><small>Showing how fresh each number is</small></span></div>
-      </div>
-      <figcaption>Illustrative. Switch to Before to compare. Green is the connected flow; navy is where a person on your team decides.</figcaption>
-    </figure>
-
     <div class="hm-ex reveal" id="examples">
-      <h3>Three examples of that flow</h3>
-      <div class="hm-tablist" role="tablist" aria-label="Examples">
-        <button type="button" role="tab" id="ht-0" aria-controls="ex-research" aria-selected="true">Research and monitoring<small>Know what changed</small></button>
-        <button type="button" role="tab" id="ht-1" aria-controls="ex-automation" aria-selected="false" tabindex="-1">Workflow automation<small>Review what needs attention</small></button>
-        <button type="button" role="tab" id="ht-2" aria-controls="ex-analytics" aria-selected="false" tabindex="-1">Dashboards and analytics<small>See what is working</small></button>
+      <h3>Company AI and our agents</h3>
+          <p class="pd-intro">Company AI is your company's own AI, built on the tools you already have. Our agents each take one job off your team's plate. Every one follows your rules and leaves every decision to your people.</p>
+      <div class="hm-tablist" role="tablist" aria-label="Products">
+        <button type="button" role="tab" id="ht-0" aria-controls="ex-numbers" aria-selected="true">Company AI<small>Running</small></button>
+        <button type="button" role="tab" id="ht-1" aria-controls="ex-pipeline" aria-selected="false" tabindex="-1">Prospecting agent<small>Running</small></button>
+        <button type="button" role="tab" id="ht-2" aria-controls="ex-hiring" aria-selected="false" tabindex="-1">Hiring agent<small>Running</small></button>
       </div>
 
-      <div class="hm-panel" role="tabpanel" id="ex-research" aria-labelledby="ht-0">
+      <!-- Numbers desk -->
+      <div class="hm-panel" role="tabpanel" id="ex-numbers" aria-labelledby="ht-0">
         <div>
-          <p class="hm-lead">Agree the questions, sources and checking schedule. The system checks for changes, removes repetition and prepares a brief your team reviews.</p>
-          <p class="hm-st scope"><b>A workflow we can scope</b>Ongoing delivery of this service for a client has not yet been demonstrated.</p>
+          <h4 class="pd-h">Start every morning with numbers you can trust.</h4>
+          <p class="hm-lead">One checked report across every location. See what changed, what needs attention and where every number came from.</p>
+          <p class="hm-st run"><b>Running today</b>Rebuilt every night for a five-center behavioral health network. First real run: 637 entries, zero conflicts against the operations lead's own count.</p>
+          <p class="pd-ctas"><a class="pd-cta" href="https://cal.com/sunny-binjola/discovery-call">Book a 20-minute call</a><a class="hm-link" href="/operations">How Company AI works</a></p>
         </div>
-        <figure class="hm-art">
-          <div class="art-h"><b>Weekly market brief</b><span class="hm-tg">Illustrative</span></div>
-          <div class="chg">
-            <div><small>Previously</small><b>One location listed</b></div>
-            <div class="now"><small>Now</small><b>Two locations listed</b></div>
-            <div class="chg-det"><small>Detected change</small><b>New branch announced</b></div>
+        <figure class="pd-app" data-pd="numbers">
+          <div class="pd-bar"><span><b>Ridgeway AI</b> <span class="pd-co">· Monday numbers</span></span><span class="pd-tag">Invented company</span></div>
+          <div class="pd-body">
+            <div class="pd-pills" role="group" aria-label="Location">
+              <button type="button" data-loc="north" aria-pressed="true">North</button>
+              <button type="button" data-loc="central" aria-pressed="false">Central</button>
+              <button type="button" data-loc="south" aria-pressed="false">South</button>
+              <button type="button" data-loc="all" aria-pressed="false">All locations</button>
+            </div>
+            <div class="pd-view" aria-live="polite"></div>
           </div>
-          <div class="chg-row"><small>Source</small><u>Illustrative company location page</u>, checked this Monday</div>
-          <div class="chg-row interp"><small>Possible implication · interpretation</small>Check whether your service areas overlap.</div>
-          <div class="chg-row"><small>Next step</small>Review local inquiries and ask the team what they are hearing.</div>
-          <figcaption>Findings keep their source links; interpretation is labelled separately.</figcaption>
+          <figcaption>Recreated from the live product with an invented company and invented numbers. Demonstration only: nothing here changes.</figcaption>
         </figure>
       </div>
 
-      <div class="hm-panel" role="tabpanel" id="ex-automation" aria-labelledby="ht-1" hidden>
+      <!-- Prospecting agent -->
+      <div class="hm-panel" role="tabpanel" id="ex-pipeline" aria-labelledby="ht-1" hidden>
         <div>
-          <p class="hm-lead">Moves and reconciles information between the systems you already use, checks it against your rules, and hands a person a short list of exceptions.</p>
-          <p class="hm-st scope"><b>Illustrative order workflow</b>The reconciliation approach is implemented in our behavioral health census work.</p>
+          <h4 class="pd-h">Know who to call next and why.</h4>
+          <p class="hm-lead">Turn trade show lists and target territories into prioritized prospects, checked against your CRM and organized for each rep.</p>
+          <p class="hm-st run"><b>Running</b>In a paid beta with an exhibit company: rep and manager views, and reps mark each company a good fit or not, so the next list gets better.</p>
+          <p class="pd-ctas"><a class="pd-cta" href="https://cal.com/sunny-binjola/discovery-call">Discuss a pilot</a><a class="hm-link" href="/prospecting-agent">How the prospecting agent works</a></p>
         </div>
-        <figure class="hm-art">
-          <div class="art-h"><b>This morning's run</b><span class="hm-tg">Demonstration</span></div>
-          <p class="xl-top"><b>412</b>records matched across two systems</p>
-          <ul class="xl">
-            <li><span><b>Order 1042</b> is in the warehouse system, missing from billing</span><em>Review</em></li>
-            <li class="open" id="xl-1078">
-              <div class="xl-q"><span><b>Order 1078</b> Shipped <b>60</b> · Billing record <b>80</b> · <span class="xl-diff">Difference 20 units</span></span><button type="button" class="xl-btn" aria-expanded="false" aria-controls="xl-d">Review discrepancy</button></div>
-              <div class="xl-detail" id="xl-d" hidden>
-                <div class="xl-rec"><small>Warehouse system</small><b>Order 1078</b><br>Shipped 60 units</div>
-                <div class="xl-rec"><small>Billing system</small><b>Invoice for order 1078</b><br>Billed 80 units</div>
-                <div class="xl-dec" role="group" aria-label="Sample decision"><button type="button" data-d="fix" aria-pressed="false">Correct the invoice to 60</button><button type="button" data-d="hold" aria-pressed="false">Hold and ask the warehouse</button></div>
-                <p class="xl-out" aria-live="polite"><i>Choose a sample decision. Demonstration only: no real records change.</i></p>
-              </div>
-            </li>
-            <li class="ok"><span><b>Order 1093</b> was corrected yesterday and now matches</span><em>Done</em></li>
-          </ul>
-          <figcaption>A person decides each exception. Reviewed corrections become documented rules where they apply.</figcaption>
+        <figure class="pd-app" data-pd="pipeline">
+          <div class="pd-bar"><span><b>Ridgeway AI</b> <span class="pd-co">· Your list this week</span></span><span class="pd-tag">Invented companies</span></div>
+          <div class="pd-body">
+            <div class="pd-pills" role="group" aria-label="Show">
+              <button type="button" data-show="expo" aria-pressed="true">Medical Device Expo</button>
+              <button type="button" data-show="summit" aria-pressed="false">Facilities Summit</button>
+            </div>
+            <div class="pd-view"></div>
+          </div>
+          <figcaption>Recreated from the beta with invented companies. Taps here change nothing and nothing is ever sent.</figcaption>
         </figure>
       </div>
 
-      <div class="hm-panel" role="tabpanel" id="ex-analytics" aria-labelledby="ht-2" hidden>
+      <!-- Hiring agent -->
+      <div class="hm-panel" role="tabpanel" id="ex-hiring" aria-labelledby="ht-2" hidden>
         <div>
-          <p class="hm-lead">Brings operational data into one consistent report that shows performance, direction and how fresh each number is.</p>
-          <p class="hm-st run"><b>Running today</b>Daily census, executive and clinical views at our flagship client.</p>
+          <h4 class="pd-h">Find people who have already done the job.</h4>
+          <p class="hm-lead">Turn a job description into a shortlist of experienced candidates, with an explanation of why each person fits. Nobody is contacted until your team decides.</p>
+          <p class="hm-st run"><b>Running</b>Running, including with one existing client. No result measured yet. It runs on your own data account, so the data stays yours.</p>
+          <p class="pd-ctas"><a class="pd-cta" href="https://cal.com/sunny-binjola/discovery-call">Try it on one role</a><a class="hm-link" href="/hiring-agent">How the hiring agent works</a></p>
         </div>
-        <figure class="hm-art">
-          <div class="art-h"><b>Weekly performance</b><span class="hm-tg">Invented numbers</span></div>
-          <table class="wk">
-            <thead><tr><th>Location</th><th>Completed vs plan</th><th>vs last week</th><th>Data</th></tr></thead>
-            <tbody>
-              <tr><td>North</td><td><span class="b"><i class="lo" style="width:80%"></i></span>88%</td><td class="dn">down 6 pts</td><td>Today</td></tr>
-              <tr><td>Central</td><td><span class="b"><i style="width:95%"></i></span>104%</td><td class="up">up 3 pts</td><td>Today</td></tr>
-              <tr><td>South</td><td><span class="b"><i style="width:88%"></i></span>97%</td><td class="na">Not comparable</td><td class="stale">3 days old</td></tr>
-            </tbody>
-          </table>
-          <p class="wk-def"><b>Completed vs plan:</b> jobs, visits or orders completed against this period's plan. South is not compared because its data is three days old.</p>
-          <p class="nextq"><b>Takeaway</b>North is at 88% of plan, down 6 points. Check inquiry volume, conversion and available capacity.</p>
+        <figure class="pd-app" data-pd="hiring">
+          <div class="pd-bar"><span><b>Ridgeway AI</b> <span class="pd-co">· Shortlist</span></span><span class="pd-tag">Sample role</span></div>
+          <div class="pd-body">
+            <div class="pd-jd"><small>Job description</small><b>Account manager, trade show exhibits</b>2 to 5 years managing exhibit programs for clients · Midwest · client-facing sales</div>
+            <div class="pd-view"></div>
+          </div>
+          <figcaption>A sample role with invented candidates. Nobody is contacted until your team decides.</figcaption>
         </figure>
       </div>
     </div>
@@ -838,10 +946,10 @@ html{scroll-behavior:smooth}
 
     <!-- Ops Engine -->
     <div class="site-footer-links" style="text-align:left;">
-      <p class="site-footer-heading">Ops Engine</p>
+      <p class="site-footer-heading">Operations</p>
       <p><a href="/operations" class="is-featured">Company AI</a></p>
-      <p><a href="/agents">AI agents</a><a href="/ai-receptionist">AI receptionist</a></p>
-      <p><a href="/behavioral-health">Ops Engine (behavioral health)</a></p>
+      <p><a href="/agents">AI agents</a><a href="/prospecting-agent">Prospecting agent</a><a href="/hiring-agent">Hiring agent</a><a href="/ai-receptionist">AI receptionist</a></p>
+      <p><a href="/behavioral-health">Census and billing checks</a></p>
       <p><a href="/the-ten-second-run">The case study</a></p>
       <p><a href="/five-leaks">The Five Leaks</a></p>
       <p><a href="/guides/billing-census-checks">Billing census checks</a></p>
@@ -968,5 +1076,96 @@ document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => 
 
 </script>
 
+<script>
+// Product showcase demos (preview). Invented data only; nothing is saved or sent.
+(function(){
+  function el(h){var d=document.createElement('div');d.innerHTML=h;return d;}
+  function press(group,btn){group.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b===btn?'true':'false')});}
+
+  // Numbers desk
+  var NUM={
+    north:{n:42,of:45,st:['warn','Below target'],chg:'Down 3 since last Monday.',src:'Scheduling system, read 2:04 AM today · Active = a visit in the last 7 days and no discharge · Owner: operations lead',
+      look:[{q:'Client 1188: scheduling says active, billing says discharged',trace:true}]},
+    central:{n:51,of:50,st:['ok','At target'],chg:'Up 2 since last Monday.',src:'Scheduling system, read 2:04 AM today · Owner: operations lead',look:[]},
+    south:{n:38,of:40,st:['old','Not read today'],from:'This is from Friday. Tonight’s export did not arrive.',chg:'',src:'Last read Friday 2:01 AM · The site manager was asked at 6:00 AM',
+      look:[{q:'Export missing: South not read today'}]},
+    all:null
+  };
+  function numbersView(loc){
+    if(loc==='all'){
+      return '<div class="pd-kpi"><span class="pd-st old">Not added up today</span></div>'+
+        '<p class="pd-from">South was not read today, so there is no all-locations total. We never show a partial total as complete.</p>'+
+        '<p class="pd-chg">At the 2 locations read today: 93 active of a 95 target.</p>'+
+        '<p class="pd-src">North and Central read 2:04 AM today · South last read Friday</p>';
+    }
+    var d=NUM[loc],h='<div class="pd-kpi"><span class="n">'+d.n+'</span><span class="of">active of '+d.of+' target</span><span class="pd-st '+d.st[0]+'">'+d.st[1]+'</span></div>';
+    if(d.from) h+='<p class="pd-from">'+d.from+'</p>';
+    if(d.chg) h+='<p class="pd-chg">'+d.chg+'</p>';
+    h+='<p class="pd-src">'+d.src+'</p><ul class="pd-look">';
+    if(!d.look.length) h+='<li class="ok">Nothing needs a look. All 3 checks passed.</li>';
+    d.look.forEach(function(l){
+      h+='<li><div class="q"><span>'+l.q+'</span>'+(l.trace?'<button type="button" class="pd-btn" data-trace aria-expanded="false">Trace it</button>':'')+'</div>';
+      if(l.trace) h+='<div class="pd-trace" hidden><div class="pd-recs"><div class="pd-rec"><small>Scheduling</small><b>Client 1188</b><br>Active, last visit Friday</div><div class="pd-rec"><small>Billing</small><b>Client 1188</b><br>Discharged Thursday</div></div>'+
+        '<p class="pd-rule">Rule: a discharged client is not active. One of these records is out of date.</p>'+
+        '<div class="pd-dec" role="group" aria-label="Sample decision"><button type="button" class="pd-btn" data-dec="Marked: scheduling is out of date. Counted as discharged.">Billing is right</button><button type="button" class="pd-btn" data-dec="Held. The site lead is asked to check the chart.">Ask the site lead</button></div><p class="pd-out" aria-live="polite"></p></div>';
+      h+='</li>';
+    });
+    return h+'</ul>';
+  }
+
+  // Prospecting agent
+  var SHOWS={
+    expo:{sum:'<b>212</b> exhibitors · <b>61</b> already in your CRM, left out · <b>3</b> for you today',rows:[
+      ['Kestrel Imaging','Booth 20x30','VP Marketing',['3 shows this year','Not in your CRM']],
+      ['Alder Surgical Supply','Booth 20x20','Trade show manager',['Bigger booth than last year','Not in your CRM']],
+      ['Pinecrest Diagnostics','Booth 10x20','Events director',['First time at this show']]]},
+    summit:{sum:'<b>148</b> exhibitors · <b>37</b> already in your CRM, left out · <b>3</b> for you today',rows:[
+      ['Granite Building Systems','Booth 20x40','Marketing director',['4 shows this year','Not in your CRM']],
+      ['Meridian HVAC Controls','Booth 20x20','Events manager',['New product launch announced']],
+      ['Bluewater Facility Services','Booth 10x20','VP Sales',['Expanding to 2 new states']]]}
+  };
+  var SAY={fit:'Marked good fit. It goes into your CRM only when you add it.',contact:'Sent back to find the right person. Nobody was contacted.',no:'Marked not a fit. The next list learns from this.'};
+  function pipelineView(show){
+    var s=SHOWS[show],h='<p class="pd-sum">'+s.sum+'</p>';
+    s.rows.forEach(function(r){
+      h+='<div class="pd-row"><div class="pd-top"><span class="co">'+r[0]+'</span><span class="pd-meta">'+r[1]+' · '+r[2]+'</span></div><div class="pd-why">'+r[3].map(function(w){return '<span>'+w+'</span>'}).join('')+'</div>'+
+        '<div class="pd-dec" role="group" aria-label="Your verdict"><button type="button" class="pd-btn" data-say="fit" aria-pressed="false">Good fit</button><button type="button" class="pd-btn" data-say="contact" aria-pressed="false">Wrong contact</button><button type="button" class="pd-btn" data-say="no" aria-pressed="false">Not a fit</button></div><p class="pd-out" aria-live="polite"></p></div>';
+    });
+    return h;
+  }
+
+  // Hiring agent
+  var CANDS=[
+    ['Candidate A','Account manager at an exhibit house · 4 years',['Managed exhibit programs for 12 clients','In the Midwest','Client-facing sales'],[]],
+    ['Candidate B','Project manager at an event agency · 3 years',['Ran trade show builds end to end','In the Midwest'],['No client-facing sales role yet']],
+    ['Candidate C','Sales coordinator at a display builder · 2 years',['Client-facing sales','Knows exhibit pricing'],['Outside the Midwest']]
+  ];
+  function hiringView(){
+    var h='<p class="pd-sum"><b>3</b> people with this experience, best fit first</p>';
+    CANDS.forEach(function(c,i){
+      h+='<div class="pd-row"><div class="pd-top"><span class="co">'+c[0]+'</span><span class="pd-meta">'+c[1]+'</span></div>'+
+        '<button type="button" class="pd-btn" data-why aria-expanded="'+(i===0)+'" style="margin-top:.45rem">Why they fit</button>'+
+        '<ul class="pd-fit"'+(i===0?'':' hidden')+'>'+c[2].map(function(f){return '<li class="y">'+f+'</li>'}).join('')+c[3].map(function(f){return '<li class="n">'+f+'</li>'}).join('')+'</ul>'+
+        '<div class="pd-dec" role="group" aria-label="Your decision"><button type="button" class="pd-btn" data-say="short" aria-pressed="false">Add to shortlist</button><button type="button" class="pd-btn" data-say="skip" aria-pressed="false">Skip</button></div><p class="pd-out" aria-live="polite"></p></div>';
+    });
+    return h;
+  }
+  SAY.short='On the shortlist. Nobody has been contacted.'; SAY.skip='Skipped.';
+
+  document.querySelectorAll('.pd-app').forEach(function(app){
+    var kind=app.getAttribute('data-pd'),view=app.querySelector('.pd-view'),pills=app.querySelector('.pd-pills');
+    function draw(key){view.innerHTML=kind==='numbers'?numbersView(key):kind==='pipeline'?pipelineView(key):hiringView();}
+    draw(kind==='numbers'?'north':'expo');
+    if(pills) pills.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;press(pills,b);draw(b.getAttribute('data-loc')||b.getAttribute('data-show'));});
+    view.addEventListener('click',function(e){
+      var b=e.target.closest('button');if(!b)return;
+      if(b.hasAttribute('data-trace')){var t=b.closest('li').querySelector('.pd-trace'),open=b.getAttribute('aria-expanded')==='true';t.hidden=open;b.setAttribute('aria-expanded',open?'false':'true');b.textContent=open?'Trace it':'Hide';}
+      else if(b.hasAttribute('data-dec')){var box=b.closest('.pd-trace');box.querySelectorAll('[data-dec]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});box.querySelector('.pd-out').textContent=b.getAttribute('data-dec')+' Demonstration only.';}
+      else if(b.hasAttribute('data-why')){var ul=b.nextElementSibling,o=b.getAttribute('aria-expanded')==='true';ul.hidden=o;b.setAttribute('aria-expanded',o?'false':'true');}
+      else if(b.hasAttribute('data-say')){var row=b.closest('.pd-row');press(b.parentNode,b);row.querySelector('.pd-out').textContent=SAY[b.getAttribute('data-say')];}
+    });
+  });
+})();
+</script>
 </body>
 </html>

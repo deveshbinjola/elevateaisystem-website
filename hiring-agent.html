@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hiring Agent: Candidate Sourcing | Elevate AI Systems</title>
+<meta name="description" content="Find people who have already done the job. The hiring agent turns a job description into a ranked shortlist with why each person fits.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Sunny Binjola">
+<link rel="canonical" href="https://elevateaisystem.com/hiring-agent">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hiring agent: find people who have already done the job">
+<meta property="og:description" content="Find people who have already done the job. The hiring agent turns a job description into a ranked shortlist with why each person fits.">
+<meta property="og:url" content="https://elevateaisystem.com/hiring-agent">
+<meta property="og:site_name" content="Elevate AI Systems">
+<meta property="og:image" content="https://elevateaisystem.com/agents-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Find people who have already done the job. The hiring agent by Elevate AI Systems.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hiring agent: find people who have already done the job">
+<meta name="twitter:description" content="Find people who have already done the job. The hiring agent turns a job description into a ranked shortlist with why each person fits.">
+<meta name="twitter:image" content="https://elevateaisystem.com/agents-og.png">
+<meta name="twitter:image:alt" content="Find people who have already done the job. The hiring agent by Elevate AI Systems.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Crect x='6' y='8' width='72' height='72' rx='18' fill='%2300F33D'/%3E%3Cpath d='M26 56C24.9 44.1 27.9 34.6 36.5 28.8C43 24.4 50.8 24.8 58.8 18.9C62.2 34.2 58 47.3 47.1 53.2C40.1 57 33 56.7 28.2 54.7L26 56Z' fill='%23071126'/%3E%3Cpath d='M24.4 58.9C28.8 49.3 36.1 42.1 46.2 36.9' stroke='%23071126' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/svc.css">
+
+
+
+<style>
+/* Product showcase (preview, Dec 19). Scoped to .pd- classes. */
+.pd-intro{max-width:640px;color:var(--text-muted);margin:-.2rem 0 1rem;line-height:1.6}
+.pd-h{font-size:1.45rem;line-height:1.25;font-weight:800;letter-spacing:-.02em;color:var(--navy);margin:0 0 .7rem}
+.hm-st.pilot b{color:#8A5A00}
+.hm-st.early b{color:#2B3A67}
+.pd-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.1rem;margin:1.1rem 0 0}
+.pd-cta{display:inline-flex;align-items:center;min-height:44px;padding:.65rem 1.15rem;border-radius:10px;background:var(--navy);color:#fff;font-weight:700;font-size:.92rem;text-decoration:none}
+.pd-cta:hover{background:#16203A}
+.pd-cta:focus-visible{outline:2px solid var(--green-dark);outline-offset:3px}
+.pd-app{margin:0;background:#fff;border:1px solid var(--border);border-radius:14px;box-shadow:0 18px 44px rgba(10,15,28,.10);overflow:hidden;font-size:.86rem;color:var(--text)}
+.pd-bar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;background:var(--navy);color:#fff;padding:.6rem .95rem}
+.pd-bar b{font-size:.82rem}
+.pd-co{opacity:.72;font-weight:600;font-size:.8rem}
+.pd-tag{font-size:.58rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;border:1px dashed rgba(255,255,255,.45);padding:.2rem .45rem;border-radius:5px;white-space:nowrap}
+.pd-body{padding:.95rem}
+.pd-app figcaption{margin:0;padding:.65rem .95rem .8rem;border-top:1px solid var(--border);font-size:.74rem;line-height:1.5;color:var(--text-muted);background:#FBFBF9}
+.pd-pills{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.85rem}
+.pd-pills button,.pd-btn{font:inherit;font-size:.78rem;font-weight:700;min-height:36px;padding:.4rem .75rem;border-radius:999px;border:1px solid var(--border);background:#fff;color:var(--navy);cursor:pointer}
+.pd-pills button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pd-btn[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pd-pills button:focus-visible,.pd-btn:focus-visible{outline:2px solid var(--green-dark);outline-offset:2px}
+.pd-kpi{display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem .6rem}
+.pd-kpi .n{font-size:2.1rem;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1}
+.pd-kpi .of{color:var(--text-muted);font-weight:600}
+.pd-st{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:.2rem .5rem;border-radius:999px}
+.pd-st.ok{background:#E8F2EA;color:var(--green-dark)}
+.pd-st.warn{background:#FBF1DC;color:#8A5A00}
+.pd-st.old{background:#EFEDE7;color:#5A5A52}
+.pd-chg{margin:.35rem 0 0;color:var(--text-muted);font-size:.82rem}
+.pd-from{margin:.45rem 0 0;font-size:.8rem;font-weight:700;color:#5A5A52}
+.pd-src{margin:.7rem 0 0;padding-top:.55rem;border-top:1px solid var(--border);font-size:.74rem;color:#5E6B78;line-height:1.5}
+.pd-look{margin:.85rem 0 0;padding:0;list-style:none}
+.pd-look>li{border:1px solid var(--border);border-radius:10px;padding:.6rem .7rem;margin-top:.45rem}
+.pd-look .q{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.pd-look .q span{font-weight:600}
+.pd-look .ok{color:var(--green-dark);font-weight:600}
+.pd-trace{margin-top:.6rem}
+.pd-recs{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.pd-rec{background:#F7F6F2;border-radius:8px;padding:.5rem .6rem;font-size:.8rem}
+.pd-rec small,.pd-jd small{display:block;font-size:.62rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.15rem}
+.pd-rule{margin:.5rem 0;font-size:.78rem;color:var(--text-muted)}
+.pd-dec{display:flex;gap:.4rem;flex-wrap:wrap}
+.pd-out{margin:.45rem 0 0;font-size:.78rem;color:var(--green-dark);min-height:1.2em}
+.pd-sum{margin:0 0 .6rem;font-size:.8rem;color:var(--text-muted)}
+.pd-sum b{color:var(--navy)}
+.pd-row{border:1px solid var(--border);border-radius:10px;padding:.65rem .7rem;margin-top:.45rem}
+.pd-row .pd-top{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.pd-row .co{font-weight:800;color:var(--navy)}
+.pd-row .pd-meta{font-size:.78rem;color:var(--text-muted)}
+.pd-why{display:flex;flex-wrap:wrap;gap:.3rem;margin:.4rem 0 .5rem}
+.pd-why span{font-size:.7rem;font-weight:700;background:#E8F2EA;color:var(--green-dark);padding:.15rem .45rem;border-radius:5px}
+.pd-jd{background:#F7F6F2;border:1px dashed var(--border);border-radius:9px;padding:.55rem .7rem;font-size:.8rem;color:var(--text-muted);margin-bottom:.75rem}
+.pd-jd b{display:block;color:var(--navy);font-size:.88rem}
+.pd-fit{margin:.45rem 0 .5rem;padding:0;list-style:none;font-size:.8rem}
+.pd-fit li{padding:.15rem 0}
+.pd-fit .y::before{content:"Fits: ";font-weight:800;color:var(--green-dark)}
+.pd-fit .n::before{content:"Gap: ";font-weight:800;color:#8A5A00}
+@media (max-width:560px){.pd-recs{grid-template-columns:1fr}.pd-h{font-size:1.25rem}}
+@media (prefers-reduced-motion: reduce){.pd-app *{transition:none!important}}
+</style>
+<style>
+/* Numbers desk preview additions (Dec 19) */
+.nd-two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1.2rem;align-items:start}
+@media (max-width:900px){.nd-two{grid-template-columns:1fr}}
+.nd-mail{margin:0;background:#fff;border:1px solid var(--border);border-radius:14px;box-shadow:0 18px 44px rgba(10,15,28,.08);overflow:hidden;font-size:.86rem}
+.nd-mh{padding:.75rem .95rem;border-bottom:1px solid var(--border);background:#FBFBF9;display:grid;gap:.3rem}.nd-mh div{display:grid;grid-template-columns:4.2rem 1fr;align-items:baseline}
+.nd-mh div{color:var(--text)}
+.nd-mh small{font-size:.62rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted)}
+.nd-mb{padding:.9rem .95rem}
+.nd-mb p{margin:0 0 .6rem}
+.nd-mb ul{margin:0 0 .8rem;padding-left:1.1rem}
+.nd-mb li{margin:.35rem 0;line-height:1.5}
+.nd-mb li i{color:var(--text-muted);font-style:normal}
+.nd-mb li.old{color:#5A5A52}
+.nd-btn{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:.8rem;padding:.5rem .9rem;border-radius:8px}
+.nd-foot{margin:.8rem 0 0!important;font-size:.74rem;color:var(--text-muted)}
+.nd-mail figcaption{margin:0;padding:.65rem .95rem .8rem;border-top:1px solid var(--border);font-size:.74rem;line-height:1.5;color:var(--text-muted);background:#FBFBF9}
+.nd-give{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.2rem}
+@media (max-width:700px){.nd-give{grid-template-columns:1fr}}
+.nd-give div{background:#fff;border:1px solid var(--border);border-radius:12px;padding:.9rem 1rem}
+.nd-give h4{margin:0 0 .4rem;font-size:.95rem;color:var(--navy)}
+.nd-give ul{margin:0;padding-left:1.1rem;font-size:.9rem;line-height:1.55}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Hiring agent", "serviceType": "Candidate sourcing from a job description", "provider": {"@type": "Organization", "name": "Elevate AI Systems", "url": "https://elevateaisystem.com"}, "description": "Find people who have already done the job. The hiring agent turns a job description into a ranked shortlist with why each person fits.", "url": "https://elevateaisystem.com/hiring-agent"}</script>
+<style>
+/* Prospecting agent preview (Dec 19) */
+.sv-hero .pd-app{align-self:start}
+.pl-ba{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.pl-ba>div{border-radius:11px;padding:.8rem .95rem;background:#fff}
+.pl-ba h4{margin:0 0 .4rem;font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.pl-ba ul{margin:0;padding-left:1.1rem;font-size:.9rem;line-height:1.6}
+.pl-b{border:1.5px dashed #D97A6E}.pl-b h4{color:#B23A2E}.pl-b ul{color:#8E2B21}
+.pl-a{border:1.5px solid #7FB98C}.pl-a h4{color:var(--green-dark)}
+.pl-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem}
+.pl-steps>div{background:#fff;border:1px solid var(--border);border-radius:12px;padding:.85rem .9rem;font-size:.86rem;line-height:1.5;color:var(--text-muted)}
+.pl-steps small{display:block;font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--green-dark);margin-bottom:.2rem}
+.pl-steps b{display:block;color:var(--navy);font-size:.95rem;margin-bottom:.2rem}
+.pl-steps .you{border-color:var(--navy);box-shadow:inset 4px 0 0 var(--navy)}
+.pl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}.pl-team{width:100%;min-width:520px;border-collapse:collapse;font-size:.86rem}
+.pl-team th{text-align:left;font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);padding:.5rem .5rem;border-bottom:2px solid var(--navy)}
+.pl-team td{padding:.55rem .5rem;border-bottom:1px solid var(--border)}
+.pl-team td:not(:first-child),.pl-team th:not(:first-child){text-align:right}
+.pl-chip{display:inline-block;font-size:.6rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:.15rem .45rem;border-radius:999px;margin-right:.25rem}
+.pl-chip.run{background:#E8F2EA;color:var(--green-dark)}
+.pl-chip.des{background:#E9ECF3;color:#2B3A67}
+.pl-stand{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.pl-stand>div{background:#fff;border:1px solid var(--border);border-radius:12px;padding:.85rem .95rem}
+.pl-stand h4{margin:0 0 .4rem;font-size:.92rem;color:var(--navy)}
+.pl-stand ul{margin:0;padding-left:1.1rem;font-size:.86rem;line-height:1.55}
+@media (max-width:900px){.pl-steps{grid-template-columns:1fr 1fr}.pl-stand{grid-template-columns:1fr}}
+@media (max-width:600px){.pl-ba,.pl-steps{grid-template-columns:1fr}.pl-team{font-size:.78rem}.pl-team th{font-size:.56rem}}
+</style>
+<style>.hd-early{display:block;margin:1rem 0 0;font-size:.88rem;line-height:1.5;color:#2B3A67;background:#E9ECF3;border:1px dashed #9AA6C4;border-radius:10px;padding:.6rem .85rem;max-width:560px}.hd-early b{display:block;font-size:.62rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="/" class="nav-logo">
+      <svg class="nav-logo-icon" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="4" width="39" height="39" rx="9.8" fill="#00F33D"/><path d="M14.2 30.5C13.6 24 15.2 18.8 19.9 15.6C23.5 13.2 27.7 13.4 32.1 10.2C33.9 18.5 31.6 25.6 25.7 28.8C21.9 30.9 18 30.7 15.4 29.6L14.2 30.5Z" fill="#071126"/><path d="M13.4 32.1C15.8 26.9 19.8 22.9 25.3 20.1" stroke="#071126" stroke-width="2.7" stroke-linecap="round"/></svg>
+      <span class="nav-logo-text">Elevate<span>AI</span></span>
+    </a>
+    <div class="nav-links">
+      <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
+        <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <small class="nav-dd-group">Company AI</small>
+          <a href="/operations"><b>Company AI</b><span>One true number before every meeting, on your systems</span></a>
+          <a href="/operations#try"><b>Numbers desk</b><span>Numbers you can trust, every morning</span></a>
+          <small class="nav-dd-group">Company AI for behavioral health</small>
+          <a href="/behavioral-health"><b>Census and billing checks</b><span>For treatment centers: census drafting, billing checks, dashboards</span></a>
+          <a href="/admissions"><b>Admissions measurement</b><span>Which channels bring admissions, and where the process breaks</span></a>
+        </div>
+      </div>
+      <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
+        <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn is-current">Agents <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <a href="/agents"><b>Custom agents</b><span>Built around any job your team does by hand</span></a>
+          <a href="/prospecting-agent"><b>Prospecting agent</b><span>Who to call next and why</span></a>
+          <a href="/hiring-agent" class="is-current"><b>Hiring agent</b><span>Shortlists from a job description</span></a>
+          <a href="/ai-receptionist"><b>AI receptionist</b><span>Answers, books and routes inbound calls</span></a>
+        </div>
+      </div>
+      <a href="/#method" class="nav-text">How we work</a>
+      <a href="/the-ten-second-run" class="nav-text">Case study</a>
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=hiring&utm_content=nav" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
+      <details class="nav-mob">
+        <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+        <div class="nav-mob-panel">
+          <small>Company AI</small>
+          <a href="/operations" class="sub">Company AI</a>
+          <a href="/operations#try" class="sub">Numbers desk</a>
+          <small>Company AI for behavioral health</small>
+          <a href="/behavioral-health" class="sub">Census and billing checks</a>
+          <a href="/admissions" class="sub">Admissions measurement</a>
+          <small>Agents</small>
+          <a href="/agents" class="sub">Custom agents</a>
+          <a href="/prospecting-agent" class="sub">Prospecting agent</a>
+          <a href="/hiring-agent" class="sub">Hiring agent</a>
+          <a href="/ai-receptionist" class="sub">AI receptionist</a>
+          <a href="/#method">How we work</a>
+          <a href="/the-ten-second-run">Case study</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<header class="sv-hero">
+  <div class="sv-wrap">
+    <div>
+      <p class="sv-eyebrow">Agents · Hiring agent · candidate sourcing</p>
+      <h1>Find people who have already done the job.</h1>
+      <p class="sv-lede">Turn a job description into a shortlist of experienced candidates, with an explanation of why each person fits.</p>
+      <p class="sv-body">Paste the job description. It works out what to look for, searches for people who did that work at companies like yours, and ranks them with their fits and gaps side by side. Nobody is contacted until your team decides.</p>
+      <p class="hd-early"><b>Running</b>Built and running, including with one existing client. We have not measured a result yet, so we claim none.</p>
+      <div class="hero-buttons">
+        <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=hiring&utm_content=hero" target="_blank" rel="noopener" class="hero-cta">Try it on one role</a>
+        <a href="#how" class="hero-cta-secondary">See how it works</a>
+      </div>
+    </div>
+    <figure class="pd-app" data-pd="hiring">
+      <div class="pd-bar"><span><b>Ridgeway AI</b> <span class="pd-co">· Shortlist</span></span><span class="pd-tag">Sample role</span></div>
+      <div class="pd-body">
+        <div class="pd-jd"><small>Job description</small><b>Account manager, trade show exhibits</b>2 to 5 years managing exhibit programs for clients · Midwest · client-facing sales</div>
+        <div class="pd-view"></div>
+      </div>
+      <figcaption>A sample role with invented candidates. Nobody is contacted until your team decides.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="sv-sec alt" id="how">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>01</span><small>How it works</small></div>
+    <div>
+      <h2>Four steps, and your team decides who to contact.</h2>
+      <div class="pl-steps sv-gap">
+        <div><small>1</small><b>Paste the job description</b>The one you would post anyway.</div>
+        <div><small>2</small><b>It works out what to look for</b>Titles, years in the role, region, and the kinds of companies to look at.</div>
+        <div><small>3</small><b>Search your own account</b>It runs on your own data account, so the results are yours and stay with you.</div>
+        <div class="you"><small>4</small><b>Your team decides</b>A ranked shortlist with why each person fits and what is missing. Shortlist or skip. Contacting anyone is your call.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>02</span><small>Where it stands</small></div>
+    <div>
+      <h2>Built and running. Here is what is proven and what is not yet.</h2>
+      <div class="pl-stand sv-gap">
+        <div><h4>Runs today</h4><ul><li>Turning a job description into what to look for</li><li>Searching for people with that experience</li><li>A ranked shortlist with fits and gaps</li></ul></div>
+        <div><h4>Not proven yet</h4><ul><li>How good the shortlists are across roles. Nothing has been measured yet.</li><li>Hires made from a shortlist. Nothing has been measured, so we do not claim any.</li></ul></div>
+        <div><h4>What we ask</h4><ul><li>One real role you are hiring for now</li><li>Your own data account, set up with us</li><li>A shortlist or skip, with a reason, on each candidate, so the next search improves</li></ul></div>
+      </div>
+      <p class="sv-p sv-gap">It is paid, and the price is agreed before we start.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec alt" id="faq">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>03</span><small>Questions</small></div>
+    <div>
+      <h2>What owners ask first.</h2>
+      <div class="faq">
+        <details><summary>Does it contact candidates?</summary><p>No. It never sends anything. Your team decides who to approach and how.</p></details>
+        <details><summary>Whose data is it?</summary><p>Yours. The search runs on your own data account, and the shortlist belongs to you. We do not resell candidate data or build a database from it.</p></details>
+        <details><summary>Can we recruit from competitors?</summary><p>Often yes, but agreements you or a candidate have signed may limit it. Check them with your own counsel. This is not legal advice.</p></details>
+        <details><summary>Who is it for?</summary><p>Owners and hiring managers filling experienced roles, where the best people already do the job somewhere else. It is not for high-volume hourly hiring.</p></details>
+        <details><summary>How is it different from a recruiter?</summary><p>A recruiter also contacts, screens and closes candidates. This gives your team the search and the shortlist, with the reasons written down, and leaves the conversations to you.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="section-inner">
+    <h2 class="section-title">Which role are you trying to fill?</h2>
+    <p class="section-subtitle">Bring the job description to a 20-minute call. We will tell you whether it is a fit, or that it is not.</p>
+    <div class="hero-buttons">
+      <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=hiring&utm_content=final" target="_blank" rel="noopener" class="hero-cta">Try it on one role</a>
+      <a href="/prospecting-agent" class="hero-cta-secondary">See the prospecting agent</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-cols">
+      <div><h3>Operations</h3><a href="/operations">Company AI</a><a href="/agents">AI agents</a><a href="/prospecting-agent">Prospecting agent</a><a href="/hiring-agent">Hiring agent</a><a href="/ai-receptionist">AI receptionist</a><a href="/behavioral-health">Census and billing checks</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a><a href="/guides/automation-audit">Automation audit checklist</a><a href="/guides/managing-multiple-locations">Managing multiple locations</a><a href="/guides/automate-weekly-reports">Automate weekly reports</a><a href="/guides/when-to-automate-a-process">When to automate a process</a><a href="/guides/multi-location-dashboards">Multi-location dashboards</a><a href="/guides/cost-per-admission">Cost per admission</a><a href="/guides/payer-mix-analysis">Payer mix analysis</a><a href="/guides/level-of-care-denials">Level of care denials</a></div>
+      <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
+      <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=hiring&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny@elevateaisystem.com">sunny@elevateaisystem.com</a></div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2026 Elevate AI Systems. Built by Sunny Binjola.</span>
+      <span>Client identity anonymized. No patient data on this site.</span>
+    </div>
+  </div>
+</footer>
+
+<script>window.addEventListener('load',function(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"69af333ec98ca400116945f0"})},document.head.appendChild(o)});</script>
+<script>
+// Product showcase demos (preview). Invented data only; nothing is saved or sent.
+(function(){
+  function el(h){var d=document.createElement('div');d.innerHTML=h;return d;}
+  function press(group,btn){group.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b===btn?'true':'false')});}
+
+  // Numbers desk
+  var NUM={
+    north:{n:42,of:45,st:['warn','Below target'],chg:'Down 3 since last Monday.',src:'Scheduling system, read 2:04 AM today · Active = a visit in the last 7 days and no discharge · Owner: operations lead',
+      look:[{q:'Client 1188: scheduling says active, billing says discharged',trace:true}]},
+    central:{n:51,of:50,st:['ok','At target'],chg:'Up 2 since last Monday.',src:'Scheduling system, read 2:04 AM today · Owner: operations lead',look:[]},
+    south:{n:38,of:40,st:['old','Not read today'],from:'This is from Friday. Tonight’s export did not arrive.',chg:'',src:'Last read Friday 2:01 AM · The site manager was asked at 6:00 AM',
+      look:[{q:'Export missing: South not read today'}]},
+    all:null
+  };
+  function numbersView(loc){
+    if(loc==='all'){
+      return '<div class="pd-kpi"><span class="pd-st old">Not added up today</span></div>'+
+        '<p class="pd-from">South was not read today, so there is no all-locations total. We never show a partial total as complete.</p>'+
+        '<p class="pd-chg">At the 2 locations read today: 93 active of a 95 target.</p>'+
+        '<p class="pd-src">North and Central read 2:04 AM today · South last read Friday</p>';
+    }
+    var d=NUM[loc],h='<div class="pd-kpi"><span class="n">'+d.n+'</span><span class="of">active of '+d.of+' target</span><span class="pd-st '+d.st[0]+'">'+d.st[1]+'</span></div>';
+    if(d.from) h+='<p class="pd-from">'+d.from+'</p>';
+    if(d.chg) h+='<p class="pd-chg">'+d.chg+'</p>';
+    h+='<p class="pd-src">'+d.src+'</p><ul class="pd-look">';
+    if(!d.look.length) h+='<li class="ok">Nothing needs a look. All 3 checks passed.</li>';
+    d.look.forEach(function(l){
+      h+='<li><div class="q"><span>'+l.q+'</span>'+(l.trace?'<button type="button" class="pd-btn" data-trace aria-expanded="false">Trace it</button>':'')+'</div>';
+      if(l.trace) h+='<div class="pd-trace" hidden><div class="pd-recs"><div class="pd-rec"><small>Scheduling</small><b>Client 1188</b><br>Active, last visit Friday</div><div class="pd-rec"><small>Billing</small><b>Client 1188</b><br>Discharged Thursday</div></div>'+
+        '<p class="pd-rule">Rule: a discharged client is not active. One of these records is out of date.</p>'+
+        '<div class="pd-dec" role="group" aria-label="Sample decision"><button type="button" class="pd-btn" data-dec="Marked: scheduling is out of date. Counted as discharged.">Billing is right</button><button type="button" class="pd-btn" data-dec="Held. The site lead is asked to check the chart.">Ask the site lead</button></div><p class="pd-out" aria-live="polite"></p></div>';
+      h+='</li>';
+    });
+    return h+'</ul>';
+  }
+
+  // Prospecting agent
+  var SHOWS={
+    expo:{sum:'<b>212</b> exhibitors · <b>61</b> already in your CRM, left out · <b>3</b> for you today',rows:[
+      ['Kestrel Imaging','Booth 20x30','VP Marketing',['3 shows this year','Not in your CRM']],
+      ['Alder Surgical Supply','Booth 20x20','Trade show manager',['Bigger booth than last year','Not in your CRM']],
+      ['Pinecrest Diagnostics','Booth 10x20','Events director',['First time at this show']]]},
+    summit:{sum:'<b>148</b> exhibitors · <b>37</b> already in your CRM, left out · <b>3</b> for you today',rows:[
+      ['Granite Building Systems','Booth 20x40','Marketing director',['4 shows this year','Not in your CRM']],
+      ['Meridian HVAC Controls','Booth 20x20','Events manager',['New product launch announced']],
+      ['Bluewater Facility Services','Booth 10x20','VP Sales',['Expanding to 2 new states']]]}
+  };
+  var SAY={fit:'Marked good fit. It goes into your CRM only when you add it.',contact:'Sent back to find the right person. Nobody was contacted.',no:'Marked not a fit. The next list learns from this.'};
+  function pipelineView(show){
+    var s=SHOWS[show],h='<p class="pd-sum">'+s.sum+'</p>';
+    s.rows.forEach(function(r){
+      h+='<div class="pd-row"><div class="pd-top"><span class="co">'+r[0]+'</span><span class="pd-meta">'+r[1]+' · '+r[2]+'</span></div><div class="pd-why">'+r[3].map(function(w){return '<span>'+w+'</span>'}).join('')+'</div>'+
+        '<div class="pd-dec" role="group" aria-label="Your verdict"><button type="button" class="pd-btn" data-say="fit" aria-pressed="false">Good fit</button><button type="button" class="pd-btn" data-say="contact" aria-pressed="false">Wrong contact</button><button type="button" class="pd-btn" data-say="no" aria-pressed="false">Not a fit</button></div><p class="pd-out" aria-live="polite"></p></div>';
+    });
+    return h;
+  }
+
+  // Hiring agent
+  var CANDS=[
+    ['Candidate A','Account manager at an exhibit house · 4 years',['Managed exhibit programs for 12 clients','In the Midwest','Client-facing sales'],[]],
+    ['Candidate B','Project manager at an event agency · 3 years',['Ran trade show builds end to end','In the Midwest'],['No client-facing sales role yet']],
+    ['Candidate C','Sales coordinator at a display builder · 2 years',['Client-facing sales','Knows exhibit pricing'],['Outside the Midwest']]
+  ];
+  function hiringView(){
+    var h='<p class="pd-sum"><b>3</b> people with this experience, best fit first</p>';
+    CANDS.forEach(function(c,i){
+      h+='<div class="pd-row"><div class="pd-top"><span class="co">'+c[0]+'</span><span class="pd-meta">'+c[1]+'</span></div>'+
+        '<button type="button" class="pd-btn" data-why aria-expanded="'+(i===0)+'" style="margin-top:.45rem">Why they fit</button>'+
+        '<ul class="pd-fit"'+(i===0?'':' hidden')+'>'+c[2].map(function(f){return '<li class="y">'+f+'</li>'}).join('')+c[3].map(function(f){return '<li class="n">'+f+'</li>'}).join('')+'</ul>'+
+        '<div class="pd-dec" role="group" aria-label="Your decision"><button type="button" class="pd-btn" data-say="short" aria-pressed="false">Add to shortlist</button><button type="button" class="pd-btn" data-say="skip" aria-pressed="false">Skip</button></div><p class="pd-out" aria-live="polite"></p></div>';
+    });
+    return h;
+  }
+  SAY.short='On the shortlist. Nobody has been contacted.'; SAY.skip='Skipped.';
+
+  document.querySelectorAll('.pd-app').forEach(function(app){
+    var kind=app.getAttribute('data-pd'),view=app.querySelector('.pd-view'),pills=app.querySelector('.pd-pills');
+    function draw(key){view.innerHTML=kind==='numbers'?numbersView(key):kind==='pipeline'?pipelineView(key):hiringView();}
+    draw(kind==='numbers'?'north':'expo');
+    if(pills) pills.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;press(pills,b);draw(b.getAttribute('data-loc')||b.getAttribute('data-show'));});
+    view.addEventListener('click',function(e){
+      var b=e.target.closest('button');if(!b)return;
+      if(b.hasAttribute('data-trace')){var t=b.closest('li').querySelector('.pd-trace'),open=b.getAttribute('aria-expanded')==='true';t.hidden=open;b.setAttribute('aria-expanded',open?'false':'true');b.textContent=open?'Trace it':'Hide';}
+      else if(b.hasAttribute('data-dec')){var box=b.closest('.pd-trace');box.querySelectorAll('[data-dec]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});box.querySelector('.pd-out').textContent=b.getAttribute('data-dec')+' Demonstration only.';}
+      else if(b.hasAttribute('data-why')){var ul=b.nextElementSibling,o=b.getAttribute('aria-expanded')==='true';ul.hidden=o;b.setAttribute('aria-expanded',o?'false':'true');}
+      else if(b.hasAttribute('data-say')){var row=b.closest('.pd-row');press(b.parentNode,b);row.querySelector('.pd-out').textContent=SAY[b.getAttribute('data-say')];}
+    });
+  });
+})();
+</script>
+</body>
+</html>

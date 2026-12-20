@@ -22,16 +22,20 @@
   // blog links are gone. "Ops Engine" is the behavioral-health page.
   // 2026-10-02: general operations first, then the behavioral health group.
   const services = [
+    { group: 'Company AI' },
     { href: '/operations',        label: 'Company AI', desc: 'One true number before every meeting, on your systems' },
-    { href: '/ai-receptionist',   label: 'AI receptionist',         desc: 'Answers, books and routes inbound calls' },
-    { group: 'Behavioral health' },
-    { href: '/behavioral-health', label: 'Ops Engine',              desc: 'Census drafting, billing checks, dashboards' },
-    { href: '/websites',          label: 'Website design',          desc: 'Sites a family can act on from a phone' },
-    { href: '/search',            label: 'SEO',                     desc: 'Google, Maps and AI assistants' },
-    { href: '/admissions',        label: 'Admissions strategy',     desc: 'Research, launch planning, measurement' }
+    { href: '/operations#try',    label: 'Numbers desk',            desc: 'Numbers you can trust, every morning' },
+    { group: 'Company AI for behavioral health' },
+    { href: '/behavioral-health', label: 'Census and billing checks', desc: 'For treatment centers: census drafting, billing checks, dashboards' },
+    { href: '/admissions',        label: 'Admissions measurement',    desc: 'Which channels bring admissions, and where the process breaks' }
+  ];
+  const agents = [
+    { href: '/agents',            label: 'Custom agents',     desc: 'Built around any job your team does by hand' },
+    { href: '/prospecting-agent', label: 'Prospecting agent', desc: 'Who to call next and why' },
+    { href: '/hiring-agent',      label: 'Hiring agent',      desc: 'Shortlists from a job description' },
+    { href: '/ai-receptionist',   label: 'AI receptionist',   desc: 'Answers, books and routes inbound calls' }
   ];
   const links = [
-    { href: '/agents',             label: 'Agents' },
     { href: '/#method',            label: 'How we work' },
     { href: '/the-ten-second-run', label: 'Case study' }
   ];
@@ -39,11 +43,16 @@
     if (l.group) return '<span class="dropdown-group">' + l.group + '</span>';
     return '<a href="' + l.href + '"><span><b>' + l.label + '</b><span class="dropdown-desc">' + l.desc + '</span></span></a>';
   }).join('');
+  const agHTML = agents.map(function (l) {
+    return '<a href="' + l.href + '"><span><b>' + l.label + '</b><span class="dropdown-desc">' + l.desc + '</span></span></a>';
+  }).join('');
   const linkHTML = links.map(function (l) {
     return '<a href="' + l.href + '">' + l.label + '</a>';
   }).join('\n      ');
   const mobileSvcHTML = '<span class="mobile-label">Services</span>' + services.map(function (l) {
     if (l.group) return '<span class="mobile-label">' + l.group + '</span>';
+    return '<a href="' + l.href + '" class="mobile-sub">' + l.label + '</a>';
+  }).join('') + '<span class="mobile-label">Agents</span>' + agents.map(function (l) {
     return '<a href="' + l.href + '" class="mobile-sub">' + l.label + '</a>';
   }).join('');
 
@@ -132,6 +141,10 @@ img, svg, video, canvas, iframe { max-width: 100%; height: auto; }
       <div class="nav-dropdown">
         <a href="/operations" aria-haspopup="true">Services ${chevronSVG}</a>
         <div class="dropdown-menu">${svcHTML}</div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="/agents" aria-haspopup="true">Agents ${chevronSVG}</a>
+        <div class="dropdown-menu">${agHTML}</div>
       </div>
       ${linkHTML}
       <a href="${ctaHref}" class="nav-cta" target="_blank" rel="noopener">Book a Call</a>

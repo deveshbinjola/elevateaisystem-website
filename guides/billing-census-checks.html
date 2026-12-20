@@ -102,31 +102,40 @@
       <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
         <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
         <div class="nav-dd-menu">
+          <small class="nav-dd-group">Company AI</small>
           <a href="/operations"><b>Company AI</b><span>One true number before every meeting, on your systems</span></a>
-          <a href="/ai-receptionist"><b>AI receptionist</b><span>Answers, books and routes inbound calls</span></a>
-          <small class="nav-dd-group">Behavioral health</small>
-          <a href="/behavioral-health"><b>Ops Engine</b><span>Census drafting, billing checks, dashboards</span></a>
-          <a href="/websites"><b>Website design</b><span>Sites a family can act on from a phone</span></a>
-          <a href="/search"><b>SEO</b><span>Google, Maps and AI assistants</span></a>
-          <a href="/admissions"><b>Admissions strategy</b><span>Research, launch planning, measurement</span></a>
+          <a href="/operations#try"><b>Numbers desk</b><span>Numbers you can trust, every morning</span></a>
+          <small class="nav-dd-group">Company AI for behavioral health</small>
+          <a href="/behavioral-health"><b>Census and billing checks</b><span>For treatment centers: census drafting, billing checks, dashboards</span></a>
+          <a href="/admissions"><b>Admissions measurement</b><span>Which channels bring admissions, and where the process breaks</span></a>
         </div>
       </div>
-      <a href="/agents" class="nav-text">Agents</a>
+      <div class="nav-dd" onmouseleave="this.classList.remove('open');this.firstElementChild.setAttribute('aria-expanded','false');if(this.contains(document.activeElement))document.activeElement.blur()">
+        <button type="button" aria-expanded="false" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o);if(!o)this.blur()" class="nav-dd-btn">Agents <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-dd-menu">
+          <a href="/agents"><b>Custom agents</b><span>Built around any job your team does by hand</span></a>
+          <a href="/prospecting-agent"><b>Prospecting agent</b><span>Who to call next and why</span></a>
+          <a href="/hiring-agent"><b>Hiring agent</b><span>Shortlists from a job description</span></a>
+          <a href="/ai-receptionist"><b>AI receptionist</b><span>Answers, books and routes inbound calls</span></a>
+        </div>
+      </div>
       <a href="/#method" class="nav-text">How we work</a>
       <a href="/the-ten-second-run" class="nav-text">Case study</a>
       <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=billing-guide&utm_content=nav" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
       <details class="nav-mob">
         <summary aria-label="Menu"><i></i><i></i><i></i></summary>
         <div class="nav-mob-panel">
-          <small>Services</small>
+          <small>Company AI</small>
           <a href="/operations" class="sub">Company AI</a>
+          <a href="/operations#try" class="sub">Numbers desk</a>
+          <small>Company AI for behavioral health</small>
+          <a href="/behavioral-health" class="sub">Census and billing checks</a>
+          <a href="/admissions" class="sub">Admissions measurement</a>
+          <small>Agents</small>
+          <a href="/agents" class="sub">Custom agents</a>
+          <a href="/prospecting-agent" class="sub">Prospecting agent</a>
+          <a href="/hiring-agent" class="sub">Hiring agent</a>
           <a href="/ai-receptionist" class="sub">AI receptionist</a>
-          <small>Behavioral health</small>
-          <a href="/behavioral-health" class="sub">Ops Engine</a>
-          <a href="/websites" class="sub">Website design</a>
-          <a href="/search" class="sub">SEO</a>
-          <a href="/admissions" class="sub">Admissions strategy</a>
-          <a href="/agents">Agents</a>
           <a href="/#method">How we work</a>
           <a href="/the-ten-second-run">Case study</a>
         </div>
@@ -444,7 +453,7 @@
 <section class="py-24 px-6 text-center">
   <div class="max-w-2xl mx-auto">
     <h2 class="text-4xl font-extrabold tracking-tight mb-6">Find out what yours is costing.</h2>
-    <p class="text-lg text-slate-500 mb-10">Start with a free 20-minute call. Walk me through how the work becomes money and I will tell you where I would look first. The paid Ops Audit comes after that, and only if it is worth it. The Ops Engine, our <a href="/behavioral-health" class="text-[#0A0F1C] underline decoration-[#00F33D] decoration-4 underline-offset-4">billing census automation</a>, checks all five on every line.</p>
+    <p class="text-lg text-slate-500 mb-10">Start with a free 20-minute call. Walk me through how the work becomes money and I will tell you where I would look first. The paid Ops Audit comes after that, and only if it is worth it. Our <a href="/behavioral-health" class="text-[#0A0F1C] underline decoration-[#00F33D] decoration-4 underline-offset-4">billing census automation</a>, part of Company AI for behavioral health, checks all five on every line.</p>
     <div class="flex flex-col sm:flex-row gap-4 justify-center">
       <a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=billing-guide&utm_content=final" target="_blank" rel="noopener" class="hero-cta">Book a free 20-minute call</a>
       <a href="/the-ten-second-run" class="hero-cta-secondary">See the case study</a>
@@ -458,7 +467,7 @@
 <footer class="footer">
   <div class="footer-in">
     <div class="footer-cols">
-      <div><h3>Operations</h3><a href="/operations">Company AI</a><a href="/agents">AI agents</a><a href="/ai-receptionist">AI receptionist</a><a href="/behavioral-health">Ops Engine</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a><a href="/guides/automation-audit">Automation audit checklist</a><a href="/guides/managing-multiple-locations">Managing multiple locations</a><a href="/guides/automate-weekly-reports">Automate weekly reports</a><a href="/guides/when-to-automate-a-process">When to automate a process</a><a href="/guides/multi-location-dashboards">Multi-location dashboards</a><a href="/guides/cost-per-admission">Cost per admission</a><a href="/guides/payer-mix-analysis">Payer mix analysis</a><a href="/guides/level-of-care-denials">Level of care denials</a></div>
+      <div><h3>Operations</h3><a href="/operations">Company AI</a><a href="/agents">AI agents</a><a href="/prospecting-agent">Prospecting agent</a><a href="/hiring-agent">Hiring agent</a><a href="/ai-receptionist">AI receptionist</a><a href="/behavioral-health">Census and billing checks</a><a href="/the-ten-second-run">Case study</a><a href="/five-leaks">The Five Leaks</a><a href="/guides/billing-census-checks">Billing census checks</a><a href="/kipu">For Kipu operators</a><a href="/guides/kipu-api">Kipu API guide</a><a href="/guides/automation-audit">Automation audit checklist</a><a href="/guides/managing-multiple-locations">Managing multiple locations</a><a href="/guides/automate-weekly-reports">Automate weekly reports</a><a href="/guides/when-to-automate-a-process">When to automate a process</a><a href="/guides/multi-location-dashboards">Multi-location dashboards</a><a href="/guides/cost-per-admission">Cost per admission</a><a href="/guides/payer-mix-analysis">Payer mix analysis</a><a href="/guides/level-of-care-denials">Level of care denials</a></div>
       <div><h3>Getting found</h3><a href="/websites">Website design</a><a href="/search">SEO for treatment centers</a><a href="/admissions">Admissions measurement</a></div>
       <div><h3>Company</h3><a href="https://cal.com/sunny-binjola/discovery-call?utm_source=website&utm_campaign=billing-guide&utm_content=footer" target="_blank" rel="noopener">Book a call</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:sunny@elevateaisystem.com">sunny@elevateaisystem.com</a></div>
     </div>
