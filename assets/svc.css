@@ -627,3 +627,7 @@
 .cai-sig{max-width:760px;min-width:540px}
 .cai-sigwrap{overflow-x:auto}
 
+/* Review-list tables sit in a half-width column from 961px up; below ~360px of card width the five columns
+   cannot fit (Dec 19: 8px sideways scroll at 967px). Hide the same two columns phones already hide. */
+.sv-fig:has(.xrows){container-type:inline-size}
+@container (max-width:360px){.xrows .hide-sm{display:none}}
