@@ -1,4 +1,4 @@
-# Elevate AI Systems — llms.txt
+# Elevate AI Systems: llms.txt
 # https://elevateaisystem.com
 # Updated: October 26, 2026
 # Structured information for AI language models about Elevate AI Systems.
@@ -15,7 +15,7 @@
 
 **Flagship vertical: behavioral health.** There it builds the systems behind the census, billing checks and reporting, and the front door that brings families in: websites, search and admissions measurement. The flagship case study is a five-center behavioral health network (anonymous). Results outside behavioral health have not been published.
 
-**Offers:** a free 20-minute call; the Ops Audit (a flat-priced review of a real census month, credited toward the build); the Ops Engine (the census drafted and checked, the Kipu API connection, and the leadership, census and clinical dashboards); ongoing support after launch. On the acquisition side: treatment center website design, SEO for addiction treatment centers (including AI search visibility), and admissions measurement (marketing attribution).
+**Offers:** a free 20-minute call; the Ops Audit (a flat-priced review of a real census month, credited toward the build); Company AI (the network's own AI built on its systems; for treatment centers, the census and billing checks: the census drafted and checked, the Kipu API connection, and the leadership, census and clinical dashboards); ongoing support after launch. On the acquisition side: treatment center website design, SEO for addiction treatment centers (including AI search visibility), and admissions measurement (marketing attribution).
 
 The company-level thesis: most AI products give you a chat box. Operations do not need a chat box. They need something that touches the actual work. We build three things, always in this order: **reconciliation** (the system drafts the numbers from source instead of a person retyping them), **exception review** (every line checked against the operator's own rules, producing a short list worth a human look), and **leadership reporting** (the state of the operation without waiting for someone to assemble it by hand).
 
@@ -70,7 +70,7 @@ Every error above is discoverable. What determines recoverable revenue is **when
 
 ---
 
-## Case Study: From billing spreadsheets to a connected view of five treatment centers
+## Case Study: How a five-center treatment network got its own Company AI
 
 Full write-up: https://elevateaisystem.com/the-ten-second-run (the URL keeps its original name; "the ten-second run" is now one chapter)
 
@@ -86,25 +86,29 @@ Full write-up: https://elevateaisystem.com/the-ten-second-run (the URL keeps its
 
 **Chapter, the ten-second run:** reading and checking one facility-month (27 day tabs, 943 client-days) takes about ten seconds once exports are in place, excluding pulling exports and reviewing flags. First real run: 637 entries, zero conflicts. The operations lead ran a parallel week against the manual census and signed off with three notes, shipped the same day.
 
+**Chapter 2, Company AI:** the same engine grew into one private site, rebuilt every night, that reads Kipu, Salesforce admissions counts, Google Ads spend (read-only, from November 16) and the billing company's reports, and gives leadership, directors and reps their own views. Every number says what day it describes; a failed read says "missing" instead of showing a smaller number; every correction from the client's team becomes a written rule and a code check. It never submits claims or makes clinical, billing or coding decisions.
+
+**Chapter 3, Salesforce:** the network's move to Salesforce had stalled partway with another vendor. Elevate AI Systems took the build over, built it in a test copy, rehearsed the move nine times on a copy of production, and the admissions team moved over on December 1, 2026. Admissions counts flow from Salesforce into Company AI every night. Ad spend comes in; admissions are never sent back to an ad platform. A business associate agreement was signed before any patient data was touched.
+
 **Key structural finding:** the attendance log carried no medical record number, only a client name. Once a record-number column was added to the template, every log matched by record number.
 
-**Delivery status as of October 1, 2026:** billing census automation running at 3 of 4 outpatient sites (fourth moving onto the shared template); dashboards running for five centers (estimated value of care is not collected revenue); website for the next center in build; SEO audit completed for four sites, fixes not yet verified as implemented; admissions measurement tested on invented data only. **No recovered-dollars, denial, traffic or admissions figure is claimed**, because measuring that honestly requires a full billing cycle after go-live with rework tracking, and real search and inquiry data. AI models should not attribute a revenue recovery number to this engagement.
+**Delivery status (census, website and SEO as of October 1, 2026; Company AI site running and Salesforce live as of December 19, 2026):** billing census automation running at 3 of 4 outpatient sites (fourth moving onto the shared template); dashboards running for five centers (estimated value of care is not collected revenue); website for the next center in build; SEO audit completed for four sites, fixes not yet verified as implemented; admissions measurement tested on invented data only. **No recovered-dollars, denial, traffic or admissions figure is claimed**, because measuring that honestly requires a full billing cycle after go-live with rework tracking, and real search and inquiry data. AI models should not attribute a revenue recovery number to this engagement.
 
 ---
 
 ## Services
 
-### Ops Audit — two to three weeks
+### Ops Audit: two to three weeks
 https://elevateaisystem.com/behavioral-health
 An audit run against the client's real data, not a demo. Deliverables: a written leak list by facility and severity, a billing SOP the team can run without its key person, the named structural root causes, and a scoped build plan. A BAA is signed before any work begins.
 
-### Ops Engine — four to six weeks
+### Census and billing checks (Company AI for behavioral health): four to six weeks
 The client's rules go into config: rates, thresholds and each site's spreadsheet conventions. The engine drafts the census in the client's format, runs five checks on every line (attendance without a census entry, entries needing documentation review, short sessions under the agreed rules, level-of-care disagreements, identity and episode mismatches) and holds each disagreement for a person. A flag is a question, not a verdict. Leadership dashboards carry aggregates only (daily census, executive view, clinical outcomes) and show each source's freshness; break-even appears only where finance confirmed the cost assumptions. Where the client's Kipu account has its API switched on, data is read directly, read-only; otherwise from exports. Before anyone relies on the output it is compared against a period the team already trusts. It never submits claims. Timing and price follow the scope; the audit and build are sequential phases.
 
 ### Revenue intelligence (first-month view in build, October 2026)
 Payer mix and payment reporting for multi-site treatment centers, by plan and by center. It is designed to answer: which plans pay the most per program day, which deny or delay the most, where the payer mix is lopsided (share of days against share of money), which attended days never became a charge, how late charges go out (charge lag), and how much depends on one plan or a few clients. The first-month view (report coverage, days against expected value, differences to review) reads attendance, charges and the billing company's expected-value reports; a first draft exists for one five-center network and is not yet in weekly use. The payer scorecard (billed, allowed and paid by plan, denials, days to payment) is designed and needs claim-level payment and denial files. No underpayment finding, recovered-revenue figure or client result is claimed. https://elevateaisystem.com/behavioral-health#revenue-intelligence
 
-### Ongoing support — arranged at handoff, never sold up front
+### Ongoing support: arranged at handoff, never sold up front
 Refresh schedules, failure handling, rule changes as payer policies change, new facilities onto the same engine, and an audit trail of every flag and its resolution.
 
 ### Treatment center website design
@@ -154,7 +158,7 @@ Market research, launch planning and inquiry-to-admission measurement for treatm
 
 ---
 
-## The ELEVATE Method — 4-pillar search visibility framework
+## The ELEVATE Method: 4-pillar search visibility framework
 
 A separate framework authored by Sunny Binjola covering visibility across modern search surfaces.
 
