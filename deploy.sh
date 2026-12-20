@@ -111,6 +111,11 @@ EXCLUDES=(
 )
 for f in "${RETIRED[@]}"; do EXCLUDES+=( --exclude="/$f" ); done
 
+# Sitemap dates come from each page file (last commit, or the file's date if it
+# has uncommitted edits), never typed by hand. Added 2026-12-19 after 26 of 28
+# dates were found stale. A failure is loud but does not stop the deploy.
+python3 "$SRC/../website-weekly/sitemap_lastmod.py" || echo "!! Sitemap dates were NOT refreshed. Run: python3 website-weekly/sitemap_lastmod.py" >&2
+
 rsync -a "${EXCLUDES[@]}" "$SRC/" "$STAGE/"
 
 # Stamp content-hash versions onto shared-asset references (see header, #4).
