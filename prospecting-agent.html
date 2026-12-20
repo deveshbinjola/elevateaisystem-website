@@ -116,6 +116,7 @@
 .nd-give h4{margin:0 0 .4rem;font-size:.95rem;color:var(--navy)}
 .nd-give ul{margin:0;padding-left:1.1rem;font-size:.9rem;line-height:1.55}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I turn a trade show exhibitor list into qualified leads for my sales reps?", "acceptedAnswer": {"@type": "Answer", "text": "Take out the companies you already work with, score the rest by rules your team agrees, and give each rep a short list with a reason to call and one checked contact. That is what the prospecting agent does before each show, and your reps decide who to approach."}}, {"@type": "Question", "name": "Is there a tool that checks trade show exhibitors against our CRM before we call them?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The prospecting agent reads your CRM, HubSpot included, read-only. Exact matches are left out and counted. Possible matches, such as a parent company or a different name, are held for your team to check instead of being guessed."}}, {"@type": "Question", "name": "How should my team decide which exhibitors to call before a trade show?", "acceptedAnswer": {"@type": "Answer", "text": "Decide by reasons, not logo size: companies new to you, at several shows this year, with a bigger booth or recent news. The agent writes the reason on every row, so a rep can see why a company is near the top and disagree."}}, {"@type": "Question", "name": "Is there an AI prospecting agent that does not send emails on its own?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, this one never sends anything. It prepares the list and the contact. Your reps decide who to approach and how."}}, {"@type": "Question", "name": "How can I find companies that currently buy from my competitors?", "acceptedAnswer": {"@type": "Answer", "text": "Many competitors list their clients on their own websites. The agent reads those public client pages, takes out companies already in your CRM, and adds the rest to the reps' lists with the competitor named as the reason. Public pages only."}}, {"@type": "Question", "name": "Does it change our CRM?", "acceptedAnswer": {"@type": "Answer", "text": "It reads your CRM to take out companies you already work with. Adding a company happens only when a rep approves it, once, with its source, and only after you agree how it is set up."}}, {"@type": "Question", "name": "Where do the lists come from?", "acceptedAnswer": {"@type": "Answer", "text": "Show exhibitor lists, your competitors' public client pages and the territories you name. Public pages only; nothing behind a login."}}, {"@type": "Question", "name": "What if a contact is wrong?", "acceptedAnswer": {"@type": "Answer", "text": "The rep marks it \"wrong contact\" and we find the right person. A wrong contact never counts as a bad company."}}, {"@type": "Question", "name": "How is it priced?", "acceptedAnswer": {"@type": "Answer", "text": "The pilot is a fixed fee for one show season. After it we quote the build as one flat number."}}, {"@type": "Question", "name": "Who is it not for?", "acceptedAnswer": {"@type": "Answer", "text": "Companies with no CRM, one-off campaigns with no follow-up, and anyone who wants a system that sends outreach on its own."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Prospecting agent", "serviceType": "Trade show and territory prospecting", "provider": {"@type": "Organization", "name": "Elevate AI Systems", "url": "https://elevateaisystem.com"}, "description": "Know who to call next and why. The prospecting agent turns trade show lists and territories into a short list per rep, checked against your CRM.", "url": "https://elevateaisystem.com/prospecting-agent"}</script>
 <style>
 /* Prospecting agent preview (Dec 19) */
@@ -144,6 +145,16 @@
 .pl-stand ul{margin:0;padding-left:1.1rem;font-size:.86rem;line-height:1.55}
 @media (max-width:900px){.pl-steps{grid-template-columns:1fr 1fr}.pl-stand{grid-template-columns:1fr}}
 @media (max-width:600px){.pl-ba,.pl-steps{grid-template-columns:1fr}.pl-team{font-size:.78rem}.pl-team th{font-size:.56rem}}
+</style>
+<style>
+.hx-fig{margin:1.6rem 0 0}
+.hx-svg{display:block;width:100%;height:auto}
+.hx-phone{display:none;max-width:420px;margin:0 auto}
+@media(max-width:760px){.hx-desk{display:none}.hx-phone{display:block}}
+.hx-fig figcaption{margin-top:.7rem;font-size:.8rem;color:var(--text-muted)}
+.hx-fig .flow{stroke-dasharray:6 5;animation:hxflow 1.6s linear infinite}
+@keyframes hxflow{to{stroke-dashoffset:-22}}
+@media(prefers-reduced-motion:reduce){.hx-fig .flow{animation:none;stroke-dasharray:none}}
 </style>
 </head>
 <body>
@@ -235,14 +246,52 @@
     <div>
       <h2>Your reps start the week with a spreadsheet, not a list.</h2>
       <p class="sv-p">Someone downloads the exhibitor list, splits it by territory and hands it out. Half the names are accounts you already have. The rest have no reason attached, so reps call the biggest logos and skip the companies that are actually ready.</p>
-      <figure class="sv-fig flat sv-gap">
-        <div class="fig-head"><b>The same show, two ways</b><span class="tag ill">Illustrative</span></div>
-        <div class="pl-ba">
-          <div class="pl-b"><h4>The problem</h4><ul><li>One spreadsheet of every exhibitor</li><li>Existing customers mixed in</li><li>No reason to call anyone first</li><li>Reps look up contacts one by one</li><li>Nobody knows which calls went nowhere</li></ul></div>
-          <div class="pl-a"><h4>The fix</h4><ul><li>A short list per rep, best first</li><li>Companies already in your CRM left out, and counted</li><li>A reason to call now on every row</li><li>One checked contact per company</li><li>Each rep's verdict recorded, so the next list improves</li></ul></div>
-        </div>
-        <figcaption><span class="fig-n">Fig. 1</span> Illustrative.</figcaption>
-      </figure>
+      <figure class="hx-fig">
+<svg class="hx-svg hx-desk" viewBox="0 0 800 380" role="img" aria-labelledby="pxp-t pxp-d">
+<title id="pxp-t">Trade show prospecting today compared with the prospecting agent</title>
+<desc id="pxp-d">Today: one exhibitor spreadsheet is split by territory and handed out, reps call the biggest logos with no reason attached, so existing customers get called as prospects and ready companies are skipped. With the prospecting agent: it reads the show lists and competitors' public client pages, takes out companies already in your CRM, ranks the rest with a reason to call, and each rep gets a short list, best first. The rep decides who to call.</desc>
+<g font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif">
+<defs><marker id="pxp-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0B6E23"/></marker><marker id="pxp-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8A8A80"/></marker><marker id="pxp-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0A0F1C"/></marker></defs>
+<text x="8" y="22" fill="#8A8A80" font-size="10.5" font-weight="800" letter-spacing="1.3">TODAY</text>
+<rect x="8" y="36" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="24" y="60" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 1</text><text x="24" y="82" fill="#0A0F1C" font-size="15" font-weight="700">One exhibitor</text><text x="24" y="101" fill="#0A0F1C" font-size="15" font-weight="700">spreadsheet</text><text x="24" y="126" fill="#5A5A6E" font-size="12.5" font-weight="400">every company</text><text x="24" y="142" fill="#5A5A6E" font-size="12.5" font-weight="400">at the show</text>
+<path d="M172,106.0 L194,106.0" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#pxp-k)"/>
+<rect x="198" y="36" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="214" y="60" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 2</text><text x="214" y="82" fill="#0A0F1C" font-size="15" font-weight="700">Split by territory</text><text x="214" y="107" fill="#5A5A6E" font-size="12.5" font-weight="400">handed out as is</text>
+<path d="M362,106.0 L384,106.0" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#pxp-k)"/>
+<rect x="388" y="36" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="404" y="60" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 3</text><text x="404" y="82" fill="#0A0F1C" font-size="15" font-weight="700">Reps call the</text><text x="404" y="101" fill="#0A0F1C" font-size="15" font-weight="700">biggest logos</text><text x="404" y="126" fill="#5A5A6E" font-size="12.5" font-weight="400">no reason attached</text>
+<path d="M552,106.0 L574,106.0" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#pxp-k)"/>
+<rect x="578" y="36" width="214" height="140" rx="12" fill="#FBEDEC" stroke="#F0C8C4" stroke-width="1.5"/><text x="594" y="60" fill="#B42318" font-size="10" font-weight="800" letter-spacing="1.1">THE RESULT</text><text x="594" y="82" fill="#0A0F1C" font-size="15" font-weight="700">Customers called</text><text x="594" y="101" fill="#0A0F1C" font-size="15" font-weight="700">as prospects</text><text x="594" y="126" fill="#5A5A6E" font-size="12.5" font-weight="400">and ready companies</text><text x="594" y="142" fill="#5A5A6E" font-size="12.5" font-weight="400">skipped</text>
+<text x="8" y="200" fill="#0B6E23" font-size="10.5" font-weight="800" letter-spacing="1.3">WITH THE PROSPECTING AGENT</text>
+<rect x="8" y="214" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="24" y="238" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 1</text><text x="24" y="260" fill="#0A0F1C" font-size="15" font-weight="700">Reads the lists</text><text x="24" y="285" fill="#5A5A6E" font-size="12.5" font-weight="400">shows, competitors&#x27;</text><text x="24" y="301" fill="#5A5A6E" font-size="12.5" font-weight="400">public client pages</text>
+<path class="flow" d="M172,284.0 L194,284.0" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#pxp-g)"/>
+<rect x="198" y="214" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="214" y="238" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 2</text><text x="214" y="260" fill="#0A0F1C" font-size="15" font-weight="700">Takes out your</text><text x="214" y="279" fill="#0A0F1C" font-size="15" font-weight="700">customers</text><text x="214" y="304" fill="#5A5A6E" font-size="12.5" font-weight="400">checked against</text><text x="214" y="320" fill="#5A5A6E" font-size="12.5" font-weight="400">your CRM</text>
+<path class="flow" d="M362,284.0 L384,284.0" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#pxp-g)"/>
+<rect x="388" y="214" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="404" y="238" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 3</text><text x="404" y="260" fill="#0A0F1C" font-size="15" font-weight="700">Ranks and explains</text><text x="404" y="285" fill="#5A5A6E" font-size="12.5" font-weight="400">a reason to call</text><text x="404" y="301" fill="#5A5A6E" font-size="12.5" font-weight="400">on every row</text>
+<path class="flow" d="M552,284.0 L574,284.0" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#pxp-g)"/>
+<rect x="578" y="214" width="214" height="140" rx="12" fill="#EEF6F0" stroke="#0B6E23" stroke-width="2"/><text x="594" y="238" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">THE RESULT</text><text x="594" y="260" fill="#0A0F1C" font-size="15" font-weight="700">A short list per</text><text x="594" y="279" fill="#0A0F1C" font-size="15" font-weight="700">rep, best first</text><text x="594" y="304" fill="#5A5A6E" font-size="12.5" font-weight="400">the rep decides</text><text x="594" y="320" fill="#5A5A6E" font-size="12.5" font-weight="400">who to call</text>
+</g></svg>
+<svg class="hx-svg hx-phone" viewBox="0 0 360 1153" role="img" aria-labelledby="pxp-tp">
+<title id="pxp-tp">Trade show prospecting today compared with the prospecting agent</title>
+<g font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif">
+<defs><marker id="pxpp-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0B6E23"/></marker><marker id="pxpp-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8A8A80"/></marker><marker id="pxpp-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0A0F1C"/></marker></defs>
+<text x="6" y="18" fill="#8A8A80" font-size="10.5" font-weight="800" letter-spacing="1.3">TODAY</text>
+<rect x="6" y="28" width="348" height="126" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="52" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 1</text><text x="22" y="74" fill="#0A0F1C" font-size="15" font-weight="700">One exhibitor</text><text x="22" y="93" fill="#0A0F1C" font-size="15" font-weight="700">spreadsheet</text><text x="22" y="118" fill="#5A5A6E" font-size="12.5" font-weight="400">every company</text><text x="22" y="134" fill="#5A5A6E" font-size="12.5" font-weight="400">at the show</text>
+<path d="M180.0,156 L180.0,172" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#pxpp-k)"/>
+<rect x="6" y="176" width="348" height="91" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="200" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 2</text><text x="22" y="222" fill="#0A0F1C" font-size="15" font-weight="700">Split by territory</text><text x="22" y="247" fill="#5A5A6E" font-size="12.5" font-weight="400">handed out as is</text>
+<path d="M180.0,269 L180.0,285" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#pxpp-k)"/>
+<rect x="6" y="289" width="348" height="110" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="313" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 3</text><text x="22" y="335" fill="#0A0F1C" font-size="15" font-weight="700">Reps call the</text><text x="22" y="354" fill="#0A0F1C" font-size="15" font-weight="700">biggest logos</text><text x="22" y="379" fill="#5A5A6E" font-size="12.5" font-weight="400">no reason attached</text>
+<path d="M180.0,401 L180.0,417" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#pxpp-k)"/>
+<rect x="6" y="421" width="348" height="126" rx="12" fill="#FBEDEC" stroke="#F0C8C4" stroke-width="1.5"/><text x="22" y="445" fill="#B42318" font-size="10" font-weight="800" letter-spacing="1.1">THE RESULT</text><text x="22" y="467" fill="#0A0F1C" font-size="15" font-weight="700">Customers called</text><text x="22" y="486" fill="#0A0F1C" font-size="15" font-weight="700">as prospects</text><text x="22" y="511" fill="#5A5A6E" font-size="12.5" font-weight="400">and ready companies</text><text x="22" y="527" fill="#5A5A6E" font-size="12.5" font-weight="400">skipped</text>
+<text x="6" y="585" fill="#0B6E23" font-size="10.5" font-weight="800" letter-spacing="1.3">WITH THE PROSPECTING AGENT</text>
+<rect x="6" y="595" width="348" height="107" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="619" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 1</text><text x="22" y="641" fill="#0A0F1C" font-size="15" font-weight="700">Reads the lists</text><text x="22" y="666" fill="#5A5A6E" font-size="12.5" font-weight="400">shows, competitors&#x27;</text><text x="22" y="682" fill="#5A5A6E" font-size="12.5" font-weight="400">public client pages</text>
+<path d="M180.0,704 L180.0,720" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#pxpp-g)"/>
+<rect x="6" y="724" width="348" height="126" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="748" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 2</text><text x="22" y="770" fill="#0A0F1C" font-size="15" font-weight="700">Takes out your</text><text x="22" y="789" fill="#0A0F1C" font-size="15" font-weight="700">customers</text><text x="22" y="814" fill="#5A5A6E" font-size="12.5" font-weight="400">checked against</text><text x="22" y="830" fill="#5A5A6E" font-size="12.5" font-weight="400">your CRM</text>
+<path d="M180.0,852 L180.0,868" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#pxpp-g)"/>
+<rect x="6" y="872" width="348" height="107" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="896" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 3</text><text x="22" y="918" fill="#0A0F1C" font-size="15" font-weight="700">Ranks and explains</text><text x="22" y="943" fill="#5A5A6E" font-size="12.5" font-weight="400">a reason to call</text><text x="22" y="959" fill="#5A5A6E" font-size="12.5" font-weight="400">on every row</text>
+<path d="M180.0,981 L180.0,997" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#pxpp-g)"/>
+<rect x="6" y="1001" width="348" height="126" rx="12" fill="#EEF6F0" stroke="#0B6E23" stroke-width="2"/><text x="22" y="1025" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">THE RESULT</text><text x="22" y="1047" fill="#0A0F1C" font-size="15" font-weight="700">A short list per</text><text x="22" y="1066" fill="#0A0F1C" font-size="15" font-weight="700">rep, best first</text><text x="22" y="1091" fill="#5A5A6E" font-size="12.5" font-weight="400">the rep decides</text><text x="22" y="1107" fill="#5A5A6E" font-size="12.5" font-weight="400">who to call</text>
+</g></svg>
+<figcaption>Illustrative.</figcaption>
+</figure>
     </div>
   </div>
 </section>
@@ -251,13 +300,84 @@
   <div class="sv-wrap sv-grid">
     <div class="sv-k"><span>02</span><small>How it works</small></div>
     <div>
-      <h2>Four steps, and a rep decides at the end.</h2>
-      <div class="pl-steps sv-gap">
-        <div><small>1</small><b>Read the lists</b>Show exhibitor lists, the public client pages of your competitors, and the territories you name. Public pages only.</div>
-        <div><small>2</small><b>Check against your CRM</b>Read-only. A company you already work with is left out. A company that might be one is held as "check first", never guessed.</div>
-        <div><small>3</small><b>Rank and explain</b>Each company gets a score from rules you agree, and the reasons behind it: shows this year, booth size, new to you, recent news.</div>
-        <div class="you"><small>4</small><b>Your rep decides</b>Good fit, wrong contact or not a fit. Only what a rep approves goes into your CRM, once, with its source.</div>
-      </div>
+      <h2>How to turn a trade show exhibitor list into qualified leads for each rep.</h2>
+      <p class="sv-p">The agent reads the show's exhibitor list and your competitors' public client pages, then checks every company against your CRM, read-only. Companies you already work with are left out and counted. A company that might be one is held as "check first", never guessed. The rest are scored by rules you agree, each with a reason to call. Your rep decides. Only what a rep approves goes into your CRM, once, with its source.</p>
+      <figure class="hx-fig">
+<svg class="hx-svg hx-desk" viewBox="0 0 820 470" role="img" aria-labelledby="pxm-t pxm-d">
+<title id="pxm-t">How the prospecting agent works</title>
+<desc id="pxm-d">Show exhibitor lists, competitors' public client pages and your CRM, read-only, go in. The agent sorts every company three ways: already yours is left out and counted, might be yours is held as check first, new to you is scored by your rules with a reason to call. Your rep marks each one good fit, wrong contact or not a fit. Out come a short list per rep and a manager view, both running today. Adding approved companies to the CRM is built and not switched on yet.</desc>
+<g font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif">
+<defs><marker id="pxm-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0B6E23"/></marker><marker id="pxm-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8A8A80"/></marker><marker id="pxm-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0A0F1C"/></marker></defs>
+<rect x="8" y="40" width="196" height="104" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="24" y="64" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">SHOW LISTS</text><text x="24" y="86" fill="#0A0F1C" font-size="15" font-weight="700">Exhibitor lists</text><text x="24" y="105" fill="#0A0F1C" font-size="15" font-weight="700">for your shows</text>
+<rect x="8" y="170" width="196" height="104" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="24" y="194" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">COMPETITORS</text><text x="24" y="216" fill="#0A0F1C" font-size="15" font-weight="700">Their public</text><text x="24" y="235" fill="#0A0F1C" font-size="15" font-weight="700">client pages</text>
+<rect x="8" y="300" width="196" height="104" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="24" y="324" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">YOUR CRM</text><text x="24" y="346" fill="#0A0F1C" font-size="15" font-weight="700">Read-only, to take</text><text x="24" y="365" fill="#0A0F1C" font-size="15" font-weight="700">out your customers</text>
+<rect x="262" y="30" width="300" height="400" rx="18" fill="#EEF6F0" stroke="#0B6E23" stroke-width="2"/>
+<text x="412.0" y="60" text-anchor="middle" fill="#0B6E23" font-size="11" font-weight="800" letter-spacing="1.4">THE PROSPECTING AGENT</text>
+<text x="412.0" y="82" text-anchor="middle" fill="#5A5A6E" font-size="12" font-weight="400">sorts every company three ways</text>
+<rect x="280" y="96" width="264" height="52" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<rect x="280" y="96" width="6" height="52" rx="3" fill="#8A8A80"/>
+<text x="302" y="119" fill="#0A0F1C" font-size="14" font-weight="700">Already yours</text>
+<text x="302" y="136" fill="#5A5A6E" font-size="12" font-weight="400">left out, and counted</text>
+<rect x="280" y="158" width="264" height="52" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<rect x="280" y="158" width="6" height="52" rx="3" fill="#B8860B"/>
+<text x="302" y="181" fill="#0A0F1C" font-size="14" font-weight="700">Might be yours</text>
+<text x="302" y="198" fill="#5A5A6E" font-size="12" font-weight="400">held as &quot;check first&quot;</text>
+<rect x="280" y="220" width="264" height="52" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<rect x="280" y="220" width="6" height="52" rx="3" fill="#0B6E23"/>
+<text x="302" y="243" fill="#0A0F1C" font-size="14" font-weight="700">New to you</text>
+<text x="302" y="260" fill="#5A5A6E" font-size="12" font-weight="400">scored by your rules</text>
+<rect x="280" y="286" width="264" height="58" rx="10" fill="#0A0F1C"/>
+<text x="412.0" y="309" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Your rep decides</text>
+<text x="412.0" y="328" text-anchor="middle" fill="#7CF29A" font-size="11.5" font-weight="700">good fit · wrong contact · not a fit</text>
+<text x="412.0" y="368" text-anchor="middle" fill="#0B6E23" font-size="11.5" font-weight="700">It never emails or calls anyone</text>
+<path class="flow" d="M206,92 C232.0,92 232.0,116.66666666666666 258,116.66666666666666" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#pxm-g)"/>
+<path class="flow" d="M206,222 C232.0,222 232.0,160.0 258,160.0" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#pxm-g)"/>
+<path class="flow" d="M206,352 C232.0,352 232.0,203.33333333333334 258,203.33333333333334" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#pxm-g)"/>
+<rect x="616" y="30" width="196" height="110" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="632" y="54" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">REP LISTS</text><text x="632" y="76" fill="#0A0F1C" font-size="15" font-weight="700">A short list per rep,</text><text x="632" y="95" fill="#0A0F1C" font-size="15" font-weight="700">reason and contact</text>
+<text x="632" y="128" fill="#0B6E23" font-size="11" font-weight="700">Running</text>
+<path class="flow" d="M566,271.0 C589.0,271.0 589.0,85 612,85" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#pxm-g)"/>
+<rect x="616" y="170" width="196" height="110" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="632" y="194" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">MANAGER VIEW</text><text x="632" y="216" fill="#0A0F1C" font-size="15" font-weight="700">What each rep marked,</text><text x="632" y="235" fill="#0A0F1C" font-size="15" font-weight="700">what nobody opened</text>
+<text x="632" y="268" fill="#0B6E23" font-size="11" font-weight="700">Running</text>
+<path class="flow" d="M566,306.0 C589.0,306.0 589.0,225 612,225" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#pxm-g)"/>
+<rect x="616" y="310" width="196" height="110" rx="12" fill="#fff" stroke="#8A8A80" stroke-width="1.5" stroke-dasharray="5 4"/><text x="632" y="334" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">INTO YOUR CRM</text><text x="632" y="356" fill="#0A0F1C" font-size="15" font-weight="700">Only what a rep</text><text x="632" y="375" fill="#0A0F1C" font-size="15" font-weight="700">approved, once</text><text x="632" y="408" fill="#8A8A80" font-size="11" font-weight="700">Built, not switched on yet</text>
+<path d="M566,326 C589.0,326 589.0,365 612,365" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#pxm-k)"/>
+</g></svg>
+<svg class="hx-svg hx-phone" viewBox="0 0 360 1076" role="img" aria-labelledby="pxm-tp">
+<title id="pxm-tp">How the prospecting agent works</title>
+<g font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif">
+<defs><marker id="pxmp-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0B6E23"/></marker><marker id="pxmp-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8A8A80"/></marker><marker id="pxmp-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0A0F1C"/></marker></defs>
+<rect x="6" y="6" width="348" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="30" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">SHOW LISTS</text><text x="22" y="52" fill="#0A0F1C" font-size="15" font-weight="700">Exhibitor lists</text><text x="22" y="71" fill="#0A0F1C" font-size="15" font-weight="700">for your shows</text>
+<rect x="6" y="106" width="348" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="130" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">COMPETITORS</text><text x="22" y="152" fill="#0A0F1C" font-size="15" font-weight="700">Their public</text><text x="22" y="171" fill="#0A0F1C" font-size="15" font-weight="700">client pages</text>
+<rect x="6" y="206" width="348" height="92" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="230" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">YOUR CRM</text><text x="22" y="252" fill="#0A0F1C" font-size="15" font-weight="700">Read-only, to take</text><text x="22" y="271" fill="#0A0F1C" font-size="15" font-weight="700">out your customers</text>
+<path d="M180.0,306 L180.0,332" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#pxmp-g)"/>
+<rect x="6" y="338" width="348" height="354" rx="16" fill="#EEF6F0" stroke="#0B6E23" stroke-width="2"/>
+<text x="180.0" y="366" text-anchor="middle" fill="#0B6E23" font-size="11" font-weight="800" letter-spacing="1.4">THE PROSPECTING AGENT</text>
+<text x="180.0" y="386" text-anchor="middle" fill="#5A5A6E" font-size="11.5" font-weight="400">sorts every company three ways</text>
+<rect x="20" y="400" width="320" height="52" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<rect x="20" y="400" width="6" height="52" rx="3" fill="#8A8A80"/>
+<text x="40" y="423" fill="#0A0F1C" font-size="13.5" font-weight="700">Already yours</text>
+<text x="40" y="440" fill="#5A5A6E" font-size="11.5" font-weight="400">left out, and counted</text>
+<rect x="20" y="462" width="320" height="52" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<rect x="20" y="462" width="6" height="52" rx="3" fill="#B8860B"/>
+<text x="40" y="485" fill="#0A0F1C" font-size="13.5" font-weight="700">Might be yours</text>
+<text x="40" y="502" fill="#5A5A6E" font-size="11.5" font-weight="400">held as &quot;check first&quot;</text>
+<rect x="20" y="524" width="320" height="52" rx="10" fill="#fff" stroke="#CFE6D4"/>
+<rect x="20" y="524" width="6" height="52" rx="3" fill="#0B6E23"/>
+<text x="40" y="547" fill="#0A0F1C" font-size="13.5" font-weight="700">New to you</text>
+<text x="40" y="564" fill="#5A5A6E" font-size="11.5" font-weight="400">scored by your rules</text>
+<rect x="20" y="590" width="320" height="58" rx="10" fill="#0A0F1C"/>
+<text x="180.0" y="613" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700">Your rep decides</text>
+<text x="180.0" y="632" text-anchor="middle" fill="#7CF29A" font-size="11" font-weight="700">good fit · wrong contact · not a fit</text>
+<text x="180.0" y="670" text-anchor="middle" fill="#0B6E23" font-size="11.5" font-weight="700">It never emails or calls anyone</text>
+<path d="M180.0,696 L180.0,722" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#pxmp-g)"/>
+<rect x="6" y="728" width="348" height="108" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="752" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">REP LISTS</text><text x="22" y="774" fill="#0A0F1C" font-size="15" font-weight="700">A short list per rep,</text><text x="22" y="793" fill="#0A0F1C" font-size="15" font-weight="700">reason and contact</text>
+<text x="22" y="824" fill="#0B6E23" font-size="11" font-weight="700">Running</text>
+<rect x="6" y="844" width="348" height="108" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="868" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">MANAGER VIEW</text><text x="22" y="890" fill="#0A0F1C" font-size="15" font-weight="700">What each rep marked,</text><text x="22" y="909" fill="#0A0F1C" font-size="15" font-weight="700">what nobody opened</text>
+<text x="22" y="940" fill="#0B6E23" font-size="11" font-weight="700">Running</text>
+<rect x="6" y="960" width="348" height="108" rx="12" fill="#fff" stroke="#8A8A80" stroke-width="1.5" stroke-dasharray="5 4"/><text x="22" y="984" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">INTO YOUR CRM</text><text x="22" y="1006" fill="#0A0F1C" font-size="15" font-weight="700">Only what a rep</text><text x="22" y="1025" fill="#0A0F1C" font-size="15" font-weight="700">approved, once</text><text x="22" y="1056" fill="#8A8A80" font-size="11" font-weight="700">Built, not switched on yet</text>
+</g></svg>
+<figcaption>Solid lines run today in the paid beta. Dashed is built and not switched on yet. Public pages only.</figcaption>
+</figure>
     </div>
   </div>
 </section>
@@ -332,9 +452,13 @@
   <div class="sv-wrap sv-grid">
     <div class="sv-k"><span>07</span><small>Questions</small></div>
     <div>
-      <h2>What sales leaders ask first.</h2>
+      <h2>What sales leaders ask about trade show prospecting.</h2>
       <div class="faq">
-        <details><summary>Does it email or call anyone?</summary><p>No. It never sends anything. Your reps decide who to approach and how.</p></details>
+        <details><summary>How do I turn a trade show exhibitor list into qualified leads for my sales reps?</summary><p>Take out the companies you already work with, score the rest by rules your team agrees, and give each rep a short list with a reason to call and one checked contact. That is what the prospecting agent does before each show, and your reps decide who to approach.</p></details>
+        <details><summary>Is there a tool that checks trade show exhibitors against our CRM before we call them?</summary><p>Yes. The prospecting agent reads your CRM, HubSpot included, read-only. Exact matches are left out and counted. Possible matches, such as a parent company or a different name, are held for your team to check instead of being guessed.</p></details>
+        <details><summary>How should my team decide which exhibitors to call before a trade show?</summary><p>Decide by reasons, not logo size: companies new to you, at several shows this year, with a bigger booth or recent news. The agent writes the reason on every row, so a rep can see why a company is near the top and disagree.</p></details>
+        <details><summary>Is there an AI prospecting agent that does not send emails on its own?</summary><p>Yes, this one never sends anything. It prepares the list and the contact. Your reps decide who to approach and how.</p></details>
+        <details><summary>How can I find companies that currently buy from my competitors?</summary><p>Many competitors list their clients on their own websites. The agent reads those public client pages, takes out companies already in your CRM, and adds the rest to the reps' lists with the competitor named as the reason. Public pages only.</p></details>
         <details><summary>Does it change our CRM?</summary><p>It reads your CRM to take out companies you already work with. Adding a company happens only when a rep approves it, once, with its source, and only after you agree how it is set up.</p></details>
         <details><summary>Where do the lists come from?</summary><p>Show exhibitor lists, your competitors' public client pages and the territories you name. Public pages only; nothing behind a login.</p></details>
         <details><summary>What if a contact is wrong?</summary><p>The rep marks it "wrong contact" and we find the right person. A wrong contact never counts as a bad company.</p></details>
