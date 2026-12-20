@@ -35,18 +35,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Service","name":"Behavioral health billing census automation and dashboards","serviceType":"Billing census automation, reconciliation and operational reporting for behavioral health groups","provider":{"@type":"Organization","name":"Elevate AI Systems","url":"https://elevateaisystem.com/"},"areaServed":"US","audience":{"@type":"Audience","audienceType":"Behavioral health and addiction treatment operators with two to twelve locations"},"url":"https://elevateaisystem.com/behavioral-health"}
 </script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"What is billing census reconciliation?","acceptedAnswer":{"@type":"Answer","text":"Comparing the attendance your sites record with the billing census your biller works from, line by line, so that services delivered, documented and billed agree before claims are built. Each disagreement is held for a person to review."}},
-{"@type":"Question","name":"Does this replace our EMR or billing company?","acceptedAnswer":{"@type":"Answer","text":"No. It works with agreed inputs and outputs around the systems you keep. We first check whether your existing tools already solve the problem."}},
-{"@type":"Question","name":"Does it submit claims?","acceptedAnswer":{"@type":"Answer","text":"No. Census preparation and discrepancy review are separate from claims submission."}},
-{"@type":"Question","name":"Are all dashboards real time?","acceptedAnswer":{"@type":"Answer","text":"No. Each view should show the source observation date and refresh status. A newly generated report can still contain older source data."}},
-{"@type":"Question","name":"Can it tell us our profit?","acceptedAnswer":{"@type":"Answer","text":"Only with suitable, reconciled financial inputs. Census targets and estimated billed-rate value do not establish profit."}},
-{"@type":"Question","name":"Do you do IOP and PHP billing?","acceptedAnswer":{"@type":"Answer","text":"No. Your billing company or billing team bills and codes. We prepare and check the census they bill from, so differences are found before a claim goes out."}},
-{"@type":"Question","name":"Does this help with level-of-care denials and utilization review?","acceptedAnswer":{"@type":"Answer","text":"It covers the record side: the level of care on each site's log against the EMR, checked before billing. Utilization review stays with your team; we make no clinical decisions and do not speak to payers. Authorization dates are not in the check yet, because that needs authorization data. More in the level-of-care guide."}},
-{"@type":"Question","name":"Can you show payer mix and denials by insurance plan?","acceptedAnswer":{"@type":"Answer","text":"Payer mix by days and by expected value comes from the reports your billing company already sends; a first version is in build at one network. Denials and days to payment by plan need claim-level payment and denial files. See revenue intelligence and how to calculate payer mix."}}
-]}
-</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a tool that checks attendance logs against billing for addiction treatment centers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The census and billing checks compare the attendance each site records with the billing census and the EMR, line by line, and flag every disagreement for a person to review before the census goes to your biller. It never submits a claim."}}, {"@type": "Question", "name": "Can a treatment center use AI with patient data under HIPAA and 42 CFR Part 2?", "acceptedAnswer": {"@type": "Answer", "text": "Only with the right agreements and limits. We sign a business associate agreement, plus a qualified service organization agreement where Part 2 applies, before any patient data is touched. Patient records are never sent to an AI model, and leadership views show totals and rates. Your privacy lead decides what is allowed. This is not legal advice."}}, {"@type": "Question", "name": "Who can build Kipu reporting dashboards across multiple facilities?", "acceptedAnswer": {"@type": "Answer", "text": "We do. We read each Kipu instance through its API, read-only, and bring every facility into one set of dashboards with the date each number describes. See custom Kipu reporting."}}, {"@type": "Question", "name": "What is billing census reconciliation?", "acceptedAnswer": {"@type": "Answer", "text": "Comparing the attendance your sites record with the billing census your biller works from, line by line, so that services delivered, documented and billed agree before claims are built. Each disagreement is held for a person to review."}}, {"@type": "Question", "name": "Does this replace our EMR or billing company?", "acceptedAnswer": {"@type": "Answer", "text": "No. It works with agreed inputs and outputs around the systems you keep. We first check whether your existing tools already solve the problem."}}, {"@type": "Question", "name": "Does it submit claims?", "acceptedAnswer": {"@type": "Answer", "text": "No. Census preparation and discrepancy review are separate from claims submission."}}, {"@type": "Question", "name": "Are all dashboards real time?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each view should show the source observation date and refresh status. A newly generated report can still contain older source data."}}, {"@type": "Question", "name": "Can it tell us our profit?", "acceptedAnswer": {"@type": "Answer", "text": "Only with suitable, reconciled financial inputs. Census targets and estimated billed-rate value do not establish profit."}}, {"@type": "Question", "name": "Do you do IOP and PHP billing?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your billing company or billing team bills and codes. We prepare and check the census they bill from, so differences are found before a claim goes out."}}, {"@type": "Question", "name": "Does this help with level-of-care denials and utilization review?", "acceptedAnswer": {"@type": "Answer", "text": "It covers the record side: the level of care on each site's log against the EMR, checked before billing. Utilization review stays with your team; we make no clinical decisions and do not speak to payers. Authorization dates are not in the check yet, because that needs authorization data. More in the level-of-care guide."}}, {"@type": "Question", "name": "Can you show payer mix and denials by insurance plan?", "acceptedAnswer": {"@type": "Answer", "text": "Payer mix by days and by expected value comes from the reports your billing company already sends; a first version is in build at one network. Denials and days to payment by plan need claim-level payment and denial files. See revenue intelligence and how to calculate payer mix."}}]}</script>
 <style>
 /* Census and billing checks page (Company AI for behavioral health). Layout from svc.css. */
 .flow{display:flex;flex-direction:column;gap:.5rem}
@@ -91,6 +80,16 @@
 .dk-status .pm-chip{justify-self:start;margin:0}
 .dk-status .pm-chip.pm-build{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
 @media(max-width:700px){.evrow{grid-template-columns:1fr}.dk-status li{grid-template-columns:1fr;gap:.35rem}.legend{grid-template-columns:1fr}.flow-row{grid-template-columns:1fr}.flow-out{grid-template-columns:1fr}}
+</style>
+<style>
+.hx-fig{margin:1.6rem 0 0}
+.hx-svg{display:block;width:100%;height:auto}
+.hx-phone{display:none;max-width:420px;margin:0 auto}
+@media(max-width:760px){.hx-desk{display:none}.hx-phone{display:block}}
+.hx-fig figcaption{margin-top:.7rem;font-size:.8rem;color:var(--text-muted)}
+.hx-fig .flow{stroke-dasharray:6 5;animation:hxflow 1.6s linear infinite}
+@keyframes hxflow{to{stroke-dashoffset:-22}}
+@media(prefers-reduced-motion:reduce){.hx-fig .flow{animation:none;stroke-dasharray:none}}
 </style>
 </head>
 <body>
@@ -194,11 +193,67 @@
 </nav>
 
 
+<section class="sv-sec alt" id="problem">
+  <div class="sv-wrap sv-grid">
+    <div class="sv-k"><span>01</span><small>The problem</small></div>
+    <div>
+      <h2>Billing mistakes are found after the claim is denied, not before it goes out.</h2>
+      <p class="sv-p">Every week someone at each site copies attendance into the billing workbook by hand. The biller builds claims from what was typed. A missed session, a level of care that does not match the record, or a session shorter than the program's hours only shows up when a payer denies the claim, weeks later. The checks move that moment to before the handoff, while there is still time to fix the record.</p>
+      <figure class="hx-fig">
+<svg class="hx-svg hx-desk" viewBox="0 0 800 380" role="img" aria-labelledby="bhp-t bhp-d">
+<title id="bhp-t">The weekly billing census today compared with the checks</title><desc id="bhp-d">Today: sites keep attendance in spreadsheets or paper logs, someone retypes it into the billing workbook by hand, the biller builds claims from the workbook as it is, and a mistake shows up as a denial weeks later, if at all. With the checks: the attendance logs and the EMR are read, read-only, the census is drafted by your agreed rules, disagreements such as attendance, level of care and short sessions are flagged, and a person reviews them before the handoff, so the biller gets a checked census.</desc>
+<g font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif">
+<defs><marker id="bhp-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0B6E23"/></marker><marker id="bhp-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8A8A80"/></marker><marker id="bhp-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0A0F1C"/></marker></defs>
+<text x="8" y="22" fill="#8A8A80" font-size="10.5" font-weight="800" letter-spacing="1.3">TODAY</text>
+<rect x="8" y="36" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="24" y="60" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 1</text><text x="24" y="82" fill="#0A0F1C" font-size="15" font-weight="700">Sites keep</text><text x="24" y="101" fill="#0A0F1C" font-size="15" font-weight="700">attendance</text><text x="24" y="126" fill="#5A5A6E" font-size="12.5" font-weight="400">spreadsheets or</text><text x="24" y="142" fill="#5A5A6E" font-size="12.5" font-weight="400">paper logs</text>
+<path d="M172,106.0 L194,106.0" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#bhp-k)"/>
+<rect x="198" y="36" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="214" y="60" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 2</text><text x="214" y="82" fill="#0A0F1C" font-size="15" font-weight="700">Someone</text><text x="214" y="101" fill="#0A0F1C" font-size="15" font-weight="700">retypes it</text><text x="214" y="126" fill="#5A5A6E" font-size="12.5" font-weight="400">into the billing</text><text x="214" y="142" fill="#5A5A6E" font-size="12.5" font-weight="400">workbook, by hand</text>
+<path d="M362,106.0 L384,106.0" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#bhp-k)"/>
+<rect x="388" y="36" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="404" y="60" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 3</text><text x="404" y="82" fill="#0A0F1C" font-size="15" font-weight="700">The biller builds</text><text x="404" y="101" fill="#0A0F1C" font-size="15" font-weight="700">claims</text><text x="404" y="126" fill="#5A5A6E" font-size="12.5" font-weight="400">from the workbook</text><text x="404" y="142" fill="#5A5A6E" font-size="12.5" font-weight="400">as it is</text>
+<path d="M552,106.0 L574,106.0" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#bhp-k)"/>
+<rect x="578" y="36" width="214" height="140" rx="12" fill="#FBEDEC" stroke="#F0C8C4" stroke-width="1.5"/><text x="594" y="60" fill="#B42318" font-size="10" font-weight="800" letter-spacing="1.1">THE RESULT</text><text x="594" y="82" fill="#0A0F1C" font-size="15" font-weight="700">A mistake shows up</text><text x="594" y="101" fill="#0A0F1C" font-size="15" font-weight="700">as a denial</text><text x="594" y="126" fill="#5A5A6E" font-size="12.5" font-weight="400">weeks later,</text><text x="594" y="142" fill="#5A5A6E" font-size="12.5" font-weight="400">if at all</text>
+<text x="8" y="200" fill="#0B6E23" font-size="10.5" font-weight="800" letter-spacing="1.3">WITH THE CENSUS AND BILLING CHECKS</text>
+<rect x="8" y="214" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="24" y="238" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 1</text><text x="24" y="260" fill="#0A0F1C" font-size="15" font-weight="700">Reads logs</text><text x="24" y="279" fill="#0A0F1C" font-size="15" font-weight="700">and the EMR</text><text x="24" y="304" fill="#5A5A6E" font-size="12.5" font-weight="400">read-only</text>
+<path class="flow" d="M172,284.0 L194,284.0" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#bhp-g)"/>
+<rect x="198" y="214" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="214" y="238" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 2</text><text x="214" y="260" fill="#0A0F1C" font-size="15" font-weight="700">Drafts the census</text><text x="214" y="285" fill="#5A5A6E" font-size="12.5" font-weight="400">by your agreed</text><text x="214" y="301" fill="#5A5A6E" font-size="12.5" font-weight="400">rules</text>
+<path class="flow" d="M362,284.0 L384,284.0" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#bhp-g)"/>
+<rect x="388" y="214" width="160" height="140" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="404" y="238" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 3</text><text x="404" y="260" fill="#0A0F1C" font-size="15" font-weight="700">Flags what</text><text x="404" y="279" fill="#0A0F1C" font-size="15" font-weight="700">disagrees</text><text x="404" y="304" fill="#5A5A6E" font-size="12.5" font-weight="400">attendance, level of</text><text x="404" y="320" fill="#5A5A6E" font-size="12.5" font-weight="400">care, short sessions</text>
+<path class="flow" d="M552,284.0 L574,284.0" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#bhp-g)"/>
+<rect x="578" y="214" width="214" height="140" rx="12" fill="#EEF6F0" stroke="#0B6E23" stroke-width="2"/><text x="594" y="238" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">THE RESULT</text><text x="594" y="260" fill="#0A0F1C" font-size="15" font-weight="700">A person reviews</text><text x="594" y="279" fill="#0A0F1C" font-size="15" font-weight="700">before the handoff</text><text x="594" y="304" fill="#5A5A6E" font-size="12.5" font-weight="400">the biller gets a</text><text x="594" y="320" fill="#5A5A6E" font-size="12.5" font-weight="400">checked census</text>
+</g></svg>
+<svg class="hx-svg hx-phone" viewBox="0 0 360 1207" role="img" aria-labelledby="bhp-tp">
+<title id="bhp-tp">The weekly billing census today compared with the checks</title>
+<g font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif">
+<defs><marker id="bhpp-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0B6E23"/></marker><marker id="bhpp-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8A8A80"/></marker><marker id="bhpp-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0A0F1C"/></marker></defs>
+<text x="6" y="18" fill="#8A8A80" font-size="10.5" font-weight="800" letter-spacing="1.3">TODAY</text>
+<rect x="6" y="28" width="348" height="126" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="52" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 1</text><text x="22" y="74" fill="#0A0F1C" font-size="15" font-weight="700">Sites keep</text><text x="22" y="93" fill="#0A0F1C" font-size="15" font-weight="700">attendance</text><text x="22" y="118" fill="#5A5A6E" font-size="12.5" font-weight="400">spreadsheets or</text><text x="22" y="134" fill="#5A5A6E" font-size="12.5" font-weight="400">paper logs</text>
+<path d="M180.0,156 L180.0,172" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#bhpp-k)"/>
+<rect x="6" y="176" width="348" height="126" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="200" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 2</text><text x="22" y="222" fill="#0A0F1C" font-size="15" font-weight="700">Someone</text><text x="22" y="241" fill="#0A0F1C" font-size="15" font-weight="700">retypes it</text><text x="22" y="266" fill="#5A5A6E" font-size="12.5" font-weight="400">into the billing</text><text x="22" y="282" fill="#5A5A6E" font-size="12.5" font-weight="400">workbook, by hand</text>
+<path d="M180.0,304 L180.0,320" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#bhpp-k)"/>
+<rect x="6" y="324" width="348" height="126" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="348" fill="#8A8A80" font-size="10" font-weight="800" letter-spacing="1.1">STEP 3</text><text x="22" y="370" fill="#0A0F1C" font-size="15" font-weight="700">The biller builds</text><text x="22" y="389" fill="#0A0F1C" font-size="15" font-weight="700">claims</text><text x="22" y="414" fill="#5A5A6E" font-size="12.5" font-weight="400">from the workbook</text><text x="22" y="430" fill="#5A5A6E" font-size="12.5" font-weight="400">as it is</text>
+<path d="M180.0,452 L180.0,468" stroke="#8A8A80" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#bhpp-k)"/>
+<rect x="6" y="472" width="348" height="126" rx="12" fill="#FBEDEC" stroke="#F0C8C4" stroke-width="1.5"/><text x="22" y="496" fill="#B42318" font-size="10" font-weight="800" letter-spacing="1.1">THE RESULT</text><text x="22" y="518" fill="#0A0F1C" font-size="15" font-weight="700">A mistake shows up</text><text x="22" y="537" fill="#0A0F1C" font-size="15" font-weight="700">as a denial</text><text x="22" y="562" fill="#5A5A6E" font-size="12.5" font-weight="400">weeks later,</text><text x="22" y="578" fill="#5A5A6E" font-size="12.5" font-weight="400">if at all</text>
+<text x="6" y="636" fill="#0B6E23" font-size="10.5" font-weight="800" letter-spacing="1.3">WITH THE CENSUS AND BILLING CHECKS</text>
+<rect x="6" y="646" width="348" height="110" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="670" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 1</text><text x="22" y="692" fill="#0A0F1C" font-size="15" font-weight="700">Reads logs</text><text x="22" y="711" fill="#0A0F1C" font-size="15" font-weight="700">and the EMR</text><text x="22" y="736" fill="#5A5A6E" font-size="12.5" font-weight="400">read-only</text>
+<path d="M180.0,758 L180.0,774" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#bhpp-g)"/>
+<rect x="6" y="778" width="348" height="107" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="802" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 2</text><text x="22" y="824" fill="#0A0F1C" font-size="15" font-weight="700">Drafts the census</text><text x="22" y="849" fill="#5A5A6E" font-size="12.5" font-weight="400">by your agreed</text><text x="22" y="865" fill="#5A5A6E" font-size="12.5" font-weight="400">rules</text>
+<path d="M180.0,887 L180.0,903" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#bhpp-g)"/>
+<rect x="6" y="907" width="348" height="126" rx="12" fill="#fff" stroke="#E0E0D8" stroke-width="1.5"/><text x="22" y="931" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">STEP 3</text><text x="22" y="953" fill="#0A0F1C" font-size="15" font-weight="700">Flags what</text><text x="22" y="972" fill="#0A0F1C" font-size="15" font-weight="700">disagrees</text><text x="22" y="997" fill="#5A5A6E" font-size="12.5" font-weight="400">attendance, level of</text><text x="22" y="1013" fill="#5A5A6E" font-size="12.5" font-weight="400">care, short sessions</text>
+<path d="M180.0,1035 L180.0,1051" stroke="#0B6E23" stroke-width="1.8" fill="none" marker-end="url(#bhpp-g)"/>
+<rect x="6" y="1055" width="348" height="126" rx="12" fill="#EEF6F0" stroke="#0B6E23" stroke-width="2"/><text x="22" y="1079" fill="#0B6E23" font-size="10" font-weight="800" letter-spacing="1.1">THE RESULT</text><text x="22" y="1101" fill="#0A0F1C" font-size="15" font-weight="700">A person reviews</text><text x="22" y="1120" fill="#0A0F1C" font-size="15" font-weight="700">before the handoff</text><text x="22" y="1145" fill="#5A5A6E" font-size="12.5" font-weight="400">the biller gets a</text><text x="22" y="1161" fill="#5A5A6E" font-size="12.5" font-weight="400">checked census</text>
+</g></svg>
+<figcaption>Illustrative. Your billing company or team still bills and codes; nothing here submits a claim.</figcaption>
+</figure>
+    </div>
+  </div>
+</section>
+
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>01</span><small>Two jobs</small></div>
+    <div class="sv-k"><span>02</span><small>Two jobs</small></div>
     <div>
-      <h2>Two jobs, one connected foundation.</h2>
+      <h2>How census and billing reconciliation is automated across locations.</h2>
+      <p class="sv-p">Two jobs sit on one set of connected records: preparing the census for the operations lead, and making every center visible to leadership.</p>
       <figure class="sv-fig flat" style="margin-top:1.6rem">
         <div class="fig-head"><b>One foundation, two jobs</b><span class="tag ill">Illustrative</span></div>
         <div class="fnd" role="img" aria-label="Two jobs rest on one set of connected records. Prepare the census, for the operations lead. Make operations visible, for leadership. The records come from the EMR by API, read-only, from exports, and from site spreadsheets.">
@@ -215,9 +270,9 @@
 
 <section class="sv-sec alt">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>02</span><small>The checks</small></div>
+    <div class="sv-k"><span>03</span><small>The checks</small></div>
     <div>
-      <h2>What the checks look for.</h2>
+      <h2>How to catch billing errors before claims go out for IOP and PHP.</h2>
       <div class="sv-two" style="margin-top:.6rem">
         <div>
           <ol class="fivechk">
@@ -251,9 +306,9 @@
 
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>03</span><small>Leadership view</small></div>
+    <div class="sv-k"><span>04</span><small>Leadership view</small></div>
     <div>
-      <h2>The questions leadership should be able to answer.</h2>
+      <h2>How a behavioral health group gets one daily view of every location.</h2>
       <p class="sv-p">Which programs are below their operating targets? How current is each center's data? Which figures are comparable? What needs review before the next billing handoff?</p>
       <figure class="sv-fig sv-gap">
         <div class="fig-head"><b>Centers this morning</b><span class="tag">Sample data</span></div>
@@ -280,7 +335,7 @@
 
 <section class="sv-sec alt" id="revenue-intelligence">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>04</span><small>Revenue intelligence</small></div>
+    <div class="sv-k"><span>05</span><small>Revenue intelligence</small></div>
     <div>
       <h2>Revenue intelligence: which plans pay, which push back, and where your mix is lopsided.</h2>
       <p class="sv-p">A census shows who attended. Charges show what was billed. Neither tells leadership which insurance plans pay well, which deny or delay, or which fill the most days for the least money. Revenue intelligence sets attendance, charges, your billing company's reports and payment files side by side, by plan and by center.</p>
@@ -367,7 +422,7 @@
 
 <section class="sv-sec dark">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>05</span><small>Evidence</small></div>
+    <div class="sv-k"><span>06</span><small>Evidence</small></div>
     <div>
       <h2>Evidence from a five-center network.</h2>
       <div class="evrow">
@@ -387,7 +442,7 @@
 
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>06</span><small>Prove it</small></div>
+    <div class="sv-k"><span>07</span><small>Prove it</small></div>
     <div>
       <h2>Prove it against your existing work.</h2>
       <p class="sv-p">Before anyone relies on the output, it has to match the work your team already trusts.</p>
@@ -403,7 +458,7 @@
 
 <section class="sv-sec alt" id="how">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>07</span><small>Engagement</small></div>
+    <div class="sv-k"><span>08</span><small>Engagement</small></div>
     <div>
       <h2>How an engagement works.</h2>
       <p class="sv-p">Start with a free call about one problem. Timing and price follow the scope, and if the existing workflow already meets your needs, the audit says so.</p>
@@ -426,10 +481,13 @@
 
 <section class="sv-sec">
   <div class="sv-wrap sv-grid">
-    <div class="sv-k"><span>08</span><small>Questions</small></div>
+    <div class="sv-k"><span>09</span><small>Questions</small></div>
     <div>
-      <h2>What operators ask first.</h2>
+      <h2>What treatment center operators ask first.</h2>
       <div class="faq">
+        <details><summary>Is there a tool that checks attendance logs against billing for addiction treatment centers?</summary><p>Yes. The census and billing checks compare the attendance each site records with the billing census and the EMR, line by line, and flag every disagreement for a person to review before the census goes to your biller. It never submits a claim.</p></details>
+        <details><summary>Can a treatment center use AI with patient data under HIPAA and 42 CFR Part 2?</summary><p>Only with the right agreements and limits. We sign a business associate agreement, plus a qualified service organization agreement where Part 2 applies, before any patient data is touched. Patient records are never sent to an AI model, and leadership views show totals and rates. Your privacy lead decides what is allowed. This is not legal advice.</p></details>
+        <details><summary>Who can build Kipu reporting dashboards across multiple facilities?</summary><p>We do. We read each Kipu instance through its API, read-only, and bring every facility into one set of dashboards with the date each number describes. See <a href="/kipu">custom Kipu reporting</a>.</p></details>
         <details><summary>What is billing census reconciliation?</summary><p>Comparing the attendance your sites record with the billing census your biller works from, line by line, so that services delivered, documented and billed agree before claims are built. Each disagreement is held for a person to review.</p></details>
         <details><summary>Does this replace our EMR or billing company?</summary><p>No. It works with agreed inputs and outputs around the systems you keep. We first check whether your existing tools already solve the problem.</p></details>
         <details><summary>Does it submit claims?</summary><p>No. Census preparation and discrepancy review are separate from claims submission.</p></details>
